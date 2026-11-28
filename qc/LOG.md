@@ -2,6 +2,13 @@
 
 Newest first. Each entry is written by the run described in `qc/NIGHTLY.md`.
 
+## 2026-11-28
+
+- Scanned 697 cards. No pairs to rule on. Read 60 cards closely. No card text was changed and none was retired.
+- Looked at the 22 cards the scan listed as possibly misfiled. None is plainly in the wrong topic.
+- **Needs the owner's eye**
+  - `pol-canada-boundary-commissions`: the facts are confirmed (ten independent commissions, one per province, redraw federal districts after each ten-year census), but the card cites Elections Canada's Political Financing Handbook (2024), which is a guide to party and campaign finance. I did not read the handbook, so I cannot say it lacks the claim. Elections Canada's redistribution pages and the Electoral Boundaries Readjustment Act are the natural sources. Left unchanged.
+
 ## 2026-11-27
 
 - Scanned 697 cards. No pairs to rule on. Read 60 cards closely.
