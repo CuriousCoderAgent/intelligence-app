@@ -2,6 +2,13 @@
 
 Newest first. Each entry is written by the run described in `qc/NIGHTLY.md`.
 
+## 2026-11-29
+
+- Scanned 697 cards. No pairs to rule on. Read 60 cards closely.
+- Looked at the 18 cards the scan listed as possibly misfiled. None is plainly in the wrong topic.
+- **Corrected**
+  - `soc-organ-donor-default`: the title said the tick box decides whether 12% or 99% of people donate organs. The figures in Johnson and Goldstein (Science, 2003) are effective consent rates, the share of people registered as willing, and far fewer people ever become donors. The title now says "consent to organ donation". The body already described consent and is unchanged.
+
 ## 2026-11-28
 
 - Scanned 697 cards. No pairs to rule on. Read 60 cards closely. No card text was changed and none was retired.
