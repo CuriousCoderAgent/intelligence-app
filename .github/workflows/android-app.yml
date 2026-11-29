@@ -1,0 +1,74 @@
+# Builds the Android app (mobile/) into an .apk that can be installed directly
+# on a phone, for trying the app and sharing it with friends.
+#
+# This is not the build for Google Play: it is signed with the public test key
+# that comes with every React Native project. Store builds are made with EAS,
+# as the README explains.
+#
+# Runs when the shell changes, or by hand from the Actions tab. New cards do
+# not need a new build: the installed app downloads them by itself.
+name: Android app
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'mobile/**'
+      - '.github/workflows/android-app.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-app-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            mobile/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Install the web app's packages
+        run: npm ci --no-audit --no-fund
+
+      - name: Install the shell's packages
+        working-directory: mobile
+        run: npm ci --no-audit --no-fund
+
+      - name: Build the web app into one file
+        working-directory: mobile
+        run: npm run bundle
+
+      - name: Check the shell
+        working-directory: mobile
+        run: npm run typecheck
+
+      - name: Generate the Android project
+        working-directory: mobile
+        run: npx expo prebuild --platform android --no-install
+
+      # Nearly every phone sold since 2017 is 64-bit ARM; building only that keeps the build and the download small.
+      - name: Build the app
+        working-directory: mobile/android
+        run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a --no-daemon --console=plain
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lumen-android
+          path: mobile/android/app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error
