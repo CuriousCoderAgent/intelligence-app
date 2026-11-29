@@ -3749,7 +3749,7 @@ Illustration of a 1918 hospital ward with long rows of beds and masked nurses, p
 
 ## Sociology
 
-### soc-organ-donor-default · A tick box decides whether 12% or 99% of people donate organs
+### soc-organ-donor-default · A tick box decides whether 12% or 99% of people consent to organ donation
 
 Save as `soc-organ-donor-default.png`
 

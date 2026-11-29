@@ -1,7 +1,7 @@
 [
   {
     "id": "soc-organ-donor-default",
-    "title": "A tick box decides whether 12% or 99% of people donate organs",
+    "title": "A tick box decides whether 12% or 99% of people consent to organ donation",
     "body": "Germany asks people to opt in to organ donation and about 12% have agreed. Neighbouring Austria presumes consent unless you opt out, and about 99% remain donors. A 2003 study found the same split across eleven European countries.",
     "takeaway": "Most people stick with whatever is preselected. Whoever designs the form is making part of the decision.",
     "source": "Johnson & Goldstein, Science (2003)",
