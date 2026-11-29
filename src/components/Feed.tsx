@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState, type MouseEvent } from 'react
 import type { CardRef, CategoryId, Fact } from '../types.ts'
 import type { FeedItem } from '../lib/feed.ts'
 import { preload, useFact } from '../lib/deck.ts'
+import { isVisible, onVisibility } from '../lib/native.ts'
 import { Card, groundStyle } from './Card.tsx'
 import { ChevronUpIcon, HeartIcon } from './Icons.tsx'
 
@@ -75,24 +76,23 @@ export function Feed(props: Props) {
     return () => clearTimeout(timer)
   }, [currentCard, onRead, onActiveTopic])
 
-  // Time the current card while it is actually being looked at: the tab is
-  // visible and nothing covers the feed.
+  // Time the current card while it is actually being looked at: the app is
+  // on screen and nothing covers the feed.
   useEffect(() => {
     if (!currentCard || paused) return
-    let started = document.visibilityState === 'visible' ? performance.now() : 0
+    let started = isVisible() ? performance.now() : 0
     let total = 0
     const pause = () => {
       if (started) total += performance.now() - started
       started = 0
     }
-    const onVisibility = () => {
-      if (document.visibilityState === 'visible') started ||= performance.now()
+    const stopWatching = onVisibility(() => {
+      if (isVisible()) started ||= performance.now()
       else pause()
-    }
-    document.addEventListener('visibilitychange', onVisibility)
+    })
     return () => {
       pause()
-      document.removeEventListener('visibilitychange', onVisibility)
+      stopWatching()
       if (total >= READ_AFTER_MS) onDwell(currentCard, total)
     }
   }, [currentCard, paused, onDwell])

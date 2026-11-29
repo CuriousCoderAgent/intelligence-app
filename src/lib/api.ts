@@ -4,6 +4,7 @@
  * everything stays on the device.
  */
 import type { CategoryId } from '../types.ts'
+import { isNative, NATIVE_RETURN_URL, persistNative, postNative, restored } from './native.ts'
 import type { Marks, Stats } from './storage.ts'
 
 export const API_URL = String(import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '')
@@ -51,9 +52,9 @@ export class ApiError extends Error {
 
 export function getSession(): string | undefined {
   try {
-    return localStorage.getItem(SESSION_KEY) ?? undefined
+    return localStorage.getItem(SESSION_KEY) ?? restored(SESSION_KEY)
   } catch {
-    return undefined
+    return restored(SESSION_KEY)
   }
 }
 
@@ -64,6 +65,8 @@ export function setSession(token: string | undefined): void {
   } catch {
     /* storage unavailable: the reader stays signed out */
   }
+  if (window.__lumenRestore) delete window.__lumenRestore[SESSION_KEY]
+  persistNative(SESSION_KEY, token ?? null, true)
 }
 
 async function request<T>(method: string, path: string, body?: unknown, keepalive = false): Promise<T> {
@@ -99,9 +102,48 @@ export const googleReady = () =>
       )
     : Promise.resolve(false)
 
-/** Sends the reader to Google. They come back to this page with a session in the address. */
-export function startSignIn(): void {
-  location.assign(`${API_URL}/auth/google/start?return=${encodeURIComponent(location.origin + location.pathname)}`)
+/**
+ * Sends the reader to Google. In a browser they come back to this page with a
+ * session in the address. In the native app Google refuses to run inside a web
+ * view, so the shell opens the system browser and passes the result back.
+ */
+export async function startSignIn(): Promise<void> {
+  const start = `${API_URL}/auth/google/start?return=`
+  if (!isNative) {
+    location.assign(start + encodeURIComponent(location.origin + location.pathname))
+    return
+  }
+  // The app's return address could be claimed by another app on the phone, so
+  // the server sends back a code that is useless without this secret.
+  verifier = base64url(crypto.getRandomValues(new Uint8Array(32)))
+  const challenge = base64url(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier))))
+  postNative({ type: 'signin', url: `${start}${encodeURIComponent(NATIVE_RETURN_URL)}&challenge=${challenge}`, returnUrl: NATIVE_RETURN_URL })
+}
+
+let verifier = ''
+const base64url = (bytes: Uint8Array) => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+
+export type SignInResult = 'signed-in' | 'failed' | 'cancelled'
+
+/** Splits "session=..." as the server appends it to the return address. */
+function parseFragment(fragment: string): [key: string, value: string] {
+  const at = fragment.indexOf('=')
+  return [fragment.slice(0, at), fragment.slice(at + 1)]
+}
+
+/** Finishes a sign-in in the native app: trades the code that came back for a session. */
+export async function finishNativeSignIn(fragment: string): Promise<SignInResult> {
+  const [key, value] = parseFragment(fragment)
+  if (key !== 'code' || !value || !verifier) return value === 'cancelled' ? 'cancelled' : 'failed'
+  try {
+    const { session } = await request<{ session: string }>('POST', '/auth/exchange', { code: value, verifier })
+    setSession(session)
+    return 'signed-in'
+  } catch {
+    return 'failed'
+  } finally {
+    verifier = ''
+  }
 }
 
 /**
@@ -109,9 +151,8 @@ export function startSignIn(): void {
  * back to, then removes it so the session never lingers in the address bar or
  * the browser history.
  */
-export function finishSignIn(): 'signed-in' | 'failed' | 'cancelled' | undefined {
-  const fragment = location.hash.slice(1)
-  const [key, value] = [fragment.slice(0, fragment.indexOf('=')), fragment.slice(fragment.indexOf('=') + 1)]
+export function finishSignIn(): SignInResult | undefined {
+  const [key, value] = parseFragment(location.hash.slice(1))
   if (key !== 'session' && key !== 'signin') return undefined
   history.replaceState(null, '', location.pathname + location.search)
   if (key === 'session' && value) {

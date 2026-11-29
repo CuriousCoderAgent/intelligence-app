@@ -1,6 +1,7 @@
 // End-to-end tests of the API against a real Postgres engine running in memory.
 // Google is replaced by a stand-in that says who each sign-in code belongs to.
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { test } from 'node:test'
 import { PGlite } from '@electric-sql/pglite'
 import { createApp, similarity } from '../src/app.mjs'
@@ -53,6 +54,37 @@ const device = (topics) => ({
   days: { '2026-11-25': 300 },
   seconds: 300,
   read: Object.values(topics).reduce((a, b) => a + b, 0),
+})
+
+test('the native app signs in with a code that only the device that asked can redeem', async () => {
+  const { app, call } = await setup()
+  const verifier = 'a-secret-that-never-leaves-the-phone-0123456789'
+  const challenge = createHash('sha256').update(verifier).digest('base64url')
+  const exchange = (body) => app.request('/auth/exchange', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
+
+  // The app's return address needs a challenge, and no other custom address is accepted.
+  assert.equal((await app.request('/auth/google/start?return=lumen://signin')).status, 400)
+  assert.equal((await app.request(`/auth/google/start?return=other://signin&challenge=${challenge}`)).status, 400)
+
+  const start = await app.request(`/auth/google/start?return=${encodeURIComponent('lumen://signin')}&challenge=${challenge}`)
+  assert.equal(start.status, 302)
+  const state = new URL(start.headers.get('location')).searchParams.get('state')
+  const cookie = start.headers.get('set-cookie').split(';')[0]
+  const back = await app.request(`/auth/google/callback?code=asha&state=${encodeURIComponent(state)}`, { headers: { cookie } })
+  const location = back.headers.get('location')
+  // What comes back is a code, never a session: the address could be read by another app.
+  assert.ok(location.startsWith('lumen://signin#code='), location)
+  const code = location.split('#code=')[1]
+  assert.equal((await call(code, 'GET', '/me')).status, 401)
+
+  assert.equal((await exchange({ code, verifier: 'a-guess' })).status, 400)
+  assert.equal((await exchange({ code: 'forged', verifier })).status, 400)
+  const good = await exchange({ code, verifier })
+  assert.equal(good.status, 200)
+  const { session } = await good.json()
+  assert.equal((await call(session, 'GET', '/me')).body.profile.displayName, 'asha')
+  // A session cannot be passed off as a code.
+  assert.equal((await exchange({ code: session, verifier })).status, 400)
 })
 
 test('sign-in is off until Google is configured', async () => {

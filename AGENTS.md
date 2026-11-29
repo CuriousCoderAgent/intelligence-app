@@ -108,6 +108,7 @@ Optional. A card without a picture shows generated line art.
 | `npm run images` | Optimises pictures from `image-inbox/`. |
 | `npm run dev` | Runs the app locally. Content edits reload the page. |
 | `npm run build` | Check, type-check and production build. This is what the host runs. |
+| `npm run build:native` | Builds the web app into one file for the iOS and Android app (`mobile/web/bundle.json`). |
 
 ## Quality control
 
@@ -131,6 +132,16 @@ This keeps startup fast however large the deck grows. It was tested with 6,000 c
 - Keep the app free of advertising, trackers and scripts from other companies. Sign-in with Google runs through our own server, so the app loads nothing from Google.
 - Never show how many cards the deck holds. The owner does not want its size advertised.
 
+## The iOS and Android app
+
+`mobile/` is an Expo app that shows this web app in a full-screen web view. It has no interface of its own: change the web app and both phones change with it. The README explains how it is built and released.
+
+- The web app must keep working as one self-contained file. `scripts/build-native.mjs` fails the build if the page still loads a separate file, so do not add anything that is fetched by address at run time (a font from a CDN, an image by URL) without handling it there.
+- The shell and the page talk in the messages listed in `src/lib/native.ts`, copied in `mobile/bridge.ts`. Change both together. Installed apps download newer builds of the page, so an older shell will meet a newer page: a new message that an old shell can ignore is fine, but a change that would confuse it needs `BRIDGE` raised in both `src/lib/native.ts` and `mobile/config.ts`.
+- Use `isVisible()` and `onVisibility()` from `src/lib/native.ts` in place of `document.visibilityState`. A web view is not always told when its app leaves the screen.
+- In `mobile/`, add packages with `npx expo install <name>`, which picks the version that matches the Expo SDK, and run `npm run typecheck` and `npm run doctor`.
+- `mobile/web/` is generated and not committed.
+
 ## The server
 
 `server/` is a small API (Hono on Node, Postgres) that runs on Railway. It holds accounts, synced progress, people matching, connections and feature requests. `server/src/index.mjs` lists its environment variables. The app finds it through `VITE_API_URL` in `.env.production`.
@@ -138,13 +149,15 @@ This keeps startup fast however large the deck grows. It was tested with 6,000 c
 ```bash
 cd server
 npm install
-npm test        # 13 tests against an in-memory Postgres
+npm test        # 14 tests against an in-memory Postgres
 npm run dev     # local API with an in-memory database and a stand-in for Google
 ```
 
 Rules that matter here:
 
 - A reader's email is never sent to another reader. Other readers see a chosen name, photo and top topics, and only when both have switched on "Let others find me".
+- The native app signs in through an address of its own (`lumen://signin`), which another app on the phone could claim. It is therefore never sent a session there, only a two-minute code that is useless without a secret the app kept (`/auth/exchange`). Keep it that way.
+- The app's web view calls the API from the origin `https://app.lumen.invalid`, which must stay in `ALLOWED_ORIGINS`.
 - Contact details are returned only for a connection both sides have accepted. `server/test/api.test.mjs` pins this down; keep those tests passing.
 - Database changes go at the end of `MIGRATIONS` in `server/src/db.mjs`. Never edit a migration that has run.
 - Reading statistics are kept per device and added up, so a sync can never count anything twice.

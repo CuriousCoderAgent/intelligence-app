@@ -1,7 +1,7 @@
 // The Lumen API: accounts, progress sync, people matching, connections and
 // feature requests. Everything a reader does without signing in stays on their
 // device and never reaches this server.
-import { randomUUID } from 'node:crypto'
+import { createHash, randomUUID, timingSafeEqual } from 'node:crypto'
 import { Hono } from 'hono'
 import { bodyLimit } from 'hono/body-limit'
 import { cors } from 'hono/cors'
@@ -19,6 +19,8 @@ const CARD_ID = /^[a-z]+-[a-z0-9]+(-[a-z0-9]+)*$/
 const TOPIC_ID = /^[a-z]{1,24}$/
 const DEVICE_ID = /^[a-zA-Z0-9-]{8,64}$/
 const DAY = /^\d{4}-\d{2}-\d{2}$/
+/** A SHA-256 digest in URL-safe base64, as the native app sends it. */
+const CHALLENGE = /^[A-Za-z0-9_-]{43}$/
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
 
 class Problem extends Error {
@@ -137,8 +139,9 @@ export function similarity(a, b) {
  * @param {Uint8Array} options.secret          signs sessions and sign-in state
  * @param {string} options.allowedOrigins      comma-separated origins of the app; * matches one label
  * @param {{authUrl: Function, identify: Function} | undefined} options.google
+ * @param {string[]} [options.appReturns]      addresses that hand a sign-in back to the iOS and Android app
  */
-export function createApp({ db, secret, allowedOrigins, google }) {
+export function createApp({ db, secret, allowedOrigins, google, appReturns = ['lumen://signin'] }) {
   const app = new Hono()
   const isAllowedOrigin = originMatcher(allowedOrigins)
 
@@ -215,19 +218,29 @@ export function createApp({ db, secret, allowedOrigins, google }) {
   app.get('/auth/google/start', async (c) => {
     if (!google) throw new Problem(503, 'Sign-in with Google is not set up yet.')
     const back = c.req.query('return') ?? ''
-    let origin
-    try {
-      origin = new URL(back).origin
-    } catch {
-      throw new Problem(400, 'Missing return address.')
+    // The native app comes back through an address of its own, which another
+    // app on the phone could also claim. So it never receives a session there:
+    // it sends the digest of a secret now, receives a short-lived code, and
+    // trades the code and the secret for the session at /auth/exchange.
+    const toApp = appReturns.includes(back)
+    const challenge = toApp ? (c.req.query('challenge') ?? '') : undefined
+    if (toApp) {
+      if (!CHALLENGE.test(challenge)) throw new Problem(400, 'Missing sign-in challenge.')
+    } else {
+      let origin
+      try {
+        origin = new URL(back).origin
+      } catch {
+        throw new Problem(400, 'Missing return address.')
+      }
+      if (!isAllowedOrigin(origin)) throw new Problem(400, 'That return address is not allowed.')
     }
-    if (!isAllowedOrigin(origin)) throw new Problem(400, 'That return address is not allowed.')
 
     // The nonce ties this sign-in to this browser, so a link prepared by someone
     // else cannot sign a reader in to the wrong account.
     const nonce = randomUUID()
     setCookie(c, 'lumen_signin', nonce, { httpOnly: true, secure: true, sameSite: 'Lax', path: '/auth', maxAge: 600 })
-    const state = await sign({ kind: 'signin', back: back.split('#')[0], nonce }, '10m')
+    const state = await sign({ kind: 'signin', back: back.split('#')[0], nonce, challenge }, '10m')
     return c.redirect(google.authUrl(state))
   })
 
@@ -262,8 +275,23 @@ export function createApp({ db, secret, allowedOrigins, google }) {
       [randomUUID(), identity.sub, identity.email, identity.picture, firstName],
     )
     await db.query('insert into user_state (user_id) values ($1) on conflict (user_id) do nothing', [user.id])
-    const session = await sign({ kind: 'session', sub: user.id }, `${SESSION_DAYS}d`)
-    return finish(`session=${session}`)
+    if (state.challenge) return finish(`code=${await sign({ kind: 'code', sub: user.id, challenge: state.challenge }, '2m')}`)
+    return finish(`session=${await sign({ kind: 'session', sub: user.id }, `${SESSION_DAYS}d`)}`)
+  })
+
+  // The native app's last step: the code from the return address, plus the
+  // secret whose digest it sent when the sign-in began.
+  app.post('/auth/exchange', async (c) => {
+    const body = await json(c)
+    let code
+    try {
+      code = await verify(String(body.code ?? ''), 'code')
+    } catch {
+      throw new Problem(400, 'This sign-in has expired. Please try again.')
+    }
+    const digest = createHash('sha256').update(String(body.verifier ?? '')).digest('base64url')
+    if (!timingSafeEqual(Buffer.from(digest), Buffer.from(code.challenge))) throw new Problem(400, 'This sign-in did not start on this device.')
+    return c.json({ session: await sign({ kind: 'session', sub: code.sub }, `${SESSION_DAYS}d`) })
   })
 
   // ---------------------------------------------------------------- the reader
