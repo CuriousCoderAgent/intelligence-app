@@ -7,11 +7,27 @@ import { deckPlugin } from './scripts/lib/vite-deck.mjs'
 // root (Vercel, Netlify) and under a sub-path (GitHub Pages) without changes.
 export default defineConfig(({ mode }) => ({
   base: './',
+  // "native" mode is the build that goes inside the iOS and Android app: one
+  // script and one stylesheet with every card, font and picture folded in, which
+  // scripts/build-native.mjs then joins into a single HTML file.
+  build:
+    mode === 'native'
+      ? {
+          outDir: 'dist-native',
+          copyPublicDir: false,
+          cssCodeSplit: false,
+          assetsInlineLimit: () => true,
+          chunkSizeWarningLimit: 8000,
+          rolldownOptions: { output: { codeSplitting: false } },
+        }
+      : undefined,
   plugins: [
     deckPlugin(),
     react(),
-    // "single" mode is a plain build without the service worker, for previews.
+    // "single" and "native" builds have no service worker: one is for previews,
+    // the other is stored inside the app and needs none.
     mode !== 'single' &&
+      mode !== 'native' &&
       VitePWA({
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png'],

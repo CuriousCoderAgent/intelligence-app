@@ -3,6 +3,8 @@
 //   DATABASE_URL          Postgres connection string (required)
 //   ALLOWED_ORIGINS       comma-separated origins of the app that may call this API.
 //                         A * matches one label, e.g. https://lumen-*-team.vercel.app
+//                         Include https://app.lumen.invalid, which is the origin of
+//                         the web view inside the iOS and Android app.
 //   GOOGLE_CLIENT_ID      from Google Cloud Console. Sign-in stays off until both
 //   GOOGLE_CLIENT_SECRET  of these are set.
 //   PUBLIC_URL            this server's own address. On Railway it is worked out

@@ -1,4 +1,5 @@
 import type { CategoryId } from '../types.ts'
+import { persistNative, restored } from './native.ts'
 
 const KEY = 'lumen.v1'
 
@@ -72,7 +73,8 @@ const empty = (): Store => ({
 
 export function loadStore(): Store {
   try {
-    const raw = localStorage.getItem(KEY)
+    // In the native app the shell keeps a copy, in case the system clears the web view's storage.
+    const raw = localStorage.getItem(KEY) ?? restored(KEY)
     if (!raw) return empty()
     const parsed = JSON.parse(raw) as Partial<Store> & { saved?: unknown }
     const store = { ...empty(), ...parsed } as Store
@@ -94,12 +96,15 @@ export function loadStore(): Store {
   }
 }
 
-export function saveStore(store: Store): void {
+/** `now` also hands the native shell its copy at once; otherwise that copy follows within a few seconds. */
+export function saveStore(store: Store, now = false): void {
+  const json = JSON.stringify(store)
   try {
-    localStorage.setItem(KEY, JSON.stringify(store))
+    localStorage.setItem(KEY, json)
   } catch {
     /* storage unavailable: state lasts for this visit only */
   }
+  persistNative(KEY, json, now)
 }
 
 /** Forgets everything stored on this device. */
@@ -109,6 +114,8 @@ export function clearStore(): void {
   } catch {
     /* nothing was stored */
   }
+  if (window.__lumenRestore) delete window.__lumenRestore[KEY]
+  persistNative(KEY, null, true)
 }
 
 /** Ids currently marked, most recently marked first. */

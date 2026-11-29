@@ -1,0 +1,33 @@
+{
+  "name": "lumen-mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~58.1.0",
+    "expo-file-system": "~58.0.15",
+    "expo-haptics": "~58.0.8",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.5",
+    "expo-system-ui": "~58.0.7",
+    "expo-web-browser": "~58.1.0",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-webview": "14.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "bundle": "npm --prefix .. run build:native",
+    "start": "npm run bundle && expo start",
+    "android": "npm run bundle && expo start --android",
+    "ios": "npm run bundle && expo start --ios",
+    "typecheck": "tsc --noEmit",
+    "doctor": "expo-doctor",
+    "eas-build-post-install": "npm --prefix .. ci --no-audit --no-fund && npm run bundle"
+  },
+  "private": true
+}

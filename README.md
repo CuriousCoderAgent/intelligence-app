@@ -30,6 +30,43 @@ The build in `dist/` is a static site, so any static host works (Vercel, Netlify
 
 Once it is online, open the URL on your phone and choose **Add to Home Screen** (Safari: Share menu; Chrome: three-dot menu). It then opens full screen like an app and works offline.
 
+## The iOS and Android app
+
+`mobile/` is an app for the App Store and Google Play, built with Expo. It is deliberately thin: one full-screen web view showing this same web app, so there is one interface to maintain and every card, fix and feature reaches the website and both phones together.
+
+- **It works offline.** `npm run build:native` folds the whole web app, with every card and font, into a single file that is stored inside the app.
+- **It gets new cards without a store release.** The website publishes that same file at `/native/app.html`. On launch the app asks whether it is newer than the one it holds, and if so saves it for the next launch.
+- **It adds what a web page cannot do**: the system share sheet, haptics on like and save, sign-in through the system browser (Google refuses to sign people in inside a web view), Android's back button, and a second copy of the reader's progress in case the system clears the web view's storage.
+
+The two halves talk in small JSON messages: `src/lib/native.ts` on the web side, `mobile/App.tsx` and `mobile/bridge.ts` in the shell.
+
+```bash
+cd mobile
+npm install
+npm start          # builds the web bundle, then opens Expo's developer tools
+npm run typecheck
+npm run doctor     # Expo's own checks of the project
+```
+
+A web view is not part of Expo Go, so to try the app on a phone you need a build. Builds run on Expo's servers (EAS), which is also the only way to make an iPhone app without a Mac:
+
+```bash
+npm install -g eas-cli
+cd mobile
+eas login
+eas init                                   # once: creates the project on expo.dev and writes its id into app.json
+eas build --profile preview --platform android     # an .apk to install on any Android phone
+eas build --profile simulator --platform ios       # a build for the iOS simulator
+eas build --profile production --platform all      # the builds for the stores
+eas submit --platform all                          # uploads them
+```
+
+Each build runs `npm run build:native` on the build machine first (the `eas-build-post-install` script in `mobile/package.json`), so the app always ships with the current deck.
+
+What the stores need from you: an Apple Developer account (99 USD a year) for iPhones and TestFlight, and a Google Play Console account (25 USD once) for Android. The app's permanent identifiers are `ios.bundleIdentifier` and `android.package` in `mobile/app.json`, currently `com.curiouscoder.lumen`. Change them before the first upload if you want something else; they cannot be changed afterwards.
+
+To change the icon, edit the shapes in `scripts/native-icons.mjs` and run it.
+
 ## Add content
 
 Cards are JSON files under `content/`, one folder per topic, and adding cards needs no code changes. **[AGENTS.md](AGENTS.md) is the full guide**: the card format, the quality bar, and how to add topics and pictures. It is written so that an AI assistant given this repository can add cards on its own. [docs/CHATGPT_BRIEF.md](docs/CHATGPT_BRIEF.md) is a longer, self-contained brief to hand to an assistant, and [docs/CARD_INDEX.md](docs/CARD_INDEX.md) lists every card in the deck.
@@ -72,11 +109,14 @@ src/
   lib/api.ts              client for the server (sign-in, sync, people)
   components/YouPanel.tsx the reader's page: time, likes, links to the rest
   styles.css              all styling
+  lib/native.ts           messages to and from the iOS and Android shell
+mobile/                   the iOS and Android app: a web view around this web app
 server/                   accounts, sync, people matching (runs on Railway)
 scripts/
   lib/deck.mjs            reads and validates content/ (shared by everything)
   lib/vite-deck.mjs       build plugin: card index, trimmed packs
   qc.mjs                  quality scan: likely duplicates, misfiled cards, style slips
+  build-native.mjs        the web app as one file, for the app and for its updates
   *.mjs                   check, list, image prompts, image optimiser
 qc/
   NIGHTLY.md              what the nightly quality-control run does
@@ -84,7 +124,7 @@ qc/
   LOG.md                  what each run changed
 ```
 
-The app name is set in three places: `APP_NAME` in `src/App.tsx`, the manifest in `vite.config.ts`, and `index.html`.
+The app name is set in four places: `APP_NAME` in `src/App.tsx`, the manifest in `vite.config.ts`, `index.html`, and `mobile/app.json`.
 
 ## The server and Google sign-in
 
@@ -104,4 +144,5 @@ Feature requests land in the `feature_requests` table of the Railway database (R
 - Re-verify facts against primary sources. Every card names its source, but the starter deck was written in one pass and has not been independently fact-checked. The same goes for cards added by any AI assistant.
 - Check the usage terms of the image tool for commercial use of generated pictures.
 - Write a short privacy policy page and link it from the Google consent screen. The app's own privacy page (You > Your data and privacy) says what is stored; Google asks for a public address.
-- People matching shows a name, photo and top topics to other opted-in readers. Before strangers use it, add a way to block or report someone.
+- People matching shows a name, photo and top topics to other opted-in readers. Before strangers use it, add a way to block or report someone. Both app stores require this of any app where people can find each other.
+- The stores each ask for a public privacy policy address, screenshots and a description. Apple also reviews whether an app built around a web view offers enough beyond the website; the offline deck, share sheet, haptics and native sign-in are the answer to that, and it is worth saying so in the review notes.

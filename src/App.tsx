@@ -3,6 +3,7 @@ import type { CardRef, CategoryId, Fact } from './types.ts'
 import {
   deleteAccount,
   fetchProfile,
+  finishNativeSignIn,
   finishSignIn,
   getSession,
   googleReady,
@@ -14,6 +15,7 @@ import {
 } from './lib/api.ts'
 import { CARDS, CARD_BY_ID, useFact } from './lib/deck.ts'
 import { buildFeed } from './lib/feed.ts'
+import { isNative, isVisible, onNative, onVisibility, postNative } from './lib/native.ts'
 import { combinedStats, feedWeights, likings, recordDwell, recordMark, recordRead, recordSeconds } from './lib/insights.ts'
 import { clearStore, currentStreak, emptyStats, isMarked, loadStore, markedIds, markSeen, saveStore, today, type Marks } from './lib/storage.ts'
 import { CATEGORIES, categoryOf } from './lib/topics.ts'
@@ -27,6 +29,9 @@ import { Welcome } from './components/Welcome.tsx'
 import { Avatar, YouPanel, type Account } from './components/YouPanel.tsx'
 
 export const APP_NAME = 'Lumen'
+
+/** Where a shared card points. The native app has no address of its own, so its build names the website. */
+const PUBLIC_URL = String(import.meta.env.VITE_PUBLIC_URL ?? '') || `${location.origin}${location.pathname}`
 
 type Panel =
   | { kind: 'topics' }
@@ -137,29 +142,55 @@ export function App() {
     [store],
   )
 
+  /** Fetches the signed-in reader's profile and syncs. `live` says whether the answer is still wanted. */
+  const loadAccount = useCallback(
+    (live: () => boolean = () => true) => {
+      if (!getSession()) return
+      fetchProfile().then(
+        (profile) => {
+          if (!live()) return
+          setAccount({ status: 'signed-in', profile })
+          sync()
+        },
+        () => live() && setAccount({ status: 'guest' }),
+      )
+    },
+    [sync],
+  )
+
   useEffect(() => {
     if (!hasServer) return
     let live = true
     googleReady().then((ready) => live && setCanSignIn(ready))
-    if (getSession()) {
-      fetchProfile().then(
-        (profile) => {
-          if (!live) return
-          setAccount({ status: 'signed-in', profile })
-          sync()
-        },
-        () => live && setAccount({ status: 'guest' }),
-      )
-    }
+    loadAccount(() => live)
     return () => {
       live = false
     }
-  }, [sync])
+  }, [loadAccount])
 
-  useEffect(() => {
-    if (signInResult === 'signed-in') setToast('Signed in')
-    else if (signInResult === 'failed') setToast('Sign-in did not work. Please try again.')
-  }, [signInResult])
+  const announceSignIn = useCallback((result: ReturnType<typeof finishSignIn>) => {
+    if (result === 'signed-in') setToast('Signed in')
+    else if (result === 'failed') setToast('Sign-in did not work. Please try again.')
+  }, [])
+  useEffect(() => announceSignIn(signInResult), [signInResult, announceSignIn])
+
+  // In the native app the sign-in happens in the system browser, and the shell hands the result back.
+  useEffect(
+    () =>
+      onNative(async (event) => {
+        if (event.type !== 'signin') return
+        const result = await finishNativeSignIn(event.fragment)
+        announceSignIn(result)
+        if (result === 'signed-in') {
+          setAccount({ status: 'loading' })
+          loadAccount()
+        }
+      }),
+    [announceSignIn, loadAccount],
+  )
+
+  // Tells the shell the first screen is drawn, so it can lift its splash screen.
+  useEffect(() => postNative({ type: 'ready' }), [])
 
   const signOut = useCallback(
     (message: string) => {
@@ -188,7 +219,7 @@ export function App() {
 
     let ticks = 0
     const timer = setInterval(() => {
-      if (document.visibilityState !== 'visible' || Date.now() - lastActive > IDLE_AFTER_MS) return
+      if (!isVisible() || Date.now() - lastActive > IDLE_AFTER_MS) return
       recordSeconds(store, TICK_SECONDS)
       ticks += 1
       if (ticks % 3 === 0) {
@@ -197,15 +228,14 @@ export function App() {
       }
     }, TICK_SECONDS * 1000)
 
-    const onHide = () => {
-      if (document.visibilityState !== 'hidden') return
-      saveStore(store)
+    const stopWatching = onVisibility(() => {
+      if (isVisible()) return
+      saveStore(store, true)
       sync(true)
-    }
-    document.addEventListener('visibilitychange', onHide)
+    })
     return () => {
       clearInterval(timer)
-      document.removeEventListener('visibilitychange', onHide)
+      stopWatching()
       for (const name of events) document.removeEventListener(name, touch, { capture: true })
     }
   }, [store, sync])
@@ -242,6 +272,7 @@ export function App() {
       store.saved[card.id] = on ? Date.now() : -Date.now()
       recordMark(store, 'saved', card.category, on)
       saveStore(store)
+      postNative({ type: 'haptic', kind: 'tap' })
       setSaved(markedIds(store.saved))
       setToast(on ? 'Saved. Find it under You.' : 'Removed from saved')
     },
@@ -257,14 +288,19 @@ export function App() {
       store.liked[card.id] = on ? Date.now() : -Date.now()
       recordMark(store, 'liked', card.category, on)
       saveStore(store)
+      postNative({ type: 'haptic', kind: on ? 'success' : 'tap' })
       setLiked(markedIds(store.liked))
     },
     [store],
   )
 
   const share = useCallback(async (fact: Fact) => {
-    const url = `${location.origin}${location.pathname}#${fact.id}`
+    const url = `${PUBLIC_URL}#${fact.id}`
     const text = `${fact.title}\n\n${fact.body}`
+    if (isNative) {
+      postNative({ type: 'share', title: fact.title, text, url })
+      return
+    }
     if (navigator.share) {
       try {
         await navigator.share({ title: fact.title, text, url })
@@ -299,6 +335,19 @@ export function App() {
   const likedSet = useMemo(() => new Set(liked), [liked])
   const closePanel = useCallback(() => setPanel(null), [])
   const backToYou = useCallback(() => setPanel({ kind: 'you' }), [])
+
+  // Android's back button closes whatever is open, and leaves the app from the feed.
+  useEffect(
+    () =>
+      onNative((event) => {
+        if (event.type !== 'back') return
+        if (!panel) postNative({ type: 'exit' })
+        else if (panel.kind === 'topics' || panel.kind === 'you') setPanel(null)
+        else if (panel.kind === 'reader') setPanel({ kind: 'saved' })
+        else setPanel({ kind: 'you' })
+      }),
+    [panel],
+  )
   const stageStyle = { '--ground': activeTopic ? categoryOf(activeTopic).ground : '#14131c' } as CSSProperties
   // Saved cards whose content has since been removed from the deck are skipped.
   const savedCards = saved.flatMap((id) => CARD_BY_ID.get(id) ?? [])
@@ -382,7 +431,9 @@ export function App() {
             }}
             onClearDevice={() => {
               clearStore()
-              location.reload()
+              // A web view has no address to reload, so the shell starts the page again.
+              if (isNative) postNative({ type: 'reload' })
+              else location.reload()
             }}
           />
         )}
