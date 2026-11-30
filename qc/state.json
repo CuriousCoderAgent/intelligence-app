@@ -24,6 +24,10 @@
       "hash": "8bdec8821ccd",
       "reviewed": "2026-11-28"
     },
+    "econ-10": {
+      "hash": "8ffa0e918926",
+      "reviewed": "2026-11-30"
+    },
     "econ-anchoring": {
       "hash": "c46c14e55ee1",
       "reviewed": "2026-11-27"
@@ -36,6 +40,10 @@
       "hash": "257cda534801",
       "reviewed": "2026-11-26"
     },
+    "econ-big-mac-index": {
+      "hash": "a7056c853776",
+      "reviewed": "2026-11-30"
+    },
     "econ-cambodia-garment-monitoring": {
       "hash": "8b58fc4f7df9",
       "reviewed": "2026-11-29"
@@ -43,6 +51,10 @@
     "econ-chained-cpi-substitution": {
       "hash": "1609d6982ded",
       "reviewed": "2026-11-27"
+    },
+    "econ-comparative-advantage": {
+      "hash": "cde0bf132b49",
+      "reviewed": "2026-11-30"
     },
     "econ-endowment-effect": {
       "hash": "b9590a558fe5",
@@ -71,6 +83,10 @@
     "econ-indonesia-1998-contraction": {
       "hash": "51219a8e9197",
       "reviewed": "2026-11-27"
+    },
+    "econ-indonesia-school-building": {
+      "hash": "d37fe5f5aa42",
+      "reviewed": "2026-11-30"
     },
     "econ-jevons-paradox": {
       "hash": "7100b7875583",
@@ -120,6 +136,10 @@
       "hash": "5ded92e53e90",
       "reviewed": "2026-11-26"
     },
+    "econ-world-bank-poverty-line-update": {
+      "hash": "176b0c146fc9",
+      "reviewed": "2026-11-30"
+    },
     "eng-01": {
       "hash": "e4e61b84fafa",
       "reviewed": "2026-11-28"
@@ -144,6 +164,10 @@
       "hash": "e24acbe332d1",
       "reviewed": "2026-11-25"
     },
+    "eng-09": {
+      "hash": "eb5675abcca2",
+      "reviewed": "2026-11-30"
+    },
     "eng-abu-simbel-relocation": {
       "hash": "9a2445f16c87",
       "reviewed": "2026-11-27"
@@ -160,6 +184,10 @@
       "hash": "dee8bd10dac4",
       "reviewed": "2026-11-29"
     },
+    "eng-dujiangyan-bypass": {
+      "hash": "2635e77ec11c",
+      "reviewed": "2026-11-30"
+    },
     "eng-falkirk-wheel": {
       "hash": "1ad446894412",
       "reviewed": "2026-11-25"
@@ -171,6 +199,14 @@
     "eng-great-zimbabwe-dry-stone": {
       "hash": "fc005fc9deeb",
       "reviewed": "2026-11-29"
+    },
+    "eng-himeji-plastered-wood": {
+      "hash": "988b66bd89d7",
+      "reviewed": "2026-11-30"
+    },
+    "eng-hoover-dam-cooling": {
+      "hash": "6ca900e226ff",
+      "reviewed": "2026-11-30"
     },
     "eng-india-tsunami-warning-network": {
       "hash": "ee35d8982346",
@@ -187,6 +223,10 @@
     "eng-lamu-coral-stone": {
       "hash": "2386722e9e11",
       "reviewed": "2026-11-26"
+    },
+    "eng-meghalaya-living-root-bridges": {
+      "hash": "f5a4ef05ff3c",
+      "reviewed": "2026-11-30"
     },
     "eng-otis-safety-brake": {
       "hash": "6f55a346ccda",
@@ -207,6 +247,14 @@
     "eng-sanaa-rammed-earth-towers": {
       "hash": "f0fa082e1d24",
       "reviewed": "2026-11-26"
+    },
+    "eng-sewell-central-staircase": {
+      "hash": "33c6d514b9e3",
+      "reviewed": "2026-11-30"
+    },
+    "eng-shirakawa-silkworm-houses": {
+      "hash": "167530bbc9ed",
+      "reviewed": "2026-11-30"
     },
     "eng-singapore-water-reuse": {
       "hash": "144f0449ee52",
@@ -240,6 +288,10 @@
       "hash": "6a10278e090b",
       "reviewed": "2026-11-26"
     },
+    "geo-09": {
+      "hash": "188b5da6b225",
+      "reviewed": "2026-11-30"
+    },
     "geo-10": {
       "hash": "8243861c56c6",
       "reviewed": "2026-11-27"
@@ -255,6 +307,10 @@
     "geo-chiribiquete-table-mountains": {
       "hash": "8639cbdf2bf3",
       "reviewed": "2026-11-25"
+    },
+    "geo-coastline-paradox": {
+      "hash": "4663f17f6d12",
+      "reviewed": "2026-11-30"
     },
     "geo-diomede-islands": {
       "hash": "3181ca6b832e",
@@ -292,6 +348,10 @@
       "hash": "36923bff7171",
       "reviewed": "2026-11-27"
     },
+    "geo-lesotho-altitude": {
+      "hash": "bfa60f2a9364",
+      "reviewed": "2026-11-30"
+    },
     "geo-magnetic-north": {
       "hash": "f2364dd6107c",
       "reviewed": "2026-11-26"
@@ -311,6 +371,10 @@
     "geo-okavango-dry-season-flood": {
       "hash": "c6aa6909489b",
       "reviewed": "2026-11-25"
+    },
+    "geo-pantanal-protected-share": {
+      "hash": "2b54739649d2",
+      "reviewed": "2026-11-30"
     },
     "geo-phong-nha-karst-age": {
       "hash": "3bcb7e87a32a",
@@ -340,6 +404,10 @@
       "hash": "177758ea155c",
       "reviewed": "2026-11-27"
     },
+    "gk-03": {
+      "hash": "d4574dea8104",
+      "reviewed": "2026-11-30"
+    },
     "gk-04": {
       "hash": "5d55ffb151e5",
       "reviewed": "2026-11-27"
@@ -347,6 +415,10 @@
     "gk-05": {
       "hash": "6dd65c496316",
       "reviewed": "2026-11-27"
+    },
+    "gk-07": {
+      "hash": "be1f5ae2e6eb",
+      "reviewed": "2026-11-30"
     },
     "gk-09": {
       "hash": "06ca280c7bf9",
@@ -384,9 +456,17 @@
       "hash": "3abcc440fe57",
       "reviewed": "2026-11-25"
     },
+    "gk-ketchup-origin": {
+      "hash": "b173ccf6fa9c",
+      "reviewed": "2026-11-30"
+    },
     "gk-koala-fingerprints": {
       "hash": "99a51f763f06",
       "reviewed": "2026-11-25"
+    },
+    "gk-korean-kimjang-sharing": {
+      "hash": "679681a395ce",
+      "reviewed": "2026-11-30"
     },
     "gk-la-gomera-whistling": {
       "hash": "8044d01c0902",
@@ -407,6 +487,14 @@
     "gk-mariachi-regional-languages": {
       "hash": "87d2a2da5141",
       "reviewed": "2026-11-26"
+    },
+    "gk-mauritian-bhojpuri-songs": {
+      "hash": "07d095ac1aeb",
+      "reviewed": "2026-11-30"
+    },
+    "gk-mexican-nixtamalisation": {
+      "hash": "6d9d530b34ac",
+      "reviewed": "2026-11-30"
     },
     "gk-mudiyettu-floor-image": {
       "hash": "b69a1e10b2fc",
@@ -480,6 +568,10 @@
       "hash": "b5be59569911",
       "reviewed": "2026-11-28"
     },
+    "hist-aksum-coronation-city": {
+      "hash": "34ce330470f9",
+      "reviewed": "2026-11-30"
+    },
     "hist-antikythera-mechanism": {
       "hash": "9268d79affc1",
       "reviewed": "2026-11-29"
@@ -507,6 +599,10 @@
     "hist-dancing-plague": {
       "hash": "72911614ed17",
       "reviewed": "2026-11-27"
+    },
+    "hist-diamond-sutra-date": {
+      "hash": "d8d7d8dffb29",
+      "reviewed": "2026-11-30"
     },
     "hist-djenne-flood-mounds": {
       "hash": "4ca15d7f3545",
@@ -568,6 +664,10 @@
       "hash": "62369f6e80b4",
       "reviewed": "2026-11-25"
     },
+    "hist-terracotta-army": {
+      "hash": "14e93a1a5db2",
+      "reviewed": "2026-11-30"
+    },
     "hist-timbuktu-schools-mosques": {
       "hash": "3ce4efb2933a",
       "reviewed": "2026-11-27"
@@ -587,6 +687,10 @@
     "math-01": {
       "hash": "a67495549247",
       "reviewed": "2026-11-26"
+    },
+    "math-03": {
+      "hash": "216ce48280ce",
+      "reviewed": "2026-11-30"
     },
     "math-05": {
       "hash": "e15e09203d03",
@@ -672,6 +776,10 @@
       "hash": "0358bfbde598",
       "reviewed": "2026-11-29"
     },
+    "math-pigeonhole-hairs": {
+      "hash": "46e8d423a071",
+      "reviewed": "2026-11-30"
+    },
     "math-potato-water-paradox": {
       "hash": "b6bff83c0247",
       "reviewed": "2026-11-28"
@@ -719,6 +827,14 @@
     "pol-austria-voting-age": {
       "hash": "cb45b5199d82",
       "reviewed": "2026-11-27"
+    },
+    "pol-black-rod-door": {
+      "hash": "a78671370ab3",
+      "reviewed": "2026-11-30"
+    },
+    "pol-cambodia-un-election": {
+      "hash": "4cd7d2aba641",
+      "reviewed": "2026-11-30"
     },
     "pol-canada-boundary-commissions": {
       "hash": "b9eb1534f460",
@@ -800,6 +916,10 @@
       "hash": "2db58daf457a",
       "reviewed": "2026-11-28"
     },
+    "pol-separation-of-powers": {
+      "hash": "984624a51ff0",
+      "reviewed": "2026-11-30"
+    },
     "pol-south-africa-three-capitals": {
       "hash": "f9a003c07dca",
       "reviewed": "2026-11-26"
@@ -856,6 +976,10 @@
       "hash": "291b11f11719",
       "reviewed": "2026-11-27"
     },
+    "sci-blue-whale-heart": {
+      "hash": "0e0380db49f2",
+      "reviewed": "2026-11-30"
+    },
     "sci-burgess-soft-fossils": {
       "hash": "a41f5a8f23cf",
       "reviewed": "2026-11-28"
@@ -908,9 +1032,17 @@
       "hash": "8f2900f09448",
       "reviewed": "2026-11-28"
     },
+    "sci-mendeleev-prediction": {
+      "hash": "494a996d517b",
+      "reviewed": "2026-11-30"
+    },
     "sci-mistaken-point-fossils": {
       "hash": "7a3726ef2d98",
       "reviewed": "2026-11-26"
+    },
+    "sci-neutrinos": {
+      "hash": "e30fb46cdc93",
+      "reviewed": "2026-11-30"
     },
     "sci-ocean-oxygen": {
       "hash": "d70b12bf656b",
@@ -935,6 +1067,14 @@
     "sci-platypus-uv-fur": {
       "hash": "93aba0a512b6",
       "reviewed": "2026-11-28"
+    },
+    "sci-seafloor-magnetic-stripes": {
+      "hash": "12713722f51e",
+      "reviewed": "2026-11-30"
+    },
+    "sci-shrimp-discharges-light": {
+      "hash": "7f00aee3b4db",
+      "reviewed": "2026-11-30"
     },
     "sci-smallpox-eradicated": {
       "hash": "8f4a1d5ef4ec",
@@ -980,6 +1120,10 @@
       "hash": "29493a275da6",
       "reviewed": "2026-11-27"
     },
+    "self-background-speech-order": {
+      "hash": "b429e184ac95",
+      "reviewed": "2026-11-30"
+    },
     "self-commitment-contract": {
       "hash": "7a26375d1739",
       "reviewed": "2026-11-25"
@@ -992,9 +1136,21 @@
       "hash": "a7a0da089938",
       "reviewed": "2026-11-25"
     },
+    "self-drawing-word-recall": {
+      "hash": "5fb271a30e45",
+      "reviewed": "2026-11-30"
+    },
     "self-ego-depletion": {
       "hash": "5f2a8df0d304",
       "reviewed": "2026-11-25"
+    },
+    "self-exercise-hippocampus": {
+      "hash": "7475a50ab45a",
+      "reviewed": "2026-11-30"
+    },
+    "self-four-minute-classroom-activity": {
+      "hash": "1b6078fdfc71",
+      "reviewed": "2026-11-30"
     },
     "self-fresh-start-effect": {
       "hash": "4f6591f024e7",
@@ -1016,9 +1172,25 @@
       "hash": "e4bb76d339ca",
       "reviewed": "2026-11-27"
     },
+    "self-marshmallow-test": {
+      "hash": "0c0f24ccd4e2",
+      "reviewed": "2026-11-30"
+    },
+    "self-media-multitasking": {
+      "hash": "cc5d6a744fa4",
+      "reviewed": "2026-11-30"
+    },
+    "self-mednick-nap-texture": {
+      "hash": "e9a93ce85338",
+      "reviewed": "2026-11-30"
+    },
     "self-mental-rotation-angle": {
       "hash": "95dc639c0a27",
       "reviewed": "2026-11-25"
+    },
+    "self-nasa-nap": {
+      "hash": "1524156674b0",
+      "reviewed": "2026-11-30"
     },
     "self-reading-words-aloud": {
       "hash": "70e35a022bcc",
@@ -1048,6 +1220,10 @@
       "hash": "d6f99ec8f042",
       "reviewed": "2026-11-29"
     },
+    "self-social-jetlag": {
+      "hash": "2d753578e77b",
+      "reviewed": "2026-11-30"
+    },
     "self-spaced-deadlines": {
       "hash": "becfb0d7655b",
       "reviewed": "2026-11-28"
@@ -1075,6 +1251,10 @@
     "soc-02": {
       "hash": "2160dbaec474",
       "reviewed": "2026-11-25"
+    },
+    "soc-05": {
+      "hash": "b7d1b2876aa5",
+      "reviewed": "2026-11-30"
     },
     "soc-06": {
       "hash": "f0e46534e7d3",
@@ -1104,9 +1284,17 @@
       "hash": "53196e4a88b0",
       "reviewed": "2026-11-29"
     },
+    "soc-eight-billion": {
+      "hash": "c34e70942c79",
+      "reviewed": "2026-11-30"
+    },
     "soc-explanatory-depth": {
       "hash": "0171649c3266",
       "reviewed": "2026-11-29"
+    },
+    "soc-fertility-decline": {
+      "hash": "e4ca6dcd28ae",
+      "reviewed": "2026-11-30"
     },
     "soc-friendship-paradox": {
       "hash": "b61685a2a308",
@@ -1120,9 +1308,17 @@
       "hash": "3232416cb311",
       "reviewed": "2026-11-26"
     },
+    "soc-india-housework-time": {
+      "hash": "974374f38d1d",
+      "reviewed": "2026-11-30"
+    },
     "soc-informal-work-world-share": {
       "hash": "8bbe75b3a6de",
       "reviewed": "2026-11-26"
+    },
+    "soc-kitty-genovese": {
+      "hash": "58d9fb618bfe",
+      "reviewed": "2026-11-30"
     },
     "soc-life-expectancy": {
       "hash": "30716ed9124e",
@@ -1135,6 +1331,10 @@
     "soc-milgram-obedience": {
       "hash": "a7c8c8ffc84c",
       "reviewed": "2026-11-28"
+    },
+    "soc-newlywed-intermarriage-us": {
+      "hash": "c5f683256968",
+      "reviewed": "2026-11-30"
     },
     "soc-organ-donor-default": {
       "hash": "6d2feb5e3aa4",
@@ -1180,6 +1380,10 @@
       "hash": "6404edc48ac8",
       "reviewed": "2026-11-25"
     },
+    "soc-young-adults-parents-2020": {
+      "hash": "5269e2c19d2b",
+      "reviewed": "2026-11-30"
+    },
     "space-01": {
       "hash": "9b72abee575e",
       "reviewed": "2026-11-29"
@@ -1195,6 +1399,10 @@
     "space-04": {
       "hash": "b802751e82e1",
       "reviewed": "2026-11-26"
+    },
+    "space-06": {
+      "hash": "4bde967bf1b9",
+      "reviewed": "2026-11-30"
     },
     "space-07": {
       "hash": "4624be9d7686",
@@ -1243,6 +1451,10 @@
     "space-far-side-of-moon": {
       "hash": "5ede11f8f1f0",
       "reviewed": "2026-11-28"
+    },
+    "space-gravitational-waves": {
+      "hash": "f70d971de647",
+      "reviewed": "2026-11-30"
     },
     "space-great-red-spot": {
       "hash": "1537749fd652",
@@ -1308,6 +1520,10 @@
       "hash": "a74378634142",
       "reviewed": "2026-11-28"
     },
+    "space-titan": {
+      "hash": "550c105efe75",
+      "reviewed": "2026-11-30"
+    },
     "space-trappist-seven-planets": {
       "hash": "97bd00ff3d87",
       "reviewed": "2026-11-25"
@@ -1367,6 +1583,14 @@
     "tech-ascii-seven-bits": {
       "hash": "daca5018c096",
       "reviewed": "2026-11-27"
+    },
+    "tech-battery-cost": {
+      "hash": "3aa144835114",
+      "reviewed": "2026-11-30"
+    },
+    "tech-coffee-pot-webcam": {
+      "hash": "41b8da5a753e",
+      "reviewed": "2026-11-30"
     },
     "tech-daguerreotype-no-negative": {
       "hash": "ef6e65527121",
@@ -1435,6 +1659,22 @@
     "tech-qr-code": {
       "hash": "b2fd8a5fa0f5",
       "reviewed": "2026-11-25"
+    },
+    "tech-simula-software-objects": {
+      "hash": "13fd50998275",
+      "reviewed": "2026-11-30"
+    },
+    "tech-unix-c-rewrite": {
+      "hash": "a16c78cde162",
+      "reviewed": "2026-11-30"
+    },
+    "tech-usb-ajay-bhatt": {
+      "hash": "30cdfd6ccccf",
+      "reviewed": "2026-11-30"
+    },
+    "tech-whirlwind-core-memory": {
+      "hash": "5fc2302dad73",
+      "reviewed": "2026-11-30"
     },
     "tech-wifi-name": {
       "hash": "a27ea97f9268",

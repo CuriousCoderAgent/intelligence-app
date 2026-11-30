@@ -2,6 +2,13 @@
 
 Newest first. Each entry is written by the run described in `qc/NIGHTLY.md`.
 
+## 2026-11-30
+
+- Scanned 697 cards. No pairs to rule on. Read 60 cards closely.
+- Looked at the 16 cards the scan listed as possibly misfiled. None is plainly in the wrong topic.
+- **Corrected**
+  - `space-06`: the title said Voyager 1 is nearly a light-day away and the takeaway that a command takes almost a full day. NASA reports the spacecraft reached one light-day, about 25.9 billion km, on 18 November 2026. Title and takeaway now say "about". The body's "more than 25 billion km" is still right and is unchanged.
+
 ## 2026-11-29
 
 - Scanned 697 cards. No pairs to rule on. Read 60 cards closely.
