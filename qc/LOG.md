@@ -2,6 +2,13 @@
 
 Newest first. Each entry is written by the run described in `qc/NIGHTLY.md`.
 
+## 2026-12-01
+
+- Scanned 697 cards. No pairs to rule on. Read 60 cards closely. No card text was changed and none was retired.
+- Looked at the 14 cards the scan listed as possibly misfiled. None is plainly in the wrong topic.
+- **Needs the owner's eye**
+  - `tech-03`: the body states as fact that QWERTY was laid out because the typewriter's metal arms jammed when neighbouring ones were struck in quick succession. That is the account in the cited Paul David paper and the usual one, but it is disputed: Yasuoka and Yasuoka (Kyoto University, 2011) argue the layout was shaped by the needs of telegraph operators and found no evidence for the jamming story. The card does not mention the dispute. Left unchanged.
+
 ## 2026-11-30
 
 - Scanned 697 cards. No pairs to rule on. Read 60 cards closely.
