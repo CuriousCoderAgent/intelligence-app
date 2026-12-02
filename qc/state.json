@@ -64,6 +64,10 @@
       "hash": "30a59208260e",
       "reviewed": "2026-12-01"
     },
+    "econ-earned-income-tax-credit-entry": {
+      "hash": "caf5b6b888c5",
+      "reviewed": "2026-12-02"
+    },
     "econ-endowment-effect": {
       "hash": "b9590a558fe5",
       "reviewed": "2026-11-25"
@@ -112,6 +116,10 @@
       "hash": "f1d42496d817",
       "reviewed": "2026-11-29"
     },
+    "econ-kenya-vendor-savings": {
+      "hash": "6d564cbb4326",
+      "reviewed": "2026-12-02"
+    },
     "econ-market-for-lemons": {
       "hash": "8992fd97542f",
       "reviewed": "2026-12-01"
@@ -132,6 +140,10 @@
       "hash": "b287397b5d71",
       "reviewed": "2026-11-26"
     },
+    "econ-potosi-water-powered-silver": {
+      "hash": "64c24e4d631b",
+      "reviewed": "2026-12-02"
+    },
     "econ-pratham-remedial-learning": {
       "hash": "feec757d4832",
       "reviewed": "2026-11-25"
@@ -148,6 +160,10 @@
       "hash": "f75256b9f457",
       "reviewed": "2026-11-25"
     },
+    "econ-rural-roads-job-shifts": {
+      "hash": "e3a5f7704b83",
+      "reviewed": "2026-12-02"
+    },
     "econ-shipping-container": {
       "hash": "5ded92e53e90",
       "reviewed": "2026-11-26"
@@ -155,6 +171,10 @@
     "econ-ultimatum-game": {
       "hash": "fde0e3a75cb2",
       "reviewed": "2026-12-01"
+    },
+    "econ-vietnam-trade-formal-jobs": {
+      "hash": "559d3c75d693",
+      "reviewed": "2026-12-02"
     },
     "econ-world-bank-poverty-line-update": {
       "hash": "176b0c146fc9",
@@ -255,6 +275,10 @@
     "eng-kailasa-temple": {
       "hash": "9026e3ebfe29",
       "reviewed": "2026-12-01"
+    },
+    "eng-kallanai-dam": {
+      "hash": "7c114d3f572c",
+      "reviewed": "2026-12-02"
     },
     "eng-kinderdijk-drainage-mills": {
       "hash": "09a6f27a7602",
@@ -368,9 +392,21 @@
       "hash": "4663f17f6d12",
       "reviewed": "2026-11-30"
     },
+    "geo-crater-lake-no-streams": {
+      "hash": "e44ac40dc6d8",
+      "reviewed": "2026-12-02"
+    },
+    "geo-danube-delta-black-sea": {
+      "hash": "798fc39f9583",
+      "reviewed": "2026-12-02"
+    },
     "geo-diomede-islands": {
       "hash": "3181ca6b832e",
       "reviewed": "2026-11-27"
+    },
+    "geo-freshwater-stored-in-ice": {
+      "hash": "4b8fbbc1e99e",
+      "reviewed": "2026-12-02"
     },
     "geo-galapagos-current-meeting": {
       "hash": "91da95f87c8b",
@@ -411,6 +447,10 @@
     "geo-jeju-lava-tubes": {
       "hash": "36923bff7171",
       "reviewed": "2026-11-27"
+    },
+    "geo-kgari-rainforest-sand": {
+      "hash": "3caf537ce226",
+      "reviewed": "2026-12-02"
     },
     "geo-lesotho-altitude": {
       "hash": "bfa60f2a9364",
@@ -464,6 +504,10 @@
       "hash": "a61e36eff012",
       "reviewed": "2026-12-01"
     },
+    "geo-third-pole": {
+      "hash": "bf7768c846ba",
+      "reviewed": "2026-12-02"
+    },
     "geo-tubbataha-reef-wall": {
       "hash": "f6d253bc7b98",
       "reviewed": "2026-12-01"
@@ -471,6 +515,10 @@
     "geo-us-population-centre": {
       "hash": "a7f5a6aec689",
       "reviewed": "2026-11-28"
+    },
+    "geo-wadden-intertidal-flats": {
+      "hash": "8ef8f6e82f95",
+      "reviewed": "2026-12-02"
     },
     "geo-zealandia": {
       "hash": "76ac4d6d7c85",
@@ -500,6 +548,10 @@
       "hash": "be1f5ae2e6eb",
       "reviewed": "2026-11-30"
     },
+    "gk-08": {
+      "hash": "f3a78c1d5584",
+      "reviewed": "2026-12-02"
+    },
     "gk-09": {
       "hash": "06ca280c7bf9",
       "reviewed": "2026-11-25"
@@ -516,6 +568,10 @@
       "hash": "4dae724aa95a",
       "reviewed": "2026-12-01"
     },
+    "gk-checkmate-origin": {
+      "hash": "1a34267ff828",
+      "reviewed": "2026-12-02"
+    },
     "gk-chhau-mask-styles": {
       "hash": "3a580fe668ff",
       "reviewed": "2026-11-28"
@@ -527,6 +583,10 @@
     "gk-denim-and-jeans": {
       "hash": "3154b65329c7",
       "reviewed": "2026-11-25"
+    },
+    "gk-garba-lamp-centre": {
+      "hash": "5846402e60f3",
+      "reviewed": "2026-12-02"
     },
     "gk-georgian-buried-qvevri": {
       "hash": "a91d9ea1208e",
@@ -640,6 +700,10 @@
       "hash": "4e887e4db85a",
       "reviewed": "2026-12-01"
     },
+    "gk-world-cup-football-panels": {
+      "hash": "f4c6ca05521e",
+      "reviewed": "2026-12-02"
+    },
     "hist-01": {
       "hash": "a57862beebd4",
       "reviewed": "2026-11-28"
@@ -656,9 +720,21 @@
       "hash": "3599c7a69c91",
       "reviewed": "2026-11-25"
     },
+    "hist-06": {
+      "hash": "242910dcd76d",
+      "reviewed": "2026-12-02"
+    },
     "hist-07": {
       "hash": "b5be59569911",
       "reviewed": "2026-11-28"
+    },
+    "hist-08": {
+      "hash": "cbadf302155f",
+      "reviewed": "2026-12-02"
+    },
+    "hist-10": {
+      "hash": "08349ade4e66",
+      "reviewed": "2026-12-02"
     },
     "hist-ajanta-two-phases": {
       "hash": "46952cc6f27b",
@@ -676,9 +752,17 @@
       "hash": "222e5f394790",
       "reviewed": "2026-12-01"
     },
+    "hist-bagan-merit-landscape": {
+      "hash": "3dce219e7ebd",
+      "reviewed": "2026-12-02"
+    },
     "hist-bahrain-dilmun-tell": {
       "hash": "314a89f0a6da",
       "reviewed": "2026-11-26"
+    },
+    "hist-berlin-wall-press-conference": {
+      "hash": "17aeda8ff1d6",
+      "reviewed": "2026-12-02"
     },
     "hist-black-death-wages": {
       "hash": "3f03b7053a41",
@@ -776,6 +860,10 @@
       "hash": "3ce4efb2933a",
       "reviewed": "2026-11-27"
     },
+    "hist-tiwanaku-andean-capital": {
+      "hash": "3ef70be8f54e",
+      "reviewed": "2026-12-02"
+    },
     "hist-tulip-mania": {
       "hash": "753e367457a1",
       "reviewed": "2026-11-25"
@@ -836,6 +924,10 @@
       "hash": "94443e6b6fb1",
       "reviewed": "2026-11-26"
     },
+    "math-cassini-fibonacci-identity": {
+      "hash": "ca84f20954cc",
+      "reviewed": "2026-12-02"
+    },
     "math-cyclic-one-seventh": {
       "hash": "cfe3444ecb0e",
       "reviewed": "2026-11-25"
@@ -843,6 +935,10 @@
     "math-dominoes-chessboard-corners": {
       "hash": "5bc98aac62f8",
       "reviewed": "2026-11-25"
+    },
+    "math-euclid-primes-no-end": {
+      "hash": "73610d2a4067",
+      "reviewed": "2026-12-02"
     },
     "math-fermat-last-theorem": {
       "hash": "23897e1cf5f0",
@@ -855,6 +951,10 @@
     "math-gabriel-horn-area": {
       "hash": "6cb4db950680",
       "reviewed": "2026-12-01"
+    },
+    "math-gamblers-fallacy": {
+      "hash": "8430da3105cf",
+      "reviewed": "2026-12-02"
     },
     "math-handshake-odd-count": {
       "hash": "0a9d2029bcc0",
@@ -871,6 +971,10 @@
     "math-kaprekar-6174": {
       "hash": "3f395a5e5933",
       "reviewed": "2026-11-29"
+    },
+    "math-koch-perimeter-area": {
+      "hash": "32d6c8ebea4b",
+      "reviewed": "2026-12-02"
     },
     "math-konigsberg-bridges": {
       "hash": "6d1d42ca286a",
@@ -899,6 +1003,10 @@
     "math-penrose-nonrepeating-tiles": {
       "hash": "0358bfbde598",
       "reviewed": "2026-11-29"
+    },
+    "math-perfect-number-divisors": {
+      "hash": "38e00804f168",
+      "reviewed": "2026-12-02"
     },
     "math-pigeonhole-hairs": {
       "hash": "46e8d423a071",
@@ -948,6 +1056,10 @@
       "hash": "9881f1afcea0",
       "reviewed": "2026-11-28"
     },
+    "pol-07": {
+      "hash": "d5bbe90f0fc9",
+      "reviewed": "2026-12-02"
+    },
     "pol-09": {
       "hash": "87c26fff9e6b",
       "reviewed": "2026-11-28"
@@ -992,6 +1104,10 @@
       "hash": "e65953a34368",
       "reviewed": "2026-12-01"
     },
+    "pol-constitution-lifespan": {
+      "hash": "ef9b5b1cddf3",
+      "reviewed": "2026-12-02"
+    },
     "pol-council-europe-founders": {
       "hash": "a5085bbf964a",
       "reviewed": "2026-11-25"
@@ -1007,6 +1123,10 @@
     "pol-first-information-law": {
       "hash": "7da973b4cd08",
       "reviewed": "2026-11-29"
+    },
+    "pol-general-assembly-one-vote": {
+      "hash": "95ddc0aafa27",
+      "reviewed": "2026-12-02"
     },
     "pol-human-rights-declaration": {
       "hash": "fb1949bf6035",
@@ -1056,6 +1176,10 @@
       "hash": "66bb58504da1",
       "reviewed": "2026-11-27"
     },
+    "pol-panchayat-women": {
+      "hash": "14d2c47942b8",
+      "reviewed": "2026-12-02"
+    },
     "pol-rajya-sabha-staggered-terms": {
       "hash": "1c4ed0c34d28",
       "reviewed": "2026-11-25"
@@ -1096,6 +1220,10 @@
       "hash": "b29f0242543e",
       "reviewed": "2026-11-26"
     },
+    "pol-un-namibia-election": {
+      "hash": "889b77ad32b8",
+      "reviewed": "2026-12-02"
+    },
     "pol-un-veto": {
       "hash": "8f68e001c2af",
       "reviewed": "2026-12-01"
@@ -1103,6 +1231,10 @@
     "pol-us-senators-direct-election": {
       "hash": "7aa1d0d040b2",
       "reviewed": "2026-11-25"
+    },
+    "sci-01": {
+      "hash": "d19a290f4739",
+      "reviewed": "2026-12-02"
     },
     "sci-02": {
       "hash": "523b7f1453ca",
@@ -1131,6 +1263,10 @@
     "sci-09": {
       "hash": "c8047c730f26",
       "reviewed": "2026-11-26"
+    },
+    "sci-10": {
+      "hash": "517eb2d0fe51",
+      "reviewed": "2026-12-02"
     },
     "sci-antarctic-icefish-blood": {
       "hash": "671fcb29899c",
@@ -1176,6 +1312,10 @@
       "hash": "7cab88f263fe",
       "reviewed": "2026-11-25"
     },
+    "sci-greenland-shark-lens-age": {
+      "hash": "5b299249d811",
+      "reviewed": "2026-12-02"
+    },
     "sci-helium-on-sun": {
       "hash": "d4e44cdcc57e",
       "reviewed": "2026-12-01"
@@ -1220,6 +1360,10 @@
       "hash": "e30fb46cdc93",
       "reviewed": "2026-11-30"
     },
+    "sci-obsidian-rapid-cooling": {
+      "hash": "b9606ceb52fe",
+      "reviewed": "2026-12-02"
+    },
     "sci-ocean-oxygen": {
       "hash": "d70b12bf656b",
       "reviewed": "2026-11-27"
@@ -1248,9 +1392,17 @@
       "hash": "93aba0a512b6",
       "reviewed": "2026-11-28"
     },
+    "sci-purnululu-dark-bands": {
+      "hash": "7c04fafe86cd",
+      "reviewed": "2026-12-02"
+    },
     "sci-rain-and-ocean-salt": {
       "hash": "c57b93100091",
       "reviewed": "2026-12-01"
+    },
+    "sci-raman-effect": {
+      "hash": "9e101b216c9b",
+      "reviewed": "2026-12-02"
     },
     "sci-seafloor-magnetic-stripes": {
       "hash": "12713722f51e",
@@ -1267,6 +1419,10 @@
     "sci-socotra-endemic-reptiles": {
       "hash": "a79bdb7bf7e7",
       "reviewed": "2026-11-29"
+    },
+    "sci-trex-timeline": {
+      "hash": "32fba875a9e5",
+      "reviewed": "2026-12-02"
     },
     "sci-triple-point": {
       "hash": "e790fdb0f863",
@@ -1336,6 +1492,10 @@
       "hash": "7475a50ab45a",
       "reviewed": "2026-11-30"
     },
+    "self-familiarity-and-liking": {
+      "hash": "6e5c5c138a34",
+      "reviewed": "2026-12-02"
+    },
     "self-four-minute-classroom-activity": {
       "hash": "1b6078fdfc71",
       "reviewed": "2026-11-30"
@@ -1348,6 +1508,10 @@
       "hash": "6a73b207723c",
       "reviewed": "2026-11-29"
     },
+    "self-gratitude-lists": {
+      "hash": "2cdd3a796245",
+      "reviewed": "2026-12-02"
+    },
     "self-growth-mindset-study": {
       "hash": "a0690927ef65",
       "reviewed": "2026-11-26"
@@ -1359,6 +1523,18 @@
     "self-high-confidence-correction": {
       "hash": "e4bb76d339ca",
       "reviewed": "2026-11-27"
+    },
+    "self-highlighting": {
+      "hash": "f0e99a3254ed",
+      "reviewed": "2026-12-02"
+    },
+    "self-interleaved-practice": {
+      "hash": "26c56de167d6",
+      "reviewed": "2026-12-02"
+    },
+    "self-laptop-note-replication": {
+      "hash": "2d5ff67f915b",
+      "reviewed": "2026-12-02"
     },
     "self-marshmallow-test": {
       "hash": "0c0f24ccd4e2",
@@ -1391,6 +1567,10 @@
     "self-recalling-related-items": {
       "hash": "7ec66c74d1f5",
       "reviewed": "2026-11-25"
+    },
+    "self-reminder-confidence": {
+      "hash": "f15448421e5a",
+      "reviewed": "2026-12-02"
     },
     "self-rewards-quality-quantity": {
       "hash": "75f0158b652d",
@@ -1436,6 +1616,10 @@
       "hash": "32e4869c04f7",
       "reviewed": "2026-11-26"
     },
+    "self-ten-thousand-hours": {
+      "hash": "f785b9707128",
+      "reviewed": "2026-12-02"
+    },
     "self-unfinished-goal-plans": {
       "hash": "80f846bc64fe",
       "reviewed": "2026-11-27"
@@ -1447,6 +1631,14 @@
     "self-worked-algebra-examples": {
       "hash": "9d1b34a7fd54",
       "reviewed": "2026-11-25"
+    },
+    "self-write-exam-worries": {
+      "hash": "f95c22827a6c",
+      "reviewed": "2026-12-02"
+    },
+    "soc-01": {
+      "hash": "4346110f90bf",
+      "reviewed": "2026-12-02"
     },
     "soc-02": {
       "hash": "2160dbaec474",
@@ -1511,6 +1703,10 @@
     "soc-global-household-by-person": {
       "hash": "2176a355f967",
       "reviewed": "2026-11-28"
+    },
+    "soc-half-world-23-languages": {
+      "hash": "3d4fb0d9ab3e",
+      "reviewed": "2026-12-02"
     },
     "soc-ilo-youth-neet-2023": {
       "hash": "3232416cb311",
@@ -1584,6 +1780,10 @@
       "hash": "27b5949d46b8",
       "reviewed": "2026-11-27"
     },
+    "soc-tipping-point-25-percent": {
+      "hash": "f3660a248bc5",
+      "reviewed": "2026-12-02"
+    },
     "soc-towel-social-proof": {
       "hash": "be9dcc5c5e0e",
       "reviewed": "2026-11-25"
@@ -1628,6 +1828,10 @@
       "hash": "58d974fe0ff3",
       "reviewed": "2026-11-27"
     },
+    "space-09": {
+      "hash": "42f035c27e5f",
+      "reviewed": "2026-12-02"
+    },
     "space-10": {
       "hash": "c71c5020a8f3",
       "reviewed": "2026-11-29"
@@ -1643,6 +1847,10 @@
     "space-apollo-visit-surveyor": {
       "hash": "e8f1a7d241c5",
       "reviewed": "2026-11-29"
+    },
+    "space-bennu-sample-mass": {
+      "hash": "6834ff36c88c",
+      "reviewed": "2026-12-02"
     },
     "space-black-hole-image": {
       "hash": "11fbf3b77c25",
@@ -1672,6 +1880,10 @@
       "hash": "5ede11f8f1f0",
       "reviewed": "2026-11-28"
     },
+    "space-gaia-three-trillion-observations": {
+      "hash": "0c0de1cece68",
+      "reviewed": "2026-12-02"
+    },
     "space-gravitational-waves": {
       "hash": "f70d971de647",
       "reviewed": "2026-11-30"
@@ -1695,6 +1907,10 @@
     "space-kepler-starlight-dips": {
       "hash": "c5c9915daa42",
       "reviewed": "2026-12-01"
+    },
+    "space-magellan-venus-radar": {
+      "hash": "eaa8c1fdc445",
+      "reviewed": "2026-12-02"
     },
     "space-mangalyaan": {
       "hash": "f7014903754c",
@@ -1788,9 +2004,17 @@
       "hash": "75e8fae058ec",
       "reviewed": "2026-11-26"
     },
+    "tech-05": {
+      "hash": "b9129d842eaa",
+      "reviewed": "2026-12-02"
+    },
     "tech-06": {
       "hash": "97bdeca53005",
       "reviewed": "2026-11-29"
+    },
+    "tech-08": {
+      "hash": "f56a9e193eb7",
+      "reviewed": "2026-12-02"
     },
     "tech-09": {
       "hash": "f49f21294a2e",
@@ -1844,6 +2068,18 @@
       "hash": "fb778a522cad",
       "reviewed": "2026-11-25"
     },
+    "tech-encyclopedia-cd-rom": {
+      "hash": "90e37aae256a",
+      "reviewed": "2026-12-02"
+    },
+    "tech-ethernet-original-memo": {
+      "hash": "57ab16e92097",
+      "reviewed": "2026-12-02"
+    },
+    "tech-first-barcode-scan": {
+      "hash": "890d9fd9225d",
+      "reviewed": "2026-12-02"
+    },
     "tech-first-mouse": {
       "hash": "5f0c4d31b5e3",
       "reviewed": "2026-11-28"
@@ -1855,6 +2091,10 @@
     "tech-germanium-point-contact": {
       "hash": "c92928139205",
       "reviewed": "2026-11-27"
+    },
+    "tech-hedy-lamarr": {
+      "hash": "ba13008395d4",
+      "reviewed": "2026-12-02"
     },
     "tech-ibm-first-floppy": {
       "hash": "4f3d1fa80898",

@@ -2,6 +2,11 @@
 
 Newest first. Each entry is written by the run described in `qc/NIGHTLY.md`.
 
+## 2026-12-02
+
+- Scanned 697 cards. No pairs to rule on. Read 60 cards closely. No card text was changed and none was retired.
+- Looked at the 11 cards the scan listed as possibly misfiled. None is plainly in the wrong topic.
+
 ## 2026-12-01
 
 - Scanned 697 cards. No pairs to rule on. Read 60 cards closely. No card text was changed and none was retired.
