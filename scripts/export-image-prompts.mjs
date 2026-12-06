@@ -5,8 +5,10 @@
 import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs'
 import { loadDeckOrExit } from './lib/deck.mjs'
 
-const { topics: CATEGORIES, facts: FACTS } = loadDeckOrExit()
+const { topics: CATEGORIES, facts: ALL_FACTS } = loadDeckOrExit()
 const CATEGORY_BY_ID = Object.fromEntries(CATEGORIES.map((topic) => [topic.id, topic]))
+// Private topics are shown with line art only, so they get no prompts.
+const FACTS = ALL_FACTS.filter((fact) => !CATEGORY_BY_ID[fact.category].private)
 
 const CARDS_DIR = new URL('../src/assets/cards/', import.meta.url)
 const OUT = new URL('../docs/IMAGE_PROMPTS.md', import.meta.url)
