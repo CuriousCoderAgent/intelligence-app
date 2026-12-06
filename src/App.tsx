@@ -60,7 +60,9 @@ const mergeMarks = (a: Marks, b: Marks): Marks => {
 export function App() {
   // One mutable store for the visit; React state mirrors the parts the UI shows.
   const [store] = useState(loadStore)
-  const [topics, setTopics] = useState<CategoryId[]>(store.topics)
+  // A saved choice can name a topic this device no longer shows (a private topic
+  // that has been hidden again). Those are dropped, and none left means all.
+  const [topics, setTopics] = useState<CategoryId[]>(() => store.topics.filter((id) => CATEGORIES.some((category) => category.id === id)))
   const [saved, setSaved] = useState(() => markedIds(store.saved))
   const [liked, setLiked] = useState(() => markedIds(store.liked))
   const [readToday, setReadToday] = useState(store.day.count)
