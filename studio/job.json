@@ -1,0 +1,27 @@
+{
+  "name": "pilot-1",
+  "attempt": 1,
+  "model": "claude-opus-5-5",
+  "steps": ["edit", "draw", "review"],
+  "maxUsd": 12,
+  "concurrency": 4,
+  "cards": [
+    "self-sleep-odour-cue", "self-nasa-nap",
+    "geo-ngoro-caldera-wildlife", "geo-amazon-discharge",
+    "sci-candela-eye-sensitivity", "sci-petrichor",
+    "space-saturn-hexagonal-jet", "space-webb-telescope",
+    "pol-singapore-nominated-mps", "pol-un-veto",
+    "tech-encyclopedia-cd-rom", "tech-first-barcode-scan",
+    "gk-mudiyettu-floor-image", "gk-saffron",
+    "hist-hampi-vijayanagara-capital", "hist-antikythera-mechanism",
+    "soc-rural-urban-hourly-pay", "soc-explanatory-depth",
+    "math-potato-water-paradox", "math-mobius-strip",
+    "eng-shushtar-watermills", "eng-falkirk-wheel",
+    "econ-cambodia-garment-monitoring", "econ-comparative-advantage"
+  ],
+  "review": [
+    "self-nasa-nap", "geo-amazon-discharge", "sci-petrichor", "space-webb-telescope",
+    "pol-un-veto", "tech-first-barcode-scan", "gk-saffron", "hist-antikythera-mechanism",
+    "soc-explanatory-depth", "math-mobius-strip", "eng-falkirk-wheel", "econ-comparative-advantage"
+  ]
+}

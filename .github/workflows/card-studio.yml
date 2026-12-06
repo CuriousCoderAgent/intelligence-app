@@ -1,0 +1,66 @@
+# Sends cards to the Claude API to be edited and illustrated, as described at
+# the top of scripts/studio/run.mjs.
+#
+# It runs when studio/job.json changes, on any branch, or by hand from the
+# Actions tab. It never changes the deck: what it makes is handed over as the
+# "card-studio" download on the run's page, for a person to read before any of
+# it is applied with scripts/studio/apply.mjs.
+#
+# It needs the repository secret ANTHROPIC_API_KEY (Settings, Secrets and
+# variables, Actions). Without it the run finishes at once and says so. Each
+# job states the most it may spend ("maxUsd"), and the run stops there.
+name: Card studio
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'studio/job.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: card-studio-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - name: Look for the API key
+        id: key
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then
+            echo "present=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Nothing was run: add a repository secret named ANTHROPIC_API_KEY, then start this workflow again."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.present == 'yes'
+
+      - uses: actions/setup-node@v4
+        if: steps.key.outputs.present == 'yes'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        if: steps.key.outputs.present == 'yes'
+        run: npm ci --no-audit --no-fund
+
+      - name: Run the job
+        if: steps.key.outputs.present == 'yes'
+        run: node scripts/studio/run.mjs studio/job.json
+
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.key.outputs.present == 'yes'
+        with:
+          name: card-studio
+          path: studio-out/
+          if-no-files-found: warn
+          retention-days: 30
