@@ -1,0 +1,186 @@
+[
+  {
+    "id": "ent-transformer-paper-2017",
+    "title": "The transformer design behind modern AI comes from one 2017 paper",
+    "body": "Attention Is All You Need was posted in June 2017 by eight authors, most of them at Google, with Ashish Vaswani listed first. It introduced the transformer, a neural network design that takes in all the words of a passage at once and learns which ones to attend to. The T in GPT stands for transformer.",
+    "takeaway": "The design was published openly, which is why rival laboratories could all build on it within a few years.",
+    "source": "Vaswani and others, Attention Is All You Need, NIPS 2017",
+    "visual": "a web of fine glowing threads linking a row of plain wooden blocks, some threads far brighter than others"
+  },
+  {
+    "id": "ent-llm-next-token",
+    "title": "A large language model is trained to predict the next piece of text",
+    "body": "A large language model is a neural network with billions of adjustable numbers, called parameters, tuned by having it predict the next fragment of text across a vast body of writing. GPT-3, described by OpenAI in May 2020, had 175 billion parameters, ten times more than any earlier model of its kind.",
+    "takeaway": "Because it predicts likely text and does not look facts up, a model can be fluent and wrong in the same sentence.",
+    "source": "Brown and others, Language Models are Few-Shot Learners, OpenAI, 2020",
+    "visual": "a long ribbon of paper emerging from an intricate machine of countless tiny dials, the ribbon's end still blank"
+  },
+  {
+    "id": "ent-tokens-pricing",
+    "title": "AI models read and bill in tokens, each about four characters of English",
+    "body": "A token is a fragment of text, often a short word or part of a longer one. By OpenAI's rule of thumb, 100 tokens are about 75 English words. Providers charge per million tokens, with output priced above input: in November 2026 Anthropic listed Claude Opus 5.5 at 4 US dollars per million input tokens and 20 for output.",
+    "takeaway": "Token pricing makes AI a usage cost that grows with adoption, which is why buyers ask for forecasts and spending caps.",
+    "source": "OpenAI Help Center, What are tokens and how to count them; Anthropic model pricing, November 2026",
+    "visual": "a brass coin-counting machine filled with tiny identical tiles in place of coins, pouring into two separate trays"
+  },
+  {
+    "id": "ent-context-window",
+    "title": "A context window is the most text a model can consider at one time",
+    "body": "Everything a model works with in one request, including instructions, documents, the conversation so far and its own reply, must fit inside its context window, measured in tokens. In late 2026 Anthropic's main Claude models offered one million tokens, roughly 750,000 English words.",
+    "takeaway": "A model sees nothing outside the window, so ask how a product decides which company data goes into it for each request.",
+    "source": "Anthropic model documentation, November 2026; OpenAI Help Center, What are tokens and how to count them",
+    "visual": "a reading desk under a single bright lamp, papers inside the pool of light sharp and those beyond it lost in darkness"
+  },
+  {
+    "id": "ent-inference-cost-fall",
+    "title": "The price of GPT-3.5-level AI fell more than 280-fold in under two years",
+    "body": "Training builds a model once; inference is each use of it afterwards, and is what customers pay for. Stanford's AI Index found that querying a model as capable as GPT-3.5 cost 20 US dollars per million tokens in November 2022 and 0.07 dollars by October 2024.",
+    "takeaway": "A given level of capability gets cheap fast, but the newest models stay expensive, so a customer's total bill can still rise.",
+    "source": "Stanford Institute for Human-Centered AI, AI Index Report 2025",
+    "visual": "a steep staircase descending from a high platform to the ground, each step much shorter than the one before"
+  },
+  {
+    "id": "ent-nvidia-data-centre-revenue",
+    "title": "Nvidia's data centre sales reached 193.7 billion US dollars in fiscal 2026",
+    "body": "AI models are trained and run on graphics processing units, or GPUs, chips that do vast numbers of simple calculations at once. Nvidia is the leading supplier. For its fiscal year ending 25 January 2026 it reported revenue of 215.9 billion US dollars, of which 193.7 billion came from data centres, up 68% in a year.",
+    "takeaway": "Chip supply and cost sit beneath every AI price list, so a vendor's access to computing capacity is a fair question.",
+    "source": "Nvidia, financial results for the fourth quarter and fiscal 2026, February 2026",
+    "visual": "a long aisle of tall server cabinets with green indicator lights, thick cooling pipes running overhead"
+  },
+  {
+    "id": "ent-cuda-gpu-software",
+    "title": "Nvidia released CUDA, its software for programming GPUs, in 2007",
+    "body": "Graphics chips were built to draw video game images. CUDA, created at Nvidia by Ian Buck and John Nickolls and released in February 2007, let programmers use the same chips for general calculation. Researchers adopted it for neural networks, and much AI software is still written to run on it.",
+    "takeaway": "Nvidia's lead rests on software habits as much as hardware, which is why moving to another chip is harder than it sounds.",
+    "source": "Nvidia, CUDA toolkit first public release, February 2007",
+    "visual": "a single graphics card on a workbench with thousands of fine wires fanning out from it to a wall of small lamps"
+  },
+  {
+    "id": "ent-rag-2020-paper",
+    "title": "Retrieval-augmented generation was named in a 2020 research paper",
+    "body": "Patrick Lewis and colleagues at Facebook AI Research, University College London and New York University presented the method at NeurIPS 2020. The system first searches a store of documents for relevant passages, then gives them to the model to write its answer from, so the knowledge can be updated and inspected.",
+    "takeaway": "RAG is the usual way an assistant answers from a company's own documents without the model being retrained.",
+    "source": "Lewis and others, Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, NeurIPS 2020",
+    "visual": "a librarian's trolley carrying three open books to a writing desk where a pen rests on a half-filled page"
+  },
+  {
+    "id": "ent-fine-tuning-lora",
+    "title": "Fine-tuning retrains a model on your examples; LoRA made it far cheaper",
+    "body": "Fine-tuning continues a model's training on a smaller, specialised set of examples so that it adopts a style or skill. In 2021 Edward Hu and colleagues at Microsoft showed with LoRA that freezing the original model and training small added matrices cut the trainable parameters for GPT-3 by 10,000 times.",
+    "takeaway": "Fine-tuning changes how a model behaves; retrieval changes what it can see. Ask which of the two problems a customer has.",
+    "source": "Hu and others, LoRA: Low-Rank Adaptation of Large Language Models, Microsoft, 2021",
+    "visual": "a grand piano with its lid open and a tuner adjusting only two or three of its many strings"
+  },
+  {
+    "id": "ent-embeddings-vectors",
+    "title": "An embedding turns text into a list of numbers that captures its meaning",
+    "body": "In 2013 Tomas Mikolov and colleagues at Google showed with word2vec that words could be placed as points in space so that similar meanings sit close together: the point for king, minus man, plus woman, lands nearest queen. A vector database stores such points and finds the ones closest to a question.",
+    "takeaway": "This is what lets search match meaning in place of exact keywords, and it is the retrieval step inside many RAG systems.",
+    "source": "Mikolov, Chen, Corrado and Dean, Efficient Estimation of Word Representations in Vector Space, 2013",
+    "visual": "a dark room filled with floating points of light gathered in loose clusters, thin lines joining a few neighbours"
+  },
+  {
+    "id": "ent-hallucination-avianca",
+    "title": "A US court fined lawyers 5,000 dollars over cases ChatGPT made up",
+    "body": "A hallucination is a confident statement by an AI model that is false. In Mata v. Avianca, lawyers filed a brief citing court decisions that ChatGPT had invented. On 22 June 2023 Judge Kevin Castel of the Southern District of New York ordered two lawyers and their firm to pay 5,000 US dollars.",
+    "takeaway": "The judge said using a reliable AI tool is not improper in itself; the failure was not checking. Buyers want checking built in.",
+    "source": "Mata v. Avianca, US District Court, Southern District of New York, sanctions order, 22 June 2023",
+    "visual": "an empty courtroom with a stack of law books on the bench, several of them hollow and transparent like glass"
+  },
+  {
+    "id": "ent-swe-bench",
+    "title": "SWE-bench tests AI on 2,294 real issues from open-source software",
+    "body": "Published in October 2023 by a team led from Princeton University, SWE-bench takes 2,294 issues from 12 open-source Python projects and checks whether a model can change the code so that the project's own tests pass. In August 2024 OpenAI released SWE-bench Verified, 500 of the tasks screened by human developers.",
+    "takeaway": "When a laboratory quotes a percentage on SWE-bench Verified, this is the test it means: real repair work, not quiz questions.",
+    "source": "Jimenez and others, SWE-bench, ICLR 2024; OpenAI, Introducing SWE-bench Verified, August 2024",
+    "visual": "a workshop wall of small numbered-looking drawers, some glowing green and some dark, a wrench lying on the bench below"
+  },
+  {
+    "id": "ent-metr-time-horizon",
+    "title": "One measure of AI progress doubled about every seven months for six years",
+    "body": "The research group METR measures the length of task, timed by how long it takes a skilled person, that an AI system can complete on its own half the time. In March 2025 it reported that this 50% time horizon had doubled roughly every seven months over the previous six years.",
+    "takeaway": "Evaluations, or evals, are how laboratories and buyers test models; this one frames progress as how long an agent can work alone.",
+    "source": "METR, Measuring AI Ability to Complete Long Tasks, March 2025",
+    "visual": "a row of hourglasses on a shelf, each twice the size of the one before, the largest reaching the ceiling"
+  },
+  {
+    "id": "ent-agent-tool-use",
+    "title": "An AI agent is a model that chooses its own steps and tools",
+    "body": "In June 2023 OpenAI added function calling, which lets a model ask for a named piece of software to be run and receive the result. In December 2024 Anthropic defined workflows as systems where models and tools follow predefined code paths, and agents as systems where models direct their own processes and tool usage.",
+    "takeaway": "Ask whether a vendor's agent truly decides its own steps or follows a fixed script; the risks and the pricing differ.",
+    "source": "OpenAI, Function calling and other API updates, June 2023; Anthropic, Building effective agents, 2024",
+    "visual": "a robotic arm at a workbench pausing above an open toolbox, several different tools laid out within reach"
+  },
+  {
+    "id": "ent-model-context-protocol",
+    "title": "The Model Context Protocol is an open standard for connecting AI to tools",
+    "body": "Anthropic introduced the protocol, MCP, in November 2024 as a common way for AI applications to reach outside data and software. In December 2025 it was donated to the Agentic AI Foundation, part of the Linux Foundation, co-founded by Anthropic, Block and OpenAI. By then over 10,000 MCP servers had been published.",
+    "takeaway": "A product that offers an MCP server can be used by any compatible AI assistant, without a custom integration for each one.",
+    "source": "Linux Foundation, announcement of the Agentic AI Foundation, 9 December 2025",
+    "visual": "a universal travel adaptor at the centre of a table, cables from many different devices all plugged into it"
+  },
+  {
+    "id": "ent-prompt-injection-owasp",
+    "title": "Prompt injection tops the OWASP list of risks for AI applications",
+    "body": "The security body OWASP ranks prompt injection first in its 2025 Top 10 for Large Language Model Applications. An attacker hides instructions in text the model reads, such as a web page or email, and the model may obey them as if they came from its user. Guardrails are the checks placed around a model to limit this.",
+    "takeaway": "The more an agent is allowed to do, the more an injected instruction can damage, so buyers ask exactly what an agent can touch.",
+    "source": "OWASP, Top 10 for Large Language Model Applications, 2025",
+    "visual": "a sealed envelope on a desk with a second, smaller note slipped inside it, casting a long shadow"
+  },
+  {
+    "id": "ent-open-weight-models",
+    "title": "Open weights and open source are different things for AI models",
+    "body": "An open-weight model is one whose trained parameters can be downloaded and run on your own machines. The Open Source Initiative's definition of open source AI, version 1.0 of October 2024, asks for more: the weights, the training code and detailed information about the training data, all free to use for any purpose.",
+    "takeaway": "Open weights let a customer keep data on its own servers; a closed model is reached only through its maker's service.",
+    "source": "Open Source Initiative, Open Source AI Definition 1.0, October 2024",
+    "visual": "a finished clock under a glass dome beside an identical clock laid out in parts with its blueprint unrolled"
+  },
+  {
+    "id": "ent-sovereign-ai-india",
+    "title": "India approved a national AI mission worth 10,372 crore rupees in 2024",
+    "body": "Sovereign AI means a country building its own computing capacity, models and data sets so that it does not depend wholly on foreign suppliers. India's cabinet approved the IndiaAI Mission on 7 March 2024 with 10,372 crore rupees (about 103.7 billion) over five years, including shared computing of more than 10,000 GPUs.",
+    "takeaway": "Governments and regulated industries increasingly ask where a model runs and under whose law, not only how good it is.",
+    "source": "Government of India, Press Information Bureau, Cabinet approval of the IndiaAI Mission, March 2024",
+    "visual": "a modern data centre set among neem trees under a monsoon sky, rows of cooling units along its roof"
+  },
+  {
+    "id": "ent-samsung-chatgpt-ban",
+    "title": "Samsung barred staff from public AI chatbots in 2023 after a code leak",
+    "body": "Bloomberg reported on 2 May 2023 that Samsung Electronics had told employees not to use generative AI tools such as ChatGPT on company devices and networks. The memo said the decision followed the discovery that staff had uploaded sensitive internal source code to ChatGPT.",
+    "takeaway": "This is the fear behind most enterprise AI questions: that what staff type into a tool leaves the company's control.",
+    "source": "Bloomberg News, Samsung Bans Staff's AI Use After Spotting ChatGPT Data Leak, 2 May 2023",
+    "visual": "an office laptop with a small padlock resting on its closed lid, a blank sheet of paper sliding out from under it"
+  },
+  {
+    "id": "ent-business-data-training",
+    "title": "OpenAI says it does not train on business customers' data by default",
+    "body": "OpenAI's enterprise privacy commitments state: \"We do not train our models on your data by default.\" This covers ChatGPT Business, ChatGPT Enterprise and its API platform, unless a customer chooses to share data. For the API it has applied since 1 March 2023.",
+    "takeaway": "No-training terms are now a common contract clause, so sharper questions are about retention, staff access and location.",
+    "source": "OpenAI, Enterprise privacy at OpenAI, 2026",
+    "visual": "a glass wall dividing a room, stacks of documents on one side and a large silent machine on the other"
+  },
+  {
+    "id": "ent-eu-ai-act",
+    "title": "The EU delayed its rules for high-risk AI systems to December 2027",
+    "body": "The EU AI Act entered into force on 1 August 2024 and sorts AI uses by risk, banning some and placing strict duties on high-risk ones such as hiring and credit scoring. Those high-risk duties were due in August 2026, but an amending regulation published in July 2026 moved them to 2 December 2027.",
+    "takeaway": "European buyers ask how a product would be classified under the Act and which duties fall on the vendor or on them.",
+    "source": "Regulation (EU) 2024/1689; amending Regulation (EU) 2026/1744, Official Journal, July 2026",
+    "visual": "a four-tier stone pyramid in a plaza, the top tier sealed off behind a red rope and the lowest open to walk on"
+  },
+  {
+    "id": "ent-nist-ai-rmf",
+    "title": "NIST's AI risk framework has four functions: govern, map, measure, manage",
+    "body": "The US National Institute of Standards and Technology released its AI Risk Management Framework, version 1.0, on 26 January 2023. It is voluntary. Govern sets policies and accountability, map establishes the context and risks of a system, measure assesses those risks, and manage acts on them.",
+    "takeaway": "Companies often organise AI policies around these four words, so a vendor's answers land well in the same order.",
+    "source": "NIST, Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1, January 2023",
+    "visual": "four interlocking brass gears of different sizes turning together on a drafting table"
+  },
+  {
+    "id": "ent-iso-42001",
+    "title": "ISO 42001 is the first international standard for managing AI",
+    "body": "ISO/IEC 42001, published in December 2023, sets out requirements for an AI management system: the policies, roles and processes an organisation uses to develop or use AI responsibly. Independent bodies can certify an organisation against it. The certificate covers the management system, not any product.",
+    "takeaway": "A vendor holding it can show a buyer that its AI work follows an audited process, much as ISO 27001 does for security.",
+    "source": "International Organization for Standardization, ISO/IEC 42001:2023",
+    "visual": "a ring binder of procedures open on a lectern in front of a quiet room of humming machines"
+  }
+]

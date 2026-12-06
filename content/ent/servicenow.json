@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-servicenow-what-it-sells",
+    "title": "ServiceNow's revenue reached $13.3 billion in 2025",
+    "body": "ServiceNow sells subscription software that routes and automates internal work at large organisations, starting with IT support. Revenue for calendar 2025 was $13.28 billion, up 21%, of which $12.88 billion was subscriptions. At 31 December 2025 it had about 8,700 customers and 29,187 full-time employees.",
+    "takeaway": "About 8,700 customers for $13 billion is an average above $1 million each. This is large-account selling, not volume selling.",
+    "source": "ServiceNow, Form 10-K for 2025 and fourth quarter 2025 results, January 2026",
+    "visual": "a vast control room with rows of desks facing a wall of softly glowing status panels"
+  },
+  {
+    "id": "ent-servicenow-one-platform",
+    "title": "ServiceNow runs every product on one shared platform",
+    "body": "A workflow is the set of steps a request passes through, such as log, approve, fix and close. ServiceNow's products all run on one platform with a single data model. Its 2025 annual report calls it the ServiceNow AI Platform; older material says Now Platform. A customer who starts in IT can add HR on the same system.",
+    "takeaway": "Sellers call this a platform play: land in one department, then expand across others on the same base.",
+    "source": "ServiceNow, Form 10-K for 2025; ServiceNow CMDB data sheet",
+    "visual": "a single broad stone foundation with several different buildings rising from it"
+  },
+  {
+    "id": "ent-servicenow-itsm",
+    "title": "ITSM is the software behind a company's IT help desk",
+    "body": "IT service management, ITSM, records and routes everything staff ask of the IT department. ServiceNow's ITSM product automates incidents (something is broken), requests (someone needs something) and changes (planned alterations to systems). It is the product the company is best known for.",
+    "takeaway": "The buyer is the CIO or head of IT operations. They care about fewer outages, faster fixes and the cost of each ticket.",
+    "source": "ServiceNow, Form 10-K for 2025, January 2026",
+    "visual": "a help desk counter with a small bell, a laptop under repair and a neat queue of numbered tokens"
+  },
+  {
+    "id": "ent-servicenow-cmdb",
+    "title": "A CMDB is the inventory of everything in a company's IT estate",
+    "body": "CMDB stands for configuration management database. It lists each server, application and device, called configuration items, and how they depend on one another. ServiceNow's IT operations product, ITOM, discovers these items and keeps a single record of them, so staff can see what a failure will affect.",
+    "takeaway": "Keeping a CMDB accurate is hard work. Asking how complete the customer's is shows you know where IT projects tend to struggle.",
+    "source": "ServiceNow, CMDB data sheet; Form 10-K for 2025",
+    "visual": "a wall map of connected dots and lines, like a rail network, with one dot glowing red"
+  },
+  {
+    "id": "ent-servicenow-itil",
+    "title": "ITIL began as a UK government guide to running IT services",
+    "body": "ITIL, the Information Technology Infrastructure Library, is a framework of recommended practices for managing IT services. A UK government agency developed it in the 1980s and it was first released in 1989. PeopleCert has owned it since 2021 and announced a new version in January 2026. ITSM tools borrow its vocabulary.",
+    "takeaway": "Incident, problem and change are ITIL terms with exact meanings. Using them correctly marks you as someone who has sold to IT.",
+    "source": "Wikipedia, ITIL, citing PeopleCert and Axelos, read December 2026",
+    "visual": "a shelf of thick bound manuals in a tidy government office from the 1980s"
+  },
+  {
+    "id": "ent-servicenow-hr-service-delivery",
+    "title": "HR Service Delivery treats employee questions like help desk tickets",
+    "body": "ServiceNow's HR Service Delivery gives staff one place to raise HR requests, such as a question about leave, and automates the routine ones. It reuses the request handling of the IT product. The official employee record, known as the system of record, stays in HR software from vendors such as Workday or SAP.",
+    "takeaway": "ServiceNow pitches itself as the system of action on top of other vendors' systems of record. Both phrases are worth knowing.",
+    "source": "ServiceNow, Form 10-K for 2025; ServiceNow Knowledge 2026 press release, May 2026",
+    "visual": "a new employee's desk laid out with a laptop, an access card and a welcome folder"
+  },
+  {
+    "id": "ent-servicenow-app-engine",
+    "title": "App Engine lets customers build their own apps on ServiceNow",
+    "body": "Low-code means building software by arranging ready-made blocks and forms on screen, with little hand-written code. ServiceNow's App Engine offers low-code and no-code tools, helped by AI, so a customer's own staff can build workflows that the standard products do not cover, on the same platform and data.",
+    "takeaway": "Custom apps make a platform sticky: the more a customer builds, the harder it is to leave. Buyers know this and may raise lock-in.",
+    "source": "ServiceNow, Form 10-K for 2025, January 2026",
+    "visual": "wooden building blocks being assembled into a small machine on a workbench"
+  },
+  {
+    "id": "ent-servicenow-how-it-is-bought",
+    "title": "In September 2026 ServiceNow had 680 customers above $5 million a year",
+    "body": "ServiceNow sells multi-year subscriptions, mainly through its own sales force, with consulting firms called global system integrators among its partners. It measures deals in ACV, annual contract value. Customers with more than $5 million in ACV rose from 603 at the end of 2025 to 680 at 30 September 2026.",
+    "takeaway": "Deals this size involve procurement, security review and a business case. Expect questions on running long, multi-stakeholder cycles.",
+    "source": "ServiceNow, Form 10-K for 2025; third quarter 2026 results, 28 October 2026",
+    "visual": "a long boardroom table with many chairs, papers and water glasses set out for a large meeting"
+  },
+  {
+    "id": "ent-servicenow-ai-in-every-package",
+    "title": "In April 2026 ServiceNow stopped selling AI as an add-on",
+    "body": "Until 2026 ServiceNow sold its generative AI, Now Assist, in dearer Pro Plus and Enterprise Plus packages. On 9 April 2026 it said every product would include AI, data connections and governance. Usage is counted in units called assists: a package carries an allowance, and customers buy more if they exceed it.",
+    "takeaway": "The sale shifts from persuading a customer to buy AI to getting them to use it. Consumption, not the licence, becomes the growth lever.",
+    "source": "ServiceNow press release, 9 April 2026; Constellation Research, April 2026",
+    "visual": "a toolbox with every compartment filled, its lid open on a workshop bench"
+  },
+  {
+    "id": "ent-servicenow-otto",
+    "title": "ServiceNow announced its Otto AI assistant in May 2026",
+    "body": "At its Knowledge conference on 5 May 2026 ServiceNow announced Otto, a single AI front door combining chat, company-wide search and the ability to run workflows. It also announced AI specialists, agents that handle a whole job such as first-line IT support from start to finish, under the label Autonomous Workforce.",
+    "takeaway": "First-line support is the routine tier of a help desk. Automating it is the clearest saving an IT buyer can put in a business case.",
+    "source": "ServiceNow press release, Knowledge 2026, 5 May 2026",
+    "visual": "a single open doorway glowing at the end of a corridor lined with many closed doors"
+  },
+  {
+    "id": "ent-servicenow-ai-control-tower",
+    "title": "AI Control Tower is ServiceNow's product for governing AI agents",
+    "body": "As firms deploy AI agents from many vendors, someone must know which agents exist, what they may touch and what they do. ServiceNow's AI Control Tower aims to discover, observe, govern and secure AI across a company, including agents built elsewhere. In May 2026 ServiceNow said every product package would include it.",
+    "takeaway": "Governance is the CIO's and security chief's worry about agents. ServiceNow's angle is to manage everyone's agents, not only its own.",
+    "source": "ServiceNow press releases, April and May 2026; Fortune, 5 May 2026",
+    "visual": "an airport control tower at night overlooking runways dotted with moving lights"
+  },
+  {
+    "id": "ent-servicenow-acquisitions",
+    "title": "ServiceNow paid $7.75 billion for security firm Armis in 2026",
+    "body": "ServiceNow completed its purchase of Armis for about $7.75 billion in cash on 20 April 2026. Armis finds and protects devices on a network, including factory and medical equipment. It followed Veza, which maps who can access what, in March 2026, and AI assistant maker Moveworks, a $2.85 billion deal, in December 2025.",
+    "takeaway": "The three deals point one way: security and AI built on the IT inventory. The security chief is now a ServiceNow buyer too.",
+    "source": "ServiceNow press release, 20 April 2026; Reuters, December 2025",
+    "visual": "a hospital corridor and a factory floor side by side, each with small devices blinking on the walls"
+  },
+  {
+    "id": "ent-servicenow-vs-salesforce",
+    "title": "Salesforce and ServiceNow have entered each other's markets",
+    "body": "ServiceNow sells customer service and sales order software and calls CRM one of its fastest-growing lines. Salesforce launched a help desk product, Agentforce IT Service, in late 2025. In early 2026 Marc Benioff named firms he said had left ServiceNow for it; Bill McDermott replied that most were still its customers.",
+    "takeaway": "The plain difference: Salesforce starts from the customer record, ServiceNow from the internal workflow. Each is extending towards the other.",
+    "source": "The Register, April 2026; ServiceNow 2025 annual report; Salesforce newsroom, February 2026",
+    "visual": "two bridges being built towards each other from opposite banks of a wide river"
+  },
+  {
+    "id": "ent-servicenow-itsm-share",
+    "title": "ServiceNow holds about 40% of the IT service software market",
+    "body": "The Register, citing research firm IDC, reported in April 2026 that ServiceNow had roughly 40% of the ITSM software market, about six times the share of its next two rivals, BMC Helix and Atlassian. BMC is a long-established enterprise vendor. Atlassian sells Jira Service Management largely online at published prices.",
+    "takeaway": "Against Atlassian the contrast is depth and breadth versus price and speed of adoption. Find out which the customer values first.",
+    "source": "The Register, April 2026, citing IDC; Atlassian Form 10-K for fiscal year 2026",
+    "visual": "one large slice cut from a round cake on a plate, with several thin slices beside it"
+  }
+]

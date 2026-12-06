@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-hubspot-what-it-sells",
+    "title": "HubSpot passed $3 billion in yearly revenue in 2025",
+    "body": "HubSpot sells subscription software for marketing, sales and customer service teams, built around one shared customer database. Revenue for calendar 2025 was $3.13 billion, up 19%. At 31 December 2025 it had 288,706 paying customers in more than 135 countries and 8,882 full-time employees.",
+    "takeaway": "HubSpot reports by calendar year, unlike Salesforce. Its revenue is roughly a thirteenth of Salesforce's, a useful sense of scale.",
+    "source": "HubSpot, fourth quarter and full year 2025 results and Form 10-K, February 2026",
+    "visual": "a bright open-plan office with orange chairs and plants beside tall windows"
+  },
+  {
+    "id": "ent-hubspot-mid-market",
+    "title": "HubSpot aims at companies with 2 to 2,000 employees",
+    "body": "HubSpot's annual report says it focuses on mid-market business-to-business companies, which it defines as those with between 2 and 2,000 employees. In the third quarter of 2026 its average customer paid subscription fees at a rate of about $12,038 a year, and it had 311,704 customers at 30 September 2026.",
+    "takeaway": "Mid-market buyers are often a founder or department head with few approvers, so deals are smaller and move faster than enterprise ones.",
+    "source": "HubSpot, Form 10-K for 2025; third quarter 2026 results, 4 November 2026",
+    "visual": "a row of modest shopfronts and small office buildings along a busy high street"
+  },
+  {
+    "id": "ent-hubspot-hubs",
+    "title": "Each HubSpot Hub is built for one team, on one shared CRM",
+    "body": "In December 2026 HubSpot's product page listed Marketing Hub, Sales Hub, Service Hub, Content Hub, Data Hub and Revenue Hub, plus Agent Hub for managing AI agents. A Hub is the set of tools for one team and can be bought alone. All read and write the same customer records, which HubSpot calls its Smart CRM.",
+    "takeaway": "A customer usually starts with one Hub and adds others. Sellers call this land and expand, and it is how HubSpot grows an account.",
+    "source": "HubSpot, products page, December 2026; Form 10-K for 2025",
+    "visual": "a wheel with several coloured spokes meeting at one glowing centre"
+  },
+  {
+    "id": "ent-hubspot-inbound",
+    "title": "HubSpot's co-founder coined the term inbound marketing",
+    "body": "Brian Halligan and Dharmesh Shah founded HubSpot in 2006. Halligan is credited with coining 'inbound marketing': drawing buyers in with useful articles and free tools, where outbound means cold calls and bought advertising. HubSpot still sells this way: free products attract users who later upgrade.",
+    "takeaway": "Leads who come to you are inbound; leads you chase are outbound. Sales teams and their targets are often split along that line.",
+    "source": "HubSpot investor relations, board and management pages; Form 10-K for 2025",
+    "visual": "a large horseshoe magnet drawing small paper boats towards it across still water"
+  },
+  {
+    "id": "ent-hubspot-solutions-partners",
+    "title": "Partners brought about 49% of HubSpot's 2025 revenue",
+    "body": "HubSpot calls the agencies and consultancies that resell and set up its software Solutions Partners. Its annual report says partners and the customers they referred made up about 25% of customers and about 49% of revenue in 2025. Other customers buy online or from HubSpot's own sales staff.",
+    "takeaway": "Partner-sourced customers spend about twice the average. Selling through a channel, as this is called, is a skill interviewers probe.",
+    "source": "HubSpot, Form 10-K for 2025, February 2026",
+    "visual": "two people shaking hands across a table covered with laptops and sketches of a website"
+  },
+  {
+    "id": "ent-hubspot-seat-pricing",
+    "title": "HubSpot Sales Hub Professional listed at $90 a seat in 2026",
+    "body": "HubSpot charges per seat, meaning per named user, and by tier: free tools, then Starter, Professional and Enterprise. In December 2026 Sales Hub Professional was listed from $90 per seat a month with a one-off $1,500 onboarding fee, and Enterprise at $150 with a $3,500 fee. View-only seats were free.",
+    "takeaway": "HubSpot's list prices sit openly on its website, so buyers arrive knowing the number. The discussion is tier and seat count.",
+    "source": "HubSpot, Sales Hub pricing page, December 2026",
+    "visual": "a row of office chairs at a long table, a few of them lit by desk lamps"
+  },
+  {
+    "id": "ent-hubspot-credits",
+    "title": "HubSpot sells extra automated work at one cent per credit",
+    "body": "Alongside seats, HubSpot meters automated and AI work in HubSpot Credits. In December 2026 each paid tier included a monthly allowance, such as 3,000 credits with Sales Hub Professional, that resets each month without rolling over. Extra credits cost $0.010 each, bought in packs or pay-as-you-go.",
+    "takeaway": "Seats plus usage is often called hybrid pricing. Customers ask what happens when the allowance runs out, so know the overage price.",
+    "source": "HubSpot, Sales Hub pricing page, December 2026",
+    "visual": "a glass jar half filled with small coins beside an hourglass on a desk"
+  },
+  {
+    "id": "ent-hubspot-outcome-pricing",
+    "title": "HubSpot charges 50 cents for each chat its AI agent resolves",
+    "body": "From 14 April 2026 HubSpot's Customer Agent, which answers support questions, costs $0.50 per resolved conversation, replacing $1.00 per conversation handled. Its Prospecting Agent costs $1 per lead it recommends for outreach. HubSpot said the Customer Agent resolved 65% of conversations across over 8,000 customers.",
+    "takeaway": "This is outcome-based pricing: pay for results, not access. The debate then moves to how a 'resolved' conversation is defined.",
+    "source": "HubSpot company news, 2 April 2026, updated 13 April 2026",
+    "visual": "a set of brass scales with a small stack of coins on one side and a ticked checklist on the other"
+  },
+  {
+    "id": "ent-hubspot-breeze",
+    "title": "Breeze is HubSpot's name for its built-in AI",
+    "body": "HubSpot's annual report describes Breeze as the AI that powers its platform, with Breeze Assistant for everyday help and Breeze Agents that carry out whole tasks. In July 2026 it opened two public betas: Agent Hub, for managing agents, and Agent Builder, for creating them from plain-language instructions.",
+    "takeaway": "Most rivals offer the same trio: an assistant, task agents and a console to manage them. Learn the names; the structure repeats.",
+    "source": "HubSpot, Form 10-K for 2025; Info-Tech Research Group, UNBOUND 2026 note, September 2026",
+    "visual": "a light wind bending tall grass on a hillside under a wide clear sky"
+  },
+  {
+    "id": "ent-hubspot-unbound",
+    "title": "HubSpot renamed its INBOUND conference UNBOUND in 2026",
+    "body": "HubSpot's yearly customer conference, long called INBOUND, was held as UNBOUND in 2026. There it described itself as an 'agentic customer platform' and showed a rebuilt Breeze Assistant, plus connectors that let outside AI tools such as ChatGPT, Claude and Gemini read and act on HubSpot data.",
+    "takeaway": "Conference names are shorthand: Dreamforce is Salesforce, Knowledge is ServiceNow, Team is Atlassian and UNBOUND is HubSpot.",
+    "source": "Info-Tech Research Group, HubSpot UNBOUND 2026 note, September 2026; MarTech, 2026",
+    "visual": "a large conference hall with an empty stage, rows of seats and warm orange stage lights"
+  },
+  {
+    "id": "ent-hubspot-revenue-hub",
+    "title": "HubSpot launched Revenue Hub for quotes and billing in June 2026",
+    "body": "Revenue Hub brings quoting, contracts, billing and payments into HubSpot, building on the earlier Commerce Hub. It includes CPQ, short for configure, price, quote: software that assembles a valid offer from a product catalogue and pricing rules. Payments run through HubSpot Payments or a linked Stripe account.",
+    "takeaway": "Quote-to-cash is the stretch from sending a price to collecting the money. Owning it moves a CRM closer to the finance team.",
+    "source": "HubSpot company news, Introducing Revenue Hub, June 2026",
+    "visual": "a printed quotation, a signed contract and a paid invoice laid in a row on a desk"
+  },
+  {
+    "id": "ent-hubspot-aeo",
+    "title": "HubSpot bought XFunnel to track brands in AI answers",
+    "body": "AEO, answer engine optimisation, means getting a brand mentioned in the answers that AI tools such as ChatGPT give, as SEO did for search results. HubSpot announced a deal to buy XFunnel, a firm that measures this, in October 2025. In December 2026 its products page listed a HubSpot AEO tool, still in beta.",
+    "takeaway": "Marketing buyers now ask how they appear in AI answers, not only in search results. AEO is the word they use for it.",
+    "source": "HubSpot company news, HubSpot to acquire XFunnel, 2025; products page, December 2026",
+    "visual": "a lighthouse beam sweeping across a dark sea dotted with small boats"
+  },
+  {
+    "id": "ent-hubspot-vs-salesforce",
+    "title": "HubSpot's top sales tier lists at $150 a seat; Salesforce's at $550",
+    "body": "In December 2026 HubSpot's Sales Hub Enterprise listed at $150 per seat a month and Salesforce's Sales Cloud Max at $550. HubSpot says it builds for firms of 2 to 2,000 employees. Salesforce's marketplace held over 9,000 partner listings in 2026, against the 2,000-plus integrations HubSpot reports.",
+    "takeaway": "The usual framing: HubSpot is quicker to adopt, Salesforce bends further to complex processes. Ask which problem the customer has.",
+    "source": "HubSpot and Salesforce pricing pages, December 2026; HubSpot Form 10-K for 2025; Salesforce newsroom",
+    "visual": "a compact ready-made toolkit beside a large workshop wall hung with hundreds of specialised tools"
+  },
+  {
+    "id": "ent-hubspot-net-revenue-retention",
+    "title": "HubSpot's net revenue retention was 103.5% in 2025",
+    "body": "Net revenue retention compares what last year's customers pay now with what they paid then, after upgrades, downgrades and cancellations. Above 100% means the existing base grew without a single new customer. HubSpot reported 103.5% for 2025, up from 101.8% in 2024.",
+    "takeaway": "This shows whether growth must come from new customers, called new logos, or from current accounts. Sales leaders watch it closely.",
+    "source": "HubSpot, fourth quarter 2025 earnings call, 11 February 2026",
+    "visual": "a potted plant with fresh shoots growing above an old ring of leaves, on a sunny windowsill"
+  }
+]

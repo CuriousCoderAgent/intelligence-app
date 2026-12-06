@@ -94,5 +94,14 @@
     "accent": "#5fe3a0",
     "palette": "dark emerald and mint green",
     "motif": "bars"
+  },
+  {
+    "id": "ent",
+    "name": "Enterprise Tech",
+    "ground": "#1d2127",
+    "accent": "#dfe5ee",
+    "palette": "graphite grey and silver white",
+    "motif": "network",
+    "private": true
   }
 ]

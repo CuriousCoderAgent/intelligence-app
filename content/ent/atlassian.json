@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-atlassian-what-it-sells",
+    "title": "Atlassian's revenue was $6.6 billion in its fiscal year 2026",
+    "body": "Atlassian sells software that teams use to plan work, write things down and handle requests; Jira and Confluence are its best-known products. Its fiscal year 2026 ended on 30 June 2026 with revenue of $6.57 billion, up 26%. It reports more than 350,000 customers and had 13,301 full-time employees.",
+    "takeaway": "Atlassian's year ends in June, Salesforce's in January, HubSpot's and ServiceNow's in December. Line the periods up before comparing.",
+    "source": "Atlassian, fiscal year 2026 results, 6 August 2026; Form 10-K for fiscal year 2026",
+    "visual": "a team gathered around a long table covered in sticky notes and laptops in a sunlit studio"
+  },
+  {
+    "id": "ent-atlassian-jira",
+    "title": "Jira tracks work as individual items that move through stages",
+    "body": "Jira began as a tool for software teams to log bugs and tasks. Atlassian's annual report now describes it as project management for technical and business teams. Each piece of work is an item with an owner and a status. In December 2026 it was free for up to 10 users, with paid plans listed from $8.48 per user a month.",
+    "takeaway": "The buyer is usually an engineering or product leader. Tickets, sprints and backlog are everyday words in their teams.",
+    "source": "Atlassian, Form 10-K for fiscal year 2026; Jira pricing page, December 2026",
+    "visual": "a board with three columns of small cards, one card being slid from the middle column to the last"
+  },
+  {
+    "id": "ent-atlassian-confluence",
+    "title": "Confluence is the shared notebook that sits beside Jira",
+    "body": "Confluence is a workspace where teams write and keep documents: plans, meeting notes, product requirements and how-to guides, linked to each other and to Jira items. Atlassian's annual report calls it a shared workspace for team knowledge. Atlassian bundles the two, with Loom and Rovo, as its Teamwork Collection.",
+    "takeaway": "Internal documents are what workplace AI searches. The vendor holding a company's knowledge has a head start with AI assistants.",
+    "source": "Atlassian, Form 10-K for fiscal year 2026, August 2026",
+    "visual": "an open notebook with neat handwritten pages lying beside a stack of index cards"
+  },
+  {
+    "id": "ent-atlassian-jira-service-management",
+    "title": "Jira Service Management is Atlassian's help desk product",
+    "body": "Jira Service Management handles service requests for IT, HR and other teams. It shares a base with Jira, so a support ticket can link to the work item where developers fix the fault. Atlassian sells it in a Service Collection with Customer Service Management, an asset inventory called Assets, and its Rovo AI.",
+    "takeaway": "This is Atlassian's entry into ServiceNow's home market. Its case rests on linking the help desk to the engineers who fix things.",
+    "source": "Atlassian, Form 10-K for fiscal year 2026, August 2026",
+    "visual": "a service counter with a brass bell, and behind it a workshop where a machine is being repaired"
+  },
+  {
+    "id": "ent-atlassian-loom",
+    "title": "Loom lets colleagues send a recorded video in place of a meeting",
+    "body": "Loom records a person's screen and voice as a short video that others watch when it suits them. This is asynchronous communication: the two sides need not be present at once. Atlassian announced the purchase on 12 October 2023, when Loom had about 200,000 customers, and now includes it in the Teamwork Collection.",
+    "takeaway": "Atlassian sells to teams spread across time zones. Async, as they call it, is a way of working its buyers care about.",
+    "source": "Atlassian blog, Atlassian acquires Loom, 12 October 2023; Form 10-K for fiscal year 2026",
+    "visual": "a laptop on a kitchen table showing a paused video frame, with a clock on the wall behind"
+  },
+  {
+    "id": "ent-atlassian-rovo",
+    "title": "Rovo is Atlassian's AI, included in its paid cloud editions",
+    "body": "Rovo has four parts: Search across a company's tools, Chat for questions, Agents that carry out tasks, and Studio for building agents. Atlassian's annual report says Rovo comes at no additional cost with Standard, Premium and Enterprise editions of Jira, Confluence, Jira Service Management and the Teamwork Collection.",
+    "takeaway": "Atlassian includes AI with the seat and charges for heavy use. Salesforce and HubSpot price agents more directly. Note the contrast.",
+    "source": "Atlassian, Form 10-K for fiscal year 2026, August 2026",
+    "visual": "a lantern lighting up shelves of files in a dark archive room"
+  },
+  {
+    "id": "ent-atlassian-rovo-credits",
+    "title": "Atlassian began billing for extra Rovo AI use in December 2026",
+    "body": "Each paid seat carries a monthly allowance of Rovo credits: 25, 70 or 150 per user for Jira Standard, Premium or Enterprise, and ten times that in the Teamwork Collection. A basic AI request uses 10 credits. From 3 December 2026 use beyond the allowance is billed at $0.01 per credit. Unused credits do not roll over.",
+    "takeaway": "The bundle carries ten times the AI allowance, a nudge to buy the collection. Pricing design often steers buyers this way.",
+    "source": "Atlassian Support, How Rovo credits work, December 2026",
+    "visual": "a row of glass jars filled to different heights with small tokens on a shelf"
+  },
+  {
+    "id": "ent-atlassian-data-center-end",
+    "title": "Atlassian set March 2029 as the end date for its Data Center line",
+    "body": "Data Center is Atlassian software that a customer runs on its own servers; Cloud is hosted by Atlassian. On 8 September 2025 Atlassian announced the end: no sales to new customers from 30 March 2026, no new licences for existing ones from 30 March 2028, and end of life on 28 March 2029, with limited exceptions.",
+    "takeaway": "Data Center still earned $1.83 billion in fiscal 2026. Moving those customers to cloud is a core enterprise sales task at Atlassian.",
+    "source": "Atlassian, Form 10-K for fiscal year 2026; Data Center end of life page, 2026",
+    "visual": "a room of server racks with a few lights going dark, and clouds visible through a high window"
+  },
+  {
+    "id": "ent-atlassian-flywheel",
+    "title": "Most new Atlassian customers buy online without a salesperson",
+    "body": "Atlassian calls its model a flywheel: free trials, free tiers and published prices let a small team start by itself on the website, and use spreads from there. Its annual report says self-service buying drives most new customer acquisition and early expansion, while field sales staff focus on large existing accounts.",
+    "takeaway": "This is product-led growth, also called low-touch or bottom-up sales. The seller arrives after the product is already in use.",
+    "source": "Atlassian, Form 10-K for fiscal year 2026, August 2026",
+    "visual": "a heavy iron flywheel spinning in a workshop, with a small hand crank at its side"
+  },
+  {
+    "id": "ent-atlassian-research-over-sales",
+    "title": "Atlassian spent half its fiscal 2026 revenue on research",
+    "body": "Atlassian's research and development costs were 50% of revenue in fiscal 2026. Marketing and sales cost $1.54 billion, about 23% of its $6.57 billion revenue. The annual report adds that over 50% of revenue came through the sales efforts of channel partners, the resellers and consultancies that serve its customers.",
+    "takeaway": "A firm that spends twice as much building as selling leans on partners and the product to sell. Ask how that is changing.",
+    "source": "Atlassian, Form 10-K for fiscal year 2026, August 2026",
+    "visual": "a balance scale with a large pile of tools on one pan and a smaller megaphone on the other"
+  },
+  {
+    "id": "ent-atlassian-rpo",
+    "title": "Atlassian's contracted future revenue rose 44% in fiscal 2026",
+    "body": "Remaining performance obligations, RPO, are the revenue a company is owed under signed contracts but has not yet delivered. Atlassian's RPO reached $4.82 billion at 30 June 2026, up 44% in a year, well ahead of its 26% revenue growth. RPO grows fastest when customers sign longer and larger commitments.",
+    "takeaway": "Rising RPO suggests a shift from monthly card payments towards multi-year enterprise deals, which need experienced enterprise sellers.",
+    "source": "Atlassian, fourth quarter and fiscal year 2026 results, 6 August 2026",
+    "visual": "a stack of signed agreements tied with ribbon beside a calendar with several years of pages"
+  },
+  {
+    "id": "ent-atlassian-acquisitions",
+    "title": "Atlassian bought an AI browser maker for $610 million in 2025",
+    "body": "Atlassian completed its purchase of The Browser Company of New York in October 2025 for about $610 million in cash. The firm makes Dia, a web browser with a built-in AI assistant. In September 2025 Atlassian also agreed to pay about $1 billion for DX, which measures software developers' productivity.",
+    "takeaway": "Both deals target where knowledge workers and developers spend the day. Expect to be asked how a browser fits a work-tracking firm.",
+    "source": "Atlassian investor relations, October 2025; TechCrunch, 18 September 2025",
+    "visual": "a browser window shown as an empty glowing frame floating above a tidy desk"
+  },
+  {
+    "id": "ent-atlassian-marketplace",
+    "title": "Atlassian's Marketplace lists more than 6,000 add-on apps",
+    "body": "The Atlassian Marketplace is where other companies sell apps and integrations that extend Jira, Confluence and the rest. Atlassian's fiscal 2026 annual report counts more than 6,000 of them. Separately, firms that resell, install and tailor Atlassian products are called solution partners.",
+    "takeaway": "A Marketplace app often fills the gap that decides a deal. Knowing the main partners in a customer's industry is part of the job.",
+    "source": "Atlassian, Form 10-K for fiscal year 2026, August 2026",
+    "visual": "a street market at dusk with rows of small lit stalls stretching into the distance"
+  },
+  {
+    "id": "ent-atlassian-mcp",
+    "title": "Atlassian's AI connector passed a million monthly users in 2026",
+    "body": "MCP, the Model Context Protocol, is an open standard that lets an AI assistant read data and take actions in another company's software. Anthropic introduced it in November 2024. Atlassian said in August 2026 that its MCP server and Teamwork Graph command-line tool had passed 1 million monthly active users.",
+    "takeaway": "Salesforce, ServiceNow and HubSpot offer MCP connections too. Buyers now ask whether a product works with the AI tools they already use.",
+    "source": "Atlassian, fiscal year 2026 results, 6 August 2026; Anthropic, Model Context Protocol, 2024",
+    "visual": "a universal plug adaptor with several different cables joined to it on a plain desk"
+  }
+]

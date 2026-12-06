@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-sap-what-it-sells",
+    "title": "SAP sells the software large companies use to run their operations",
+    "body": "SAP, founded in 1972 and based in Walldorf, Germany, is one of the largest makers of ERP software. ERP, or enterprise resource planning, is the system that records a company's finances, orders, stock and payroll in one place. In 2025 SAP's revenue was 36.8 billion euros, up 8%. It had about 110,650 staff.",
+    "takeaway": "System of record is the phrase for software like this: the place where the official version of each transaction lives.",
+    "source": "SAP, full-year 2025 results, January 2026; SAP Integrated Report 2025 (full-time equivalents)",
+    "visual": "a factory floor seen from a gantry with conveyor lines, pallets and a loading bay in one view"
+  },
+  {
+    "id": "ent-sap-cloud-shift",
+    "title": "Cloud subscriptions were 57% of SAP's revenue in 2025",
+    "body": "SAP once sold licences installed on customers' own servers. In 2025 its cloud revenue was 21.0 billion euros out of a 36.8 billion total, up 23%. Its current cloud backlog, the subscription revenue contracted for the next twelve months, reached 24.1 billion euros at the end of September 2026, up 28% in a year.",
+    "takeaway": "Current cloud backlog is the figure SAP watchers quote. It shows how much of next year's revenue is already under contract.",
+    "source": "SAP, full-year 2025 results, January 2026, and third-quarter 2026 results, 21 October 2026",
+    "visual": "a row of old filing cabinets in a field with white clouds gathering low above them"
+  },
+  {
+    "id": "ent-sap-s4hana",
+    "title": "S/4HANA is SAP's current ERP, built on its own HANA database",
+    "body": "S/4HANA, launched in 2015, succeeded SAP's older ERP, known as ECC. It runs only on HANA, SAP's in-memory database, which keeps data in fast working memory. ECC could also run on databases from rivals such as Oracle. In 2026 SAP's own product pages call the cloud versions SAP Cloud ERP and SAP Cloud ERP Private.",
+    "takeaway": "Moving from ECC to S/4HANA changes the database underneath as well as the application, one reason migrations take years.",
+    "source": "SAP, S/4HANA launch announcement, February 2015; SAP, RISE with SAP product page, 2026",
+    "visual": "a new engine being lowered by chains into the open bay of an old lorry"
+  },
+  {
+    "id": "ent-sap-ecc-2027",
+    "title": "SAP ends standard support for its older ERP at the end of 2027",
+    "body": "Mainstream maintenance for SAP ECC, the ERP many large firms still run, ends on 31 December 2027. Customers can buy extended maintenance until the end of 2030 at a higher fee. A further option covers 2031 to 2033, but only for systems moved to SAP's private cloud edition by the end of 2030.",
+    "takeaway": "This deadline drives most SAP deals this decade. Every ECC customer must migrate, pay more to wait, or look elsewhere.",
+    "source": "SAP, maintenance strategy and SAP News, 2025 and October 2026; Forrester, 2025",
+    "visual": "a wall calendar with its pages curling beside an hourglass nearly run out on a desk"
+  },
+  {
+    "id": "ent-sap-rise-grow",
+    "title": "RISE and GROW are SAP's two packaged routes to cloud ERP",
+    "body": "RISE with SAP is for existing customers moving an ERP from their own servers to the cloud. One subscription covers SAP Cloud ERP Private, a system for a single customer that SAP manages, plus migration tools and services. GROW with SAP is for new customers and uses the public edition, a standard system shared by many.",
+    "takeaway": "Private keeps more of a customer's past customisation. Public trades that freedom for faster setup and automatic updates.",
+    "source": "SAP, RISE with SAP product page, 2026; SAP Learning, Differentiating GROW and RISE with SAP",
+    "visual": "two paths leaving a trailhead, one a paved road and one a narrow track up a hill"
+  },
+  {
+    "id": "ent-sap-vs-oracle-erp",
+    "title": "Oracle hosts its ERP on its own cloud and SAP mostly rents capacity",
+    "body": "SAP and Oracle are long-standing rivals in ERP for large companies, and Gartner named both as Leaders in its cloud ERP reports of October 2025. One structural difference is hosting. Oracle Fusion runs on Oracle's own cloud. SAP's private cloud ERP usually runs on a hyperscaler such as AWS, Azure or Google Cloud.",
+    "takeaway": "Ask where the system will physically run and whose invoice it lands on. The answer differs between the two vendors.",
+    "source": "Gartner, Magic Quadrants for Cloud ERP, October 2025; SAP Community and Oracle documentation",
+    "visual": "two lighthouses facing each other across a narrow strait at dusk"
+  },
+  {
+    "id": "ent-sap-clean-core",
+    "title": "Clean core means leaving SAP's standard code unmodified",
+    "body": "For decades customers rewrote parts of their SAP system to fit their own processes, which made every upgrade slow and risky. Clean core is SAP's rule for the cloud era: keep the standard software untouched and build extras separately, connected through official interfaces, so that upgrades do not break them.",
+    "takeaway": "Clean core is the phrase a CIO will use. Customisations built over twenty years are the main cost of any S/4HANA move.",
+    "source": "SAP, Clean core extensibility for SAP S/4HANA Cloud white paper, 2024; SAP Learning",
+    "visual": "a polished apple core standing upright on a clean white plate"
+  },
+  {
+    "id": "ent-sap-btp",
+    "title": "BTP is the platform where SAP customers build their own extensions",
+    "body": "SAP Business Technology Platform, or BTP, is a set of cloud services for building applications and connecting SAP to other systems. Under clean core, custom features are meant to live on BTP beside the ERP, which SAP calls side-by-side extension. Since May 2026 BTP has been part of the SAP Business AI Platform.",
+    "takeaway": "When a customer asks where their custom code goes after a migration, BTP is SAP's answer.",
+    "source": "SAP Learning, clean core extensibility; SAP News, Sapphire announcement, 12 May 2026",
+    "visual": "a house with a separate glass annexe joined to it by a short covered walkway"
+  },
+  {
+    "id": "ent-sap-joule",
+    "title": "Joule is the name of SAP's AI assistant and agents",
+    "body": "Joule is the AI layer across SAP's applications. At its Sapphire conference in May 2026 SAP described more than 50 Joule Assistants for areas such as finance and procurement, directing over 200 specialised agents. It also announced Joule Work, where a user states a goal in plain language for the assistants to pursue.",
+    "takeaway": "SAP's argument is context: its agents sit on the system that already holds the orders, invoices and payroll.",
+    "source": "SAP News, SAP Sapphire announcement, 12 May 2026",
+    "visual": "a single glowing filament bulb hanging above an empty desk in a dark office"
+  },
+  {
+    "id": "ent-sap-business-data-cloud",
+    "title": "SAP Business Data Cloud includes a built-in version of Databricks",
+    "body": "SAP launched Business Data Cloud in February 2025 to make SAP data usable for analytics and AI alongside data from other systems. It includes SAP Databricks, a version of Databricks offered inside SAP's product since April 2025. In July 2026 SAP completed its purchase of Dremio, a lakehouse company.",
+    "takeaway": "ERP data is among the most valuable data a firm owns. Every data platform wants a route to it, and SAP now sells one.",
+    "source": "SAP News, February 2025 and July 2026; Databricks, SAP Databricks announcement, 30 April 2025",
+    "visual": "a canal lock with its gates open, joining a narrow waterway to a broad lake"
+  },
+  {
+    "id": "ent-sap-successfactors-ariba-concur",
+    "title": "SuccessFactors, Ariba and Concur are SAP products that were bought in",
+    "body": "SAP built much of its cloud range by acquisition. SuccessFactors, agreed in 2011 for 3.4 billion dollars, handles human resources. Ariba, agreed in 2012 for 4.3 billion, is a network through which companies buy from suppliers. Concur, agreed in 2014 for about 8.3 billion, manages business travel and expenses.",
+    "takeaway": "These are called line-of-business applications: each is sold to one department head, such as the HR or procurement chief.",
+    "source": "SAP, acquisition announcements, 2011, 2012 and 2014; Computing and Fortune reports",
+    "visual": "three different doors side by side in one long plain corridor wall"
+  },
+  {
+    "id": "ent-sap-fue-pricing",
+    "title": "SAP prices cloud ERP in FUEs, a weighted count of users",
+    "body": "SAP's cloud ERP subscription is sized in Full Use Equivalents, or FUEs. One FUE covers one advanced user, five core users or thirty self-service users, so a firm with many occasional users needs far fewer FUEs than it has staff. The customer may move FUEs between user types during the contract.",
+    "takeaway": "SAP still sells essentially by user, unlike the consumption meters of Databricks and Snowflake. The haggling is over user counts.",
+    "source": "SAP, RISE with SAP S/4HANA Cloud licence overview, 2021; SAP Community, FUE definition",
+    "visual": "a set of nested measuring cups in three sizes lined up on a kitchen shelf"
+  },
+  {
+    "id": "ent-sap-prior-labs",
+    "title": "SAP bought Prior Labs in 2026 for AI that reads tables",
+    "body": "Most business data sits in tables of numbers, which language models handle less well than text. In May 2026 SAP agreed to buy Prior Labs, a start-up building tabular foundation models, AI trained to predict from rows and columns, and said it would invest 1 billion euros in it over four years. The deal closed that July.",
+    "takeaway": "Tabular AI is a term to know: forecasting and spotting anomalies in structured business data, where chatbots are weak.",
+    "source": "SAP News, May and July 2026; TechTarget and Constellation Research, May 2026",
+    "visual": "a large sheet of squared paper pinned to a wall with some cells shaded in a rising pattern"
+  },
+  {
+    "id": "ent-sap-greenfield-brownfield",
+    "title": "Greenfield and brownfield are the two main ways to move to S/4HANA",
+    "body": "A greenfield migration installs a fresh system and redesigns processes from scratch. A brownfield migration converts the existing system, keeping its data and much of its customisation. It is close to what cloud sellers call lift and shift: moving a system with as few changes as possible.",
+    "takeaway": "Asking greenfield or brownfield is the quickest way to learn how much change a customer is prepared to accept.",
+    "source": "SAP Learning and SAP Press guides to RISE with SAP migration paths, 2025",
+    "visual": "an untouched green meadow beside a cleared brown building plot with old foundations showing"
+  }
+]

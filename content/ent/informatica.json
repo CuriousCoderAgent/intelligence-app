@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ent-informatica-what-it-sells",
+    "title": "Informatica sells software that makes company data fit to use",
+    "body": "Large firms hold data in hundreds of systems that disagree with one another. Informatica, founded in 1993, sells data management software: tools to move data between systems, catalogue what exists, check its quality, control access to it and keep one agreed record of each customer or product.",
+    "takeaway": "Informatica does not store or analyse data. It prepares and polices data for the systems that do.",
+    "source": "Salesforce, press release on completing the Informatica acquisition, 18 November 2025",
+    "visual": "a sorting office with parcels moving along several conveyor belts into plain unmarked bins"
+  },
+  {
+    "id": "ent-informatica-salesforce-deal",
+    "title": "Salesforce completed its purchase of Informatica in November 2025",
+    "body": "On 27 May 2025 Salesforce agreed to buy Informatica for 25 dollars a share in cash, about 8 billion dollars of equity value net of the stake it already held. The deal closed on 18 November 2025, sooner than first expected. Informatica is no longer a listed company and is now branded Informatica from Salesforce.",
+    "takeaway": "Treat Informatica as part of Salesforce. The live question is how it fits with Salesforce's own data products.",
+    "source": "Salesforce, press releases, 27 May 2025 and 18 November 2025",
+    "visual": "two rivers of different colours meeting and flowing on as one wide stream"
+  },
+  {
+    "id": "ent-informatica-salesforce-fit",
+    "title": "Salesforce bought Informatica to feed trusted data to its AI agents",
+    "body": "Salesforce sells Agentforce, software agents that act on company data, and Data 360, its platform for unifying that data. It said Informatica adds the catalogue, governance, quality and master data tools these need. In its 2026 line-up MuleSoft connects systems, Informatica governs the data and Tableau displays it.",
+    "takeaway": "Salesforce's chief Marc Benioff gave the logic at closing: get the data right in order to get the AI right.",
+    "source": "Salesforce, press releases, 18 November 2025 and 20 May 2026",
+    "visual": "a water treatment plant with clear water flowing out through a row of filter beds"
+  },
+  {
+    "id": "ent-informatica-idmc",
+    "title": "IDMC is Informatica's cloud platform and its main product",
+    "body": "The Intelligent Data Management Cloud, or IDMC, gathers Informatica's tools for integration, cataloguing, governance, data quality, privacy and master data on one cloud platform. At the end of 2024 its cloud subscriptions were running at 827 million dollars a year, up 34%, out of 1.73 billion of recurring revenue.",
+    "takeaway": "IDMC is the name to use for Informatica today. PowerCenter is the older product many customers are still leaving.",
+    "source": "Informatica, fourth-quarter and full-year 2024 results, 13 February 2025",
+    "visual": "a railway control room with a wide panel of unlit switches overlooking many converging tracks"
+  },
+  {
+    "id": "ent-informatica-2024-scale",
+    "title": "Informatica's revenue was 1.64 billion dollars in 2024",
+    "body": "In 2024, its last full year as an independent listed company, Informatica reported revenue of 1.64 billion dollars, up about 3%. It had 2,468 cloud subscription customers, and 284 customers each paid more than 1 million dollars a year in subscriptions. Since November 2025 its results have been part of Salesforce's.",
+    "takeaway": "Slow total growth hid a shift underneath: cloud subscriptions rose fast while older self-managed licences shrank.",
+    "source": "Informatica, fourth-quarter and full-year 2024 results, 13 February 2025",
+    "visual": "an old stone warehouse beside a new glass extension on a quiet quay"
+  },
+  {
+    "id": "ent-informatica-ipu-pricing",
+    "title": "Informatica's cloud is priced in IPUs, a prepaid pool of capacity",
+    "body": "An Informatica Processing Unit, or IPU, is a unit of capacity. A customer buys a quantity of IPUs in advance and spends them across whichever IDMC services it uses, so it can shift from data integration to data quality without a new contract. Master data management is priced separately, in volume tiers.",
+    "takeaway": "Like DBUs and Snowflake credits, IPUs are a consumption meter. Buyers worry about predictability, so expect forecasting questions.",
+    "source": "Informatica, IDMC consumption pricing announcements and pricing guide, 2021 to 2025",
+    "visual": "a tray of identical metal counters being slid across a green baize table"
+  },
+  {
+    "id": "ent-informatica-powercenter",
+    "title": "Standard support for Informatica PowerCenter ended in March 2026",
+    "body": "PowerCenter is Informatica's long-established data integration tool, installed on a customer's own servers. Standard support for version 10.5 ended on 31 March 2026, with paid extended support offered for a further year. Informatica steers these customers to its cloud platform, IDMC, and rival vendors court them too.",
+    "takeaway": "An end-of-support date forces a decision, which is why the PowerCenter base is fought over by every integration vendor.",
+    "source": "Informatica, product download and support notices, 2025; Integrate.io and CData migration guides, 2025",
+    "visual": "an old mechanical telephone exchange with rows of silent switches in a dim hall"
+  },
+  {
+    "id": "ent-informatica-etl-elt",
+    "title": "ETL and ELT differ in where the data gets cleaned up",
+    "body": "Moving data into an analytics system takes three steps: extract it from the source, transform it into a clean and consistent shape, and load it. ETL transforms the data on a separate server before loading, the model Informatica grew up on. ELT loads the raw data first and transforms it inside the cloud warehouse.",
+    "takeaway": "ELT spread because cloud warehouses made computing power cheap enough to do the cleaning after loading.",
+    "source": "Amazon Web Services, The difference between ETL and ELT; IBM, ELT vs ETL",
+    "visual": "crates of muddy vegetables at one end of a long table and washed, sorted ones at the other"
+  },
+  {
+    "id": "ent-informatica-vs-fivetran-dbt",
+    "title": "Fivetran and dbt Labs merged in 2026 to rival older data suites",
+    "body": "Fivetran copies data from business applications into a warehouse automatically, and dbt is a widely used tool for transforming it once there. The two completed an all-stock merger on 1 June 2026 and said they were nearing 600 million dollars of annual recurring revenue. Informatica's range is broader.",
+    "takeaway": "The contrast to draw: a lighter toolset for cloud analytics pipelines against a broad suite that also governs the data.",
+    "source": "Fivetran, press release, 1 June 2026; TechTarget, June 2026",
+    "visual": "a slim modern footbridge running beside a heavy old stone viaduct across the same valley"
+  },
+  {
+    "id": "ent-informatica-master-data",
+    "title": "Master data management keeps one agreed record of each customer",
+    "body": "Master data is the core reference information a business runs on: its customers, products, suppliers and locations. The same customer often appears under different spellings in sales, billing and support systems. Master data management, or MDM, matches those records and keeps one trusted version, the golden record.",
+    "takeaway": "MDM matters more with AI agents: an agent that sees one customer as three will act on the wrong totals.",
+    "source": "Informatica, What is master data management; Gartner, Information Technology Glossary",
+    "visual": "three slightly different brass keys lying beside one polished master key on dark cloth"
+  },
+  {
+    "id": "ent-informatica-claire",
+    "title": "CLAIRE is the name of the AI built into Informatica's platform",
+    "body": "CLAIRE is the AI engine inside IDMC. It learns from metadata, the descriptive information about data such as column names and origins, to automate jobs like matching fields and flagging bad records. In spring 2026 Informatica released a CLAIRE agent that writes data quality rules from a plain-language request.",
+    "takeaway": "Every data vendor now has a named AI layer. The useful question is what it automates in practice.",
+    "source": "Informatica, CLAIRE product pages; Salesforce, Informatica World press release, 20 May 2026",
+    "visual": "a librarian's desk lamp shining on a card index with one card standing upright"
+  },
+  {
+    "id": "ent-informatica-headless-mcp",
+    "title": "Informatica opened its tools to outside AI agents in 2026",
+    "body": "At Informatica World in May 2026 the company announced headless data management: each function, such as checking data quality, can be called by another program without Informatica's own screens. It uses the Model Context Protocol, or MCP, an open standard that lets AI assistants call external tools.",
+    "takeaway": "Headless and MCP are 2026 vocabulary. They describe software built to be used by agents as well as by people.",
+    "source": "Salesforce, Informatica World press release, 20 May 2026",
+    "visual": "a wall of universal sockets in a workshop with several plain cables plugged in"
+  },
+  {
+    "id": "ent-informatica-cdo-survey",
+    "title": "Three in four data chiefs say their governance lags behind their AI",
+    "body": "A chief data officer, or CDO, is the executive responsible for how a company manages and uses its data. In a 2026 survey of CDOs published by Informatica, 76% said their data governance had not kept pace with AI, and 61% said better-quality data helps move AI pilots into production. It is a vendor's own survey.",
+    "takeaway": "The CDO is the natural audience for data management software, and the worry to speak to is AI outrunning the controls.",
+    "source": "Informatica, CDO Insights survey, cited in Salesforce press release, 20 May 2026",
+    "visual": "a runner far ahead on a track with a second runner carrying a clipboard well behind"
+  }
+]

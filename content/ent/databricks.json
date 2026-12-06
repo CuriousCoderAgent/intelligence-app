@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-databricks-what-it-sells",
+    "title": "Databricks sells one cloud platform for data, analytics and AI",
+    "body": "Databricks was founded in 2013 by the creators of Apache Spark, an open-source engine for processing very large data sets. It sells a cloud platform on which a company keeps its data, analyses it and builds AI. In August 2026 it reported more than 20,000 customer organisations, including 70% of the Fortune 500.",
+    "takeaway": "A one-line answer for an interviewer: one governed place for a company's data, its analytics and its AI.",
+    "source": "Databricks, company page and press release of 13 August 2026",
+    "visual": "a wide data centre aisle with rows of server racks under cool light"
+  },
+  {
+    "id": "ent-databricks-run-rate-2026",
+    "title": "Databricks passed a 7 billion dollar revenue run rate in 2026",
+    "body": "On 13 August 2026 Databricks said its revenue run rate had passed 7 billion dollars, growing more than 80% year on year in its second quarter. A run rate scales the latest period's revenue up to a full year. More than 1,000 customers were each spending at a rate above 1 million dollars a year.",
+    "takeaway": "Say run rate, not revenue. Databricks is private, so this is the company's own figure, not audited annual accounts.",
+    "source": "Databricks, press release, 13 August 2026",
+    "visual": "a steep staircase of glass blocks rising across a dark office floor at night"
+  },
+  {
+    "id": "ent-databricks-lakehouse",
+    "title": "A lakehouse combines a data lake with a data warehouse",
+    "body": "A data warehouse holds cleaned, structured data for business reports. A data lake stores raw data of any kind cheaply. Databricks defines a lakehouse as one system that combines both, keeping data in open formats on cloud storage so that reporting and machine learning work from the same copy.",
+    "takeaway": "Lakehouse is the central Databricks idea. Explain it as one copy of the data serving both reports and AI.",
+    "source": "Databricks documentation, What is a data lakehouse, 2026",
+    "visual": "a calm lake at dusk with a long timber boathouse built out over the water"
+  },
+  {
+    "id": "ent-databricks-delta-lake",
+    "title": "Delta Lake is the open table format underneath Databricks",
+    "body": "Loose files in cloud storage have no built-in way to handle many updates safely. Delta Lake, an open-source project created at Databricks, adds that layer. It records every change as a transaction, checks that incoming data fits the expected columns, and keeps a version history of each table.",
+    "takeaway": "A table format is the rulebook that turns loose files into reliable tables. Delta Lake and Apache Iceberg are the two to know.",
+    "source": "Databricks documentation, data lakehouse and Delta Lake pages, 2026",
+    "visual": "neat stacks of paper ledgers on steel shelving, each stack bound with a coloured band"
+  },
+  {
+    "id": "ent-databricks-tabular-iceberg",
+    "title": "Databricks bought Tabular, founded by the creators of Apache Iceberg",
+    "body": "Apache Iceberg is an open table format that competes with Delta Lake and is supported by Snowflake among others. In June 2024 Databricks bought Tabular, the company set up by Iceberg's original creators. Press reports put the price above 1 billion dollars, a figure Databricks did not confirm.",
+    "takeaway": "When a buyer raises lock-in, the format war matters less than it did: both big platforms now work with Iceberg tables.",
+    "source": "Databricks, press release, 4 June 2024; TechCrunch and The Register, June 2024",
+    "visual": "two icebergs drifting side by side on a still dark sea under a pale sky"
+  },
+  {
+    "id": "ent-databricks-unity-catalog",
+    "title": "Unity Catalog is where Databricks controls who can see which data",
+    "body": "Data governance means the rules for who may use which data, plus the record of how it was used. Unity Catalog is the Databricks layer for this. It sets permissions on tables, files and AI models, logs access for audits, and tracks lineage: the trail from source data to the report or model built on it.",
+    "takeaway": "Governance is what a chief data officer or a risk team cares about most. Lead with it when the customer is regulated.",
+    "source": "Databricks documentation, What is Unity Catalog, 2026",
+    "visual": "a long wall of small brass-fronted drawers in a quiet archive room, one drawer slightly open"
+  },
+  {
+    "id": "ent-databricks-medallion",
+    "title": "Medallion architecture sorts data into bronze, silver and gold",
+    "body": "Databricks recommends organising a lakehouse in three layers named after medals. Bronze holds raw data exactly as it arrived. Silver holds data that has been cleaned and validated. Gold holds summarised tables built for business users. The pattern is a recommendation, not a requirement.",
+    "takeaway": "If a data team calls a table gold, they mean it is trusted enough to put in front of the business.",
+    "source": "Databricks documentation, What is the medallion lakehouse architecture, 2026",
+    "visual": "three shallow trays in a row holding rough ore, polished silver pieces and gold bars"
+  },
+  {
+    "id": "ent-databricks-dbu-pricing",
+    "title": "Databricks charges by the DBU, a unit of processing power",
+    "body": "Databricks has no per-user licence. Usage is metered in Databricks Units, or DBUs, billed by the second, and the price of a DBU depends on the type of work. In December 2026 list prices started at 0.15 dollars per DBU for data engineering and 0.22 for data warehousing. Committing to a level of use earns discounts.",
+    "takeaway": "With consumption pricing the sale is not over at signature: revenue arrives only as the customer runs workloads.",
+    "source": "Databricks, pricing page, viewed December 2026",
+    "visual": "a row of old brass utility meters on a brick wall with their dials at different positions"
+  },
+  {
+    "id": "ent-databricks-two-bills",
+    "title": "A Databricks customer often pays a cloud provider as well",
+    "body": "Databricks runs on Amazon Web Services, Microsoft Azure and Google Cloud, the giant public cloud providers known as hyperscalers. With classic compute the customer pays Databricks for DBUs and pays the cloud provider separately for machines and storage. Serverless options include the machines in the DBU price.",
+    "takeaway": "Ask which cloud the customer has standardised on. On Azure, Microsoft bills Databricks use itself under the Azure subscription.",
+    "source": "Databricks, pricing page, 2026; Flexera, Databricks pricing guide, 2026",
+    "visual": "two paper invoices side by side on a wooden desk beside a closed laptop"
+  },
+  {
+    "id": "ent-databricks-microsoft-fabric",
+    "title": "Microsoft both sells Databricks and competes with it",
+    "body": "Microsoft has sold Azure Databricks as one of its own services since 2018, and in July 2026 the two companies extended their partnership into the 2030s. Microsoft also sells Fabric, its own analytics platform, bought as blocks of capacity. Fabric stores tables in the open Delta format that Databricks created.",
+    "takeaway": "In a Microsoft-heavy account expect both on the table. The shared Delta format is why they are often run side by side.",
+    "source": "Microsoft and Databricks, press release, 23 July 2026; Microsoft Learn, OneLake overview, 2026",
+    "visual": "two office towers joined by a glass footbridge high above a city street at dusk"
+  },
+  {
+    "id": "ent-databricks-lakebase",
+    "title": "Lakebase is the Databricks database for running applications",
+    "body": "Analytics platforms study data afterwards. An application needs a transactional database that records each order as it happens. In May 2025 Databricks bought Neon, a Postgres database company, for a reported 1 billion dollars and built Lakebase on it. By August 2026 Lakebase had passed a 100 million dollar run rate.",
+    "takeaway": "Two terms to know: OLTP is the database behind a live application, OLAP is the analysis afterwards. Lakebase is the OLTP move.",
+    "source": "Databricks, press release, 13 August 2026; SiliconANGLE, June 2025",
+    "visual": "a shop counter with a till drawer open and a neat pile of paper receipts beside it"
+  },
+  {
+    "id": "ent-databricks-agent-bricks",
+    "title": "Agent Bricks is the Databricks product for building AI agents",
+    "body": "An AI agent is software that uses a language model to carry out a task of several steps. Agent Bricks, launched in June 2025, lets developers build agents on company data with models from OpenAI, Anthropic, Google and others. In June 2026 Databricks said more than 100,000 agents had been built with it.",
+    "takeaway": "Databricks presents itself as model-neutral: the customer chooses the model, and Databricks supplies the data and the controls.",
+    "source": "Databricks, Agent Bricks blog post, 16 June 2026",
+    "visual": "a workbench covered with small interlocking clay bricks arranged into a half-built arch"
+  },
+  {
+    "id": "ent-databricks-genie",
+    "title": "Genie lets business users question company data in plain language",
+    "body": "Genie One is the Databricks interface for people who do not write code. A user types a question, and Genie finds the relevant data, writes and runs the SQL query, and cites what it used. It became generally available on 16 June 2026.",
+    "takeaway": "This is the product a non-technical executive sees in a demo, so it often shapes the first impression of the platform.",
+    "source": "Databricks, press release and Genie One documentation, June 2026",
+    "visual": "an old brass oil lamp on a desk with a thin curl of smoke rising from its spout"
+  },
+  {
+    "id": "ent-databricks-valuation-2026",
+    "title": "Databricks was valued at 190 billion dollars in August 2026",
+    "body": "Databricks is privately held. In August 2026 it closed a 5 billion dollar funding round led by the investor Coatue at a valuation of 190 billion dollars, up from 134 billion in December 2025. In June 2026 chief executive Ali Ghodsi said the company would list its shares eventually but that 2026 was a bad year to do so.",
+    "takeaway": "Being private explains why its public numbers are run rates and funding rounds, not quarterly filings.",
+    "source": "Databricks, press release, 13 August 2026; Bloomberg, June 2026",
+    "visual": "a heavy bank vault door standing half open onto a bright empty corridor"
+  }
+]

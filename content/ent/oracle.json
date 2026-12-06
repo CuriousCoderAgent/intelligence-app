@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-oracle-what-it-sells",
+    "title": "Oracle sells databases, business applications and cloud infrastructure",
+    "body": "Oracle is best known for its database, the software in which many large organisations keep their core records. It also sells business applications for finance, staffing and supply chains, and rents out computing power as Oracle Cloud Infrastructure. In the fiscal year ended 31 May 2026 revenue was 67.4 billion dollars.",
+    "takeaway": "Oracle is three businesses under one name. Establish which one a conversation is about before going further.",
+    "source": "Oracle, fourth-quarter and fiscal 2026 results, 10 June 2026",
+    "visual": "three tall stone columns of different widths holding up a single plain lintel"
+  },
+  {
+    "id": "ent-oracle-cloud-half",
+    "title": "Cloud services were about half of Oracle's revenue in fiscal 2026",
+    "body": "Oracle's cloud revenue was 34.0 billion dollars in fiscal 2026, up 39%, out of 67.4 billion in total. Cloud here covers two things: infrastructure, where customers rent servers and databases, and applications delivered by subscription. In the final quarter infrastructure revenue grew 93% and application revenue 10%.",
+    "takeaway": "Two terms to keep straight: IaaS is rented infrastructure and SaaS is rented applications. Oracle's growth is in IaaS.",
+    "source": "Oracle, fourth-quarter and fiscal 2026 results, 10 June 2026",
+    "visual": "a balance scale with two equal pans, one holding cloud-white cotton and one holding iron weights"
+  },
+  {
+    "id": "ent-oracle-rpo-backlog",
+    "title": "Oracle's contracted backlog reached 638 billion dollars in May 2026",
+    "body": "Remaining performance obligations, or RPO, are revenue that customers have signed for but not yet received. Oracle's RPO stood at 638 billion dollars on 31 May 2026, up 363% in a year. Oracle said most of the recent rise came from large AI contracts in which customers prepaid for the chips or supplied them.",
+    "takeaway": "RPO is a promise, not cash. It depends on Oracle building the data centres and on a few AI customers paying as agreed.",
+    "source": "Oracle, fourth-quarter and fiscal 2026 results, 10 June 2026",
+    "visual": "a long queue of empty freight wagons waiting on a siding beside a half-built depot"
+  },
+  {
+    "id": "ent-oracle-openai-stargate",
+    "title": "Oracle and OpenAI agreed in 2025 to develop 4.5 gigawatts of capacity",
+    "body": "In July 2025 Oracle and OpenAI announced plans for up to 4.5 gigawatts of data centre capacity under the Stargate programme, which press reports valued at more than 300 billion dollars over about five years. Oracle is spending ahead of the revenue: its free cash flow was minus 23.7 billion dollars in fiscal 2026.",
+    "takeaway": "Know both the scale and the risk: a few AI customers account for much of the backlog, and the build is paid for up front.",
+    "source": "OpenAI, Stargate announcement, July 2025; Oracle, fiscal 2026 results, June 2026; The Register, 2025",
+    "visual": "a vast construction site of long low halls on a flat plain with cranes at dawn"
+  },
+  {
+    "id": "ent-oracle-oci",
+    "title": "OCI is Oracle's rival to the three big cloud providers",
+    "body": "Oracle Cloud Infrastructure, or OCI, rents out servers, storage and databases, the same business as Amazon Web Services, Microsoft Azure and Google Cloud. It is Oracle's fastest-growing line. Infrastructure revenue was 7.4 billion dollars in the quarter ended August 2026, up 121% on a year earlier.",
+    "takeaway": "Hyperscaler usually means AWS, Microsoft and Google. Oracle's case is that it now belongs on that list as the fourth.",
+    "source": "Oracle, first-quarter fiscal 2027 results, 10 September 2026",
+    "visual": "a row of four power station cooling towers, the fourth still wrapped in scaffolding"
+  },
+  {
+    "id": "ent-oracle-database-multicloud",
+    "title": "Oracle runs its database inside rival clouds' data centres",
+    "body": "Oracle places its Exadata database machines inside the data centres of Amazon Web Services, Microsoft Azure and Google Cloud and manages them. On AWS the service is called Oracle AI Database@AWS. It is bought through the AWS Marketplace on one invoice, and the spending counts towards the customer's AWS commitment.",
+    "takeaway": "Multicloud is the word for this. It removes the old objection that keeping Oracle's database meant leaving your main cloud.",
+    "source": "Oracle documentation, Oracle AI Database@AWS overview, 2026",
+    "visual": "a sealed steel cabinet standing alone in a fenced bay inside a much larger server hall"
+  },
+  {
+    "id": "ent-oracle-ai-database-26ai",
+    "title": "Oracle renamed its flagship database Oracle AI Database 26ai",
+    "body": "In October 2025 Oracle announced Oracle AI Database 26ai as the replacement for Oracle Database 23ai. It is a long-term support release, and customers on 23ai reach it by applying a routine update, with no full upgrade or re-certification of applications. The cloud versions have taken the same AI Database name.",
+    "takeaway": "System of record means the database a firm treats as the official truth. For many large firms that is an Oracle database.",
+    "source": "Oracle, Oracle AI Database 26ai announcement, 14 October 2025",
+    "visual": "a heavy bound ledger lying open on a reading stand in a vaulted records room"
+  },
+  {
+    "id": "ent-oracle-licence-support",
+    "title": "Oracle's classic licence carries a yearly support fee of 22%",
+    "body": "Oracle's traditional database is sold as a perpetual licence, counted per processor or per named user. Customers also pay Software Update Licence and Support each year, priced at 22% of the licence fee, for fixes and new versions. A long-standing list price for Database Enterprise Edition is 47,500 dollars a processor.",
+    "takeaway": "This is the model consumption pricing replaced. Support fees recur every year whether or not the customer buys anything new.",
+    "source": "Oracle, Technology Global Price List and Software Licensing Basics",
+    "visual": "an old brass padlock with a ring of numbered keys hanging beside it on a hook"
+  },
+  {
+    "id": "ent-oracle-universal-credits",
+    "title": "Oracle's cloud is bought with Universal Credits",
+    "body": "Oracle's cloud can be used pay-as-you-go with no commitment, or through an annual Universal Credits contract: the customer prepays an amount, draws it down as services are used, and may get lower rates. Customers with existing database licences can bring them to the cloud, which Oracle calls Bring Your Own Licence.",
+    "takeaway": "Bring Your Own Licence matters in Oracle cloud deals: past licence spending becomes a discount on the move.",
+    "source": "Oracle documentation, Universal Credits billing models and Bring Your Own Licence FAQ, 2026",
+    "visual": "a stack of plain prepaid cards fanned out on a counter beside a card reader"
+  },
+  {
+    "id": "ent-oracle-fusion",
+    "title": "Fusion is Oracle's suite of cloud applications for large companies",
+    "body": "Oracle Fusion Cloud Applications cover finance, known as ERP or enterprise resource planning, along with staff (HCM), supply chains (SCM) and sales and service (CX). They are sold by subscription and run on Oracle's own cloud. In mid-2026 Oracle's cloud application revenue was growing at about 10% a year.",
+    "takeaway": "ERP is the system that keeps a company's books and orders. Replacing one takes years and involves the finance and IT chiefs.",
+    "source": "Oracle, results for fiscal 2026 fourth quarter and fiscal 2027 first quarter, 2026",
+    "visual": "a large office floor seen from above with four distinct clusters of empty desks"
+  },
+  {
+    "id": "ent-oracle-fusion-agents",
+    "title": "Oracle includes AI agent tools in Fusion at no extra subscription cost",
+    "body": "Oracle AI Agent Studio, launched in March 2025, lets customers build AI agents inside Fusion applications. It is included in the Fusion subscription, though heavy use of premium language models can bring extra fees. In October 2026 Oracle announced 25 agentic applications for work such as closing the accounts.",
+    "takeaway": "Whether AI is bundled into the subscription or metered separately is now a standard question in any applications deal.",
+    "source": "Oracle, press releases, 20 March 2025 and 26 October 2026; Oracle Fusion AI documentation",
+    "visual": "a tidy workshop bench with a row of empty docking cradles for small robots"
+  },
+  {
+    "id": "ent-oracle-netsuite",
+    "title": "NetSuite is Oracle's ERP for small and mid-sized companies",
+    "body": "NetSuite, bought by Oracle in 2016 for about 9.3 billion dollars, is accounting and operations software delivered over the internet. It is sold separately from Fusion, which is aimed at large enterprises. NetSuite Next, an AI-centred redesign, began reaching US and Canadian customers in July 2026.",
+    "takeaway": "Two ERP lines mean two sales motions. Know whether a prospect is NetSuite-sized or Fusion-sized.",
+    "source": "Oracle, NetSuite acquisition announcement, July 2016; Oracle NetSuite, SuiteWorld coverage, 2026",
+    "visual": "a small corner shop with its lights on beside a tall dark office block"
+  },
+  {
+    "id": "ent-oracle-health",
+    "title": "Oracle Health is the former Cerner, bought for about 28 billion dollars",
+    "body": "Cerner made electronic health records, the software hospitals use to hold patient notes, orders and test results. Oracle completed the purchase in June 2022 for about 28 billion dollars and renamed the business Oracle Health. In August 2025 it released a rebuilt, AI-centred record system, first for US clinics.",
+    "takeaway": "This is Oracle's bet on industry software: own the core system of one sector, then add cloud and AI to it.",
+    "source": "Oracle, press release, 13 August 2025; Healthcare Dive, August 2025",
+    "visual": "an empty hospital corridor at night with a trolley of paper files outside a ward door"
+  },
+  {
+    "id": "ent-oracle-co-chief-executives",
+    "title": "Oracle has had two chief executives since September 2025",
+    "body": "On 22 September 2025 Oracle promoted Clay Magouyrk, who ran its cloud infrastructure business, and Mike Sicilia, who ran its industry applications, to share the chief executive role. Safra Catz, chief executive since 2014, became executive vice chair. Founder Larry Ellison remains chairman and chief technology officer.",
+    "takeaway": "The pairing mirrors the company's two growth stories: one leader from infrastructure and one from applications.",
+    "source": "Oracle, press release, 22 September 2025",
+    "visual": "two identical empty chairs at the head of a long boardroom table"
+  }
+]
