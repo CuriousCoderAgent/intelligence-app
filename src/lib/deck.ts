@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { packs } from 'virtual:deck-index'
 import type { CardRef, Fact } from '../types.ts'
+import { isPrivateTopic, PRIVATE_UNLOCKED } from './topics.ts'
 
 /**
  * The deck is split in two so it can grow to many thousands of cards:
@@ -10,7 +11,10 @@ import type { CardRef, Fact } from '../types.ts'
  * - Card text lives in packs (content/<topic>/<pack>.json). Each pack is its
  *   own file, fetched the first time one of its cards comes near the screen.
  */
-export const CARDS: CardRef[] = packs.flatMap((pack) => pack.ids.map((id) => ({ id, category: pack.topic })))
+const shown = PRIVATE_UNLOCKED ? packs : packs.filter((pack) => !isPrivateTopic(pack.topic))
+
+/** Every card this device shows. Private topics are left out unless unlocked. */
+export const CARDS: CardRef[] = shown.flatMap((pack) => pack.ids.map((id) => ({ id, category: pack.topic })))
 
 export const CARD_BY_ID = new Map(CARDS.map((card) => [card.id, card]))
 
@@ -18,7 +22,7 @@ type PackModule = { default: Omit<Fact, 'category'>[] }
 const loaders = import.meta.glob<PackModule>('../../content/*/*.json')
 
 const PACK_OF = new Map<string, { key: string; topic: string }>()
-for (const pack of packs) {
+for (const pack of shown) {
   for (const id of pack.ids) PACK_OF.set(id, { key: `../../content/${pack.topic}/${pack.file}`, topic: pack.topic })
 }
 

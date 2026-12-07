@@ -32,7 +32,7 @@ const normalise = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(
 
 /**
  * @returns {{
- *   topics: {id: string, name: string, ground: string, accent: string, palette: string, motif: string}[],
+ *   topics: {id: string, name: string, ground: string, accent: string, palette: string, motif: string, private?: boolean}[],
  *   packs: {topic: string, file: string, ids: string[]}[],
  *   facts: {id: string, category: string, pack: string, title: string, body: string, takeaway: string, source: string, visual: string}[],
  *   retired: {id: string, reason: string, replacedBy?: string}[],
@@ -64,6 +64,7 @@ export function loadDeck() {
       if (topic[colour] && !HEX.test(topic[colour])) problems.push(`${label}: "${colour}" must be a hex colour like #0e0f33`)
     }
     if (topic.motif && !MOTIFS.includes(topic.motif)) problems.push(`${label}: motif "${topic.motif}" is not one of ${MOTIFS.join(', ')}`)
+    if (topic.private !== undefined && typeof topic.private !== 'boolean') problems.push(`${label}: "private" must be true or false`)
   }
 
   // ---- Retired cards ----
