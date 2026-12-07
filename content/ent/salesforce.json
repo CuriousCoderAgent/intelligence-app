@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-salesforce-what-it-sells",
+    "title": "Salesforce earned $41.5 billion in its fiscal year 2026",
+    "body": "Salesforce sells subscription software that companies use to run sales, customer service, marketing and customer data. Its fiscal year 2026 ended on 31 January 2026 with revenue of $41.5 billion, up 10%, and 83,334 employees. The Americas brought in 65% of revenue, Europe 25% and Asia Pacific 10%.",
+    "takeaway": "Its year ends in January, so 'fiscal 2026' is mostly calendar 2025. Check which year a figure means before quoting it.",
+    "source": "Salesforce, Form 10-K for fiscal year 2026, March 2026",
+    "visual": "a tall glass office tower at dusk with rows of lit windows above a quiet city street"
+  },
+  {
+    "id": "ent-salesforce-sales-cloud",
+    "title": "Sales Cloud is where a sales team records every deal",
+    "body": "CRM means customer relationship management: software that holds a company's customers, contacts and deals. Salesforce's sales product, Sales Cloud (named Agentforce Sales in its annual report), tracks each deal through stages, a view called the pipeline. It earned $9.0 billion in fiscal 2026.",
+    "takeaway": "The buyer is the head of sales or revenue operations. What they want from the pipeline is a forecast they can trust.",
+    "source": "Salesforce, Form 10-K for fiscal year 2026; Sales Cloud pricing page, December 2026",
+    "visual": "a wall-sized board of coloured cards arranged in columns, with a hand moving one card to the next column"
+  },
+  {
+    "id": "ent-salesforce-service-largest",
+    "title": "Customer service, not sales, is Salesforce's largest product line",
+    "body": "In fiscal 2026 Salesforce's service software brought in $9.8 billion, ahead of $9.0 billion from its sales software. Service Cloud, renamed Agentforce Service, gives support staff one screen for a customer's cases across phone, email and chat. A case is one logged customer problem.",
+    "takeaway": "The buyer is the head of customer support, judged on cost per case and time to resolve. That is why AI agents are pitched here first.",
+    "source": "Salesforce, Form 10-K for fiscal year 2026, March 2026",
+    "visual": "a support desk with headsets resting beside glowing screens in a calm open-plan room"
+  },
+  {
+    "id": "ent-salesforce-data-360",
+    "title": "Salesforce renamed Data Cloud to Data 360 in October 2025",
+    "body": "Data 360 pulls a company's customer records from many systems into one profile per customer, so staff and AI agents act on the same facts. Salesforce renamed it from Data Cloud at its Dreamforce conference in October 2025. It is sold by consumption, meaning the bill follows usage, not user count.",
+    "takeaway": "Using the current name shows you follow the company. Many customers still say Data Cloud, so recognise both.",
+    "source": "Salesforce, Form 10-K for fiscal year 2026; Salesforce Ben, October 2025",
+    "visual": "many thin streams of light flowing from scattered boxes into a single bright sphere"
+  },
+  {
+    "id": "ent-salesforce-slack",
+    "title": "Salesforce paid $27.7 billion for Slack in 2021",
+    "body": "Slack is a workplace messaging app where teams talk in shared channels. Salesforce completed the purchase on 21 July 2021, still its largest deal. It now presents Slack as the place where staff and AI agents work together, and in December 2026 bundled a paid Slack plan into Sales Cloud editions from Core upwards.",
+    "takeaway": "Slack's main rival is Microsoft Teams, so a Slack discussion often becomes a Salesforce versus Microsoft discussion.",
+    "source": "Salesforce newsroom, Salesforce acquisitions; Sales Cloud pricing page, December 2026",
+    "visual": "overlapping speech bubbles in soft colours floating above a long shared desk"
+  },
+  {
+    "id": "ent-salesforce-mulesoft-tableau",
+    "title": "MuleSoft and Tableau form a $6.2 billion line at Salesforce",
+    "body": "Salesforce reports the two as Integration and Analytics, worth $6.2 billion in fiscal 2026. MuleSoft, bought in 2018 for $6.5 billion, connects separate software systems through APIs, the defined links by which programs exchange data. Tableau, bought in 2019 for $15.7 billion, turns data into charts and dashboards.",
+    "takeaway": "These are sold to the CIO and the head of data, not the head of sales. Tableau's usual rival is Microsoft Power BI.",
+    "source": "Salesforce, Form 10-K for fiscal year 2026; Salesforce newsroom, Salesforce acquisitions",
+    "visual": "a set of pipes joining several machines on one side and a wall of bar charts and line graphs on the other"
+  },
+  {
+    "id": "ent-salesforce-informatica",
+    "title": "Salesforce completed its Informatica purchase in November 2025",
+    "body": "Informatica makes data management software: it catalogues where a company's data lives, cleans it and controls who may use it. Salesforce closed the deal on 18 November 2025, and its annual report puts the net cost at $9.6 billion. Informatica added about $0.4 billion of revenue in fiscal 2026.",
+    "takeaway": "The pitch is that AI agents fail on messy data. Expect 'data governance' and 'master data' to come up whenever agents do.",
+    "source": "Salesforce press release, 18 November 2025; Form 10-K for fiscal year 2026",
+    "visual": "a librarian's card catalogue with open drawers, each card glowing faintly in a dim archive"
+  },
+  {
+    "id": "ent-salesforce-agentforce",
+    "title": "Agentforce is Salesforce's product for building AI agents",
+    "body": "An AI agent is software that completes a task by itself, such as answering a customer or qualifying a lead. Salesforce launched Agentforce in 2024 and in October 2025 put its range under the name Agentforce 360. It reported $800 million of Agentforce annual recurring revenue for fiscal 2026.",
+    "takeaway": "Annual recurring revenue, ARR, is the yearly value of live subscriptions. $800 million is about 2% of Salesforce's revenue.",
+    "source": "Salesforce, fourth quarter fiscal 2026 results, 25 February 2026",
+    "visual": "a row of small glowing figures made of light, each working at its own desk in a dark office"
+  },
+  {
+    "id": "ent-salesforce-flex-credits",
+    "title": "Salesforce prices one AI agent action at about 10 cents",
+    "body": "In December 2026 Salesforce's price list sold Flex Credits at $500 per 100,000, with one Agentforce action costing 20 credits, or $0.10. An older option charges $2 per conversation. Either way the bill follows how much work the agents do, where classic software bills per user per month.",
+    "takeaway": "Usage pricing changes the customer's question from 'how many seats' to 'what will this cost at volume'. Be ready to estimate it.",
+    "source": "Salesforce, Agentforce pricing page, December 2026",
+    "visual": "a jar of small tokens beside a meter with a slowly turning dial on a wooden counter"
+  },
+  {
+    "id": "ent-salesforce-aela",
+    "title": "An AELA gives a customer unlimited Agentforce use at a fixed price",
+    "body": "Salesforce describes its Agentic Enterprise License Agreement, introduced in October 2025, as a fixed-price, fixed-term contract with unlimited access to its usage-priced services and no overage charges. In January 2026 Gartner analysts advised buyers to agree price caps for when the term ends.",
+    "takeaway": "An enterprise licence agreement trades flexibility for a predictable bill. Finance likes the certainty; procurement worries about renewal.",
+    "source": "Salesforce, flexible buying models page, 2026; The Register, January 2026",
+    "visual": "a signed contract on a boardroom table beside a fountain pen and a closed ledger"
+  },
+  {
+    "id": "ent-salesforce-editions",
+    "title": "Sales Cloud list prices ran from $25 to $550 per user in 2026",
+    "body": "In December 2026 Salesforce listed five paid Sales Cloud editions per user per month: Starter Suite at $25, Pro Suite at $100, Core at $195, Advanced at $395 and Max at $550, which includes Agentforce. In the quarter to October 2026 premium licences, led by Max, were about 6% of Sales and Service Cloud licences.",
+    "takeaway": "An edition is a feature tier. Moving a customer up a tier is an upsell, and large customers negotiate discounts off list price.",
+    "source": "Salesforce, Sales Cloud pricing page, December 2026; third quarter fiscal 2027 results",
+    "visual": "five steps of a staircase, each a little taller and brighter than the one before"
+  },
+  {
+    "id": "ent-salesforce-appexchange",
+    "title": "AppExchange has sold add-ons for Salesforce since 2005",
+    "body": "AppExchange is Salesforce's marketplace for add-ons. In February 2026 Salesforce counted over 9,000 apps and expert listings from more than 9,600 partners. ISVs, independent software vendors, build the apps. SIs, system integrators such as large consultancies, install and tailor Salesforce for clients.",
+    "takeaway": "Big deals are often won alongside a partner. Ask which system integrator the customer already trusts before assuming you sell alone.",
+    "source": "Salesforce newsroom, IDC MarketScape application marketplaces story, February 2026",
+    "visual": "a covered market hall with many small stalls under one high glass roof"
+  },
+  {
+    "id": "ent-salesforce-vs-dynamics",
+    "title": "Dynamics 365 Sales listed at $65 to $150 per user a month in 2026",
+    "body": "Microsoft's CRM, Dynamics 365 Sales, was listed in December 2026 at $65, $105 and $150 per user a month for its three plans, paid yearly. Salesforce's Pro Suite, Core and Advanced editions listed at $100, $195 and $395. IDC ranked Salesforce first in CRM for 2025 with a 20.0% share of worldwide revenue.",
+    "takeaway": "Microsoft's case is price and fit with Outlook, Teams and Azure. The argument is one supplier for everything versus the specialist.",
+    "source": "Microsoft, Dynamics 365 Sales pricing page, December 2026; Salesforce newsroom citing IDC, June 2026",
+    "visual": "two office buildings facing each other across a plaza, one broad and low, one tall and narrow"
+  },
+  {
+    "id": "ent-salesforce-fin",
+    "title": "Salesforce bought Fin, formerly Intercom, in September 2026",
+    "body": "Fin, formerly called Intercom, makes an AI agent that answers customer questions over chat, email and voice, and reports more than 30,000 customers. Salesforce agreed the purchase for about $3.6 billion on 15 June 2026 and completed it on 10 September 2026.",
+    "takeaway": "Salesforce now owns two customer service agents, Agentforce and Fin. How they fit together is a fair question to ask an interviewer.",
+    "source": "Salesforce press releases, 15 June 2026 and 10 September 2026",
+    "visual": "a chat window glowing on a laptop in an empty support centre at night"
+  }
+]
