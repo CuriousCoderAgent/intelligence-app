@@ -1,8 +1,8 @@
 # Sends cards to the Claude API to be edited and illustrated, as described at
 # the top of scripts/studio/run.mjs.
 #
-# It runs when studio/job.json changes, on any branch, or by hand from the
-# Actions tab. It never changes the deck: what it makes is handed over as the
+# It runs when studio/job.json changes on any branch except main, or by hand
+# from the Actions tab. It never changes the deck: what it makes is handed over as the
 # "card-studio" download on the run's page, for a person to read before any of
 # it is applied with scripts/studio/apply.mjs.
 #
@@ -14,6 +14,9 @@ name: Card studio
 on:
   workflow_dispatch:
   push:
+    # Never on main: merging a branch that ran a job would run it, and bill it, again.
+    branches-ignore:
+      - main
     paths:
       - 'studio/job.json'
 
