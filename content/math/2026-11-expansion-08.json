@@ -11,9 +11,9 @@
     "id": "math-hilbert-hotel-one-more",
     "title": "An infinite hotel can be full and still take another guest",
     "body": "Imagine a hotel with rooms numbered 1, 2, 3 and so on without end. Even if all rooms are occupied, moving each guest to the next room frees room 1 without leaving anyone outside.",
-    "takeaway": "An infinite collection can match up with a proper subset of itself, which finite collections cannot do.",
+    "takeaway": "An infinite set can be paired off exactly with a part of itself, something no finite collection can do.",
     "source": "Wolfram MathWorld, Hilbert Hotel",
-    "visual": "a hotel corridor with identical unnumbered doors stretching into darkness"
+    "visual": "an endless hotel corridor of identical unnumbered doors fading into the distance, every guest stepping one door along, a newcomer with a suitcase at the empty first doorway, warm light spilling from it"
   },
   {
     "id": "math-square-triangular-36",

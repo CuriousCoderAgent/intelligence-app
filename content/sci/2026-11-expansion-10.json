@@ -1,11 +1,11 @@
 [
   {
     "id": "sci-burgess-soft-fossils",
-    "title": "The Burgess Shale preserves parts that usually decay",
-    "body": "The Burgess Shale in the Canadian Rockies is known for fossils of soft-bodied marine animals. Impressions preserve details that a record made only of shells and bones would leave out.",
-    "takeaway": "What survives as a fossil can determine which creatures we even know existed.",
-    "source": "UNESCO World Heritage Centre, Canadian Rocky Mountain Parks",
-    "visual": "a soft-bodied marine fossil picked out by light on a dark shale slab"
+    "title": "Some 500-million-year-old fossils in Canada still show guts and brains",
+    "body": "The Burgess Shale, high in Yoho National Park in the Canadian Rockies, holds fossils of soft-bodied sea animals more than 500 million years old, far older than the dinosaurs. Some still show eyes, guts and even brains, parts that usually rot away before they can fossilise.",
+    "takeaway": "Many of these animals are among the oldest known members of animal groups that are still alive today.",
+    "source": "Parks Canada; Royal Ontario Museum; UNESCO World Heritage Centre",
+    "visual": "a dark shale slab lit from the upper left, with a flattened prehistoric sea creature at its centre whose gut and tiny eyes glow faintly through the stone"
   },
   {
     "id": "sci-coral-tiny-skeletons",
@@ -17,10 +17,10 @@
   },
   {
     "id": "sci-greenland-shark-lens-age",
-    "title": "Eye lenses helped date Greenland sharks that lived for centuries",
-    "body": "In 2016 researchers radiocarbon-dated the centres of eye lenses from 28 female Greenland sharks. The biggest shark, about 5 metres long, was estimated to be at least 272 years old at the lower end of the study's range.",
-    "takeaway": "A tissue formed early in life can retain a chemical clue to when an animal was born.",
+    "title": "A Greenland shark's eye lens put its age at 272 years or more",
+    "body": "In 2016 researchers radiocarbon-dated the centres of eye lenses from 28 female Greenland sharks. That core forms before birth and is never replaced, so it keeps carbon from the shark's birth. The biggest, about 5 metres long, was estimated at 272 years or more, the low end of the study's range.",
+    "takeaway": "The study ranked the Greenland shark the longest-lived vertebrate known, with females not maturing until about 150.",
     "source": "Nielsen et al., Science (2016)",
-    "visual": "a Greenland shark swimming through dark cold water under a faint light"
+    "visual": "a huge, slow grey Greenland shark in dark Arctic water, its pale eye glowing like a lantern, faint blue light filtering down from sea ice above"
   }
 ]

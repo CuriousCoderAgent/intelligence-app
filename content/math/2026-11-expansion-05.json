@@ -1,10 +1,10 @@
 [
   {
     "id": "math-potato-water-paradox",
-    "title": "Going from 99% to 98% water can halve a potato pile's mass",
+    "title": "Drying potatoes from 99% to 98% water halves their weight",
     "body": "Imagine 100 kg of potatoes that are 99% water. Their dry parts weigh 1 kg. If drying raises that unchanged 1 kg to 2% of the total, the pile now weighs just 50 kg.",
-    "takeaway": "A one-point change can be enormous when it doubles the share of the smallest component.",
+    "takeaway": "The water share falls by only one point, yet 50 of the 99 kg of water must go, leaving 49 kg beside the 1 kg of dry matter.",
     "source": "Wolfram MathWorld, Potato Paradox",
-    "visual": "a heap of potatoes on a rustic balance scale"
+    "visual": "an old brass balance scale in the centre, one low pan piled high with plump potatoes, the raised pan holding a heap half the size and barely wrinkled, faint vapour curling up in warm light from the left"
   }
 ]

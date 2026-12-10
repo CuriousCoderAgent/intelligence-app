@@ -9,19 +9,19 @@
   },
   {
     "id": "self-sunk-cost-theatre",
-    "title": "People use something more when they paid more for it",
+    "title": "Theatregoers given a ticket discount skipped more of the early plays",
     "body": "A university theatre sold season tickets at random at full price or at a discount. Everyone got the same seats to the same plays. Those who had paid full price came to more of the early performances than those who had paid less.",
-    "takeaway": "Money already spent cannot be recovered. Decide by what the next hour or rupee will bring, not by what is gone.",
+    "takeaway": "The money was spent either way, yet the price still decided how people used their evenings. Psychologists call this the sunk cost effect.",
     "source": "Arkes & Blumer, Organizational Behavior and Human Decision Processes (1985)",
-    "visual": "a half-empty theatre at night with one figure sitting stiffly in the stalls, clutching a ticket"
+    "visual": "two identical red theatre seats side by side under a warm spotlight from the stage, one filled by a figure gripping a whole ticket, the other empty with a ticket clipped short at the corner"
   },
   {
     "id": "self-jam-choice-overload",
-    "title": "The famous finding that too much choice paralyses us is shaky",
+    "title": "Across 50 experiments, too much choice made almost no difference on average",
     "body": "In a 2000 experiment, shoppers offered 24 jams to taste bought far less often than shoppers offered 6: 3% against 30%. But a 2010 review of 50 similar experiments found that, on average, the number of options made almost no difference.",
-    "takeaway": "More choice sometimes overwhelms and sometimes helps. One striking study does not settle a question.",
+    "takeaway": "An average near zero can hide studies pulling both ways, so the 24-jam result may hold in some settings and not in others.",
     "source": "Iyengar & Lepper (2000); Scheibehenne, Greifeneder & Todd, Journal of Consumer Research (2010)",
-    "visual": "a long market table crowded with dozens of jars of jam in rich colours, a single shopper standing undecided before it"
+    "visual": "two market stalls side by side in warm morning light from the left: a small one with six jam jars and a shopper reaching for one, a long one crowded with two dozen jars and a shopper walking past empty-handed"
   },
   {
     "id": "self-exercise-hippocampus",
@@ -29,23 +29,23 @@
     "body": "In a trial of 120 older adults, half walked for 40 minutes three times a week and half did stretching. After a year the walkers' hippocampus, a region vital for memory, was about 2% larger. In the stretching group it had shrunk by about 1.4%.",
     "takeaway": "The gain was roughly equal to reversing one to two years of age-related loss.",
     "source": "Erickson et al., Proceedings of the National Academy of Sciences (2011)",
-    "visual": "an older couple walking briskly on a park path at dawn, with a faint glowing seahorse-shaped form above them"
+    "visual": "a large glowing seahorse shape above an older woman striding along a park path at dawn, a smaller faded seahorse over a stretching mat behind her, low sun from the left"
   },
   {
     "id": "self-nasa-nap",
-    "title": "A 26-minute nap made pilots a third sharper",
+    "title": "Pilots who napped about 26 minutes mid-flight did 34% better on reaction tests",
     "body": "NASA let long-haul pilots take a planned rest of 40 minutes in the cockpit while a colleague flew. They slept for 26 minutes on average. Compared with pilots who had no rest, their performance was 34% better and their alertness 54% higher.",
-    "takeaway": "A short nap can restore attention. Keeping it under half an hour avoids waking up groggy from deep sleep.",
+    "takeaway": "The nap was only part of NASA's routine: three minutes of preparation came before it and a 20-minute recovery period after it.",
     "source": "Rosekind et al., NASA Technical Memorandum 108839 (1994)",
-    "visual": "a pilot resting with eyes closed in a dim cockpit above the clouds while a co-pilot watches the instruments"
+    "visual": "a pilot asleep with head tilted back in a dim night-time cockpit, the co-pilot beside him wide awake and lit by a soft glow from an unlabelled instrument panel, dark ocean and stars beyond the windscreen"
   },
   {
     "id": "self-growth-mindset-study",
-    "title": "A one-hour lesson raised struggling students' grades, slightly",
-    "body": "More than 12,000 American ninth-graders took a short online course teaching that ability grows with effort and good strategies. Among lower-achieving students, grades rose by about a tenth of a grade point. It worked best in schools where trying hard was the norm.",
-    "takeaway": "Believing you can improve helps a little, and only where the surroundings support the effort. It is no magic switch.",
-    "source": "Yeager et al., Nature (2019)",
-    "visual": "a student at a desk looking at a small seedling growing out of an open textbook, classroom light behind"
+    "title": "Under an hour online lifted struggling students' grades, slightly",
+    "body": "More than 12,000 American ninth-graders took an online course of under an hour teaching that ability grows with effort and good strategies. Among lower-achieving students, grades rose by about a tenth of a grade point. It worked best in schools where trying hard was the norm.",
+    "takeaway": "In average and lower-performing schools with that culture, the share of struggling students on a D or F average fell 8 percentage points.",
+    "source": "Yeager et al., Nature (2019); National Study of Learning Mindsets results summary",
+    "visual": "a small seedling in a pot on a school desk, ringed by neighbouring desks whose taller seedlings lean towards it, soft morning light from a window on the left"
   },
   {
     "id": "self-media-multitasking",
@@ -61,22 +61,22 @@
     "body": "A 2013 review rated ten popular study techniques against decades of evidence. Highlighting, rereading and summarising were rated low. Only two were rated high: testing yourself, and spreading study sessions out over time.",
     "takeaway": "The methods that feel smooth are often the weakest. Pick the ones that make you retrieve the material.",
     "source": "Dunlosky et al., Psychological Science in the Public Interest (2013)",
-    "visual": "a textbook page almost entirely covered in bright highlighter strokes, a neglected stack of blank flashcards beside it"
+    "visual": "an open textbook page in the centre almost entirely covered in bright yellow highlighter strokes, a small stack of blank flashcards untouched at its edge, lit by a desk lamp from the upper left"
   },
   {
     "id": "self-commitment-contract",
     "title": "Smokers who bet their own money on quitting quit more often",
-    "body": "In the Philippines, smokers were offered a bank account to deposit money into for six months. If a urine test then showed they had quit, they got it back. If not, it went to charity. Those offered the account were 3 percentage points more likely to pass, a gain of over 30%.",
-    "takeaway": "A commitment device makes the future cost of giving up arrive today.",
+    "body": "In the Philippines, smokers were offered a bank account to pay into for six months. If a urine test then showed they had quit, they got the money back; if not, it went to charity. Only 11% signed up, yet those offered it were 3 percentage points more likely to pass, a gain of over 30%.",
+    "takeaway": "The gain held up in surprise urine tests at 12 months, six months after the contract had ended.",
     "source": "Giné, Karlan & Zinman, American Economic Journal: Applied Economics (2010)",
-    "visual": "a glass savings jar of coins with a padlock on its lid on a kitchen table, an unlit cigarette lying next to it"
+    "visual": "a glass savings jar of coins with a padlock on its lid in the centre of a kitchen table, a snapped unlit cigarette beside it, morning light falling from a window on the left"
   },
   {
     "id": "self-nature-walk-attention",
-    "title": "A walk among trees restored attention. A walk in town did not.",
+    "title": "In one study, a walk among trees lifted memory scores by about 20%",
     "body": "Volunteers took a demanding memory test, then walked for about 50 minutes either through a tree-filled park or along busy city streets. On retesting, the park walkers improved by about 20%. The city walkers did not improve.",
     "takeaway": "Natural scenes hold your attention gently and let directed focus recover. Streets keep demanding it.",
     "source": "Berman, Jonides & Kaplan, Psychological Science (2008)",
-    "visual": "a footpath splitting in two, one branch into a quiet sunlit woodland and the other into a noisy traffic-filled street"
+    "visual": "a lone walker at a fork in a footpath, the left branch entering a calm tree-lined park in soft morning sunlight, the right entering a crowded street of cars and harsh glare, seen from behind"
   }
 ]

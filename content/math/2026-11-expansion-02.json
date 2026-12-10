@@ -1,26 +1,26 @@
 [
   {
     "id": "math-mersenne-prime-exponents",
-    "title": "A prime exponent does not guarantee a Mersenne prime",
-    "body": "A Mersenne number is a power of 2 minus one. The exponent 11 is prime, but raising 2 to 11 and subtracting one gives 2,047, which is 23 times 89.",
-    "takeaway": "A condition can rule out many candidates without proving that the remaining ones work.",
-    "source": "Wolfram MathWorld, Mersenne Number",
-    "visual": "a formation of small tiles divided into a neat rectangular array"
+    "title": "The prime-making pattern that works for 2, 3, 5 and 7 fails at 11",
+    "body": "A Mersenne number is 2 raised to a power, minus one. Prime exponents (the power) 2, 3, 5 and 7 give the primes 3, 7, 31 and 127. The next prime, 11, breaks the run: 2 to the power 11, minus one, is 2,047, which is 23 times 89. It is the smallest such failure.",
+    "takeaway": "Yet the largest prime known is a Mersenne prime: 2 to the power 136,279,841, minus one, found in October 2024, with 41,024,320 digits.",
+    "source": "Wolfram MathWorld; Prime Curios; Great Internet Mersenne Prime Search, October 2024",
+    "visual": "a staircase of four glowing stone blocks rising left to right, the fifth and highest block split cleanly in two, soft light falling from the upper left"
   },
   {
     "id": "math-gabriel-horn-area",
-    "title": "A mathematical horn has finite volume and infinite area",
+    "title": "Gabriel's horn holds pi cubic units yet has infinite surface area",
     "body": "Gabriel's horn comes from spinning the curve given by one divided by x around its horizontal axis, starting at x equal to one. Its volume is pi cubic units even though its outer surface has infinite area.",
-    "takeaway": "Knowing how much a shape holds does not tell you how much surface it has.",
+    "takeaway": "A finite amount of paint could fill it, yet no finite amount could coat its outside in a layer of even thickness.",
     "source": "Wolfram MathWorld, Gabriel's Horn",
-    "visual": "a wide horn that tapers into a very fine tip receding into darkness"
+    "visual": "a trumpet-shaped horn lying on its side, its wide mouth brimming with bright blue paint, its narrowing tail stretching on forever into darkness, lit softly from the left"
   },
   {
     "id": "math-handshake-odd-count",
-    "title": "The number of guests with odd handshake counts is always even",
+    "title": "At any party, an even number of guests have shaken an odd number of hands",
     "body": "Count everyone's handshakes and add the totals. Every handshake is in two totals, so the sum is even. That means an odd total for one guest must be matched by an odd total for another.",
-    "takeaway": "The same rule applies to a diagram of roads, where the points are junctions and the connections are roads.",
+    "takeaway": "It holds for any network, including road maps: dead ends and other junctions with an odd number of roads always number even.",
     "source": "Wolfram MathWorld, Handshaking Lemma",
-    "visual": "several hands meeting in pairs around the edge of a dark table"
+    "visual": "a ring of six party guests seen from above, curved lines joining pairs who shook hands, two guests glowing amber among the rest, warm light from a lamp hanging overhead"
   }
 ]

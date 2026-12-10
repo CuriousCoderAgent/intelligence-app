@@ -1,11 +1,11 @@
 [
   {
     "id": "geo-lake-malawi-endemic-fish",
-    "title": "Many of Lake Malawi's cichlids live only in that lake",
-    "body": "UNESCO reports that hundreds of cichlid fish species inhabit Lake Malawi and that nearly all of those in its national park are endemic to the lake. Many are known locally as mbuna.",
-    "takeaway": "A lake can act like an island for freshwater species when there is no easy route to other waters.",
+    "title": "Of over 350 rockfish species in Lake Malawi, all but five live nowhere else",
+    "body": "UNESCO counts more than 350 species of mbuna, the small, brightly coloured cichlid fish of Lake Malawi's rocky shores, and all but five are found only in this lake. They are part of many hundreds of cichlid species in its national park.",
+    "takeaway": "UNESCO says these fish matter to science as much as Darwin's Galapagos finches for showing how new species arise.",
     "source": "UNESCO World Heritage Centre, Lake Malawi National Park",
-    "visual": "a group of bright cichlids among submerged rocks in Lake Malawi"
+    "visual": "a cluster of vividly coloured small cichlids, each a different pattern, darting around a single sunlit boulder on a clear lake floor, light falling from the surface above"
   },
   {
     "id": "geo-ngoro-caldera-wildlife",
@@ -17,10 +17,10 @@
   },
   {
     "id": "geo-jiuzhaigou-mountain-forests",
-    "title": "A single Sichuan valley rises through several forest ecosystems",
-    "body": "Jiuzhaigou in northern Sichuan covers about 720 square kilometres and reaches more than 4,800 metres above sea level. Its range of elevations includes several distinct forest ecosystems.",
-    "takeaway": "Walking uphill can take you through ecological transitions that would otherwise require travelling much farther.",
-    "source": "UNESCO World Heritage Centre, Jiuzhaigou Valley (1992)",
-    "visual": "wooded slopes around a long mountain lake under a high ridge"
+    "title": "A single Sichuan valley climbs from mixed forest to treeless tundra",
+    "body": "Jiuzhaigou in northern Sichuan covers about 720 square kilometres and rises from about 2,000 to more than 4,800 metres. Going up, cool mixed forest gives way to conifer forest and taiga, then to tundra, the treeless ground near the peaks.",
+    "takeaway": "Its old-growth forests are habitat for threatened species, including the giant panda, according to UNESCO.",
+    "source": "UNESCO World Heritage Centre (1992); PLOS ONE study of Jiuzhaigou forests",
+    "visual": "A steep mountain slope in bands: rounded broadleaf trees beside a turquoise lake at the foot, dark pointed conifers above, bare tundra and a snowy peak at the top, morning sun from the left"
   }
 ]

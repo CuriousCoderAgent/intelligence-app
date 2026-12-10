@@ -11,9 +11,9 @@
     "id": "soc-explanatory-depth",
     "title": "You understand a zip less well than you think",
     "body": "Researchers asked people to rate how well they understood everyday things such as zips, flush toilets and helicopters. Then they asked for a step-by-step explanation. Ratings dropped sharply afterwards. They called it the illusion of explanatory depth.",
-    "takeaway": "Familiarity feels like understanding. Before arguing a strong position, try explaining exactly how the thing works.",
+    "takeaway": "The illusion is specific to how things work. People judge their grasp of facts, procedures and story plots far more accurately.",
     "source": "Rozenblit & Keil, Cognitive Science (2002)",
-    "visual": "a giant zip half open, revealing behind its teeth a bewildering maze of tiny gears and levers"
+    "visual": "A large jacket zip held up under a warm desk lamp shining from the left, above a sheet of paper that holds only a faint, unfinished sketch trailing off into a loose scribble"
   },
   {
     "id": "soc-pluralistic-ignorance",
@@ -25,19 +25,19 @@
   },
   {
     "id": "soc-stanford-prison",
-    "title": "The Stanford prison experiment was not what it seemed",
+    "title": "The Stanford prison guards were coached to be tough",
     "body": "The 1971 study is famous for showing that ordinary students given the role of guards turned cruel by themselves. Recordings examined later show that the researchers coached the guards to be tough, and one prisoner has said his breakdown was put on.",
-    "takeaway": "The most dramatic studies are the ones to double-check. This was never a controlled experiment.",
+    "takeaway": "Long held up as proof that a role alone can turn people cruel, it may instead show how readily people do what they are asked.",
     "source": "Thibault Le Texier, American Psychologist (2019)",
-    "visual": "a mock prison corridor in a university basement, a director's chair and clipboard visible in the shadows behind the guards"
+    "visual": "a researcher in a lab coat leaning in to give instructions to a young guard in mirrored sunglasses holding a baton, in a basement corridor of barred doors lit by one bare overhead bulb"
   },
   {
     "id": "soc-milgram-obedience",
-    "title": "Two thirds of people obeyed orders to give a severe shock",
+    "title": "Two peers refusing cut full obedience in Milgram's study from 26 of 40 to 4",
     "body": "In Stanley Milgram's 1961 experiment, volunteers were told to shock a stranger for each wrong answer. The shocks were fake but they did not know it. In the main version 26 of 40 went to the maximum 450 volts. When two fellow participants refused, only 4 of 40 did.",
-    "takeaway": "Obedience was strong, but seeing others refuse was enough to free most people to refuse too.",
+    "takeaway": "The orders and the experimenter stayed the same; what broke their hold was watching someone else say no.",
     "source": "Stanley Milgram, Obedience to Authority (1974)",
-    "visual": "a 1960s laboratory desk with a large panel of switches, a hesitant hand hovering over it and a man in a grey coat standing behind"
+    "visual": "a 1960s laboratory shock panel at the centre, two figures in shirtsleeves walking away from it, a third person lifting a hand off the switches, a man in a grey coat behind, window light from the left"
   },
   {
     "id": "soc-fertility-decline",

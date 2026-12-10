@@ -1,19 +1,19 @@
 [
   {
     "id": "sci-penicillin-cantaloupe",
-    "title": "The world's penicillin came from one mouldy melon",
-    "body": "Alexander Fleming noticed in 1928 that a mould killed bacteria, but his strain made too little to be useful. In 1943 a lab worker in Peoria, Illinois, brought in a rotting cantaloupe from a market. Its mould produced far more penicillin and became the ancestor of the industrial strains.",
-    "takeaway": "By June 1944 there was enough for every wounded Allied soldier in the Normandy landings.",
-    "source": "American Chemical Society, National Historic Chemical Landmarks",
-    "visual": "a cantaloupe melon with a patch of blue-green mould on a 1940s laboratory bench among glass flasks"
+    "title": "Every industrial penicillin mould descends from one rotting melon",
+    "body": "Alexander Fleming noticed in 1928 that a mould killed bacteria, but his strain made too little to be useful. In 1943 a mouldy cantaloupe from a Peoria, Illinois, fruit market, by the usual account found by lab worker Mary Hunt, yielded a strain that made far more. All industrial strains descend from it.",
+    "takeaway": "Its descendants were bred further, starting with X-ray mutants, and beside them the original melon mould is now a weak producer.",
+    "source": "American Chemical Society landmark; Scientific American; ASM and PLOS ONE genome studies",
+    "visual": "a cut-open cantaloupe with a fuzzy blue-green mould patch at the centre of a 1940s lab bench, a row of glass flasks behind it growing the same mould, lit by a window at left"
   },
   {
     "id": "sci-crispr-origin",
-    "title": "Gene editing was borrowed from bacteria",
-    "body": "Bacteria store fragments of the viruses that have attacked them and use them to recognise and cut the same virus if it returns. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed that this system, CRISPR, could be aimed at any chosen stretch of DNA.",
-    "takeaway": "They won the 2020 Nobel Prize in Chemistry. The first CRISPR treatment, for sickle cell disease, was approved in 2023.",
-    "source": "Jinek et al., Science (2012); Nobel Prize Organisation",
-    "visual": "a glowing strand of DNA being cut precisely by a small molecular tool, bacteria faintly visible in the background"
+    "title": "CRISPR gene editing began as a bacterium's memory of past viruses",
+    "body": "Bacteria store fragments of the viruses that have attacked them and use them to recognise and cut the same virus if it returns. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed that this system, CRISPR, could be aimed at almost any chosen stretch of DNA.",
+    "takeaway": "They won the 2020 Nobel Prize in Chemistry. The first CRISPR treatment, for sickle cell disease, was approved in the UK in November 2023.",
+    "source": "Jinek et al., Science (2012); Nobel Prize Organisation; UK MHRA (2023)",
+    "visual": "a rod-shaped bacterium in the centre holding a string of captured virus fragments like beads, one fragment steering small molecular scissors onto a DNA helix, soft light from the upper left"
   },
   {
     "id": "sci-smallpox-eradicated",
@@ -29,7 +29,7 @@
     "body": "Turritopsis dohrnii is about 4.5 mm across. When it is injured, starved or old, the adult can turn back into its juvenile form, a polyp fixed to the seabed, and grow up again. In principle it can repeat this indefinitely.",
     "takeaway": "It can still be eaten or killed by disease. Scientists study it to learn how mature cells can change their type.",
     "source": "Piraino et al., Biological Bulletin (1996)",
-    "visual": "a tiny translucent bell-shaped jellyfish with a red centre drifting in dark water, a ghostly younger form beside it"
+    "visual": "a tiny translucent bell-shaped jellyfish with a red centre drifting in dark water, below it a small branching polyp rooted to a rock, soft light falling from the surface above"
   },
   {
     "id": "sci-blue-whale-heart",
@@ -37,15 +37,15 @@
     "body": "Scientists attached a heart monitor to a wild blue whale by suction cups in 2018. During deep dives its heart slowed to as few as 2 beats a minute. Back at the surface it raced at up to 37. The heart weighs about 180 kg.",
     "takeaway": "At the surface the heart works close to its limit, which may be why no animal has grown larger.",
     "source": "Goldbogen et al., Proceedings of the National Academy of Sciences (2019)",
-    "visual": "a blue whale diving into deep dark water, a slow pulse of light glowing from its chest"
+    "visual": "a blue whale gliding head-down into dark deep water, a single dim heart-shaped glow in its chest, faint sunlight from the surface far above fading behind it"
   },
   {
     "id": "sci-wood-wide-web",
-    "title": "Trees are linked underground by fungi, but how much they share is debated",
-    "body": "A 1997 experiment showed that carbon passed between birch and fir trees through threads of fungus joining their roots. Popular accounts grew into forests where mother trees feed their young. A 2023 review found the evidence for those wider claims thin.",
-    "takeaway": "The fungal networks are real. The story of trees caring for each other ran ahead of the data.",
-    "source": "Simard et al., Nature (1997); Karst et al., Nature Ecology & Evolution (2023)",
-    "visual": "a cross-section of forest floor showing tree roots joined by fine glowing threads of fungus in dark soil"
+    "title": "An author of the famous wood-wide web study now doubts its central claim",
+    "body": "In 1997 a Nature paper reported carbon moving between birch and fir trees, credited to fungal threads joining their roots: the wood-wide web. In 2023 one of its authors, Melanie Jones, co-wrote a review finding that even the claim that such networks are widespread in forests is insufficiently supported.",
+    "takeaway": "Jones says the 1997 team did not check whether fungi carried the carbon. Tales of mother trees feeding their young ran ahead of the data.",
+    "source": "Simard et al., Nature (1997); Karst, Jones and Hoeksema, Nature Ecology and Evolution (2023)",
+    "visual": "a cut-away of forest floor, a birch and a young fir side by side, the fungal threads between their roots drawn faint and broken, cool light from above"
   },
   {
     "id": "sci-mendeleev-prediction",
@@ -61,7 +61,7 @@
     "body": "Neutrinos are particles with almost no mass and no electric charge, made in huge numbers by the Sun. They hardly ever interact with matter. Nearly all of them pass straight through your body, and through the whole Earth, as if nothing were there.",
     "takeaway": "To catch a few, physicists build detectors deep underground, such as a tank of 50,000 tonnes of water in Japan.",
     "source": "Fermi National Accelerator Laboratory; Super-Kamiokande Collaboration",
-    "visual": "a vast underground chamber lined with thousands of golden light sensors reflected in still water, a small boat with two technicians"
+    "visual": "a lone person standing on a grassy hill at sunrise, countless fine golden streaks from the low Sun passing straight through their body and on into the ground unbroken, light from behind"
   },
   {
     "id": "sci-trex-timeline",
@@ -69,7 +69,7 @@
     "body": "Stegosaurus lived about 150 million years ago. Tyrannosaurus rex lived about 67 million years ago, roughly 83 million years later. Only 66 million years separate T. rex from the present day.",
     "takeaway": "Dinosaurs ruled for so long that most of them never coexisted. Birds are the one branch that survives.",
     "source": "Natural History Museum, London",
-    "visual": "a towering Tyrannosaurus in a forest looking at the fossilised plated skeleton of a Stegosaurus half buried in rock"
+    "visual": "a towering Tyrannosaurus in a fern-filled Cretaceous forest peering down at the fossilised plated skeleton of a Stegosaurus half buried in a rock face, low evening sun from the left"
   },
   {
     "id": "sci-raman-effect",

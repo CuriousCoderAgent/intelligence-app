@@ -17,10 +17,10 @@
   },
   {
     "id": "sci-ocean-acidity-log-scale",
-    "title": "A tiny change in ocean pH can represent a much larger shift",
+    "title": "Surface ocean pH has fallen only about 0.1, yet acidity has risen about 30%",
     "body": "NOAA reports that average surface ocean pH has fallen by about 0.1 since industrialisation. Because pH is logarithmic, this corresponds to roughly a 30% increase in hydrogen ion concentration.",
-    "takeaway": "On a logarithmic scale, a small movement on the dial can hide a large proportional change.",
+    "takeaway": "Each whole step on the pH scale is tenfold, so a fall of a full unit would mean ten times as many hydrogen ions.",
     "source": "NOAA Pacific Marine Environmental Laboratory, A Primer on pH",
-    "visual": "a shallow seawater sample in a dark glass vessel under a laboratory lamp"
+    "visual": "a single seawater drop falling from a glass pipette into a calm sea, its tiny splash casting a towering wave-shaped shadow across the water, lit low from the left by a setting sun"
   }
 ]

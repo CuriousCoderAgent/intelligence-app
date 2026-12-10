@@ -1,18 +1,18 @@
 [
   {
     "id": "self-reminder-confidence",
-    "title": "People's confidence can change when they set reminders",
-    "body": "In a 2015 experiment, participants could move objects on a screen to remind themselves of later actions. The less confident they were about remembering, the more they used reminders, even after the researchers accounted for memory ability.",
-    "takeaway": "When a missed task would matter, set a reminder based on the consequence as well as how sure you feel.",
-    "source": "Sam Gilbert, Consciousness and Cognition (2015)",
-    "visual": "a person placing a small object beside a front door as a reminder"
+    "title": "People who doubt their memory set more reminders, however good it really is",
+    "body": "In a 2015 experiment, participants could drag objects on a screen to remind themselves of later actions, and the reminders improved their performance. The less confident they felt about remembering, the more reminders they set, even after accounting for their actual memory ability.",
+    "takeaway": "Even doubt about an unrelated task counted: people less sure of their judgements in a perception test also set more reminders.",
+    "source": "Sam Gilbert, UCL, Consciousness and Cognition (2015)",
+    "visual": "A person tying bright string reminders around every finger while a glowing, perfectly intact brain shape floats above their head, lit warmly by a desk lamp from the left"
   },
   {
     "id": "self-self-reference-recall",
-    "title": "Relating an item to yourself can help you remember it",
-    "body": "A 1997 review found that people remembered items better after judging how the items related to themselves. In many of the experiments, people thought about whether a word described them or simply processed its meaning.",
-    "takeaway": "For a new idea, think of a situation in your own life that would illustrate it.",
+    "title": "Asking whether a word describes you makes it easier to remember",
+    "body": "A 1997 review pooling 129 published studies found that people recalled words better after judging whether each word described them than after thinking about its meaning or about another person. Psychologists call this the self-reference effect.",
+    "takeaway": "The edge is much smaller when that other person is someone close, such as a parent, rather than someone familiar but not close.",
     "source": "Symons and Johnson, Psychological Bulletin (1997)",
-    "visual": "a person reviewing a small stack of photographs at a writing desk"
+    "visual": "a blank word card held up to a round hand mirror on a desk, the reflected card glowing brighter than the real one, warm lamp light from the left"
   }
 ]

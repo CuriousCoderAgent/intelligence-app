@@ -3,9 +3,9 @@
     "id": "math-koch-perimeter-area",
     "title": "The Koch snowflake fits infinite perimeter inside finite area",
     "body": "Start with an equilateral triangle and replace the middle third of each edge with two sides of a smaller triangle. Repeat forever. Each step lengthens the edge, but the final area is only 1.6 times the original triangle's area.",
-    "takeaway": "A boundary can get longer indefinitely even while the extra area at each step shrinks quickly.",
+    "takeaway": "You could never trace all the way round its edge, yet enough paint for 1.6 of the starting triangles would fill it completely.",
     "source": "Wolfram MathWorld, Koch Snowflake",
-    "visual": "a delicate snowflake outline assembled from tiny triangular points"
+    "visual": "a spiky white snowflake made of ever smaller triangular points on deep blue, its inside filled from one small tipped paint pot, a thin gold thread endlessly winding its edge, light from top left"
   },
   {
     "id": "math-hanoi-doubling-moves",
@@ -17,10 +17,10 @@
   },
   {
     "id": "math-pascal-sierpinski",
-    "title": "Odd numbers in Pascal's triangle form a fractal",
+    "title": "Shading the odd numbers in Pascal's triangle draws a fractal",
     "body": "Build Pascal's triangle by adding the two entries directly above each position. Shade just the odd entries. As the triangle grows, the pattern repeats at smaller scales, forming the Sierpinski triangle.",
-    "takeaway": "A rule about whether a number is even or odd can uncover geometry hidden in arithmetic.",
+    "takeaway": "Every row holds a power of two odd numbers: row 83 has exactly 16, because 83 written in binary contains four 1s.",
     "source": "Wolfram MathWorld, Pascal's Triangle and Sierpinski Sieve",
-    "visual": "a triangular arrangement of alternating light and dark pebbles with gaps repeating at several scales"
+    "visual": "a large triangle built from small round tiles, dark tiles marking the odd entries, with empty upside-down triangles nested inside at three sizes, soft light falling from the apex"
   }
 ]

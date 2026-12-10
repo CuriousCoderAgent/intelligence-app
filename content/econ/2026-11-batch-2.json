@@ -2,10 +2,10 @@
   {
     "id": "econ-comparative-advantage",
     "title": "Trade pays even when one side is better at everything",
-    "body": "David Ricardo showed in 1817 that even if Portugal makes both wine and cloth more efficiently than England, both countries gain when each concentrates on what it gives up least to produce, and they trade. He called it comparative advantage.",
+    "body": "In David Ricardo's 1817 example, Portugal needs 80 workers for a year to make a set amount of wine and 90 for a set amount of cloth; England needs 120 and 100. Portugal is better at both, yet both gain if Portugal makes wine, England makes cloth, and they trade. The idea became known as comparative advantage.",
     "takeaway": "It applies to people too. A surgeon who types faster than her assistant should still leave the typing to the assistant.",
-    "source": "David Ricardo, On the Principles of Political Economy and Taxation (1817)",
-    "visual": "two sailing ships passing each other at sea, one loaded with wine barrels and the other with bolts of cloth"
+    "source": "David Ricardo, On the Principles of Political Economy and Taxation (1817), chapter 7",
+    "visual": "a large, well-equipped sailing ship and a small, patched one side by side on a calm sea, the big ship passing wine barrels across while the small one hands back bolts of cloth, low sun from the left"
   },
   {
     "id": "econ-jevons-paradox",
@@ -25,11 +25,11 @@
   },
   {
     "id": "econ-endowment-effect",
-    "title": "Owning something makes you value it about twice as much",
+    "title": "Students given a free mug asked more than twice what others would pay",
     "body": "Researchers gave coffee mugs to half the students in a class and let everyone trade. Owners would not sell for less than about 7 dollars. Those without mugs would pay only about 3. The mugs were identical. Only ownership differed.",
-    "takeaway": "It is why free trials and test drives work, and why clearing out a cupboard is hard.",
+    "takeaway": "When owners ask more than twice what buyers will offer, few deals happen, and things tend to stay with whoever got them first.",
     "source": "Kahneman, Knetsch & Thaler, Journal of Political Economy (1990)",
-    "visual": "two hands across a table, one clutching a plain coffee mug protectively and the other offering a few coins for it"
+    "visual": "Two identical plain coffee mugs on a wooden table, one held close by a protective hand beside a tall stack of coins, the other beside a short stack, warm window light from the left"
   },
   {
     "id": "econ-ultimatum-game",
@@ -43,17 +43,17 @@
     "id": "econ-gdp-warning",
     "title": "The inventor of GDP warned against using it to measure wellbeing",
     "body": "Simon Kuznets built the first national income accounts for the United States in 1934, to gauge the damage of the Great Depression. In his report to Congress he wrote that the welfare of a nation can scarcely be inferred from a measure of national income.",
-    "takeaway": "GDP counts what is bought and sold. It leaves out unpaid care, leisure, inequality and damage to nature.",
+    "takeaway": "GDP mostly counts what is bought and sold, so it leaves out unpaid care, leisure, inequality and damage to nature.",
     "source": "Simon Kuznets, National Income 1929-1932, report to the US Senate (1934)",
-    "visual": "a tall stack of ledgers and an adding machine on a 1930s desk, and outside the window a family in a garden unnoticed"
+    "visual": "a 1930s desk piled with ledgers and an adding machine under a cold green lamp, and through the window behind it a family tending a garden in warm afternoon sunlight, unseen"
   },
   {
     "id": "econ-first-public-shares",
-    "title": "The first company to sell shares to the public began in 1602",
+    "title": "Amsterdam servants and craftsmen were buying company shares in 1602",
     "body": "The Dutch East India Company raised money for its voyages by letting any resident of the Netherlands buy a share. More than 1,100 people in Amsterdam subscribed, among them servants and craftsmen. The shares could be resold, and a market for them grew up in the city.",
-    "takeaway": "Spreading the cost of a risky venture across many small investors is the idea behind every stock market since.",
+    "takeaway": "A share that could be sold on meant a small investor never had to wait for the ships to come home to get their money out.",
     "source": "Lodewijk Petram, The World's First Stock Exchange (2014)",
-    "visual": "merchants in dark seventeenth-century dress trading papers in a crowded Amsterdam courtyard, tall ships visible beyond"
+    "visual": "a young servant woman in a plain apron holding a blank share paper among dark-clad merchants in a crowded Amsterdam courtyard, tall ships beyond, low afternoon light from the left"
   },
   {
     "id": "econ-india-gdp-share",
@@ -73,10 +73,10 @@
   },
   {
     "id": "econ-microfinance-evidence",
-    "title": "Small loans to the poor helped less than hoped",
+    "title": "Nobel-winning microcredit did not raise average incomes in six trials",
     "body": "Microcredit won its pioneer Muhammad Yunus the Nobel Peace Prize in 2006. Six randomised studies in six countries, published together in 2015, found that it helped some borrowers expand businesses but did not raise average income or lift households out of poverty.",
-    "takeaway": "A good story is not evidence. Testing aid programmes the way medicines are tested changed which ones get funded.",
+    "takeaway": "The Nobel came nine years before the trials, so the idea was celebrated long before it was properly tested.",
     "source": "Banerjee, Karlan & Zinman, American Economic Journal: Applied Economics (2015)",
-    "visual": "a woman at a small market stall counting a few banknotes beside a sewing machine, other stalls stretching behind her"
+    "visual": "a woman at a small market stall holding a few banknotes beside a sewing machine, a large golden prize medal hanging above the stall, its long shadow falling across her table, morning light from the left"
   }
 ]

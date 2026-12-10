@@ -9,19 +9,19 @@
   },
   {
     "id": "tech-whirlwind-core-memory",
-    "title": "Whirlwind stored its working memory in tiny magnetic rings",
-    "body": "In 1953 the MIT Whirlwind computer acquired its first working bank of magnetic core memory, with space for 2,048 words of data. Each small ring retained a bit through the direction of its magnetisation.",
-    "takeaway": "A computer could keep its working bits in physical states that persisted without constant power.",
-    "source": "Computer History Museum, Whirlwind Computer Debuts Core Memory (1953)",
-    "visual": "a close view of a grid of tiny dark magnetic rings threaded with copper wires"
+    "title": "Tiny magnetic rings doubled the speed of MIT's Whirlwind computer in 1953",
+    "body": "In August 1953 MIT's Whirlwind computer swapped its unreliable electrostatic storage tubes for magnetic core memory: 2,048 words held in tiny rings, each storing a bit by the direction of its magnetisation. Operating speed doubled, and memory maintenance fell from four hours a day to two hours a week.",
+    "takeaway": "Reliable core memory helped computers spread into industry, and rings like these stayed the main form of computer memory into the 1970s.",
+    "source": "MIT Lincoln Laboratory; Computer History Museum; Bit by Bit, Haverford College; Centre for Computing History",
+    "visual": "a glowing grid of tiny dark magnetic rings strung on crossing copper wires, a burnt-out glass storage tube lying discarded beside it, warm light from the upper left"
   },
   {
     "id": "tech-simula-software-objects",
-    "title": "A Norwegian simulation language helped introduce software objects",
-    "body": "In the 1960s Kristen Nygaard and Ole-Johan Dahl created Simula to describe systems in which individual things interact. Simula helped pioneer object-oriented programming, where a model can group an entity's data with the operations it performs.",
-    "takeaway": "A tool designed to model real systems ended up changing how people organised software generally.",
-    "source": "Computer History Museum, First Reference to Simula in Writing",
-    "visual": "a vintage computer console beside a small physical model of a factory"
+    "title": "The class at the heart of C++ came from a 1960s Norwegian simulation language",
+    "body": "In the 1960s Kristen Nygaard and Ole-Johan Dahl created Simula to model systems in which individual things interact. It introduced classes, which bundle a thing's data with its actions. C++ designer Bjarne Stroustrup says C++ took classes and families of related classes from Simula, as Smalltalk did.",
+    "takeaway": "In 2001 Dahl and Nygaard shared the ACM Turing Award for ideas fundamental to the emergence of object-oriented programming.",
+    "source": "Computer History Museum; IEEE Computer Society; Bjarne Stroustrup, C++ FAQ",
+    "visual": "a single small wooden model ship at the centre of a 1960s computer room, with thin branching lines spreading from it to many modern screens around it, lit by a warm lamp from the left"
   },
   {
     "id": "tech-ascii-seven-bits",

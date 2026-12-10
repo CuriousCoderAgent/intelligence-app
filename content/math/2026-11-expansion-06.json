@@ -1,27 +1,27 @@
 [
   {
     "id": "math-brachistochrone-fastest",
-    "title": "The straight route downhill need not be the quickest",
-    "body": "Johann Bernoulli posed a challenge in 1696. Between two points at different heights, a frictionless bead can arrive sooner along a curved cycloid than along a straight ramp, because it gains speed earlier.",
-    "takeaway": "The shortest route and the quickest route can differ even when gravity is the only thing driving the motion.",
-    "source": "Wolfram MathWorld, Brachistochrone Problem",
-    "visual": "a small bead rolling down a steep curve beside a straight ramp"
+    "title": "The quickest slide between two points is a curve, not a straight line",
+    "body": "In 1696 Johann Bernoulli challenged mathematicians to find the curve down which a frictionless bead slides between two points in the least time. The answer is a cycloid, which dips steeply so the bead gains speed early and beats a straight ramp. Newton solved it the day after he was challenged.",
+    "takeaway": "The same curve has a second trick: beads let go from any height on it reach the bottom at the same moment.",
+    "source": "Wolfram MathWorld, Brachistochrone Problem; Mathwords, Tautochrone",
+    "visual": "Two beads racing from the same high point: one on a straight ramp, one on a deep, steeply dipping curved track and clearly ahead, lit from the upper left"
   },
   {
     "id": "math-monsky-square-dissection",
     "title": "A square cannot be cut into an odd number of equal-area triangles",
     "body": "In 1970 Paul Monsky proved that a square cannot be partitioned into an odd number of triangles all having the same area. An even number works, such as the two pieces made by cutting along a diagonal.",
-    "takeaway": "Equal pieces can be impossible even when there is no restriction on how irregular each piece looks.",
+    "takeaway": "Every even number is easy: cut the square into equal strips, then cut each strip along its diagonal.",
     "source": "Wolfram MathWorld, Monsky's Theorem",
-    "visual": "a square of dark card cut into matching triangular pieces"
+    "visual": "A square of dark card on a pale table, neatly cut into four equal triangles that fit together, with one extra triangle lying apart beside it with no place to fit, lit from the upper left"
   },
   {
     "id": "math-dominoes-chessboard-corners",
     "title": "Dominoes cannot tile a chessboard missing opposite corners",
     "body": "Opposite corners of an ordinary chessboard have the same colour. Remove both and the board has 32 squares of one colour and 30 of the other. Each domino would have to cover exactly one of each.",
-    "takeaway": "An impossibility can be proved by counting colours without trying possible arrangements.",
+    "takeaway": "Remove one white and one black square from anywhere instead, and 31 dominoes always fit: this is Gomory's theorem.",
     "source": "Wolfram MathWorld, Gomory's Theorem and Chessboard",
-    "visual": "a checkerboard with opposite corners missing and dominoes resting beside it"
+    "visual": "a chessboard with two opposite corner squares missing, dominoes laid across nearly all of it, two leftover squares of the same colour lit up, soft light from the top left"
   },
   {
     "id": "math-twelve-coins-balance",

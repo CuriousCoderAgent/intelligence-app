@@ -1,11 +1,11 @@
 [
   {
     "id": "self-drawing-word-recall",
-    "title": "Drawing a word helped people remember it in a lab",
-    "body": "In experiments published in 2016, Jeffrey Wammes and colleagues asked people to draw or write words such as apple, then recall them. Participants tended to remember more of the words they had drawn.",
-    "takeaway": "A quick sketch can give a word another cue to bring it back to mind.",
-    "source": "Wammes et al., Quarterly Journal of Experimental Psychology (2016)",
-    "visual": "an unfinished pencil sketch of an apple beside a blunt pencil"
+    "title": "Drawing a word, even badly, helped students recall it better than writing it",
+    "body": "In 2016 experiments, Jeffrey Wammes and colleagues gave students simple words such as apple and 40 seconds to either draw each one or write it out repeatedly. In a 60-second recall test, students often remembered more than twice as many drawn words as written ones.",
+    "takeaway": "Drawing skill did not seem to matter, and the advantage held with just 4 seconds per picture, though the tests used single words only.",
+    "source": "Wammes, Meade and Fernandes, Quarterly Journal of Experimental Psychology (2016)",
+    "visual": "a clumsy, wobbly pencil drawing of an apple glowing softly in the centre of a lined notebook page, surrounded by rows of faint grey scribbled lines fading away, light falling from the upper left"
   },
   {
     "id": "self-sleep-restriction-blind-spot",

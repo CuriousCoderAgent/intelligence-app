@@ -1,11 +1,11 @@
 [
   {
     "id": "space-mercury-ice",
-    "title": "The planet closest to the Sun has ice",
+    "title": "Mercury, the planet closest to the Sun, keeps ice in its craters",
     "body": "Mercury's daytime surface reaches about 430 degrees Celsius. But the planet barely tilts, so craters at its poles never see sunlight and stay below minus 170. NASA's MESSENGER probe confirmed water ice inside them in 2012.",
-    "takeaway": "In space, temperature is a matter of sunlight and shadow. With no air to carry heat, a few metres separate furnace from freezer.",
+    "takeaway": "With no air to carry heat, only sunlight warms the ground, so a crater's own rim can keep ice frozen on a world that bakes.",
     "source": "NASA MESSENGER mission (2012)",
-    "visual": "a deep crater on a grey sun-scorched planet, its floor in permanent black shadow with a faint glint of ice"
+    "visual": "a deep polar crater on a grey planet, low sunlight from one side blazing white on the far rim while the crater floor below lies in black shadow holding a pale glint of ice"
   },
   {
     "id": "space-great-red-spot",
@@ -25,19 +25,19 @@
   },
   {
     "id": "space-andromeda-approach",
-    "title": "The Andromeda galaxy is heading towards us at 110 km a second",
+    "title": "Andromeda is closing at 110 km a second, but a merger is now a coin flip",
     "body": "Andromeda is 2.5 million light-years away and closing. For years astronomers expected it to collide with the Milky Way in 4 to 5 billion years. A 2025 study using newer measurements put the chance of a merger within 10 billion years at only about 50%.",
     "takeaway": "Even if the galaxies do merge, stars are so far apart that almost none would actually hit each other.",
     "source": "Sawala et al., Nature Astronomy (2025)",
-    "visual": "two great spiral galaxies tilted toward each other in a night sky above a dark mountain horizon"
+    "visual": "two large spiral galaxies passing close by each other in deep space, one curving gently away from the other, faint dotted orbit paths showing a near miss, lit from behind by a soft glow of distant stars"
   },
   {
     "id": "space-black-hole-image",
     "title": "The first picture of a black hole needed a telescope as wide as Earth",
-    "body": "In 2019 the Event Horizon Telescope linked eight radio observatories, from Hawaii to the South Pole, so that they worked as one dish the size of the planet. It imaged the shadow of a black hole 55 million light-years away that has the mass of 6.5 billion Suns.",
-    "takeaway": "The data filled so many hard drives that they were sent by plane. It was faster than the internet.",
-    "source": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (2019)",
-    "visual": "a glowing orange ring of light around a perfectly black centre, with radio telescope dishes silhouetted in the foreground"
+    "body": "In April 2017 the Event Horizon Telescope combined eight radio observatories, from Hawaii to the South Pole, so that they worked as one dish the size of the planet. The image, released in 2019, shows the shadow of a black hole 55 million light-years away with the mass of 6.5 billion Suns.",
+    "takeaway": "The raw data, 5 petabytes, filled more than half a tonne of hard drives. Flying them to be processed beat any internet link.",
+    "source": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (2019); AAS Nova (2019)",
+    "visual": "a small curved Earth with tiny radio dishes dotted around its rim, all tilted towards one glowing orange ring around a black centre in the dark sky above, lit from the ring"
   },
   {
     "id": "space-trees-vs-stars",
@@ -49,11 +49,11 @@
   },
   {
     "id": "space-taller-in-orbit",
-    "title": "Astronauts grow up to 3% taller in space",
+    "title": "Astronauts grow up to 3 per cent taller in space",
     "body": "Without gravity pressing down, the discs between the bones of the spine expand. An astronaut 180 cm tall can gain about 5 cm in orbit. They return to their usual height within a few months of landing.",
-    "takeaway": "Spacesuits and seats are designed with the extra height in mind. Gravity shapes the body more than we notice.",
+    "takeaway": "Spacesuits and spacecraft seats are designed with room for the extra height astronauts gain in orbit.",
     "source": "NASA Human Research Program",
-    "visual": "an astronaut floating upright inside a space station module beside a height chart, stretched slightly taller than the marks"
+    "visual": "an astronaut floating upright in the middle of a space station module, a faint dashed outline of their Earth height behind them with their helmet rising above it, soft light from a porthole on the left"
   },
   {
     "id": "space-proxima-travel-time",
@@ -65,18 +65,18 @@
   },
   {
     "id": "space-europa-ocean",
-    "title": "A moon of Jupiter holds more water than Earth",
+    "title": "A moon smaller than ours may hold twice the water of all Earth's oceans",
     "body": "Europa is slightly smaller than our Moon, but beneath its shell of ice lies a salty ocean thought to be 60 to 150 km deep. That is about twice the volume of all Earth's oceans. Jupiter's gravity flexes the moon and keeps the water liquid.",
     "takeaway": "Liquid water, energy and chemistry make it one of the best places to look for life. NASA's Europa Clipper is due there in 2030.",
     "source": "NASA Europa Clipper mission",
-    "visual": "a cutaway of an icy moon showing a cracked white shell over a deep glowing blue ocean, a giant striped planet behind it"
+    "visual": "a small icy moon cut open to reveal a thin cracked white shell over a thick glowing blue ocean, a huge striped Jupiter filling the background, sunlight from the left"
   },
   {
     "id": "space-gravitational-waves",
-    "title": "In 2015 we felt two black holes collide",
+    "title": "Distant black holes stretched a 4 km arm by less than a proton's width",
     "body": "The LIGO detectors in the United States measured a ripple in space itself, made when two black holes merged 1.3 billion light-years away. As it passed, the ripple changed the length of LIGO's 4 km arms by far less than the width of a proton.",
     "takeaway": "Einstein predicted these waves in 1916 and doubted they could ever be detected. It took a century.",
     "source": "LIGO Scientific Collaboration, Physical Review Letters (2016)",
-    "visual": "two black spheres spiralling together and sending rings of ripples outward across a grid of space"
+    "visual": "two black spheres spiralling together in the upper corner, rings of ripples spreading across a dark grid of space towards a tiny L-shaped detector on a small Earth below, lit by a pale glow from the merger"
   }
 ]

@@ -1,11 +1,11 @@
 [
   {
     "id": "pol-magna-carta",
-    "title": "Only a few lines of Magna Carta are still law",
-    "body": "The charter that English barons forced on King John in 1215 had 63 clauses, mostly about feudal taxes, forests and fish traps. Three remain in force in England. The most famous promises that no free man will be imprisoned except by lawful judgment.",
-    "takeaway": "Its lasting power is the principle it established: the ruler is under the law too.",
-    "source": "UK Parliament; British Library",
-    "visual": "a medieval parchment with a heavy wax seal on a wooden table, armoured barons standing in shadow around a seated king"
+    "title": "Only three clauses of Magna Carta are still law",
+    "body": "The charter English barons forced on King John in 1215 had 63 clauses, mostly about feudal taxes, forests and fish traps. Three survive in force in England and Wales, through a 1297 reissue. The most famous promises that no free man will be imprisoned except by lawful judgment.",
+    "takeaway": "The original barely lasted a summer: Pope Innocent III annulled it within ten weeks of King John sealing it.",
+    "source": "UK Parliament; House of Commons Library; British Library; US National Archives",
+    "visual": "a long medieval parchment with a red wax seal on a wooden table, almost all of its surface faded to pale blank, three short bands of dark ink still sharp, lit by a candle from the left"
   },
   {
     "id": "pol-constitution-lifespan",
@@ -21,15 +21,15 @@
     "body": "In 1951 and 1952 every adult citizen could vote, at a time when more than 80% could not read. Each party was given a picture symbol, and each candidate had a separate ballot box marked with it. Polling took four months.",
     "takeaway": "Older democracies widened the vote in stages over a century. India did it in one step, and party symbols are still on every ballot.",
     "source": "Election Commission of India; Ramachandra Guha, India After Gandhi (2007)",
-    "visual": "a 1950s Indian village polling station with a row of steel ballot boxes each painted with a simple picture symbol"
+    "visual": "a village woman in a sari dropping a paper ballot into one of a row of steel boxes, each painted with a plain picture such as a lamp, a tree or a wheel, morning sun through a schoolroom doorway"
   },
   {
     "id": "pol-secret-ballot",
-    "title": "The secret ballot was once called the Australian ballot",
+    "title": "The modern secret ballot began in Australia in 1856",
     "body": "Until the 1850s most voting was public. You announced your choice or handed over a marked paper in view of others, which invited bribery and threats. In 1856 the Australian colonies of Victoria and South Australia introduced government-printed ballots marked in private.",
-    "takeaway": "A vote that nobody can check is a vote that nobody can buy or punish.",
+    "takeaway": "Secrecy made bribes hard to enforce: a vote buyer could no longer check that he got what he paid for.",
     "source": "Museum of Australian Democracy",
-    "visual": "a nineteenth-century wooden voting booth with a curtain, a single hand slipping a folded paper into a box"
+    "visual": "a nineteenth-century voter behind a half-drawn curtain in a wooden booth, marking a paper hidden from a crowd of craning onlookers outside, warm lamplight falling from above"
   },
   {
     "id": "pol-swiss-referendums",
@@ -49,19 +49,19 @@
   },
   {
     "id": "pol-austria-voting-age",
-    "title": "In Austria you can vote at 16",
-    "body": "In 2007 Austria became the first country in the European Union to lower the voting age to 16 for all elections. Studies there found that 16 and 17 year olds were about as informed and as able to pick a party matching their views as older first-time voters.",
-    "takeaway": "Most countries settled on 18 only around the 1970s. Before that the usual age was 21.",
-    "source": "Wagner, Johann & Kritzinger, Electoral Studies (2012)",
-    "visual": "a teenager with a school backpack dropping a ballot into a box in a bright polling room, older voters queuing behind"
+    "title": "Austria was the first EU country to let 16-year-olds vote in every election",
+    "body": "In 2007 Austria lowered its voting age from 18 to 16 for all elections, from local councils to the European Parliament, the first EU country to do so. A 2012 study found that voters under 18 picked parties matching their own views about as well as older voters did.",
+    "takeaway": "The change started in the regions: by 2003 four Austrian states, including Vienna, already let 16-year-olds vote in their own elections.",
+    "source": "Austrian Parliament; Council of Europe; Wagner, Johann and Kritzinger, Electoral Studies (2012)",
+    "visual": "a teenager with a school backpack slipping a ballot into a box in the centre of a bright polling room, a grey-haired voter waiting behind, daylight from tall windows on the left"
   },
   {
     "id": "pol-third-world-origin",
-    "title": "The Third World originally had nothing to do with poverty",
-    "body": "The French demographer Alfred Sauvy coined the phrase in 1952 for countries aligned with neither the capitalist First World nor the communist Second World in the Cold War. He was echoing the Third Estate, the commoners of the French Revolution.",
-    "takeaway": "Labels outlive the world that made them. Ask what a political term meant when it was coined.",
-    "source": "Alfred Sauvy, L'Observateur (14 August 1952)",
-    "visual": "a globe on a desk divided into three softly coloured regions, with two large chess pieces looming on either side of it"
+    "title": "The Third World was named after the French Revolution's Third Estate",
+    "body": "French demographer Alfred Sauvy coined the term in 1952 for the underdeveloped countries that the capitalist and communist blocs competed over. His article ended by saying this Third World, ignored, exploited and despised like the Third Estate, the commoners of pre-revolutionary France, also wants to be something.",
+    "takeaway": "Sauvy joked that in his analogy the capitalist world played the nobility and the communist world the clergy.",
+    "source": "Alfred Sauvy, L'Observateur (14 August 1952); Collège de France",
+    "visual": "a plain globe on a wooden stool pushing upward against a gilded crown and a bishop's mitre pressing down from above, warm light from a low window on the left"
   },
   {
     "id": "pol-condorcet-paradox",
@@ -73,7 +73,7 @@
   },
   {
     "id": "pol-panchayat-women",
-    "title": "India has more than a million elected women in local government",
+    "title": "About 1.4 million women hold elected seats on India's rural councils",
     "body": "A 1992 constitutional amendment created village, block and district councils across India and reserved at least one third of their seats for women. Many states have since raised that to half. About 1.4 million women now hold these seats.",
     "takeaway": "A study of villages with reserved seats found that councils led by women invested more in drinking water.",
     "source": "Ministry of Panchayati Raj; Chattopadhyay & Duflo, Econometrica (2004)",

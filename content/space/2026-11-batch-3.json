@@ -13,15 +13,15 @@
     "body": "The Mars Orbiter Mission, Mangalyaan, entered orbit around Mars on 24 September 2014. India was the first Asian country to get there and the first country to succeed at its first attempt. The mission cost about 74 million dollars. The space film Gravity cost about 100 million.",
     "takeaway": "Built to last six months, the orbiter kept working for eight years.",
     "source": "Indian Space Research Organisation",
-    "visual": "a small boxy spacecraft with a single solar panel approaching a rust-red planet against the stars"
+    "visual": "a tiny gold-foil box spacecraft with one solar panel, dwarfed by a huge rust-red Mars filling the frame, sunlight from the upper left, scattered stars behind"
   },
   {
     "id": "space-saturn-rings",
-    "title": "Saturn's rings are wider than Jupiter and thinner than a house is tall",
+    "title": "Saturn's rings are wider than Jupiter yet only about 10 metres thick",
     "body": "The main rings stretch about 280,000 km from edge to edge, yet in most places they are only around 10 metres thick. They are made of countless lumps of water ice, from dust grains to boulders, each in its own orbit.",
     "takeaway": "Data from the Cassini probe suggest the rings may be only a few hundred million years old, though some scientists dispute that.",
     "source": "NASA Cassini mission",
-    "visual": "a razor-thin band of icy rings seen edge-on beside a huge pale gold planet, tiny ice boulders glinting in the foreground"
+    "visual": "a razor-thin band of icy rings seen almost edge-on, stretching far past a huge pale gold planet, sunlight from the left glinting on tiny ice boulders in the foreground"
   },
   {
     "id": "space-sun-mass-loss",
@@ -29,7 +29,7 @@
     "body": "In the Sun's core, hydrogen nuclei fuse into helium, and a little mass becomes energy. That adds up to roughly 4 million tonnes a second. The Sun is so large, holding 99.86% of the solar system's mass, that it has enough fuel for about 5 billion more years.",
     "takeaway": "All the sunlight Earth receives is a tiny sliver of that output, less than one part in two billion.",
     "source": "NASA Goddard Space Flight Center",
-    "visual": "the blazing surface of the Sun with arcs of plasma leaping from it, a tiny dot of a planet far to one side"
+    "visual": "the blazing Sun filling the left of the frame with arcs of plasma, its light pouring outward in every direction, and far to the right a pinhead Earth catching one thin ray"
   },
   {
     "id": "space-pluto-orbit",
@@ -45,7 +45,7 @@
     "body": "The James Webb Space Telescope orbits 1.5 million km from Earth. Its 6.5-metre mirror is made of 18 beryllium segments coated in a film of gold weighing about 48 grams in all. A five-layer shield keeps the instruments colder than minus 220 degrees Celsius.",
     "takeaway": "It sees infrared light, so it must be very cold: a warm telescope would be blinded by its own glow.",
     "source": "NASA James Webb Space Telescope",
-    "visual": "a space telescope with a honeycomb of golden hexagonal mirrors above a wide silver kite-shaped sunshield in deep space"
+    "visual": "a golden honeycomb telescope mirror in cool blue shadow above a vast five-layer silver sunshield, harsh white sunlight striking the shield from below, black starry space all around"
   },
   {
     "id": "space-far-side-of-moon",
@@ -53,15 +53,15 @@
     "body": "The Moon turns once for every orbit of Earth, so we always see the same face. The far side gets just as much sunlight as the near side. Nobody had seen it until a Soviet probe photographed it in 1959. China made the first landing there in 2019.",
     "takeaway": "Earth's gravity slowed the Moon's spin until one face locked towards us. Most large moons are locked the same way.",
     "source": "NASA Lunar Reconnaissance Orbiter",
-    "visual": "the heavily cratered far side of the Moon in full sunlight with the small blue Earth just rising beyond its edge"
+    "visual": "the heavily cratered far side of the Moon brightly lit by sunlight falling from the left, with a small blue Earth just peeking out behind its edge against black space"
   },
   {
     "id": "space-orbital-debris",
-    "title": "About 40,000 pieces of tracked junk are circling Earth",
+    "title": "Fewer than a third of the objects tracked in orbit are working satellites",
     "body": "Space agencies track roughly 40,000 objects in orbit, of which only about 11,000 are working satellites. Over a million fragments larger than 1 cm are too small to follow. In low orbit they travel at around 28,000 km/h, so even a fleck of paint can chip a window.",
-    "takeaway": "The Space Station regularly fires its engines to dodge debris. A serious collision could create thousands more pieces.",
+    "takeaway": "The Space Station has to fire its engines to dodge debris, and one serious crash could scatter thousands of new pieces, each able to cause the next.",
     "source": "European Space Agency, Space Environment Report (2025)",
-    "visual": "the curve of the Earth surrounded by a faint swarm of glinting fragments and dead satellites"
+    "visual": "One working satellite with bright solar panels in the centre, crowded on all sides by broken fragments and dark dead satellites, the curve of the Earth below, sunlight from the left"
   },
   {
     "id": "space-titan",
@@ -73,10 +73,10 @@
   },
   {
     "id": "space-cosmic-microwave-background",
-    "title": "The echo of the Big Bang was first mistaken for pigeon droppings",
+    "title": "The Big Bang's afterglow was first blamed on pigeons",
     "body": "In 1964 Arno Penzias and Robert Wilson could not get rid of a faint hiss in their radio antenna. They even scrubbed out the pigeon nests inside it. The hiss was the cosmic microwave background, light released about 380,000 years after the universe began.",
     "takeaway": "It won them the 1978 Nobel Prize and remains the strongest evidence that the universe had a hot, dense beginning.",
     "source": "Penzias & Wilson, Astrophysical Journal (1965)",
-    "visual": "two engineers beside a huge horn-shaped radio antenna on a hillside, a pair of pigeons perched on its rim"
+    "visual": "a giant horn-shaped radio antenna on a grassy hilltop at dusk, two small figures with brooms at its open mouth, pigeons flapping away, the whole sky behind glowing a faint even orange"
   }
 ]

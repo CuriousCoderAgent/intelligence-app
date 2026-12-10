@@ -9,10 +9,10 @@
   },
   {
     "id": "tech-jacquard-loom-cards",
-    "title": "Punched paper cards once controlled woven patterns",
-    "body": "A Jacquard loom uses a chain of punched cards to control which threads rise for each pass across the loom. A hole or solid spot changes which threads the mechanism lifts.",
-    "takeaway": "Changing the set of cards lets the same machine weave a different pattern.",
-    "source": "Computer History Museum, Jacquard Loom and Punched Cards",
-    "visual": "a chain of punched loom cards curling above taut threads"
+    "title": "One woven silk portrait of Jacquard needed about 24,000 punched cards",
+    "body": "In Lyon in 1801, Joseph Marie Jacquard demonstrated a loom steered by a chain of punched cards: the holes decided which lengthwise warp threads rose for each pass of the shuttle, so unskilled workers could weave complex silk patterns. An 1839 portrait of Jacquard woven this way took about 24,000 cards.",
+    "takeaway": "Charles Babbage owned a copy of that portrait and planned to feed punched cards into his Analytical Engine, a design for a programmable computer.",
+    "source": "Computer History Museum; Science History Institute; Britannica, Jacquard loom",
+    "visual": "a silk portrait of a seated man emerging on a wooden loom, a towering chain of punched cards looping down beside it, warm light from a workshop window on the left"
   }
 ]
