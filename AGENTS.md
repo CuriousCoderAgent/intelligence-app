@@ -88,6 +88,7 @@ Add an entry to `content/topics.json` and at least one pack in `content/<id>/`:
 - `ground`: a deep, dark background colour. `accent`: a bright tint of a related hue that is readable on it. Pick a hue that is clearly different from the existing topics.
 - `palette`: the same colours in words, for image prompts.
 - `motif`: the line art drawn on cards that have no picture. One of `steps`, `contours`, `orbits`, `planet`, `chamber`, `circuit`, `tiles`, `arches`, `network`, `spiro`, `bridge`, `bars`. A new motif is a code change in `src/components/CardArt.tsx` and `scripts/lib/deck.mjs`.
+- `private` (optional): `true` keeps the topic and its cards out of the app. A device shows them only after the app has been opened there once with `#private=on` at the end of the address; `#private=off` hides them again. Private topics get no image prompts and are never sent to other readers as someone's top topics.
 
 ## Add pictures
 

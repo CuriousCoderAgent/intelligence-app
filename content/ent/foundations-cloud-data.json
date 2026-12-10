@@ -1,0 +1,186 @@
+[
+  {
+    "id": "ent-nist-cloud-models",
+    "title": "NIST defines three cloud service models: IaaS, PaaS and SaaS",
+    "body": "The US standards body NIST published its definition of cloud computing in September 2011. With infrastructure as a service the customer rents raw computing and runs its own software on it. With platform as a service it deploys its own applications. With software as a service it simply uses the provider's application.",
+    "takeaway": "Ask which layer a vendor sells: the higher up the stack it sits, the less the customer has to run for itself.",
+    "source": "NIST Special Publication 800-145, The NIST Definition of Cloud Computing, 2011",
+    "visual": "three translucent layers stacked like floors of a tower, the lowest filled with server racks and the highest a single glowing window"
+  },
+  {
+    "id": "ent-hyperscaler-shares",
+    "title": "Three companies took 61% of cloud infrastructure spending in Q3 2026",
+    "body": "Synergy Research Group estimated that businesses spent about 168 billion US dollars on cloud infrastructure services in the third quarter of 2026, up 55% in a year. Amazon held 26%, Microsoft 19% and Google 16%. These three are the firms most often called hyperscalers.",
+    "takeaway": "Most enterprise software now runs on one of these clouds, so ask early which one a customer has standardised on.",
+    "source": "Synergy Research Group, Q3 2026 cloud market data, reported by CRN and Data Center Dynamics",
+    "visual": "three vast data centre halls seen from above at night, one larger than the other two, surrounded by many small buildings"
+  },
+  {
+    "id": "ent-multi-tenant-software",
+    "title": "In multi-tenant software, many customers share one running system",
+    "body": "NIST's 2011 definition of cloud computing says a provider's resources are \"pooled to serve multiple consumers using a multi-tenant model\". Each customer, or tenant, sees only its own data, but all of them run on the same software and hardware, so the provider can upgrade everyone together.",
+    "takeaway": "This is why SaaS vendors release updates to all customers at once, and why buyers ask how tenants' data is kept apart.",
+    "source": "NIST Special Publication 800-145, The NIST Definition of Cloud Computing, 2011",
+    "visual": "a large apartment block at dusk, each flat lit in a different colour, all sharing one lift shaft and one set of pipes"
+  },
+  {
+    "id": "ent-rest-api-origin",
+    "title": "REST, the style behind most web APIs, comes from a 2000 doctoral thesis",
+    "body": "An API, or application programming interface, is a defined way for one program to request data or actions from another. Roy Fielding described the REST style, short for Representational State Transfer, in chapter 5 of his 2000 dissertation at the University of California, Irvine.",
+    "takeaway": "A vendor that calls itself API-first means every feature can be driven by other software, which integrations and AI agents rely on.",
+    "source": "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures, UC Irvine, 2000",
+    "visual": "two machines on a workbench joined by a single neat cable with matching sockets at each end"
+  },
+  {
+    "id": "ent-system-of-record-engagement",
+    "title": "Geoffrey Moore split enterprise software into record and engagement",
+    "body": "In a 2011 white paper for the industry body AIIM, Geoffrey Moore contrasted systems of record, the transaction systems such as finance and HR that a company treats as its official truth, with systems of engagement, the collaborative tools layered on top through which people actually work together.",
+    "takeaway": "Asking which system is the record for a kind of data tells you who owns it and what any new tool must connect to.",
+    "source": "Geoffrey Moore, Systems of Engagement and the Future of Enterprise IT, AIIM, 2011",
+    "visual": "a heavy bound ledger locked in a glass case, with a lively table of open notebooks and cups in front of it"
+  },
+  {
+    "id": "ent-erp-term-gartner",
+    "title": "Gartner coined the term ERP in 1990",
+    "body": "Enterprise resource planning software runs a company's core records, such as finance, purchasing, inventory, manufacturing and orders, in one shared database. Analysts at Gartner introduced the name in 1990 for systems that extended manufacturing resource planning, known as MRP II, to the whole business.",
+    "takeaway": "ERP is usually the system a finance chief cares about most, and most other business software has to exchange data with it.",
+    "source": "Gartner, 1990, as recorded by IEEE Technology Navigator and NetSuite, The History of ERP",
+    "visual": "a factory floor, a warehouse and an accounts office drawn as three rooms of one building, joined by a single conveyor belt"
+  },
+  {
+    "id": "ent-itsm-itil-origin",
+    "title": "ITIL, the standard guide to running IT services, began in the UK government",
+    "body": "IT service management, or ITSM, is how an IT department handles requests, incidents and changes as a service to the rest of the company. Its best-known guide, ITIL, was written in the 1980s by the UK's Central Computer and Telecommunications Agency and first released in 1989. PeopleCert has owned it since 2021.",
+    "takeaway": "Words such as incident, problem and change request come from ITIL, and technology leaders use them with exact meanings.",
+    "source": "PeopleCert, ITIL history; UK Central Computer and Telecommunications Agency, 1989",
+    "visual": "a tidy help desk with numbered trays of paper tickets moving along a rail from an inbox to a shelf marked only by colours"
+  },
+  {
+    "id": "ent-data-warehouse-inmon",
+    "title": "A data warehouse keeps cleaned company data for analysis, not operations",
+    "body": "Bill Inmon, who set the idea out in his 1992 book Building the Data Warehouse, defined it as a subject-oriented, integrated, time-variant and non-volatile collection of data in support of management's decisions. In practice, data is copied from operational systems, cleaned, and stored in tables built for reporting.",
+    "takeaway": "When a customer says its numbers do not match, the cause is often two reports drawing on data that was never integrated.",
+    "source": "W. H. Inmon, Building the Data Warehouse, Wiley, 1992",
+    "visual": "a tall orderly warehouse of identical labelled-looking crates on shelves, lit evenly, with a single trolley in the aisle"
+  },
+  {
+    "id": "ent-data-lake-dixon",
+    "title": "The term data lake was coined in a 2010 blog post",
+    "body": "James Dixon, then chief technology officer of the software firm Pentaho, used the phrase in October 2010. He compared a data mart to bottled water, cleansed and packaged for easy use, and a data lake to a large body of water in its natural state, where raw data of any kind is stored first and given structure later.",
+    "takeaway": "A lake is cheap and flexible but easily turns into a swamp, the problem that governance tools and lakehouses set out to fix.",
+    "source": "James Dixon, Pentaho, Hadoop, and Data Lakes, blog post, 14 October 2010",
+    "visual": "a wide mountain lake fed by several streams, with a neat crate of glass water bottles standing on the shore"
+  },
+  {
+    "id": "ent-lakehouse-2021-paper",
+    "title": "The case for the data lakehouse was made in a 2021 research paper",
+    "body": "At the CIDR conference in January 2021, Michael Armbrust, Ali Ghodsi, Reynold Xin and Matei Zaharia argued that the data warehouse would be replaced by a lakehouse: low-cost storage in open file formats, as in a data lake, with the reliable transactions and fast queries of a warehouse on top.",
+    "takeaway": "It explains why warehouse and lake vendors now compete head on: each claims to serve reporting and AI from one copy of the data.",
+    "source": "Armbrust, Ghodsi, Xin and Zaharia, Lakehouse, Conference on Innovative Data Systems Research, 2021",
+    "visual": "a timber house with large windows built on stilts over a calm lake, shelves of ordered boxes visible inside"
+  },
+  {
+    "id": "ent-etl-versus-elt",
+    "title": "ETL and ELT differ in where the data is transformed",
+    "body": "Both move data from source systems into a store for analysis. In extract, transform, load, in use since the 1970s, a separate server cleans and reshapes data before loading it. In extract, load, transform, raw data is loaded first and reshaped inside the cloud warehouse, which has the computing power to do it.",
+    "takeaway": "ELT moves work, and so spending, onto the warehouse, which matters when the warehouse bills by usage.",
+    "source": "Amazon Web Services, The Difference Between ETL and ELT, technical guide",
+    "visual": "two pipelines carrying rough stones, one passing through a polishing workshop before a vault and one polishing inside the vault"
+  },
+  {
+    "id": "ent-open-table-formats",
+    "title": "Apache Iceberg, a leading open table format, began at Netflix in 2017",
+    "body": "An open table format is a public specification for tracking which files make up a table, so that many different query engines can read and write the same data safely. Iceberg was started at Netflix by Ryan Blue and Dan Weeks, given to the Apache Software Foundation in 2018 and made a top-level project in May 2020.",
+    "takeaway": "Open formats let a customer change query engines without moving its data, which weakens a vendor's hold on the account.",
+    "source": "Apache Software Foundation, Apache Iceberg project spotlight; Confluent, What is Apache Iceberg",
+    "visual": "an iceberg floating in dark water with several different small boats moored around it, each tied to the same ice"
+  },
+  {
+    "id": "ent-sso-saml",
+    "title": "SAML 2.0, a standard behind corporate single sign-on, dates from 2005",
+    "body": "Single sign-on lets an employee log in once with the company's identity provider and reach every approved application without a separate password. The standard that carries the proof of identity between the two, SAML 2.0, was approved by the standards body OASIS in March 2005.",
+    "takeaway": "Large buyers expect SSO as standard, because one switch at the identity provider then cuts off a leaver everywhere.",
+    "source": "OASIS, Security Assertion Markup Language (SAML) V2.0, OASIS Standard, March 2005",
+    "visual": "a single brass key on a ring opening a long corridor of identical doors, each door slightly ajar"
+  },
+  {
+    "id": "ent-scim-provisioning",
+    "title": "SCIM is a standard for creating and removing user accounts automatically",
+    "body": "The System for Cross-domain Identity Management was published by the Internet Engineering Task Force as RFC 7643 and RFC 7644 in September 2015. It defines a common way for a company's identity system to create, update and delete users and groups in each application, in place of manual set-up.",
+    "takeaway": "Where SSO controls who can log in, SCIM keeps the list of accounts current, so access ends the day someone leaves.",
+    "source": "Internet Engineering Task Force, RFC 7643 and RFC 7644, September 2015",
+    "visual": "a wall of small empty name-plate holders beside office doors, a mechanical arm sliding blank cards in and out"
+  },
+  {
+    "id": "ent-soc2-attestation",
+    "title": "SOC 2 is an auditor's report, not a certificate",
+    "body": "SOC 2 comes from the American Institute of Certified Public Accountants. An independent accounting firm tests a company's controls against up to five criteria: security, always, plus availability, processing integrity, confidentiality and privacy. A Type 1 report covers one date; a Type 2 covers several months.",
+    "takeaway": "Buyers usually ask for the Type 2 report itself, since it shows whether controls worked over time and lists any exceptions.",
+    "source": "AICPA, SOC 2 reporting and the Trust Services Criteria",
+    "visual": "an auditor's desk with a thick bound report, a magnifying glass and a row of five small sealed envelopes"
+  },
+  {
+    "id": "ent-iso-27001",
+    "title": "ISO 27001 covers a security management system, with 93 listed controls",
+    "body": "ISO/IEC 27001 is the international standard for an information security management system: the policies and processes by which an organisation identifies and treats its security risks. The 2022 edition lists 93 controls in four themes: organisational, people, physical and technological. The 2013 edition had 114.",
+    "takeaway": "A certificate shows the management system was audited, not that every product is secure, so read its scope statement.",
+    "source": "ISO/IEC 27001:2022; ANSI National Accreditation Board comparison of the 2013 and 2022 editions",
+    "visual": "a vault door standing open on a room of filing cabinets, a clipboard with a long checklist hanging beside it"
+  },
+  {
+    "id": "ent-gdpr-fines",
+    "title": "GDPR fines can reach 4% of a company's worldwide annual turnover",
+    "body": "The European Union's General Data Protection Regulation has applied since 25 May 2018. For the most serious breaches, including unlawful transfers of personal data outside the EU, Article 83 allows fines of up to 20 million euros or 4% of worldwide annual turnover, whichever is higher.",
+    "takeaway": "This is why European customers ask where data is stored and processed, and why vendors offer EU-only hosting regions.",
+    "source": "Regulation (EU) 2016/679, General Data Protection Regulation, Article 83",
+    "visual": "a ring of gold stars on a deep blue wall above a row of locked server cabinets inside a fenced enclosure"
+  },
+  {
+    "id": "ent-india-dpdp-act",
+    "title": "India's data protection law allows penalties of up to 250 crore rupees",
+    "body": "The Digital Personal Data Protection Act received presidential assent on 11 August 2023. Its rules were notified in November 2025, with most duties on companies taking effect 18 months later, in May 2027. The highest penalty, up to 250 crore rupees (2.5 billion), is for failing to take reasonable security safeguards.",
+    "takeaway": "Transfers abroad are allowed unless the government restricts them, so ask Indian customers which rules apply to their data.",
+    "source": "Digital Personal Data Protection Act, 2023; Press Information Bureau, Government of India, November 2025",
+    "visual": "a sandstone government building with a domed roof, a padlocked steel cabinet standing in its arched doorway"
+  },
+  {
+    "id": "ent-uptime-nines",
+    "title": "A 99.9% uptime promise still allows 8.76 hours of downtime a year",
+    "body": "Availability is quoted in nines. At 99.9%, known as three nines, a service may be down for 8.76 hours a year, or 43.2 minutes a month. At 99.99% the allowance falls to 52.6 minutes a year, and at 99.999% to 5.26 minutes. A service level agreement states the figure and what the provider owes if it is missed.",
+    "takeaway": "Each extra nine cuts permitted downtime tenfold and costs far more to deliver, so ask what the customer's process really needs.",
+    "source": "Google, Site Reliability Engineering, availability table, 2016",
+    "visual": "a large round wall clock with one very thin dark sliver of its face shaded, in an otherwise bright control room"
+  },
+  {
+    "id": "ent-shared-responsibility",
+    "title": "Cloud providers secure the cloud; customers secure what they put in it",
+    "body": "Amazon Web Services calls this the shared responsibility model. AWS is responsible for security of the cloud: the data centres, hardware, networks and software that run its services. The customer is responsible for security in the cloud, such as its own data, access permissions and configuration.",
+    "takeaway": "Moving to the cloud does not hand over all the risk: a wrongly set permission remains the customer's problem.",
+    "source": "Amazon Web Services, Shared Responsibility Model",
+    "visual": "a strong concrete storage building with a guard gate, and inside it one unit whose own small door has been left open"
+  },
+  {
+    "id": "ent-technical-debt-cunningham",
+    "title": "The phrase technical debt comes from a 1992 report on financial software",
+    "body": "Ward Cunningham introduced the idea in an experience report on the WyCash portfolio management system at the OOPSLA conference in 1992. He wrote that shipping first-time code is like going into debt: a little speeds development if it is repaid promptly by rewriting, but unpaid debt keeps charging interest.",
+    "takeaway": "A technology leader who says a system carries heavy technical debt means every change to it is slow, costly and risky.",
+    "source": "Ward Cunningham, The WyCash Portfolio Management System, OOPSLA 1992 experience report",
+    "visual": "a tall building held up by layers of mismatched scaffolding and patches, with new floors still being added on top"
+  },
+  {
+    "id": "ent-total-cost-of-ownership",
+    "title": "Total cost of ownership was popularised by Gartner in 1987",
+    "body": "Total cost of ownership, or TCO, adds up everything a technology costs over its life: purchase or subscription, installation, integration, training, support, upgrades and retirement. Gartner popularised the method in 1987, when it used it to show clients what personal computers cost to run beyond their purchase price.",
+    "takeaway": "A buyer comparing prices is rarely comparing costs, so a credible TCO model is often what persuades a finance chief.",
+    "source": "Gartner, 1987; Computerworld profile of Gartner analyst Bill Kirwin, 2002",
+    "visual": "an iceberg in cross-section, a small price tag shape above the waterline and a far larger mass of gears and tools below"
+  },
+  {
+    "id": "ent-low-code-forrester",
+    "title": "Forrester analysts put the name low-code on a software category in 2014",
+    "body": "Low-code platforms let people build business applications by arranging visual blocks and forms, writing little or no programming code. Clay Richardson and John Rymer of the research firm Forrester used the term in a June 2014 report on new development platforms, and it became the usual label for the category.",
+    "takeaway": "Low-code is how many large platforms let customers tailor workflows without engineers, which shapes how fast a pilot can start.",
+    "source": "Richardson and Rymer, New Development Platforms Emerge for Customer-Facing Applications, Forrester, 2014",
+    "visual": "hands snapping large coloured building blocks together on a table to form a small working machine"
+  }
+]

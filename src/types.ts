@@ -12,6 +12,8 @@ export interface Category {
   palette: string
   /** Which line-art style to draw when a card has no picture. */
   motif: string
+  /** Kept out of the app unless the device has unlocked private topics. */
+  private?: boolean
 }
 
 /** What the feed needs to place a card. Known up front for the whole deck. */

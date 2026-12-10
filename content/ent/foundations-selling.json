@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ent-arr-versus-revenue",
+    "title": "ARR is a snapshot of contracts, not revenue in the accounts",
+    "body": "Annual recurring revenue is a company-defined measure, not an accounting figure. CrowdStrike defines it as the annualised value of its subscription contracts on a given date, assuming those expiring within 12 months renew. At 31 January 2026 its ARR was 5.25 billion US dollars; revenue for that year was 4.81 billion.",
+    "takeaway": "ARR looks forward and revenue looks back, so ask how a company defines its ARR before comparing it with another's.",
+    "source": "CrowdStrike, fourth quarter and fiscal year 2026 results, filed with the US SEC, March 2026",
+    "visual": "a photograph of a river frozen mid-flow pinned to a wall, beside a jar slowly filling from a dripping tap"
+  },
+  {
+    "id": "ent-net-revenue-retention",
+    "title": "Net revenue retention above 100% means existing customers are spending more",
+    "body": "The measure takes the customers a company had 12 months ago and divides what they pay now by what they paid then, counting upgrades, downgrades and departures but no new customers. CrowdStrike, which calls it dollar-based net retention, reported 115% for its fiscal year to January 2026.",
+    "takeaway": "This is the number behind land and expand: start small in an account, then grow it. Expect to be asked for your own.",
+    "source": "CrowdStrike, fiscal 2026 results and earnings call, March 2026",
+    "visual": "a small sapling in a pot beside the same tree a year later, taller and with new branches, in the same pot"
+  },
+  {
+    "id": "ent-gross-revenue-retention",
+    "title": "Gross revenue retention can never be higher than 100%",
+    "body": "Gross retention asks only how much of last year's recurring revenue is still there, ignoring any growth from customers who bought more. CrowdStrike computes it by removing the revenue of customers who left over 12 months and dividing by the starting figure; it reported 97% for its fiscal year to January 2026.",
+    "takeaway": "High net retention can hide a leaking customer base, so experienced buyers and investors ask for the gross figure as well.",
+    "source": "CrowdStrike, fiscal 2026 results and earnings call, March 2026",
+    "visual": "a full wooden bucket with one small hole near its base, a thin stream of water escaping onto stone"
+  },
+  {
+    "id": "ent-software-gross-margin",
+    "title": "US software firms keep about 72 cents of each sales dollar as gross profit",
+    "body": "Gross margin is revenue minus the direct cost of delivering the product, as a share of revenue. In Aswath Damodaran's January 2026 data, 309 US system and application software firms had a gross margin of 71.72%, against 37.76% for the market as a whole and 24.26% for computer services firms.",
+    "takeaway": "High margins pay for large sales teams and deep discounts; AI features with real computing costs put that margin under strain.",
+    "source": "Aswath Damodaran, NYU Stern School of Business, Margins by Sector (US), January 2026",
+    "visual": "a tall stack of coins beside three much shorter stacks on a plain desk, lit from one side"
+  },
+  {
+    "id": "ent-seat-based-pricing",
+    "title": "Seat-based pricing charges a fixed fee for every user, active or not",
+    "body": "The traditional software subscription multiplies a price by the number of named users, or seats. Microsoft followed the model for its AI assistant: in July 2023 it announced Microsoft 365 Copilot at 30 US dollars per user per month, on top of existing licences, and made it generally available on 1 November 2023.",
+    "takeaway": "Seats are easy to budget, but the customer pays for idle users, and the vendor's revenue falls if AI lets a team shrink.",
+    "source": "Microsoft announcement at its Inspire partner conference, July 2023, reported by Fortune",
+    "visual": "rows of identical office chairs in an open-plan room, a few occupied by coats and bags and many standing empty"
+  },
+  {
+    "id": "ent-consumption-pricing-ec2",
+    "title": "Amazon's first cloud servers were rented at 10 US cents an hour",
+    "body": "Consumption pricing bills for what is actually used. When Amazon Web Services opened its EC2 service in beta in August 2006, a customer paid 0.10 US dollars for each hour a virtual server ran. Many cloud, data and AI platforms now charge in a similar way, by the hour, the query or the token.",
+    "takeaway": "The seller earns only when the product is used, so the sales job continues after signature: adoption is the revenue.",
+    "source": "Amazon Web Services, Announcing Amazon Elastic Compute Cloud (Amazon EC2) beta, 24 August 2006",
+    "visual": "an old-fashioned electricity meter on a wall, its wheel spinning, wired to a single humming server"
+  },
+  {
+    "id": "ent-outcome-based-pricing",
+    "title": "Some AI products charge per result, such as 99 cents per resolved query",
+    "body": "Outcome-based pricing bills for a completed result in place of users or usage. Intercom prices its customer service agent, Fin, at 0.99 US dollars per outcome, chiefly a customer conversation that the AI resolves without a human. A conversation is charged once, however many steps the agent takes.",
+    "takeaway": "It moves risk to the vendor, and the hard part of the deal becomes agreeing what counts as a result.",
+    "source": "Intercom, Fin pricing page and help centre, 2026",
+    "visual": "a tray of finished parcels at the end of a conveyor, each stamped with a small wax seal, unfinished ones set aside"
+  },
+  {
+    "id": "ent-cloud-commitment-marketplace",
+    "title": "Software bought on a cloud marketplace can count toward a cloud commitment",
+    "body": "Large companies often commit to spend a set sum with a cloud provider over several years in return for discounts. Microsoft's documentation says that when a customer buys an eligible partner product through its marketplace, 100% of the pre-tax price counts toward the customer's Azure consumption commitment.",
+    "takeaway": "A buyer with unspent commitment can pay for a product from money already promised, which can ease budget approval.",
+    "source": "Microsoft Learn, Azure Consumption Commitment Benefit, marketplace documentation, 2025",
+    "visual": "a large glass jar partly filled with tokens on a counter, a hand dropping in one more from a market stall behind"
+  },
+  {
+    "id": "ent-remaining-performance-obligation",
+    "title": "RPO counts revenue that is under contract but not yet earned",
+    "body": "Remaining performance obligation is the total value of signed contracts not yet recognised as revenue, invoiced or not. Microsoft reported a commercial RPO of 678 billion US dollars at 30 June 2026, with a weighted average duration of about 2.3 years and roughly 30% due to be recognised within 12 months.",
+    "takeaway": "Multi-year deals swell RPO long before they reach revenue, so it is where investors see the value of long commitments.",
+    "source": "Microsoft, fourth quarter fiscal year 2026 earnings release, July 2026",
+    "visual": "a long shelf of sealed, dated-looking crates waiting in a warehouse, only the nearest few opened"
+  },
+  {
+    "id": "ent-meddic-origin",
+    "title": "The MEDDIC sales checklist was created at the software firm PTC in the 1990s",
+    "body": "MEDDIC stands for metrics, economic buyer, decision criteria, decision process, identify pain and champion: six things to know before forecasting a deal. It was developed at Parametric Technology Corporation, with Dick Dunkel, Jack Napoli and John McMahon usually credited. MEDDPICC adds paper process and competition.",
+    "takeaway": "Many software sales teams review deals in these terms, so be ready to describe one of your own deals letter by letter.",
+    "source": "MEDDICC Ltd, Who Created MEDDIC; accounts by Dick Dunkel and John McMahon",
+    "visual": "six brass keys of different shapes hanging in a row on a wooden board above a closed ledger"
+  },
+  {
+    "id": "ent-economic-buyer-strategic-selling",
+    "title": "Strategic Selling, a 1985 book, defined the economic buyer",
+    "body": "Robert Miller and Stephen Heiman argued that a large sale is decided by several people in four roles. The economic buyer gives final approval to spend. User buyers judge the effect on their own work. Technical buyers screen out options that fail requirements. A coach guides the seller through the account.",
+    "takeaway": "A champion who loves the product cannot sign for it; find out early who releases the money and what they need to see.",
+    "source": "Robert B. Miller and Stephen E. Heiman, Strategic Selling, 1985",
+    "visual": "a round meeting table with four empty chairs of different styles, a fountain pen lying in front of only one"
+  },
+  {
+    "id": "ent-buying-group-size",
+    "title": "Forrester: a typical business purchase involves 13 internal stakeholders",
+    "body": "Forrester's State of Business Buying 2026, based on a survey of nearly 18,000 business buyers worldwide, found that the average purchase decision involves 13 people inside the buying organisation and nine outside influencers. Procurement staff acted as decision-makers in 53% of buying cycles.",
+    "takeaway": "Enterprise selling is consensus building, so map everyone who can say no, including procurement, security and legal.",
+    "source": "Forrester, The State of Business Buying, 2026, January 2026",
+    "visual": "a long boardroom table set with thirteen identical glasses of water, more chairs lined up along the wall behind"
+  },
+  {
+    "id": "ent-security-review-ccm",
+    "title": "The Cloud Security Alliance lists 207 controls for assessing cloud vendors",
+    "body": "Before buying, a large company's security team usually sends the vendor a questionnaire. One widely used basis is the Cloud Security Alliance's Cloud Controls Matrix: version 4.1, released in January 2026, lists 207 controls in 17 domains. Its companion questionnaire, the CAIQ, turns them into yes or no questions.",
+    "takeaway": "The security review is a stage of the deal with its own timeline, so start it early and keep standard answers ready.",
+    "source": "Cloud Security Alliance, Cloud Controls Matrix v4.1, 2026",
+    "visual": "a very long paper checklist unrolling from a desk across the floor, a pen and a row of ticked boxes at its head"
+  },
+  {
+    "id": "ent-rule-of-40",
+    "title": "The Rule of 40 adds a software company's growth rate to its profit margin",
+    "body": "Venture investor Brad Feld set the rule out in a blog post in February 2015: a healthy software company's annual revenue growth rate plus its profit margin should total at least 40%. A firm growing 60% a year can lose 20%; one growing 20% should earn 20%.",
+    "takeaway": "It explains how a company can be praised while losing money, and why slower growth brings pressure to cut costs.",
+    "source": "Brad Feld, The Rule of 40% For a Healthy SaaS Company, February 2015",
+    "visual": "an old balance scale with a tall green plant on one pan and a small pile of coins on the other, level"
+  },
+  {
+    "id": "ent-cac-payback",
+    "title": "CAC payback is the months needed to earn back the cost of winning a customer",
+    "body": "Customer acquisition cost, or CAC, is sales and marketing spending divided by the number of customers won. Payback is how many months of gross profit from a customer it takes to recover it. Investor David Skok's widely used guideline is under 12 months, with lifetime value at least three times CAC.",
+    "takeaway": "These ratios decide how many salespeople a company can afford, so they shape quotas, territories and discount limits.",
+    "source": "David Skok, SaaS Metrics 2.0, For Entrepreneurs",
+    "visual": "a wall calendar with twelve pages fanned out, a stack of coins growing a little taller on each page"
+  },
+  {
+    "id": "ent-magic-quadrant-axes",
+    "title": "Gartner's Magic Quadrant ranks vendors on execution and on vision",
+    "body": "Each report places the vendors in one market on a chart. The vertical axis is ability to execute, covering product, viability, sales and customer experience. The horizontal axis is completeness of vision, covering strategy and innovation. The four boxes are Leaders, Challengers, Visionaries and Niche Players.",
+    "takeaway": "Customers often mention a vendor's box in early meetings, so know where your company and its rivals sit, and why.",
+    "source": "Gartner, How Markets and Vendors Are Evaluated in Gartner Magic Quadrants",
+    "visual": "a square board divided into four equal panels with small coloured pegs scattered across it, most in the upper right"
+  },
+  {
+    "id": "ent-hype-cycle",
+    "title": "Gartner's Hype Cycle, drawn in 1995, gives new technology five phases",
+    "body": "Analyst Jackie Fenn introduced the chart in 1995. A technology trigger leads to a peak of inflated expectations, then a trough of disillusionment as early projects fail, a slope of enlightenment and finally a plateau of productivity. Researchers have questioned how well real technologies follow the curve.",
+    "takeaway": "Executives use these phrases as shorthand; saying where a technology sits is a claim about timing, not about its worth.",
+    "source": "Jackie Fenn, When to Leap on the Hype Cycle, Gartner, 1995",
+    "visual": "a mountain road climbing to a sharp peak, plunging into a valley, then rising gently to a broad high plain"
+  },
+  {
+    "id": "ent-product-led-growth",
+    "title": "The phrase product-led growth was coined in 2016 at a venture firm",
+    "body": "Blake Bartlett of OpenView named the model in which the product itself wins, keeps and expands customers: people try a free or low-cost version, and their usage shows which accounts are worth a sales call. In sales-led growth, by contrast, a salesperson opens the account and the product is seen later.",
+    "takeaway": "In a product-led company the enterprise seller often starts with accounts where staff already use the product.",
+    "source": "OpenView Venture Partners, What is Product-Led Growth, citing Blake Bartlett, 2016",
+    "visual": "a market stall with an open tray of free samples at the front and a closed shop door standing behind it"
+  },
+  {
+    "id": "ent-predictable-revenue-sdr",
+    "title": "A 2011 book popularised splitting prospecting and closing into two jobs",
+    "body": "In Predictable Revenue, Aaron Ross and Marylou Tyler described the outbound team Ross built at Salesforce, which the book credits with 100 million US dollars in recurring revenue. Sales development representatives only find and qualify prospects; account executives run and close the deals.",
+    "takeaway": "It is why software sales teams have separate roles, from development reps to account executives to customer success.",
+    "source": "Aaron Ross and Marylou Tyler, Predictable Revenue, 2011",
+    "visual": "a relay baton passing between two outstretched gloved hands on a running track, the runners out of frame"
+  },
+  {
+    "id": "ent-spin-selling",
+    "title": "SPIN Selling was based on a study of 35,000 sales calls",
+    "body": "Neil Rackham's 1988 book reported 12 years of research by his firm Huthwaite into what worked in large sales. Its four question types give the name: situation, problem, implication and need-payoff. The research found that methods developed for selling low-value goods did not work in major sales.",
+    "takeaway": "The lasting lesson is to let the buyer put the cost of the problem into words before you describe a solution.",
+    "source": "Neil Rackham, SPIN Selling, McGraw-Hill, 1988",
+    "visual": "a spinning top on a desk beside four stacked index cards and a telephone with its receiver off the hook"
+  },
+  {
+    "id": "ent-crossing-the-chasm",
+    "title": "Crossing the Chasm, from 1991, names the gap after a product's early adopters",
+    "body": "Geoffrey Moore argued that new technology is bought first by enthusiasts and visionaries who accept risk to be first. The much larger group that follows, the pragmatists of the early majority, wait for proof and for references from companies like themselves. Many products stall in the gap between the two.",
+    "takeaway": "Work out whether a customer sees itself as a visionary or a pragmatist; it decides whether vision or references win the deal.",
+    "source": "Geoffrey A. Moore, Crossing the Chasm, HarperBusiness, 1991",
+    "visual": "a deep canyon with a small camp of tents on one rim and a large quiet town on the other, a half-built bridge between"
+  }
+]

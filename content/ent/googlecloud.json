@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ent-googlecloud-two-businesses",
+    "title": "Google Cloud is two businesses: rented computing and office software",
+    "body": "Google Cloud is the part of Alphabet that sells to organisations. Google Cloud Platform rents out computing power, storage, databases and AI tools over the internet, billed by use. Google Workspace is the subscription suite of Gmail, Docs, Drive and Meet. Alphabet reports the two together as one segment.",
+    "takeaway": "Ask which half a contact works on. Platform sellers talk to engineering leaders; Workspace sellers talk to IT and the CIO.",
+    "source": "Alphabet Inc., third quarter 2026 earnings release, 28 October 2026",
+    "visual": "a building split down the middle, one half a hall of server racks and the other half a bright open office"
+  },
+  {
+    "id": "ent-googlecloud-q3-2026-revenue",
+    "title": "Google Cloud's quarterly revenue doubled in a year to $30.7 billion",
+    "body": "For July to September 2026 Google Cloud reported revenue of $30.7 billion, up 103% from $15.2 billion a year earlier, and operating profit of $11.1 billion. Alphabet as a whole took in $127.6 billion that quarter, so Cloud made up about 24% of the group's revenue.",
+    "takeaway": "Cloud used to be Alphabet's loss-making side bet. It now earns real profit, which changes how much the parent will invest in it.",
+    "source": "Alphabet Inc., third quarter 2026 earnings release, 28 October 2026",
+    "visual": "two towers of stacked server units side by side, the second exactly twice the height of the first, in a dim hall"
+  },
+  {
+    "id": "ent-googlecloud-market-share",
+    "title": "Google is third in cloud infrastructure, behind Amazon and Microsoft",
+    "body": "Synergy Research Group estimated that in the third quarter of 2026 Amazon held 26% of worldwide spending on cloud infrastructure, Microsoft 19% and Google 16%. A year earlier the shares were 29%, 20% and 13%. The three are known as hyperscalers: companies that run data centres at global scale.",
+    "takeaway": "With the smallest share of the three, Google is often pitching to an account that already runs on AWS or Azure.",
+    "source": "Synergy Research Group, Q3 2026 estimates, reported by CRN, November 2026",
+    "visual": "three mountain peaks of descending height in a row above a sea of cloud at sunrise"
+  },
+  {
+    "id": "ent-googlecloud-vs-aws-azure-revenue",
+    "title": "AWS brings in about one and a half times Google Cloud's revenue",
+    "body": "For July to September 2026 Amazon Web Services reported sales of $46.0 billion, up 39% on a year earlier. Microsoft said revenue from Azure, its cloud platform, grew 48%. Google Cloud's $30.7 billion, up 103%, includes Workspace subscriptions, so the three figures do not measure quite the same thing.",
+    "takeaway": "Growth rate is Google's talking point and scale is Amazon's. Know both numbers and what each one leaves out.",
+    "source": "Amazon, Microsoft and Alphabet earnings releases for the quarter to 30 September 2026",
+    "visual": "three freight ships of different sizes crossing a calm grey sea in a line, the smallest moving fastest"
+  },
+  {
+    "id": "ent-googlecloud-backlog",
+    "title": "Google Cloud ended September 2026 with about $561 billion of backlog",
+    "body": "Backlog is revenue that customers have signed contracts for but not yet used. Alphabet put Google Cloud's backlog at about $561 billion on 30 September 2026 and said just over 55% of its total backlog should turn into revenue within 24 months. Large buyers commit to multi-year spending in return for lower prices.",
+    "takeaway": "Cloud is sold on commitment, not only on usage. The real negotiation is how much a customer will promise to spend over several years.",
+    "source": "Alphabet Inc., Q3 2026 earnings call and Form 10-Q, October 2026",
+    "visual": "a long warehouse aisle of sealed crates stacked to the ceiling, waiting on pallets beside an empty loading dock"
+  },
+  {
+    "id": "ent-googlecloud-committed-use",
+    "title": "Promising Google Cloud three years of spending can cut prices by 46%",
+    "body": "A committed-use discount trades flexibility for price. Google's flexible version gives 28% off computing in return for a one-year promise to spend a set amount every hour, and 46% off for three years. Commitments tied to particular machine types can reach 55% or more. The committed amount is billed whether used or not.",
+    "takeaway": "A commitment is a fixed bill, so the finance lead cares as much as the CTO. Expect the CFO's team in large cloud deals.",
+    "source": "Google Cloud documentation, Committed use discounts, 2026",
+    "visual": "a heavy iron padlock closed around a tall stack of paper contracts on a polished desk"
+  },
+  {
+    "id": "ent-googlecloud-bigquery",
+    "title": "BigQuery lets analysts query enormous datasets without managing servers",
+    "body": "BigQuery is Google Cloud's data warehouse: a store built for analysing very large tables with SQL, the standard query language. It is serverless, so Google runs the machines and the customer only submits queries. On-demand pricing is $6.25 per tebibyte scanned, about 1,100 gigabytes, with the first each month free.",
+    "takeaway": "Paying per query scanned means a careless query costs money. Data leaders will ask how spending is capped and forecast.",
+    "source": "Google Cloud, BigQuery pricing page, 2026",
+    "visual": "a single beam of light sweeping across an immense dark archive of shelves that vanish into the distance"
+  },
+  {
+    "id": "ent-googlecloud-bigquery-rivals",
+    "title": "Snowflake and Databricks run on any big cloud; BigQuery runs on Google's",
+    "body": "Snowflake and Databricks are independent data platforms that a customer can run on AWS, Azure or Google Cloud. BigQuery runs on Google Cloud, with an add-on, BigQuery Omni, for querying data stored in AWS or Azure. Databricks said in August 2026 that its annualised revenue had passed $7 billion.",
+    "takeaway": "A customer whose data sits in AWS will ask why it should move. Know the cloud-neutral rivals before any data-platform talk.",
+    "source": "Databricks press release, 13 August 2026; Google Cloud BigQuery documentation",
+    "visual": "a caravan of tents pitched in three different landscapes beside one large stone house fixed on a hill"
+  },
+  {
+    "id": "ent-googlecloud-vertex-renamed",
+    "title": "Vertex AI was renamed Gemini Enterprise Agent Platform in April 2026",
+    "body": "Google Cloud's toolkit for building AI applications was called Vertex AI until Google renamed it at its Cloud Next conference in April 2026. Developers use it to call Google's Gemini models and others, including Anthropic's Claude, and to build agents. Gemini Enterprise is the separate assistant app for staff.",
+    "takeaway": "Using last year's product name in an interview is a tell. Check current names in the week before any meeting.",
+    "source": "Google Cloud Next announcements, April 2026; Anthropic documentation, 2026",
+    "visual": "a workshop door with a fresh blank nameplate being fitted over the outline where an older plate used to hang"
+  },
+  {
+    "id": "ent-googlecloud-workspace-seats",
+    "title": "Google Workspace is sold per user, from $7 a month with AI included",
+    "body": "As of late 2026 Google lists Workspace Business Starter at $7 per user a month on an annual plan, Standard at $14 and Plus at $22, each for up to 300 users and each with Gemini AI features built in. Gemini Enterprise, a separate assistant that works across a company's data and apps, starts at $21 per seat.",
+    "takeaway": "Workspace fights Microsoft 365 seat by seat. The buyer is usually the CIO, and bundled AI is now part of the comparison.",
+    "source": "Google Workspace Admin Help pricing article and Gemini Enterprise page, 2026",
+    "visual": "a long shared desk with identical closed laptops spaced evenly along it in a quiet glass-walled room"
+  },
+  {
+    "id": "ent-googlecloud-tpu",
+    "title": "Google designs its own AI chips, called TPUs, and sells them to others",
+    "body": "A TPU, or Tensor Processing Unit, is a chip Google designed for AI work, an alternative to Nvidia's GPUs. In April 2026 Google announced its eighth generation in two versions: TPU 8t for training models and TPU 8i for inference, which means running them. Alphabet said TPU sales lifted Cloud revenue in Q3 2026.",
+    "takeaway": "Owning the chip gives Google more control over cost and supply. A CTO short of Nvidia capacity may take the meeting for that alone.",
+    "source": "Google, Our eighth generation TPUs, April 2026; Alphabet Q3 2026 earnings release",
+    "visual": "a single square silicon chip glowing softly on a dark workbench, surrounded by fine tools and copper traces"
+  },
+  {
+    "id": "ent-googlecloud-anthropic-customer",
+    "title": "Anthropic has committed more than $100 billion to run on Google's chips",
+    "body": "Anthropic's October 2026 listing filing shows a commitment of over $100 billion for Google TPU capacity running to 2033. Google is at once Anthropic's supplier, an investor in it, a reseller of its Claude models to Google Cloud customers, and a direct rival through its own Gemini models.",
+    "takeaway": "In AI infrastructure the same firms are partner and competitor at once. Never assume a rival's customer is closed to you.",
+    "source": "Anthropic S-1, October 2026, as reported by CNBC",
+    "visual": "two chess players' empty chairs on the same side of a board, with pieces of both colours mixed together"
+  },
+  {
+    "id": "ent-googlecloud-wiz",
+    "title": "Google paid $32 billion for the security firm Wiz, its largest purchase",
+    "body": "Google completed the all-cash purchase of Wiz on 11 March 2026 and placed it inside Google Cloud. Wiz scans a company's cloud systems for security weaknesses. It keeps its own brand and still works on AWS, Azure and Oracle Cloud, so Google now sells a security product to its rivals' customers.",
+    "takeaway": "Security is an early objection in most cloud deals. Wiz gives Google a way into accounts that run on someone else's cloud.",
+    "source": "TechCrunch and SecurityWeek, 11 March 2026",
+    "visual": "a lighthouse beam sweeping across a harbour full of ships from many fleets on a clear night"
+  }
+]

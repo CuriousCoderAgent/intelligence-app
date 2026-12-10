@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ent-snowflake-what-it-sells",
+    "title": "Snowflake rents out a data warehouse that runs only in the cloud",
+    "body": "Snowflake, founded in 2012, sells a platform where companies store business data and query it with SQL, the standard language for asking questions of tables. It runs on public clouds such as Amazon Web Services, Microsoft Azure and Google Cloud. It cannot be installed in a customer's own data centre.",
+    "takeaway": "Snowflake's long-standing pitch is simplicity: the customer loads data and writes queries, and Snowflake runs the rest.",
+    "source": "Snowflake documentation, Key concepts and architecture, 2026",
+    "visual": "a single large snow crystal resting on dark slate, lit softly from one side"
+  },
+  {
+    "id": "ent-snowflake-fy2026-scale",
+    "title": "Snowflake's revenue was about 4.7 billion dollars in fiscal 2026",
+    "body": "Snowflake's fiscal year ends on 31 January. In fiscal 2026, which ended on 31 January 2026, revenue was about 4.7 billion dollars, up 29%, of which product revenue was 4.47 billion. It had 13,328 customers, 733 of them spending more than 1 million dollars a year, and made a net loss of about 1.3 billion dollars.",
+    "takeaway": "Snowflake is listed, so its figures are audited and quarterly. Note that its fiscal 2026 is mostly calendar 2025.",
+    "source": "Snowflake, Form 10-K and results release for fiscal 2026, February and March 2026",
+    "visual": "a mountain observatory dome above the snow line under a clear winter sky"
+  },
+  {
+    "id": "ent-snowflake-q3-fiscal-2027",
+    "title": "Snowflake's product revenue grew 45% in the quarter to October 2026",
+    "body": "For the quarter ended 31 October 2026 Snowflake reported product revenue of 1.68 billion dollars, up 45% on a year earlier, and 15,129 customers. Its net revenue retention rate was 129%, meaning existing customers as a group spent 29% more than a year before.",
+    "takeaway": "Net revenue retention is the figure consumption sellers are judged on: growth from customers already won.",
+    "source": "Snowflake, third-quarter fiscal 2027 results, 2 December 2026",
+    "visual": "fresh ski tracks curving steeply up a snow slope towards a ridge in morning light"
+  },
+  {
+    "id": "ent-snowflake-storage-compute",
+    "title": "Snowflake keeps stored data apart from the power that queries it",
+    "body": "Snowflake holds a customer's data in one central store. Computing power comes separately, as virtual warehouses: clusters that can be started, resized or paused on their own and that share no resources with one another. One team's heavy query therefore does not slow another team down.",
+    "takeaway": "Separation of storage and compute is a stock phrase in this market. It means the two costs scale independently.",
+    "source": "Snowflake documentation, Key concepts and architecture, 2026",
+    "visual": "a tall grain silo standing beside a separate engine house, joined by a single pipe"
+  },
+  {
+    "id": "ent-snowflake-credits",
+    "title": "Snowflake usage is paid for in credits",
+    "body": "Snowflake meters computing in credits. In 2026 its pricing guide listed on-demand prices of 2, 3 and 4 dollars per credit in several US regions for the Standard, Enterprise and Business Critical editions. The smallest virtual warehouse uses one credit an hour, and each step up in size roughly doubles that.",
+    "takeaway": "Credits are Snowflake's counterpart to Databricks DBUs. A buyer comparing the two is comparing two different meters.",
+    "source": "Snowflake, pricing guide and editions documentation, 2026",
+    "visual": "a jar of plain brass tokens on a counter with a few spilled beside it"
+  },
+  {
+    "id": "ent-snowflake-capacity-contracts",
+    "title": "Only about 1% of Snowflake's revenue is pay-as-you-go",
+    "body": "Customers can use Snowflake on demand, billed monthly in arrears, or sign a capacity contract that commits them to an amount of consumption at agreed prices, usually billed a year in advance. In fiscal 2026 on-demand use was about 1% of revenue. Snowflake recognises revenue only as the customer consumes.",
+    "takeaway": "A signed contract is only a commitment. The seller's job continues until the customer has workloads running against it.",
+    "source": "Snowflake, Form 10-K for fiscal 2026, March 2026",
+    "visual": "a large water tank on a rooftop with a single tap dripping into a bucket below"
+  },
+  {
+    "id": "ent-snowflake-vs-databricks",
+    "title": "Snowflake and Databricks began at opposite ends of one market",
+    "body": "Snowflake began as a managed SQL data warehouse, used first by analysts. Databricks began with open-source Spark, used first by engineers and data scientists. Each now sells the other's speciality. In August 2026 Databricks said its data warehousing product had passed a 1.5 billion dollar run rate.",
+    "takeaway": "A fair contrast is ease of use against openness and engineering depth, with the gap between them narrowing each year.",
+    "source": "Snowflake and Databricks documentation, 2026; Databricks, press release, 13 August 2026",
+    "visual": "two climbers approaching the same snowy summit from opposite ridges"
+  },
+  {
+    "id": "ent-snowflake-iceberg",
+    "title": "Snowflake can query Iceberg tables kept in a customer's own storage",
+    "body": "Apache Iceberg is an open table format: a public standard for arranging data files so that different tools can read the same tables. Snowflake supports Iceberg tables whose files stay in the customer's own Amazon, Google or Azure storage. The customer pays the cloud provider for storage and Snowflake for queries.",
+    "takeaway": "Open formats are the answer to the lock-in objection: the data is not held in one vendor's proprietary store.",
+    "source": "Snowflake documentation, Apache Iceberg tables, 2026",
+    "visual": "a blue-white iceberg seen partly below the waterline in clear polar water"
+  },
+  {
+    "id": "ent-snowflake-snowpark",
+    "title": "Snowpark lets developers run Python code inside Snowflake",
+    "body": "Snowflake was built around SQL. Snowpark is a set of libraries that lets developers write data-processing code in Python, Java or Scala, and all of the computation still runs inside Snowflake, next to the data. It is Snowflake's route to data engineers and data scientists, the users Databricks served first.",
+    "takeaway": "Snowpark is the usual reply when someone says Snowflake is only for SQL analysts.",
+    "source": "Snowflake documentation, Snowpark API, 2026",
+    "visual": "a snowy park at dawn with a single set of footprints crossing an untouched lawn"
+  },
+  {
+    "id": "ent-snowflake-cortex-models",
+    "title": "Cortex AI is Snowflake's set of AI services",
+    "body": "Cortex AI lets customers run large language models on data held in Snowflake. Snowflake buys the models in. It announced a multi-year 200 million dollar agreement with Anthropic in December 2025 and one of the same size with OpenAI in February 2026, and it describes itself as neutral between model makers.",
+    "takeaway": "Snowflake and Databricks make the same AI argument: bring the model to the governed data, not the data to the model.",
+    "source": "Snowflake, press release, December 2025; OpenAI, partnership announcement, 2 February 2026",
+    "visual": "a cross-section of layered rock strata in a cliff face with one bright mineral seam"
+  },
+  {
+    "id": "ent-snowflake-cowork-coco",
+    "title": "Snowflake renamed its two AI agents CoWork and CoCo in June 2026",
+    "body": "At its Summit in June 2026 Snowflake renamed Snowflake Intelligence, an assistant that answers business users' questions from company data, as Snowflake CoWork. Cortex Code, a coding agent for developers launched in November 2025, became CoCo. By October 2026 CoWork was in more than 8,500 customer accounts.",
+    "takeaway": "Product names in this market change every year. Using the current one shows that your knowledge is current too.",
+    "source": "Snowflake, Summit announcements, June 2026, and third-quarter fiscal 2027 results, December 2026",
+    "visual": "two empty chairs at a shared desk by a window with snow falling outside"
+  },
+  {
+    "id": "ent-snowflake-postgres-observe",
+    "title": "Snowflake bought Crunchy Data and Observe to widen its platform",
+    "body": "In June 2025 Snowflake said it would buy Crunchy Data, a Postgres database company, to offer Snowflake Postgres for running applications. Press reports put the price near 250 million dollars. In February 2026 it completed the purchase of Observe, whose software analyses the logs and metrics that systems produce.",
+    "takeaway": "Both data platforms bought a Postgres company within weeks of each other in 2025: Databricks took Neon, Snowflake Crunchy Data.",
+    "source": "Snowflake, press release, 2 June 2025, and blog post, 2 February 2026; TechCrunch, June 2025",
+    "visual": "a brass telescope on a tripod at a window overlooking a snow-covered valley"
+  },
+  {
+    "id": "ent-snowflake-marketplace-buying",
+    "title": "Over 3 billion dollars a year of Snowflake sales go via AWS Marketplace",
+    "body": "Large companies sign multi-year spending commitments with cloud providers, and software bought through a provider's marketplace can usually count towards them. Snowflake said in December 2026 that more than 3 billion dollars a year of its transactions passed through the AWS Marketplace run by Amazon Web Services.",
+    "takeaway": "Ask early which cloud commitment the customer wants to draw down. It can decide whose paper the deal is signed on.",
+    "source": "Snowflake, third-quarter fiscal 2027 results, as reported by IT Brief, December 2026",
+    "visual": "a covered market hall with rows of empty wooden stalls under a glass roof"
+  }
+]

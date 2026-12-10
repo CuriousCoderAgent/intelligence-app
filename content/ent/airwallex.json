@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-airwallex-what-it-sells",
+    "title": "Airwallex gives businesses bank-like accounts in many currencies",
+    "body": "Airwallex, founded in Melbourne in 2015, lets a company open accounts with local bank details in other countries, hold more than 20 currencies, convert between them, pay suppliers abroad, issue staff cards and accept customer payments. It works under payment licences, and is run from Singapore and San Francisco.",
+    "takeaway": "The plain pitch: one account that replaces a string of foreign bank accounts. The buyer is the CFO or finance lead.",
+    "source": "Airwallex newsroom, June 2026; Airwallex pricing page, December 2026",
+    "visual": "a leather wallet lying open on a desk with banknotes of many colours fanned out from its compartments"
+  },
+  {
+    "id": "ent-airwallex-scale-2026",
+    "title": "Airwallex reached $1.3 billion in annualised revenue in March 2026",
+    "body": "Annualised revenue takes a recent period and scales it to a full year. Airwallex said its figure was $1.3 billion in March 2026, up 74% in a year, on $287 billion of annualised transaction volume. In June 2026 it raised $320 million at an $11 billion valuation, in a round led by the investor Addition.",
+    "takeaway": "Annualised figures flatter a fast grower. In a finance conversation, say annualised and give the month, never just revenue.",
+    "source": "Airwallex newsroom, Series H announcement, 25 June 2026",
+    "visual": "a glass jar filling quickly with coins from a steady stream, on a counter beside an open ledger"
+  },
+  {
+    "id": "ent-airwallex-take-rate",
+    "title": "Airwallex keeps a little under half a cent of each dollar it moves",
+    "body": "Divide Airwallex's $1.3 billion annualised revenue by its $287 billion annualised volume, both for March 2026, and the result is about 0.45%. Payments people call this the take rate: the share of money moved that the provider keeps. Wise reported a cross-border take rate of 0.52% for its year to March 2026.",
+    "takeaway": "Thin take rates make this a volume business. The prized customer moves large sums across borders, not many small ones.",
+    "source": "Airwallex newsroom, June 2026; Wise Group FY2026 results, June 2026; arithmetic from those figures",
+    "visual": "a wide river flowing past a small water wheel that diverts only a thin trickle into a side channel"
+  },
+  {
+    "id": "ent-airwallex-fx-spread",
+    "title": "Airwallex adds 0.5% to the interbank rate when converting major currencies",
+    "body": "The interbank rate is the wholesale price at which banks trade currencies with one another. The gap between it and the rate a customer actually gets is the FX spread, or margin. Airwallex's US price list in December 2026 shows 0.5% above interbank for major currencies and 1% for all others.",
+    "takeaway": "Many finance leads cannot say what spread they pay today. Asking them is a strong opening question in a discovery call.",
+    "source": "Airwallex US pricing page, December 2026",
+    "visual": "two stacks of foreign banknotes on a money changer's counter with a narrow gap of bare wood between them"
+  },
+  {
+    "id": "ent-airwallex-payment-rails",
+    "title": "Paying through a country's local network avoids the costlier SWIFT route",
+    "body": "Payment rails are the networks that carry money between banks. SWIFT connects banks worldwide, but a payment can pass through intermediary banks that add fees and delay. Airwallex says it can pay out over local rails in more than 120 countries, and lists SWIFT transfers at $15 to $25 each.",
+    "takeaway": "Speed and certainty often matter more to a finance team than price. Ask how long supplier payments take to land today.",
+    "source": "Airwallex US pricing page, December 2026",
+    "visual": "a railway junction seen from above, with one direct track and one long looping track reaching the same station"
+  },
+  {
+    "id": "ent-airwallex-interchange",
+    "title": "Each card payment earns the card's issuer a fee called interchange",
+    "body": "When a card is used, the merchant's bank pays a small percentage, the interchange fee, to the company that issued the card. Issuers often hand part of it back as rewards. Airwallex issues multi-currency company cards and advertises cash rebates of up to 2% on spending in US dollars.",
+    "takeaway": "Corporate cards are not a free extra: interchange makes them a revenue line, which is why every fintech wants to issue them.",
+    "source": "Airwallex US pricing page, December 2026; US Federal Reserve, Regulation II on interchange fees",
+    "visual": "a plain metal payment card resting on a marble shop counter beside a small dish of coins"
+  },
+  {
+    "id": "ent-airwallex-payment-acceptance",
+    "title": "Airwallex charges US merchants 2.8% plus 30 cents to accept a card online",
+    "body": "Payment acceptance means taking money from customers, for example at an online checkout. Airwallex's US list price in December 2026 is 2.8% plus $0.30 for a domestic card and 4.3% plus $0.30 for an international one. It also supports more than 160 local payment methods used in particular countries.",
+    "takeaway": "Checkout is Stripe's home ground. Airwallex's argument is that money taken in a currency can be kept and spent in it unconverted.",
+    "source": "Airwallex US pricing page, December 2026",
+    "visual": "a shop till drawer open to show neat compartments of coins from several countries, lit by a window"
+  },
+  {
+    "id": "ent-airwallex-embedded-finance",
+    "title": "Other companies build Airwallex accounts and cards into their own apps",
+    "body": "Embedded finance means a company that is not a bank offering financial services inside its own product, with a licensed provider working behind the scenes. Through Airwallex's APIs, the interfaces software uses to call it, a platform can open accounts and move money for its users, and issue cards in over 40 countries.",
+    "takeaway": "This is a second buyer: a platform's product and engineering heads, who care about API quality and coverage, not the FX rate.",
+    "source": "Airwallex, Embedded Finance and pricing pages, December 2026",
+    "visual": "a small engine set neatly inside the open casing of a much larger machine on a factory bench"
+  },
+  {
+    "id": "ent-airwallex-licences",
+    "title": "Airwallex holds its own payment licences in each of its main markets",
+    "body": "A payments firm needs a licence wherever it holds or moves money. Airwallex lists an electronic money institution licence from the UK's FCA, a major payment institution licence from Singapore's MAS, an Australian financial services licence and US state money transmitter licences. It counted over 85 in June 2026.",
+    "takeaway": "Each licence takes years to win. Ask any payments vendor where it is licensed directly and where it relies on a partner.",
+    "source": "Airwallex Help Centre, How is Airwallex licensed and regulated, 2026; Airwallex newsroom, June 2026",
+    "visual": "a wall of brass keys hanging on plain hooks in an old porter's lodge, each key a different shape"
+  },
+  {
+    "id": "ent-airwallex-austrac-audit",
+    "title": "Australia's financial-crime regulator ordered an audit of Airwallex in 2026",
+    "body": "In January 2026 AUSTRAC, Australia's anti-money-laundering regulator, ordered Airwallex to appoint an external auditor to review its controls from January 2024 onward, citing suspected compliance failures. Airwallex said it would cooperate. KYC, or know your customer, is the identity checking behind such controls.",
+    "takeaway": "In payments, compliance is both a selling point and a risk. Expect a finance buyer to raise this, and answer with the facts.",
+    "source": "AUSTRAC media release, January 2026; Airwallex statement, January 2026",
+    "visual": "a magnifying glass resting on a thick bound ledger under a green desk lamp in an empty office"
+  },
+  {
+    "id": "ent-airwallex-vs-wise",
+    "title": "Wise grew up serving individuals; Airwallex grew up serving businesses",
+    "body": "Wise reported 18.9 million active customers and $243.5 billion of cross-border volume for its year to March 2026, most of those customers being people sending money abroad. Airwallex counts more than 676,000 businesses, reached directly or through platforms, and sells them cards, checkout and software beyond transfers.",
+    "takeaway": "Wise pitches simple, low-cost transfers. Airwallex pitches breadth: more of the finance team's work in one place.",
+    "source": "Wise Group plc, FY2026 results, June 2026; Airwallex newsroom, June 2026",
+    "visual": "a single bicycle courier and a loaded delivery lorry waiting side by side at the same crossroads"
+  },
+  {
+    "id": "ent-airwallex-vs-stripe",
+    "title": "Stripe began with online checkout; Airwallex began with cross-border transfers",
+    "body": "Stripe's core product accepts payments online, and businesses on Stripe processed $1.9 trillion in 2025. Airwallex started with foreign exchange and multi-currency accounts and added checkout later; its annualised volume was $287 billion in March 2026. In 2018 it turned down a reported $1 billion offer from Stripe.",
+    "takeaway": "Stripe is several times larger and the default for developers. Airwallex competes where a business is international from day one.",
+    "source": "Stripe 2025 annual letter; Airwallex newsroom, June 2026; Sydney Morning Herald, 2021",
+    "visual": "two bridges of different widths spanning the same river, one begun from each bank"
+  },
+  {
+    "id": "ent-airwallex-vs-payoneer",
+    "title": "Payoneer, a rival built for marketplace sellers, agreed a sale in 2026",
+    "body": "Payoneer grew by paying freelancers and online sellers who earn from marketplaces abroad. In June 2026 the payments company Nuvei agreed to buy it for $7.40 a share, about $2.75 billion, with completion expected by mid-2027. Payoneer reported revenue of $274 million for the second quarter of 2026.",
+    "takeaway": "Match the rival to the customer: Payoneer for marketplace sellers, Wise for simple transfers, Stripe for online checkout.",
+    "source": "Nuvei and Payoneer announcement, June 2026; Payoneer Q2 2026 results",
+    "visual": "a row of small market stalls under canvas at the edge of a busy container port at dawn"
+  },
+  {
+    "id": "ent-airwallex-ai-finance",
+    "title": "Airwallex now calls itself a financial operating system built on AI",
+    "body": "Alongside its June 2026 funding Airwallex announced T:0, software meant to run a company's bookkeeping, forecasting and tax using AI agents, then in private beta, and Airi, a digital wallet for consumers. It also said over 90% of its revenue came from customers using more than one of its products.",
+    "takeaway": "Multi-product use is the figure to remember: a customer on accounts, cards and checkout together is hard for a rival to dislodge.",
+    "source": "Airwallex newsroom, Series H announcement, 25 June 2026",
+    "visual": "a tidy accountant's desk with ledgers closing themselves and pens resting, lit by a single warm lamp"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ent-anthropic-what-it-sells",
+    "title": "Anthropic sells access to one family of AI models, called Claude",
+    "body": "Anthropic, founded in San Francisco in 2021, makes Claude, a family of large language models: software that reads and writes text and computer code. It earns money two ways. Companies pay usage fees to run Claude inside their own products, and people and teams pay subscriptions for the Claude apps.",
+    "takeaway": "Open any account conversation by asking which of the two the customer means: building with Claude, or giving Claude to staff.",
+    "source": "Anthropic, Form S-1 registration statement, October 2026, as reported by CNBC",
+    "visual": "a single glowing doorway in a dark hall with two paths of light leading away from it in different directions"
+  },
+  {
+    "id": "ent-anthropic-revenue-2026",
+    "title": "Anthropic took in $33 billion of revenue in the first nine months of 2026",
+    "body": "Anthropic's filing to list its shares on the Nasdaq exchange shows revenue of $4.59 billion for all of 2025 and $33.2 billion for January to September 2026. Its last private funding round, in May 2026, raised $65 billion and valued the company at $965 billion.",
+    "takeaway": "Growth this fast means a young sales organisation. Expect processes still being built and territories still being drawn.",
+    "source": "Anthropic S-1 and first amendment, October and November 2026, via CNBC and Sacra",
+    "visual": "a steep staircase of stacked glass blocks rising sharply from left to right inside a quiet modern atrium"
+  },
+  {
+    "id": "ent-anthropic-model-tiers",
+    "title": "Claude comes in tiers that trade capability against price and speed",
+    "body": "As of December 2026 Anthropic lists four current models. Haiku 5.5 is the fastest and cheapest, for simple high-volume tasks. Sonnet 5.5 balances speed and intelligence. Opus 5.5 is the suggested starting point for long coding and knowledge work. Fable 5.2 handles the hardest reasoning and costs the most.",
+    "takeaway": "Customers rarely pick one model. They send easy work to a cheap tier and hard work to a costly one, so ask about the mix.",
+    "source": "Anthropic, Claude Platform documentation, Models overview, December 2026",
+    "visual": "four smooth stones of increasing size set in a row on a dark slate surface under soft light"
+  },
+  {
+    "id": "ent-anthropic-token-pricing",
+    "title": "Claude's API bills by the token, and writing costs five times reading",
+    "body": "An API is the interface software uses to call Claude directly. Usage is counted in tokens, small pieces of words: a million tokens is roughly 555,000 English words. As of December 2026 Sonnet 5.5 costs $2 per million tokens read (input) and $10 per million written (output). Opus 5.5 costs $4 and $20.",
+    "takeaway": "Output volume drives the bill. Repeated prompts can be cached and non-urgent work batched at 50% off, so list price is a ceiling.",
+    "source": "Anthropic, Claude Platform documentation, Pricing, December 2026",
+    "visual": "a brass balance scale with a small pile of tiles on one pan and a much larger pile on the other"
+  },
+  {
+    "id": "ent-anthropic-context-window",
+    "title": "A context window is how much text a model can take in at one time",
+    "body": "The context window is everything a model can see for one request: the instructions, any documents supplied and the conversation so far. Anthropic's current Claude models accept 1 million tokens, about 555,000 words. Text outside the window does not exist for the model unless a system fetches it back in.",
+    "takeaway": "When a CTO asks whether Claude can read their whole codebase, the precise answer starts with the context window and what fills it.",
+    "source": "Anthropic, Claude Platform documentation, Models overview, December 2026",
+    "visual": "a long paper scroll passing beneath a bright rectangular frame of light on a dark reading table"
+  },
+  {
+    "id": "ent-anthropic-seat-plans",
+    "title": "Claude's workplace plans are sold per seat, the way office software is",
+    "body": "As of December 2026 the Team plan covers 2 to 150 people at $20 per standard seat a month on annual billing, or $100 for a premium seat with five times the usage. Enterprise starts at 20 seats at $20 each, with usage billed on top at API rates, and adds audit logs, role-based access and custom data retention.",
+    "takeaway": "Seats are budgeted by the CIO or IT; usage fees behave like a utility bill. Know which budget a deal draws on.",
+    "source": "Anthropic, Claude pricing page, December 2026",
+    "visual": "rows of identical empty office chairs at long desks in a calm open-plan room at dusk"
+  },
+  {
+    "id": "ent-anthropic-claude-code",
+    "title": "Claude Code is an AI agent that edits and runs software for developers",
+    "body": "An agent is a model that acts in a loop: it reads files, runs commands, checks the result and tries again until the job is done. Claude Code is Anthropic's agent for programmers. It works in the terminal, in code editors such as VS Code, on the web and in Slack, within permissions the user sets.",
+    "takeaway": "Heads of engineering are a common first buyer for AI agents, because developer hours saved are easy to count.",
+    "source": "Anthropic, Claude Code product page, December 2026",
+    "visual": "a dark terminal screen glowing on a desk at night with lines of light flowing across it and a keyboard untouched below"
+  },
+  {
+    "id": "ent-anthropic-three-clouds",
+    "title": "About half of Anthropic's revenue is sold through Amazon, Google and Microsoft",
+    "body": "Customers can buy Claude directly or inside a cloud account they already hold: on Amazon Bedrock, on Google Cloud's Gemini Enterprise Agent Platform (named Vertex AI until April 2026) and on Microsoft Foundry. Anthropic's listing filing says these channels brought in 48% of revenue in the first half of 2026.",
+    "takeaway": "A buyer who has already committed spend to a cloud provider can often pay for Claude from that budget, which shortens procurement.",
+    "source": "Anthropic S-1, October 2026, as reported by CNBC and Reuters",
+    "visual": "three wide rivers flowing from separate valleys into one calm lake under an overcast sky"
+  },
+  {
+    "id": "ent-anthropic-no-own-cloud",
+    "title": "Anthropic owns no public cloud and rents capacity from its own rivals",
+    "body": "Google builds its own AI chips and data centres and sells its Gemini models through Google Cloud. Anthropic rents instead: its October 2026 filing lists commitments of more than $100 billion each to Amazon and to Google for capacity on their chips, after a $30 billion Microsoft Azure deal in November 2025.",
+    "takeaway": "Google can bundle chips, cloud and model. Anthropic's counter is being available wherever the customer's data already sits.",
+    "source": "Anthropic S-1, October 2026, via CNBC; Anthropic and Microsoft announcement, November 2025",
+    "visual": "a traveller's single suitcase standing between three enormous warehouse buildings on a flat plain at dawn"
+  },
+  {
+    "id": "ent-anthropic-mcp",
+    "title": "The Model Context Protocol is an open standard for plugging AI into tools",
+    "body": "Anthropic released the Model Context Protocol (MCP) in November 2024 so that any AI application could connect to outside systems, such as a database or a ticketing tool, in one standard way. In December 2025 it gave MCP to a Linux Foundation body. ChatGPT, Gemini and Microsoft Copilot all support it.",
+    "takeaway": "When a CTO asks how an agent reaches their internal systems, MCP is the term they expect. An MCP server is the connector.",
+    "source": "Anthropic, Donating the Model Context Protocol, December 2025; Linux Foundation",
+    "visual": "a universal wall socket with many different cables converging on it from machines around a workshop"
+  },
+  {
+    "id": "ent-anthropic-large-customers",
+    "title": "More than 11,900 customers each paid Anthropic over $100,000 in a year",
+    "body": "Anthropic's listing filing counts customers by spend over the twelve months to 30 September 2026: more than 11,900 above $100,000, more than 1,900 above $1 million and about 250 above $10 million. In the first half of 2026 about 80% of revenue was consumption, meaning pay per use, and 20% was subscriptions.",
+    "takeaway": "Consumption revenue only grows when customers use more, so account teams are judged on adoption after the sale, not the signature.",
+    "source": "Anthropic S-1 and first amendment, October and November 2026, as reported by CNBC",
+    "visual": "a pyramid of glass spheres on a dark table, many small ones at the base and a few large ones at the top"
+  },
+  {
+    "id": "ent-anthropic-menlo-share",
+    "title": "One 2026 survey put Anthropic ahead of OpenAI in enterprise API spending",
+    "body": "Menlo Ventures surveyed about 400 US enterprise decision-makers and estimated in November 2026 that Anthropic took 55% of enterprise spending on AI model APIs, OpenAI 31% and Google 9%. Menlo is an investor in Anthropic, and these are survey estimates, not audited sales figures.",
+    "takeaway": "Quote market share with its source and its bias. A technical buyer will know who paid for the survey, and candour earns trust.",
+    "source": "Menlo Ventures, 2026: The State of Enterprise AI, November 2026",
+    "visual": "three columns of stacked coins of clearly different heights on a plain grey desk, lit from one side"
+  },
+  {
+    "id": "ent-anthropic-data-residency",
+    "title": "Keeping Claude's processing inside the United States costs 10% more",
+    "body": "Inference means running a trained model to answer a request. By default the Claude API routes requests globally. A customer can require that inference happens only in the United States, a guarantee known as data residency, and as of December 2026 that multiplies every token price by 1.1.",
+    "takeaway": "Security and compliance teams ask where data is processed before they ask what the model can do. Have the residency answer ready.",
+    "source": "Anthropic, Claude Platform documentation, Pricing and Data residency, December 2026",
+    "visual": "a walled courtyard seen from above with a single gate, surrounded by open countryside and winding roads"
+  },
+  {
+    "id": "ent-anthropic-india-office",
+    "title": "Anthropic opened its first India office in Bengaluru in February 2026",
+    "body": "The office opened on 16 February 2026 under Irina Ghose, managing director for India, and is Anthropic's second in Asia after Tokyo. Anthropic said India was the second-largest market for its Claude.ai app, and named Air India, CRED, Razorpay and Cognizant among organisations using Claude.",
+    "takeaway": "For interviews in India, know the local leader and reference customers. Cognizant said it was rolling Claude out to 350,000 staff.",
+    "source": "Anthropic newsroom, Bengaluru office and partnerships across India, 16 February 2026",
+    "visual": "a modern glass office block among rain trees in a technology park, early morning light, no signage"
+  }
+]

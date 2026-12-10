@@ -18,7 +18,7 @@ import { buildFeed } from './lib/feed.ts'
 import { isNative, isVisible, onNative, onVisibility, postNative } from './lib/native.ts'
 import { combinedStats, feedWeights, likings, recordDwell, recordMark, recordRead, recordSeconds } from './lib/insights.ts'
 import { clearStore, currentStreak, emptyStats, isMarked, loadStore, markedIds, markSeen, saveStore, today, type Marks } from './lib/storage.ts'
-import { CATEGORIES, categoryOf } from './lib/topics.ts'
+import { CATEGORIES, categoryOf, isPrivateTopic } from './lib/topics.ts'
 import { FeatureSheet, PrivacySheet } from './components/AccountSheets.tsx'
 import { Card, groundStyle } from './components/Card.tsx'
 import { Feed } from './components/Feed.tsx'
@@ -60,7 +60,9 @@ const mergeMarks = (a: Marks, b: Marks): Marks => {
 export function App() {
   // One mutable store for the visit; React state mirrors the parts the UI shows.
   const [store] = useState(loadStore)
-  const [topics, setTopics] = useState<CategoryId[]>(store.topics)
+  // A saved choice can name a topic this device no longer shows (a private topic
+  // that has been hidden again). Those are dropped, and none left means all.
+  const [topics, setTopics] = useState<CategoryId[]>(() => store.topics.filter((id) => CATEGORIES.some((category) => category.id === id)))
   const [saved, setSaved] = useState(() => markedIds(store.saved))
   const [liked, setLiked] = useState(() => markedIds(store.liked))
   const [readToday, setReadToday] = useState(store.day.count)
@@ -114,7 +116,8 @@ export function App() {
   const sync = useCallback(
     async (leaving = false) => {
       if (!hasServer || !getSession()) return
-      const ranked = likings(combinedStats(store))
+      // What a reader likes is shown to other readers, so private topics stay out of it.
+      const ranked = likings(combinedStats(store)).filter((entry) => !isPrivateTopic(entry.topic))
       const request = {
         deviceId: store.deviceId,
         seen: store.seen,

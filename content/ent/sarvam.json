@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ent-sarvam-what-it-sells",
+    "title": "Sarvam AI sells speech and language AI built for Indian languages",
+    "body": "Sarvam AI was founded in Bengaluru in 2023 by Vivek Raghavan and Pratyush Kumar. As of December 2026 its website offers speech to text in 22 Indian languages, text to speech in 11, translation across 23, document reading, and voice agents that hold phone conversations, all sold to businesses and government bodies.",
+    "takeaway": "Sarvam is best understood as a voice and language company for India first, and a general AI lab second.",
+    "source": "Sarvam AI website, December 2026; TechCrunch, February 2026",
+    "visual": "a row of old brass telephone receivers hanging from cords in a sunlit corridor with patterned floor tiles"
+  },
+  {
+    "id": "ent-sarvam-series-b",
+    "title": "Sarvam became a unicorn in June 2026 with a round led by HCLTech",
+    "body": "A unicorn is a private company valued above $1 billion. Sarvam's Series B funding round raised $234 million at a $1.5 billion valuation, with the IT services firm HCLTech putting in $150 million. Bessemer, Khosla Ventures and Peak XV also took part. Its earlier funding, in 2023, was about $41 million.",
+    "takeaway": "HCLTech is a sales channel as well as an investor: it already serves the banks, insurers and governments Sarvam wants to reach.",
+    "source": "TechCrunch and Analytics India Magazine, June 2026",
+    "visual": "a small workshop building beside a much larger office tower, joined by a covered footbridge at dusk"
+  },
+  {
+    "id": "ent-sarvam-indiaai-mission",
+    "title": "India's government chose Sarvam first to build a home-grown AI model",
+    "body": "In April 2025 the Ministry of Electronics and IT picked Sarvam as the first company to build a foundation model, a large general-purpose model others build on, under the IndiaAI Mission. That national programme has a budget of about Rs 10,372 crore. Sarvam got subsidised use of GPUs, the chips that train AI.",
+    "takeaway": "State backing opens public-sector doors but invites scrutiny. Sarvam says its subsidised chip access ended in March 2026.",
+    "source": "Ministry of Electronics and IT, April 2025, reported by Mint and Indian Express; ET Government, 2026",
+    "visual": "a tall sandstone government building with wide steps, and a single lit window high on its facade at night"
+  },
+  {
+    "id": "ent-sarvam-open-models",
+    "title": "Sarvam trained two language models from scratch and released them openly",
+    "body": "In February 2026 Sarvam launched models with 30 billion and 105 billion parameters, the adjustable numbers inside a model. It said both were trained from scratch on IndiaAI Mission computing power, not adapted from a foreign model. They were later published under Apache 2.0, a licence that allows free reuse.",
+    "takeaway": "Open release lets a bank run the model on its own machines. That answers the data-control objection but moves the running cost to the buyer.",
+    "source": "TechCrunch, 18 February 2026; Sarvam AI and Hugging Face model pages, 2026",
+    "visual": "an open wooden chest on a stone floor with light spilling out of it into a dim vaulted room"
+  },
+  {
+    "id": "ent-sarvam-efficient-not-largest",
+    "title": "Sarvam builds mid-sized efficient models, not the largest ones",
+    "body": "Sarvam's 105B model uses a mixture-of-experts design, which switches on only part of the model for each request to save computing cost. At launch in February 2026 it was pitched against mid-sized open models such as OpenAI's GPT-OSS-120B and Alibaba's Qwen, not against the largest closed systems from US labs.",
+    "takeaway": "Do not claim Sarvam beats frontier models at everything. Its case is good enough quality, in Indian languages, at lower cost.",
+    "source": "TechCrunch, 18 February 2026",
+    "visual": "a compact fuel-efficient motorcycle parked in front of a row of very large lorries on a highway shoulder"
+  },
+  {
+    "id": "ent-sarvam-benchmarks",
+    "title": "Sarvam's own tests and an outside ranking tell different stories",
+    "body": "In November 2026 Sarvam reported that an updated 105B model scored 79.1 on Indian-language tasks, against 80.9 for the best global model it tested. In April 2026 the independent tracker Artificial Analysis had ranked the original 105B below several open models of similar size on general ability.",
+    "takeaway": "A benchmark is only as neutral as whoever ran it. Ask every AI vendor, including your own, who did the testing and on what tasks.",
+    "source": "Sarvam AI blog, November 2026; Artificial Analysis, April 2026",
+    "visual": "two measuring rulers of different lengths lying side by side on a draughtsman's table"
+  },
+  {
+    "id": "ent-sarvam-sovereign-ai",
+    "title": "Sovereign AI means a country keeps its chips, models and data at home",
+    "body": "Sarvam describes sovereign AI in three layers: computing infrastructure inside the country, models built for local languages, and a shared public layer on top. In February 2026 it announced a 50 megawatt AI facility with Odisha and a 20 megawatt data centre in a research park with Tamil Nadu and IIT Madras.",
+    "takeaway": "For government and regulated buyers, where a model runs can outweigh how well it scores. Lead with residency and control.",
+    "source": "Sarvam AI, Sovereign AI Partnerships with Indian States, 9 February 2026",
+    "visual": "a walled garden with a single large banyan tree inside, seen from a hill above, fields stretching beyond the walls"
+  },
+  {
+    "id": "ent-sarvam-on-premises",
+    "title": "Sarvam will install its models inside a customer's own data centre",
+    "body": "Sarvam lists three ways to run its models: on Sarvam's cloud, inside the customer's private cloud, or on-premises, meaning on machines the customer owns. An on-premises set-up can be air-gapped, which means cut off from the internet entirely, as some banks and government departments require.",
+    "takeaway": "Ask early where the buyer's data is allowed to go. The answer decides which vendors are even eligible to bid.",
+    "source": "Sarvam AI website, deployment options, December 2026",
+    "visual": "a sealed vault door standing slightly ajar in a concrete basement, a rack of machines visible in the room behind"
+  },
+  {
+    "id": "ent-sarvam-per-minute-pricing",
+    "title": "Sarvam prices speech by the minute and text by the character, in rupees",
+    "body": "As of December 2026 Sarvam's pay-as-you-go list shows Rs 0.49 per minute of speech turned into text, Rs 2 per 1,000 characters of text read aloud by its Bulbul V4 Flash voice, and Rs 2 per 1,000 characters translated. It advertises complete voice agents from as low as Rs 3 a minute.",
+    "takeaway": "A contact-centre buyer thinks in cost per minute against a human agent. Per-minute pricing lets them do that sum on the spot.",
+    "source": "Sarvam AI pricing page, December 2026",
+    "visual": "an hourglass with fine sand running beside a small stack of copper coins on a wooden counter"
+  },
+  {
+    "id": "ent-sarvam-voice-agent-chain",
+    "title": "A voice agent chains three models: one listens, one thinks, one speaks",
+    "body": "A voice agent handles a phone call without a human. Speech-to-text turns the caller's words into text, a language model decides the reply, and text-to-speech reads it out. Sarvam sells all three; its speech models are named Saaras and Bulbul. The delay before the agent answers is called latency.",
+    "takeaway": "Latency is the first thing a technical buyer tests on a live call. A demo that pauses too long loses the room.",
+    "source": "Sarvam AI website and documentation, 2026",
+    "visual": "three linked brass gears of different sizes turning together inside an open clock mechanism"
+  },
+  {
+    "id": "ent-sarvam-code-mixing",
+    "title": "Indian speakers often switch languages mid-sentence, and models must cope",
+    "body": "Code-mixing means using two languages in one sentence, such as Hindi with English words. Sarvam says its models are trained on code-mixed Indian speech and text. India's constitution lists 22 scheduled languages, and Sarvam's website gives the same number for its speech-to-text coverage.",
+    "takeaway": "Ask any vendor for a demo in everyday mixed speech, not textbook Hindi. Real customer calls sound like that.",
+    "source": "Sarvam AI website, December 2026; Constitution of India, Eighth Schedule",
+    "visual": "two rivers of differently coloured water meeting and swirling together at a confluence below a stone bridge"
+  },
+  {
+    "id": "ent-sarvam-named-customers",
+    "title": "Sarvam lists Aadhaar, LIC and Axis Bank among its customers and partners",
+    "body": "Sarvam's website in December 2026 names Aadhaar (India's national identity system), LIC, SBI Life, Axis Bank, Tata Capital, Mahindra Finance, NABARD, Infosys, CRED and Urban Company. In March 2025 it announced work with UIDAI, the authority that runs Aadhaar, on voice services in Indian languages.",
+    "takeaway": "The list leans to banks, insurers and public bodies: organisations with millions of customers who would sooner talk than type.",
+    "source": "Sarvam AI website, December 2026; UIDAI collaboration reports, March 2025",
+    "visual": "a long queue of empty chairs in a bright bank hall with service counters and ceiling fans, nobody present"
+  },
+  {
+    "id": "ent-sarvam-token-factory",
+    "title": "Sarvam also sells access to other firms' AI models, including Chinese ones",
+    "body": "In November 2026 Sarvam launched Token Factory, a service that runs its own models beside others such as Google's Gemma and China's DeepSeek. Critics said this clashed with its sovereign-AI role. Sarvam said the service runs on privately funded chips, and the IT ministry's secretary saw no misuse of public support.",
+    "takeaway": "Sovereign can mean where a model runs or who made it. Buyers and critics differ, so ask which one the customer cares about.",
+    "source": "Inc42, YourStory and The Print, November 2026",
+    "visual": "a market stall with rows of identical unmarked glass jars from different shelves, under a striped awning"
+  }
+]
