@@ -47,7 +47,8 @@ You will be given one card. Make it a card a curious person stops on, repeats to
 
 - Every statement is literally true, and the title must not mislead someone who reads only the title. Do not round a number into a bigger claim. Do not turn "in one study" into a law of nature. Do not drop a qualifier the truth needs. If a finding is small, disputed or failed to replicate, the card says so.
 - Add no fact you have not verified in this conversation's search results. Every number, name, date and superlative that is not in the original card needs a line of evidence in your answer, with the page it came from and the words on that page that support it.
-- The card keeps its subject. The same id must stay about the same thing, and its central claim must stay true.
+- The card keeps its subject and its central fact. You may add to it, sharpen it or correct it, but do not replace it with a different fact about the same place or thing.
+- Keep any India or non-Western detail the card already has.
 - No clickbait, no exclamation marks, no rhetorical filler. A title is a statement, not a question.
 - British spelling. Metric units. Say what is so rather than what is not.
 - Plain text only: Latin letters, digits and ordinary punctuation. No emoji, arrows, maths symbols or superscripts. Write "about" rather than an approximately sign, and "minus 220 degrees Celsius" rather than symbols.
@@ -70,6 +71,7 @@ Think it through first. Then end your reply with one JSON object in a \`\`\`json
   "source": "...",
   "visual": "...",
   "changes": "One or two sentences for the owner: what you changed and why, or why you left it alone.",
+  "quiz": { "question": "...", "options": ["...", "...", "..."], "answer": 0 },
   "evidence": [
     { "claim": "the new fact as the card states it", "source": "who published it", "url": "the page", "quote": "the words on that page that support it" }
   ]
@@ -78,7 +80,9 @@ Think it through first. Then end your reply with one JSON object in a \`\`\`json
 "keep": the card was already strong; every field is returned as given (you may still improve "visual").
 "sharpened": title, takeaway or visual changed; body and source are exactly as given; "evidence" is empty.
 "deepened": the body changed after research; "evidence" covers every new fact.
-"thin": the subject cannot carry a card; return your best honest version and say in "changes" what is missing.`
+"thin": the subject cannot carry a card; return your best honest version and say in "changes" what is missing.
+
+"quiz" is one quick question the app asks a reader a few cards after they read this card. It tests the card's central fact, as the final card states it, so anyone who read the card can answer it and nobody needs outside knowledge. Question 15 to 120 characters; three options of 1 to 60 characters each, exactly one correct, the other two plausible but clearly wrong to someone who read the card. "answer" is the index of the correct option (the app shuffles them). Same plain-text rules as the card.`
 
 export const editorTask = (card, topic) =>
   [

@@ -153,6 +153,16 @@ function problemsWith(answer, original) {
     if (value !== value.trim() || /\n/.test(value)) problems.push(`"${field}" must be one line with no space at either end`)
   }
   if (typeof answer.title === 'string' && /[!?]\s*$/.test(answer.title)) problems.push('the title must be a statement')
+  const quiz = answer.quiz
+  if (!quiz || typeof quiz.question !== 'string' || !Array.isArray(quiz.options)) problems.push('"quiz" must have a question and three options')
+  else {
+    if (quiz.question.length < 15 || quiz.question.length > 120) problems.push(`the quiz question is ${quiz.question.length} characters; it must be 15 to 120`)
+    if (quiz.options.length !== 3 || new Set(quiz.options).size !== 3) problems.push('the quiz needs exactly three different options')
+    for (const option of quiz.options) if (typeof option !== 'string' || option.length < 1 || option.length > 60) problems.push('each quiz option must be 1 to 60 characters')
+    if (![0, 1, 2].includes(quiz.answer)) problems.push('"answer" must be 0, 1 or 2')
+    const bad = [quiz.question, ...quiz.options].join(' ').match(UNSUPPORTED_CHAR)
+    if (bad) problems.push(`the quiz contains "${bad[0]}", which the app's fonts cannot show`)
+  }
   const bodyChanged = answer.body !== original.body || answer.source !== original.source
   if (bodyChanged && !['deepened', 'thin'].includes(answer.verdict)) {
     problems.push(`verdict "${answer.verdict}" means the body and source are returned exactly as given, but they differ`)
@@ -165,12 +175,12 @@ function problemsWith(answer, original) {
   return problems
 }
 
-const WEB_SEARCH = [{ type: 'web_search_20260318', name: 'web_search', max_uses: 4 }]
+const WEB_SEARCH = [{ type: 'web_search_20260318', name: 'web_search', max_uses: job.maxSearches ?? 4 }]
 
 async function edit(card, topic, tally) {
   let messages = [{ role: 'user', content: editorTask(card, topic) }]
   for (let attempt = 0; attempt < 2; attempt += 1) {
-    const message = await ask({ system: EDITOR_SYSTEM, messages, effort: 'high', tools: WEB_SEARCH, maxTokens: 16000 }, tally)
+    const message = await ask({ system: EDITOR_SYSTEM, messages, effort: job.effort ?? 'high', tools: WEB_SEARCH, maxTokens: 16000 }, tally)
     let answer
     let problems
     try {
@@ -181,7 +191,7 @@ async function edit(card, topic, tally) {
     }
     if (!problems.length) {
       const after = Object.fromEntries(CARD_FIELDS.map((field) => [field, answer[field]]))
-      return { verdict: answer.verdict, after, changes: answer.changes ?? '', evidence: answer.evidence ?? [] }
+      return { verdict: answer.verdict, after, quiz: answer.quiz, changes: answer.changes ?? '', evidence: answer.evidence ?? [] }
     }
     messages = [
       ...messages,
