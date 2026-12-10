@@ -1,0 +1,54 @@
+{
+  "id": "self-commitment-contract",
+  "topic": "self",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Smokers who bet their own money on quitting quit more often",
+    "body": "In the Philippines, smokers were offered a bank account to deposit money into for six months. If a urine test then showed they had quit, they got it back. If not, it went to charity. Those offered the account were 3 percentage points more likely to pass, a gain of over 30%.",
+    "takeaway": "A commitment device makes the future cost of giving up arrive today.",
+    "source": "Giné, Karlan & Zinman, American Economic Journal: Applied Economics (2010)",
+    "visual": "a glass savings jar of coins with a padlock on its lid on a kitchen table, an unlit cigarette lying next to it"
+  },
+  "after": {
+    "title": "Smokers who bet their own money on quitting quit more often",
+    "body": "In the Philippines, smokers were offered a bank account to pay into for six months. If a urine test then showed they had quit, they got the money back; if not, it went to charity. Only 11% signed up, yet those offered it were 3 percentage points more likely to pass, a gain of over 30%.",
+    "takeaway": "The gain held up in surprise urine tests at 12 months, six months after the contract had ended.",
+    "source": "Giné, Karlan & Zinman, American Economic Journal: Applied Economics (2010)",
+    "visual": "a glass savings jar of coins with a padlock on its lid in the centre of a kitchen table, a snapped unlit cigarette beside it, morning light falling from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What happened to the savings of smokers who failed the six-month urine test?",
+    "options": [
+      "It went to charity",
+      "It was returned with interest",
+      "It was kept by the bank"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the title and the body's facts. Added the 11 per cent sign-up rate to the body. Replaced the abstract takeaway with the verified finding that the effect lasted in surprise tests at 12 months.",
+  "evidence": [
+    {
+      "claim": "Only 11% of smokers offered the account signed up.",
+      "source": "Giné, Karlan & Zinman, American Economic Journal: Applied Economics (2010), abstract",
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Fapp.2.4.213",
+      "quote": "Of smokers offered CARES, 11 percent took up"
+    },
+    {
+      "claim": "The gain held up in surprise urine tests at 12 months.",
+      "source": "Giné, Karlan & Zinman, American Economic Journal: Applied Economics (2010), abstract",
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Fapp.2.4.213",
+      "quote": "this effect persisted in surprise tests at 12 months, indicating that CARES produced lasting smoking cessation"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 354,
+    "cacheWrite": 4414,
+    "cacheRead": 34681,
+    "output": 3368,
+    "searches": 2,
+    "usd": 0.1247
+  }
+}

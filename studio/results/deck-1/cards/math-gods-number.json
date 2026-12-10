@@ -1,0 +1,41 @@
+{
+  "id": "math-gods-number",
+  "topic": "math",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Any Rubik's Cube can be solved in 20 moves or fewer",
+    "body": "The cube has about 43 quintillion possible positions. In 2010 a team used the equivalent of 35 years of computer time, donated by Google, to prove that none of them needs more than 20 moves. Mathematicians call 20 God's number.",
+    "takeaway": "Knowing a short solution exists is very different from finding it. Human solvers typically use 50 to 60 moves.",
+    "source": "Rokicki, Kociemba, Davidson & Dethridge, SIAM Journal on Discrete Mathematics (2013)",
+    "visual": "a scrambled colourful puzzle cube floating in darkness with faint glowing paths of rotation tracing around it"
+  },
+  "after": {
+    "title": "Any Rubik's Cube can be solved in 20 moves or fewer",
+    "body": "The cube has about 43 quintillion possible positions. In 2010 a team used the equivalent of 35 years of computer time, donated by Google, to prove that none of them needs more than 20 moves. Mathematicians call 20 God's number.",
+    "takeaway": "Knowing a short solution exists is very different from finding it. Human solvers typically use 50 to 60 moves.",
+    "source": "Rokicki, Kociemba, Davidson & Dethridge, SIAM Journal on Discrete Mathematics (2013)",
+    "visual": "a scrambled colourful puzzle cube floating in darkness, one short bright path of rotation arcs leading straight to a solved cube, lit from above"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What is the largest number of moves any Rubik's Cube position needs to be solved?",
+    "options": [
+      "20",
+      "35",
+      "60"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card as it was: its title, figures and source match the research team's published account, and the takeaway adds a real contrast. Only the visual brief changed, to name the light source and show the short path to a solution.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 374,
+    "cacheWrite": 6689,
+    "cacheRead": 35383,
+    "output": 2222,
+    "searches": 2,
+    "usd": 0.1135
+  }
+}

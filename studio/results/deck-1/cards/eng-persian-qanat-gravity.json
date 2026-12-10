@@ -1,0 +1,60 @@
+{
+  "id": "eng-persian-qanat-gravity",
+  "topic": "eng",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Persian qanats move groundwater through sloping tunnels",
+    "body": "Qanats tap groundwater and carry it underground along a tunnel with a slight slope. In 2016 UNESCO listed 11 Iranian qanats, which use gravity to bring water out where the tunnel meets lower ground.",
+    "takeaway": "Keeping most of the route underground limits water lost to evaporation in a dry climate.",
+    "source": "UNESCO World Heritage Centre, The Persian Qanat (2016)",
+    "visual": "a cutaway of a desert slope with vertical shafts leading to a gently sloping water tunnel"
+  },
+  "after": {
+    "title": "Iran's qanats deliver underground water to dry farmland by gravity alone",
+    "body": "A qanat taps groundwater at the head of a valley and runs it down a gently sloping tunnel to fields lower down, with no pump. From the air, its line of access shafts looks like a trail of craters. In 2016 UNESCO listed 11 Iranian qanats.",
+    "takeaway": "Qanats are so central to life there that Iran's desert plateau is called the Qanat Civilisation.",
+    "source": "UNESCO World Heritage Centre and ICOMOS evaluation, The Persian Qanat (2016)",
+    "visual": "a cutaway of a pale desert slope, a row of crater-like shaft mouths on the surface above a gently sloping water tunnel that ends in a small green field, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What moves the water along a Persian qanat tunnel?",
+    "options": [
+      "Gravity alone",
+      "Wind-driven pumps",
+      "Animal-powered water wheels"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the surprise (no pump, only gravity) instead of a label. The body adds the valley-head source and the craters seen from the air. The takeaway replaces the evaporation point with UNESCO's fact that Iran's desert plateau is called the Qanat Civilisation. All new facts come from UNESCO's own pages. I left out popular depth and length figures for Gonabad because the sources disagree.",
+  "evidence": [
+    {
+      "claim": "A qanat taps groundwater at the head of a valley",
+      "source": "ICOMOS evaluation for UNESCO, The Persian Qanat (No 1506)",
+      "url": "https://whc.unesco.org/document/152821",
+      "quote": "the ancient qanat system of tapping alluvial aquifers at the heads of valleys"
+    },
+    {
+      "claim": "From the air, its line of access shafts looks like a trail of craters",
+      "source": "UNESCO World Heritage Centre, The Persian Qanat",
+      "url": "https://whc.unesco.org/en/list/1506",
+      "quote": "These appear as craters from above, following the line of the qanat from water source to agricultural settlement."
+    },
+    {
+      "claim": "Iran's desert plateau is called the Qanat Civilisation",
+      "source": "UNESCO World Heritage Centre, The Persian Qanat",
+      "url": "https://whc.unesco.org/en/list/1506",
+      "quote": "the name of the desert plateau of Iran which is called \"Qanat Civilisation\""
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 347,
+    "cacheWrite": 13795,
+    "cacheRead": 53066,
+    "output": 4129,
+    "searches": 2,
+    "usd": 0.1942
+  }
+}

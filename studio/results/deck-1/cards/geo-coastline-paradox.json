@@ -1,0 +1,41 @@
+{
+  "id": "geo-coastline-paradox",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The length of a coastline depends on the length of your ruler",
+    "body": "Measure Britain's coast with a 100 km ruler and you get about 2,800 km. Use a 50 km ruler and it grows to about 3,400 km, because the shorter ruler follows more bays and headlands. There is no single true answer.",
+    "takeaway": "This is why countries publish different lengths for the same shared border, and it led to the mathematics of fractals.",
+    "source": "Benoit Mandelbrot, Science (1967)",
+    "visual": "a rugged rocky coastline seen from above with a measuring chain laid along it in ever smaller and more intricate links"
+  },
+  "after": {
+    "title": "The length of a coastline depends on the length of your ruler",
+    "body": "Measure Britain's coast with a 100 km ruler and you get about 2,800 km. Use a 50 km ruler and it grows to about 3,400 km, because the shorter ruler follows more bays and headlands. There is no single true answer.",
+    "takeaway": "This is why countries publish different lengths for the same shared border, and it led to the mathematics of fractals.",
+    "source": "Benoit Mandelbrot, Science (1967)",
+    "visual": "a jagged rocky coastline seen from above, a chain of long straight links cutting across its bays beside a chain of tiny links tracing every inlet, low sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What happens to the measured length of Britain's coast when you use a shorter ruler?",
+    "options": [
+      "It gets longer",
+      "It gets shorter",
+      "It stays the same"
+    ],
+    "answer": 0
+  },
+  "changes": "The card is already strong and its facts check out, so I left the text unchanged and only gave the visual a light source and a clearer contrast between long and short measuring links. I decided not to add the Spain-Portugal figures because reputable sources disagree on which country reported which length.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 7822,
+    "cacheRead": 34303,
+    "output": 2455,
+    "searches": 2,
+    "usd": 0.1233
+  }
+}

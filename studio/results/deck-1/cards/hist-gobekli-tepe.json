@@ -1,0 +1,41 @@
+{
+  "id": "hist-gobekli-tepe",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A stone monument is 6,000 years older than Stonehenge",
+    "body": "At Göbekli Tepe in south-eastern Turkey, people raised rings of T-shaped stone pillars up to 5.5 metres tall around 9500 BCE. They carved foxes, snakes and vultures on them. Its builders were hunter-gatherers, who had neither pottery nor metal tools.",
+    "takeaway": "It suggests that large gatherings and shared belief may have come before farming, not after it.",
+    "source": "Klaus Schmidt, German Archaeological Institute; UNESCO World Heritage Centre",
+    "visual": "a circle of massive T-shaped stone pillars carved with animals on a bare hilltop under a star-filled sky"
+  },
+  "after": {
+    "title": "Hunter-gatherers raised giant stone rings 6,000 years before Stonehenge",
+    "body": "At Göbekli Tepe in south-eastern Turkey, people raised rings of T-shaped stone pillars up to 5.5 metres tall around 9500 BCE. They carved foxes, snakes and vultures on them. Its builders were hunter-gatherers, who had neither pottery nor metal tools.",
+    "takeaway": "It suggests that large gatherings and shared belief may have come before farming, not after it.",
+    "source": "Klaus Schmidt, German Archaeological Institute; UNESCO World Heritage Centre",
+    "visual": "a ring of towering T-shaped stone pillars carved with a fox, a snake and a vulture on a bare hilltop, two small figures in animal skins at their base for scale, low dawn sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Who built the rings of carved stone pillars at Göbekli Tepe?",
+    "options": [
+      "Hunter-gatherers",
+      "Bronze Age farmers",
+      "Iron Age traders"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now names the builders. That they were hunter-gatherers is the real surprise, and it was already in the body. The visual now shows the pillars' scale against people and says where the light comes from. Body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 371,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2070,
+    "searches": 0,
+    "usd": 0.046
+  }
+}

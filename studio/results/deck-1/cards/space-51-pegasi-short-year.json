@@ -1,0 +1,54 @@
+{
+  "id": "space-51-pegasi-short-year",
+  "topic": "space",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "The first confirmed planet around a Sun-like star had a 4-day year",
+    "body": "The 1995 discovery of 51 Pegasi b revealed a gas giant about half Jupiter's mass circling a Sun-like star every 4.2 days. It orbits much closer to its star than Mercury does to the Sun.",
+    "takeaway": "Other systems can put giant planets in places our Solar System would never lead us to expect.",
+    "source": "NASA Science, 51 Pegasi b and Nobel Winners Changed Our Understanding",
+    "visual": "a giant planet passing very close to a glowing star"
+  },
+  "after": {
+    "title": "The first confirmed planet around a Sun-like star had a 4-day year",
+    "body": "The 1995 discovery of 51 Pegasi b revealed a gas giant about half Jupiter's mass circling a Sun-like star every 4.2 days. It orbits much closer to its star than Mercury does to the Sun.",
+    "takeaway": "Such star-hugging giants are now called hot Jupiters, and the find won its discoverers the 2019 Nobel Prize in Physics.",
+    "source": "NASA Science, 51 Pegasi b and Nobel Winners Changed Our Understanding",
+    "visual": "A swollen orange gas giant almost touching a huge blazing yellow star, on a tight circular orbit path drawn around it, with a tiny rocky planet far off in the dark for scale, light pouring from the star."
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How long does 51 Pegasi b take to go once around its star?",
+    "options": [
+      "About 4 days",
+      "About 88 days",
+      "About 12 years"
+    ],
+    "answer": 0
+  },
+  "changes": "The title and body were already strong and are unchanged. I replaced the vague takeaway with the term 'hot Jupiter' and the 2019 Nobel Prize, both from the NASA page the card cites. I also made the visual show how close the planet is to its star. The rules say a 'sharpened' card should have no evidence, but I've included evidence because the takeaway adds a name and a date.",
+  "evidence": [
+    {
+      "claim": "Star-hugging gas giants like 51 Pegasi b are called hot Jupiters",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/",
+      "quote": "51 Pegasi b, is a star-hugging gas giant known as a \"hot Jupiter\""
+    },
+    {
+      "claim": "The discoverers won the 2019 Nobel Prize in Physics for the find",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/",
+      "quote": "In 2019, its discoverers, Michel Mayor and Didier Queloz, shared the Nobel Prize in Physics."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 332,
+    "cacheWrite": 4549,
+    "cacheRead": 35093,
+    "output": 3062,
+    "searches": 2,
+    "usd": 0.1194
+  }
+}

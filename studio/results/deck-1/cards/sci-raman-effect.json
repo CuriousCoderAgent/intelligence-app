@@ -1,0 +1,54 @@
+{
+  "id": "sci-raman-effect",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Asia's first science Nobel was won with equipment costing a few hundred rupees",
+    "body": "In Calcutta in 1928, C. V. Raman and K. S. Krishnan shone sunlight through liquids and found that a tiny fraction of the scattered light changed colour. The shift reveals what molecules a substance contains. Raman received the Nobel Prize in Physics in 1930.",
+    "takeaway": "Raman spectroscopy now identifies drugs, minerals and explosives. India marks the discovery each 28 February as National Science Day.",
+    "source": "Nobel Prize Organisation; Indian Association for the Cultivation of Science",
+    "visual": "a physicist in a 1920s Indian laboratory directing a beam of sunlight through a glass flask of liquid, a faint second colour emerging"
+  },
+  "after": {
+    "title": "The cheap kit behind Asia's first science Nobel cost over 7,600 rupees",
+    "body": "In Calcutta in 1928, C. V. Raman and K. S. Krishnan found that a tiny fraction of light scattered by liquids changes colour, revealing which molecules are present. Raman won the 1930 Physics Nobel. Folklore puts his kit at 200 to 500 rupees; historian Rajinder Singh itemised it at 7,630 rupees, before chemicals.",
+    "takeaway": "Raman spectroscopy now identifies drugs, minerals and explosives. India marks the discovery each 28 February as National Science Day.",
+    "source": "Nobel Prize Organisation; historian Rajinder Singh, C V Raman's Laboratory, via Down To Earth",
+    "visual": "a 1920s Calcutta laboratory bench crowded with brass spectroscope, lenses, prisms and a glass flask, a beam of sunlight from a high window splitting into a faint second colour"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "By a historian's count, what did Raman's Nobel-winning equipment really cost?",
+    "options": [
+      "Over 7,600 rupees",
+      "About 200 rupees",
+      "About 500 rupees"
+    ],
+    "answer": 0
+  },
+  "changes": "The title repeated the myth that the equipment cost a few hundred rupees. A historian's itemised list puts it at 7,630 rupees, not counting chemicals, so the card now corrects the myth and still keeps the discovery, the Nobel and the Indian details.",
+  "evidence": [
+    {
+      "claim": "Folklore puts the cost of Raman's equipment at 200 to 500 rupees",
+      "source": "Down To Earth",
+      "url": "https://www.downtoearth.org.in/science-technology/new-book-explodes-myth-about-cost-of-instruments-used-by-sir-c-v-raman-60264",
+      "quote": "The cost of equipment used by Raman, as mentioned in newspaper articles, ranged between Rs 200 and Rs 500."
+    },
+    {
+      "claim": "Historian Rajinder Singh itemised the equipment at 7,630 rupees, before chemicals",
+      "source": "Down To Earth, reporting Rajinder Singh's book C V Raman's Laboratory and Discovery of the Raman Effect",
+      "url": "https://www.downtoearth.org.in/science-technology/new-book-explodes-myth-about-cost-of-instruments-used-by-sir-c-v-raman-60264",
+      "quote": "Their total cost has been worked out to be Rupees 7630, excluding money spent on chemicals"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 401,
+    "cacheWrite": 4640,
+    "cacheRead": 56018,
+    "output": 3480,
+    "searches": 2,
+    "usd": 0.1368
+  }
+}

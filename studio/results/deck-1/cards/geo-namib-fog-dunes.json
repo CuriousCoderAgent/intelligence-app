@@ -1,0 +1,72 @@
+{
+  "id": "geo-namib-fog-dunes",
+  "topic": "geo",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Fog supplies much of the water in Namibia's coastal dunes",
+    "body": "In the Namib Sand Sea, fog is the main source of water. It reaches extensive dune fields beside the Atlantic, where animals and plants live with very little rainfall.",
+    "takeaway": "A place can receive little rain and still have a recurring supply of moisture from the sea.",
+    "source": "UNESCO World Heritage Centre, Namib Sand Sea (2013)",
+    "visual": "fog rolling in from the Atlantic across tall desert dunes"
+  },
+  "after": {
+    "title": "In the Namib's dunes, beetles stand on their heads to drink the fog",
+    "body": "In the Namib Sand Sea, the dune desert on Namibia's Atlantic coast, fog rather than rain is the main source of water. When fog rolls in, the fog-basking beetle climbs a dune crest, faces the wind and tips its head down, so droplets settling on its back run into its mouth.",
+    "takeaway": "In a 1976 study, one beetle gained water equal to 34 per cent of its body weight from a single fog.",
+    "source": "UNESCO World Heritage Centre (2013); Hamilton and Seely, Nature (1976)",
+    "visual": "a small black beetle tilted head-down on a sharp red dune crest, grey sea fog drifting over it from the left, tiny droplets beading on its back in pale dawn light"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How does the Namib fog-basking beetle get its water?",
+    "options": [
+      "It tips head-down so fog droplets run to its mouth",
+      "It digs down to underground water",
+      "It drinks from rain pools after storms"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the central fact (fog, not rain, is the dunes' main water source, per UNESCO) but showed it through the fog-basking beetle's headstand, and replaced the abstract takeaway with the verified 1976 measurement, stated as one beetle's best result.",
+  "evidence": [
+    {
+      "claim": "In the Namib Sand Sea, fog rather than rain is the main source of water.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1430/",
+      "quote": "Fog is the primary source of water in the site"
+    },
+    {
+      "claim": "The fog-basking beetle faces the wind and tips its head down, so droplets on its back run into its mouth.",
+      "source": "Wikipedia, Onymacris unguicularis",
+      "url": "https://en.wikipedia.org/wiki/Onymacris_unguicularis",
+      "quote": "fog water condenses on the surface of the beetle's elytra and runs down their body into their mouth"
+    },
+    {
+      "claim": "The beetle fog-basks on a dune crest.",
+      "source": "Norgaard and Dacke, Frontiers in Zoology (2010)",
+      "url": "https://frontiersinzoology.biomedcentral.com/articles/10.1186/1742-9994-7-23",
+      "quote": "while fog-basking at the crest of a sand dune during a fog event in the Namib Desert"
+    },
+    {
+      "claim": "In a 1976 study, one beetle gained water equal to 34 per cent of its body weight from a single fog.",
+      "source": "European Journal of Entomology (2008), citing Hamilton and Seely, Nature 262 (1976)",
+      "url": "https://www.eje.cz/pdfs/eje/2008/05/05.pdf",
+      "quote": "the maximum water gain by an individual was 34% of its body weight measured before the fog"
+    },
+    {
+      "claim": "The gain came from a single fog.",
+      "source": "Smithsonian Magazine (2024)",
+      "url": "https://www.smithsonianmag.com/blogs/smithsonian-books/2024/04/04/move-over-dune-dandworms/",
+      "quote": "the highest uptake they found generated a 30% change in body weight in one fog event"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 320,
+    "cacheWrite": 10772,
+    "cacheRead": 71690,
+    "output": 4111,
+    "searches": 3,
+    "usd": 0.196
+  }
+}

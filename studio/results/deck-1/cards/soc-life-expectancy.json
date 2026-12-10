@@ -1,0 +1,41 @@
+{
+  "id": "soc-life-expectancy",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Global life expectancy has more than doubled since 1900",
+    "body": "A baby born in 1900 could expect to live about 32 years on average worldwide. Today the figure is about 73. Much of the gain came from fewer children dying: in 1900 roughly a third died before their fifth birthday, and now about 4% do.",
+    "takeaway": "Clean water, vaccines, antibiotics and better nutrition did most of the work.",
+    "source": "Our World in Data; UN World Population Prospects (2024)",
+    "visual": "a grandmother, mother and child walking hand in hand along a rising path toward a bright horizon"
+  },
+  "after": {
+    "title": "Global life expectancy has more than doubled since 1900",
+    "body": "A baby born in 1900 could expect to live about 32 years on average worldwide. Today the figure is about 73. Much of the gain came from fewer children dying: in 1900 roughly a third died before their fifth birthday, and now about 4% do.",
+    "takeaway": "Clean water, vaccines, antibiotics and better nutrition did most of the work.",
+    "source": "Our World in Data; UN World Population Prospects (2024)",
+    "visual": "two birthday cakes side by side on a wooden table, a small one with a short row of thin candles and a tall one crowded with more than twice as many, all lit by warm light from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Roughly how long could a baby born in 1900 expect to live, on the world average?",
+    "options": [
+      "About 32 years",
+      "About 55 years",
+      "About 73 years"
+    ],
+    "answer": 0
+  },
+  "changes": "The card was already strong and its life expectancy figures match Our World in Data, so title, body, takeaway and source are unchanged. Only the visual brief changed: the new one shows the doubling instead of a general scene about generations. The child mortality figures could not be confirmed because the search limit ran out and are worth checking.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 4605,
+    "cacheRead": 47018,
+    "output": 2525,
+    "searches": 2,
+    "usd": 0.1137
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "tech-arpanet-first-message",
+  "topic": "tech",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The first message sent over the internet's ancestor was LO",
+    "body": "On 29 October 1969 a student at the University of California, Los Angeles, tried to log in to a computer at Stanford Research Institute over the new ARPANET. He typed L, then O, and the system crashed. The full word LOGIN went through about an hour later.",
+    "takeaway": "The network had two machines that night. By the end of 1969 it had four.",
+    "source": "Leonard Kleinrock, UCLA; Internet Society",
+    "visual": "a young man at a 1960s computer terminal beside a refrigerator-sized grey cabinet with blinking lights"
+  },
+  "after": {
+    "title": "The first message sent over the internet's ancestor was LO",
+    "body": "On 29 October 1969 a student at the University of California, Los Angeles, tried to log in to a computer at Stanford Research Institute over the new ARPANET. He typed L, then O, and the system crashed. The full word LOGIN went through about an hour later.",
+    "takeaway": "The network had two machines that night. By the end of 1969 it had four.",
+    "source": "Leonard Kleinrock, UCLA; Internet Society",
+    "visual": "two refrigerator-sized grey 1960s computer cabinets far apart, joined by a long cable that sparks and breaks halfway across, lit by a warm glow from a terminal on the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What happened when the first message was sent over ARPANET in 1969?",
+    "options": [
+      "The system crashed after two letters",
+      "The whole word LOGIN arrived at once",
+      "The message reached four computers"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the card alone. It already has a concrete title, a specific body and a takeaway that adds a new fact. I only changed the picture brief so it shows the crash partway through the first message, not just a man at a terminal.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1523,
+    "searches": 0,
+    "usd": 0.0349
+  }
+}

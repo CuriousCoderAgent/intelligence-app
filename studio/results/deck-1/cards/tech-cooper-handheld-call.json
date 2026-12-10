@@ -1,0 +1,72 @@
+{
+  "id": "tech-cooper-handheld-call",
+  "topic": "tech",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "A handheld mobile phone made a public call in 1973",
+    "body": "On 3 April 1973, Motorola engineer Martin Cooper demonstrated a prototype handheld mobile phone in New York. The device let him place a call while standing in the street.",
+    "takeaway": "The demonstration moved a call from a location, such as a house or car, to a device a person could carry.",
+    "source": "Computer History Museum, Oral History of Martin Cooper (2008)",
+    "visual": "a hand lifting a bulky early mobile telephone on a city pavement"
+  },
+  "after": {
+    "title": "The first public call on a handheld mobile phone went to the caller's rival",
+    "body": "On 3 April 1973, Motorola engineer Martin Cooper stood on Sixth Avenue in New York holding a prototype handheld phone weighing about 1.1 kg. For its first public call he dialled Joel Engel, who led the rival cellphone programme at AT&T's Bell Labs, to tell him he was calling from a real handheld phone.",
+    "takeaway": "Cooper recalls silence on the other end, and says Engel later claimed not to remember the call at all.",
+    "source": "Computer History Museum, Oral History of Martin Cooper; Smithsonian Magazine (2023)",
+    "visual": "Split scene: a man on a sunny city pavement holding a brick-sized prototype phone with a long antenna to his ear, and opposite him a man at a laboratory desk frozen mid-answer at a corded phone"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Who did Martin Cooper call in the first public handheld mobile phone call in 1973?",
+    "options": [
+      "His rival at AT&T's Bell Labs",
+      "His wife at home",
+      "The Mayor of New York"
+    ],
+    "answer": 0
+  },
+  "changes": "The title only described the event and the body had nothing worth retelling, so I rebuilt the card around a fact in its own cited oral history: Cooper used the first public call to ring his chief rival at AT&T's Bell Labs. I added the phone's weight and Engel's later claim not to remember the call, both checked.",
+  "evidence": [
+    {
+      "claim": "Cooper's call went to Joel Engel, his rival",
+      "source": "Computer History Museum, Oral History of Martin Cooper",
+      "url": "http://archive.computerhistory.org/resources/access/text/2012/08/102702037-05-01-acc.pdf",
+      "quote": "And I thought about who I should call, and it occurred to me that the ideal guy was Joel Engel."
+    },
+    {
+      "claim": "It was the first public call",
+      "source": "Computer History Museum, Oral History of Martin Cooper",
+      "url": "http://archive.computerhistory.org/resources/access/text/2012/08/102702037-05-01-acc.pdf",
+      "quote": "This is the first public call with somebody else actually looking over our"
+    },
+    {
+      "claim": "Engel led the rival cellphone programme at AT&T",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/from-the-brick-to-the-iphone-the-cellphone-celebrates-50-years-180981910/",
+      "quote": "decided to call Joel Engel, who led AT&T's rival cellphone program"
+    },
+    {
+      "claim": "Cooper told Engel he was calling from a real handheld phone; there was silence, and Engel later claimed not to remember the call",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/from-the-brick-to-the-iphone-the-cellphone-celebrates-50-years-180981910/",
+      "quote": "There was silence at the other end, and in Cooper's telling, Engel would later claim not to remember the call at all."
+    },
+    {
+      "claim": "Engel was at AT&T's Bell Labs; the call was made on Sixth Avenue; the prototype weighed about 1.1 kg (2.5 pounds)",
+      "source": "10News (Scripps)",
+      "url": "https://www.10news.com/news/national/first-cellphone-call-made-50-years-ago",
+      "quote": "Cooper was standing on New York's Sixth Avenue when he hoisted the 2.5-pound prototype to his ear and dialed up Joel Engel"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 13441,
+    "cacheRead": 72570,
+    "output": 3923,
+    "searches": 3,
+    "usd": 0.206
+  }
+}

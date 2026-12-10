@@ -1,0 +1,41 @@
+{
+  "id": "space-taller-in-orbit",
+  "topic": "space",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Astronauts grow up to 3% taller in space",
+    "body": "Without gravity pressing down, the discs between the bones of the spine expand. An astronaut 180 cm tall can gain about 5 cm in orbit. They return to their usual height within a few months of landing.",
+    "takeaway": "Spacesuits and seats are designed with the extra height in mind. Gravity shapes the body more than we notice.",
+    "source": "NASA Human Research Program",
+    "visual": "an astronaut floating upright inside a space station module beside a height chart, stretched slightly taller than the marks"
+  },
+  "after": {
+    "title": "Astronauts grow up to 3 per cent taller in space",
+    "body": "Without gravity pressing down, the discs between the bones of the spine expand. An astronaut 180 cm tall can gain about 5 cm in orbit. They return to their usual height within a few months of landing.",
+    "takeaway": "Spacesuits and spacecraft seats are designed with room for the extra height astronauts gain in orbit.",
+    "source": "NASA Human Research Program",
+    "visual": "an astronaut floating upright in the middle of a space station module, a faint dashed outline of their Earth height behind them with their helmet rising above it, soft light from a porthole on the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how much height can a 180 cm astronaut gain in orbit?",
+    "options": [
+      "About 5 cm",
+      "About 5 mm",
+      "About 20 cm"
+    ],
+    "answer": 0
+  },
+  "changes": "Wrote the title's per cent sign out as a word, cut the vague second sentence of the takeaway, and redrew the picture without a numbered height chart. Search failed, so two points in the body could not be checked: whether the discs really expand, and how long recovery takes.",
+  "evidence": [],
+  "usage": {
+    "requests": 2,
+    "input": 3709,
+    "cacheWrite": 1476,
+    "cacheRead": 32178,
+    "output": 3008,
+    "searches": 1,
+    "usd": 0.1052
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "space-orbital-debris",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "About 40,000 pieces of tracked junk are circling Earth",
+    "body": "Space agencies track roughly 40,000 objects in orbit, of which only about 11,000 are working satellites. Over a million fragments larger than 1 cm are too small to follow. In low orbit they travel at around 28,000 km/h, so even a fleck of paint can chip a window.",
+    "takeaway": "The Space Station regularly fires its engines to dodge debris. A serious collision could create thousands more pieces.",
+    "source": "European Space Agency, Space Environment Report (2025)",
+    "visual": "the curve of the Earth surrounded by a faint swarm of glinting fragments and dead satellites"
+  },
+  "after": {
+    "title": "Fewer than a third of the objects tracked in orbit are working satellites",
+    "body": "Space agencies track roughly 40,000 objects in orbit, of which only about 11,000 are working satellites. Over a million fragments larger than 1 cm are too small to follow. In low orbit they travel at around 28,000 km/h, so even a fleck of paint can chip a window.",
+    "takeaway": "The Space Station has to fire its engines to dodge debris, and one serious crash could scatter thousands of new pieces, each able to cause the next.",
+    "source": "European Space Agency, Space Environment Report (2025)",
+    "visual": "One working satellite with bright solar panels in the centre, crowded on all sides by broken fragments and dark dead satellites, the curve of the Earth below, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Of the roughly 40,000 objects tracked in orbit, about how many are working satellites?",
+    "options": [
+      "About 11,000",
+      "About 30,000",
+      "About 39,000"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the body's most surprising fact: most tracked objects are junk, not working satellites. I also dropped the overstated word 'regularly' from the takeaway and made the chain reaction clearer. The body and source were checked against the ESA 2025 figures and left unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 353,
+    "cacheWrite": 2714,
+    "cacheRead": 24779,
+    "output": 2146,
+    "searches": 2,
+    "usd": 0.0878
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "econ-microfinance-evidence",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Small loans to the poor helped less than hoped",
+    "body": "Microcredit won its pioneer Muhammad Yunus the Nobel Peace Prize in 2006. Six randomised studies in six countries, published together in 2015, found that it helped some borrowers expand businesses but did not raise average income or lift households out of poverty.",
+    "takeaway": "A good story is not evidence. Testing aid programmes the way medicines are tested changed which ones get funded.",
+    "source": "Banerjee, Karlan & Zinman, American Economic Journal: Applied Economics (2015)",
+    "visual": "a woman at a small market stall counting a few banknotes beside a sewing machine, other stalls stretching behind her"
+  },
+  "after": {
+    "title": "Nobel-winning microcredit did not raise average incomes in six trials",
+    "body": "Microcredit won its pioneer Muhammad Yunus the Nobel Peace Prize in 2006. Six randomised studies in six countries, published together in 2015, found that it helped some borrowers expand businesses but did not raise average income or lift households out of poverty.",
+    "takeaway": "The Nobel came nine years before the trials, so the idea was celebrated long before it was properly tested.",
+    "source": "Banerjee, Karlan & Zinman, American Economic Journal: Applied Economics (2015)",
+    "visual": "a woman at a small market stall holding a few banknotes beside a sewing machine, a large golden prize medal hanging above the stall, its long shadow falling across her table, morning light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did six randomised trials find microcredit did not do on average?",
+    "options": [
+      "Raise household income",
+      "Help any borrower expand a business",
+      "Reach borrowers in more than one country"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the card's surprise: a Nobel-winning idea that six trials found did not raise average incomes. The new takeaway uses the 2006 and 2015 dates already on the card. It replaces a claim about funding changes that nobody had checked. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 361,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2235,
+    "searches": 0,
+    "usd": 0.0493
+  }
+}

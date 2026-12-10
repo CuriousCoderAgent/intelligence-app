@@ -1,0 +1,41 @@
+{
+  "id": "self-fresh-start-effect",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "New weeks, months and birthdays make people start things",
+    "body": "Researchers tracked gym visits, internet searches for the word diet and pledges on a goal-setting website. All of them jumped at the start of a week, a month, a year or a term, and just after birthdays. They named it the fresh start effect.",
+    "takeaway": "Use the next landmark date to begin, and build the habit before the clean-slate feeling fades.",
+    "source": "Dai, Milkman & Riis, Management Science (2014)",
+    "visual": "a blank page of a diary lit by sunrise through a window, a pair of running shoes waiting on the floor beside it"
+  },
+  "after": {
+    "title": "People start new goals on Mondays and birthdays, not just in January",
+    "body": "Researchers tracked gym visits, internet searches for the word diet and pledges on a goal-setting website. All of them jumped at the start of a week, a month, a year or a term, and just after birthdays. They named it the fresh start effect.",
+    "takeaway": "A fresh start comes round dozens of times a year, not once: every new week and month worked like a small New Year.",
+    "source": "Dai, Milkman & Riis, Management Science (2014)",
+    "visual": "a single blank calendar page tearing away from its pad and curling in the air, a pair of running shoes waiting by a door below, early morning sun streaming in from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did researchers call the jump in goal-pursuit after a new week, month or birthday?",
+    "options": [
+      "The fresh start effect",
+      "The January effect",
+      "The birthday paradox"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title so it shows the surprise (ordinary Mondays and birthdays, not just New Year) and replaced a takeaway that told readers what to do and repeated the body with a consequence that follows from it. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 4678,
+    "cacheRead": 48745,
+    "output": 3075,
+    "searches": 2,
+    "usd": 0.1258
+  }
+}

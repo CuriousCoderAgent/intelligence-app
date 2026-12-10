@@ -1,0 +1,48 @@
+{
+  "id": "geo-freshwater-stored-in-ice",
+  "topic": "geo",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "More than two-thirds of Earth's fresh water is frozen",
+    "body": "The US Geological Survey estimates that ice caps, glaciers and permanent snow hold about 69% of all Earth's fresh water. Groundwater accounts for most of the rest, while lakes and rivers hold much smaller shares.",
+    "takeaway": "Fresh water on a map tells you very little about how much of it is available at the surface.",
+    "source": "US Geological Survey, Water Science School, Where Is Earth's Water?",
+    "visual": "a broad glacier with a narrow stream emerging below it"
+  },
+  "after": {
+    "title": "More than two-thirds of Earth's fresh water is frozen",
+    "body": "The US Geological Survey estimates that ice caps, glaciers and permanent snow hold about 69% of all Earth's fresh water. Groundwater accounts for most of the rest, while lakes and rivers hold much smaller shares.",
+    "takeaway": "Rivers and lakes, the fresh water we see every day, add up to about one 150th of one percent of all the water on Earth.",
+    "source": "US Geological Survey, Water Science School, Where Is Earth's Water?",
+    "visual": "a vast white ice sheet filling most of the scene, a thin blue river and a small lake at its foot, low sunlight from the left glinting on the ice edge"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how much of Earth's fresh water is held in ice caps, glaciers and permanent snow?",
+    "options": [
+      "About 69 percent",
+      "About 10 percent",
+      "About 30 percent"
+    ],
+    "answer": 0
+  },
+  "changes": "Title and body were already strong and are unchanged. I replaced the abstract takeaway with a related USGS figure from the same page, showing how small rivers and lakes are, and changed the visual so it shows the ice dwarfing the surface water.",
+  "evidence": [
+    {
+      "claim": "Rivers and lakes add up to about one 150th of one percent of all the water on Earth.",
+      "source": "US Geological Survey, Water Science School",
+      "url": "https://www.usgs.gov/water-science-school/science/where-earths-water",
+      "quote": "Fresh surface-water sources, such as rivers and lakes ... about 1/150th of one percent of total water."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 331,
+    "cacheWrite": 2739,
+    "cacheRead": 44816,
+    "output": 2857,
+    "searches": 1,
+    "usd": 0.1001
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "eng-sanaa-rammed-earth-towers",
+  "topic": "eng",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Sanaa has tower houses built in part from compacted earth",
+    "body": "Yemen's old city of Sanaa lies in a mountain valley about 2,200 metres above sea level. Its tall, multi-storey houses include examples built with rammed earth, a material made by compacting soil in layers.",
+    "takeaway": "The height a material can reach depends on how it is formed and supported.",
+    "source": "UNESCO World Heritage Centre, Old City of Sanaa (1986)",
+    "visual": "tall earthen houses with pale decorative window surrounds in old Sanaa"
+  },
+  "after": {
+    "title": "Old Sanaa's many-storey tower houses are built partly of packed earth",
+    "body": "Yemen's old city of Sanaa, in a mountain valley about 2,200 metres up, has been inhabited for more than 2,500 years. UNESCO counts over 6,000 historic houses there, and its tall tower houses are built partly of rammed earth: soil compacted hard in layers.",
+    "takeaway": "The same old city also holds 103 mosques and 14 hammams, or public bathhouses.",
+    "source": "UNESCO World Heritage Centre, Old City of Sanaa (1986)",
+    "visual": "A tight cluster of tall earth-brown tower houses, each many storeys high with pale bands framing the windows, against steep mountain slopes, lit by low afternoon sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What are many of the tall tower houses in Sanaa's old city built partly from?",
+    "options": [
+      "Packed earth",
+      "Carved marble",
+      "Timber logs"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the surprise (tall houses made partly of packed earth), and the body adds UNESCO's figures for the city's age and number of houses. The vague takeaway is replaced with a second verified fact. I left out UNESCO's claim that every house predates the 11th century and the storey counts found only on travel sites, because neither could be checked against a second reputable source.",
+  "evidence": [
+    {
+      "claim": "Sanaa has been inhabited for more than 2,500 years",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/385/",
+      "quote": "Sana'a a été habitée depuis plus de 2 500 ans"
+    },
+    {
+      "claim": "UNESCO counts over 6,000 historic houses in the old city",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/385/",
+      "quote": "the 103 mosques, 14 hammams and over 6,000 houses"
+    },
+    {
+      "claim": "Its tall, many-storey tower houses are built of rammed earth",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/news/1278",
+      "quote": "Sana'a's many-storeyed tower-houses built of rammed earth (pisé)"
+    },
+    {
+      "claim": "The old city holds 103 mosques and 14 hammams",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/385/",
+      "quote": "can be seen in the 103 mosques, 14 hammams"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 13158,
+    "cacheRead": 72266,
+    "output": 4766,
+    "searches": 3,
+    "usd": 0.2213
+  }
+}

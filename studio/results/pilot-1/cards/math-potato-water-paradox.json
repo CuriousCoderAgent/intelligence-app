@@ -1,0 +1,38 @@
+{
+  "id": "math-potato-water-paradox",
+  "topic": "math",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Going from 99% to 98% water can halve a potato pile's mass",
+    "body": "Imagine 100 kg of potatoes that are 99% water. Their dry parts weigh 1 kg. If drying raises that unchanged 1 kg to 2% of the total, the pile now weighs just 50 kg.",
+    "takeaway": "A one-point change can be enormous when it doubles the share of the smallest component.",
+    "source": "Wolfram MathWorld, Potato Paradox",
+    "visual": "a heap of potatoes on a rustic balance scale"
+  },
+  "after": {
+    "title": "Drying potatoes from 99% to 98% water halves their weight",
+    "body": "Imagine 100 kg of potatoes that are 99% water. Their dry parts weigh 1 kg. If drying raises that unchanged 1 kg to 2% of the total, the pile now weighs just 50 kg.",
+    "takeaway": "The water share falls by only one point, yet 50 of the 99 kg of water must go, leaving 49 kg beside the 1 kg of dry matter.",
+    "source": "Wolfram MathWorld, Potato Paradox",
+    "visual": "an old brass balance scale in the centre, one low pan piled high with plump potatoes, the raised pan holding a heap half the size and barely wrinkled, faint vapour curling up in warm light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "changes": "I rewrote the title to state the halving as certain rather than 'can', and swapped the abstract takeaway for the counter-intuitive figure that follows from the body: 50 of the 99 kg of water must go. The visual now shows the half-sized pile, and the body and source are unchanged.",
+  "evidence": [],
+  "drawing": {
+    "characters": 6980,
+    "shapes": 70,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 576,
+    "cacheWrite": 0,
+    "cacheRead": 8827,
+    "output": 11273,
+    "searches": 0,
+    "usd": 0.2313
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "geo-himalaya-rising",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Himalaya are still growing",
+    "body": "India broke away from an ancient southern continent and ran into Asia about 50 million years ago. It is still pushing north at around 5 cm a year, and the mountains continue to rise by several millimetres annually. A 2020 survey put Everest at 8,848.86 metres.",
+    "takeaway": "Erosion wears the peaks down almost as fast as they rise, and the strain is released in earthquakes.",
+    "source": "US Geological Survey; Survey of Nepal (2020)",
+    "visual": "two great slabs of land colliding and crumpling upward into a snow-covered mountain range under a clear sky"
+  },
+  "after": {
+    "title": "The Himalaya are still growing",
+    "body": "India broke away from an ancient southern continent and ran into Asia about 50 million years ago. It is still pushing north at around 5 cm a year, and the mountains continue to rise by several millimetres annually. A 2020 survey put Everest at 8,848.86 metres.",
+    "takeaway": "Erosion wears the peaks down almost as fast as they rise, and the strain is released in earthquakes.",
+    "source": "US Geological Survey; Survey of Nepal (2020)",
+    "visual": "a wedge-shaped slab of land pressing into a larger landmass, the seam between them buckling up into sharp snow-capped peaks, low golden sunlight from the left casting long shadows"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "According to the card, how fast is India still pushing north into Asia?",
+    "options": [
+      "Around 5 cm a year",
+      "Around 5 metres a year",
+      "It stopped moving 50 million years ago"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card as it was: the facts check out and the takeaway adds two new points, erosion and earthquakes. I only rewrote the picture brief so it shows India pushing into Asia and says where the light comes from.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 345,
+    "cacheWrite": 5584,
+    "cacheRead": 34855,
+    "output": 2691,
+    "searches": 3,
+    "usd": 0.1271
+  }
+}

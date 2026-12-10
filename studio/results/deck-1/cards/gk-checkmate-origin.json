@@ -1,0 +1,41 @@
+{
+  "id": "gk-checkmate-origin",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Checkmate comes from the Persian for the king is helpless",
+    "body": "Chess began in India around the sixth century as chaturanga, a game of four army divisions: infantry, cavalry, elephants and chariots. It passed to Persia, where the words shah mat announced a trapped king, and then through the Arab world to Europe.",
+    "takeaway": "The bishop was originally an elephant and the rook a chariot. The queen became the strongest piece only around 1500.",
+    "source": "H. J. R. Murray, A History of Chess (1913)",
+    "visual": "an ancient carved game board with pieces shaped as elephants, chariots, horses and foot soldiers, lit by an oil lamp"
+  },
+  "after": {
+    "title": "Checkmate comes from the Persian for the king is helpless",
+    "body": "Chess began in India around the sixth century as chaturanga, a game of four army divisions: infantry, cavalry, elephants and chariots. It passed to Persia, where the words shah mat announced a trapped king, and then through the Arab world to Europe.",
+    "takeaway": "The bishop was originally an elephant and the rook a chariot. The queen became the strongest piece only around 1500.",
+    "source": "H. J. R. Murray, A History of Chess (1913)",
+    "visual": "a carved wooden king piece hemmed into the corner of an ancient board by a small elephant, a chariot and a horse, lit from one side by a flickering oil lamp"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "The words shah mat, which gave us checkmate, come from which language?",
+    "options": [
+      "Persian",
+      "Latin",
+      "Greek"
+    ],
+    "answer": 0
+  },
+  "changes": "Card left as it was: the title states a surprising, accurate fact, the body gives the specifics and the takeaway adds new facts. Only the visual brief changed, so the picture shows a cornered king (the card's surprise) instead of just an old board.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 356,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1597,
+    "searches": 0,
+    "usd": 0.0365
+  }
+}

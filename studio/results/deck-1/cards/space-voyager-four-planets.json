@@ -1,0 +1,66 @@
+{
+  "id": "space-voyager-four-planets",
+  "topic": "space",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Voyager 2 visited all four giant planets on one mission",
+    "body": "Voyager 2 flew past Jupiter in 1979, Saturn in 1981, Uranus in 1986 and Neptune in 1989. A rare alignment let NASA use each planet's gravity to help steer the spacecraft towards the next.",
+    "takeaway": "A route through space can use gravity to change direction and speed without making every change with fuel.",
+    "source": "NASA Science, Voyager 2 and Planetary Voyage",
+    "visual": "a small spacecraft passing the edge of a giant planet with other planets faint in the distance"
+  },
+  "after": {
+    "title": "Voyager 2 used a once-in-175-years alignment to visit all four giant planets",
+    "body": "Voyager 2 flew past Jupiter in 1979, Saturn in 1981, Uranus in 1986 and Neptune in 1989. The outer planets line up like this only about once every 175 years, which let NASA use each planet's gravity to swing the spacecraft on towards the next.",
+    "takeaway": "No spacecraft has been back since: Voyager 2 is still the only one to have visited Uranus and Neptune.",
+    "source": "NASA Science and NASA History Office (SP-4219); Wikipedia, List of missions to the outer planets",
+    "visual": "a small spacecraft curving along a bright arc around Jupiter, with Saturn, Uranus and Neptune lined up beyond it along the same arc, sunlight coming from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how often do the outer planets line up the way Voyager 2 used them?",
+    "options": [
+      "About once every 175 years",
+      "About once every 12 years",
+      "About once every 1,000 years"
+    ],
+    "answer": 0
+  },
+  "changes": "I added NASA's figure for how rare the alignment is (about once every 175 years) in place of the vague 'rare'. I also replaced the abstract takeaway with a checked fact: Voyager 2 is still the only spacecraft to have visited Uranus and Neptune. That fact rests on Wikipedia and EarthSky; I could not find a NASA page saying it before my searches ran out.",
+  "evidence": [
+    {
+      "claim": "The outer planets line up like this only about once every 175 years",
+      "source": "NASA Science, Night Sky Network",
+      "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/novembers-night-sky-notes-light-day-away/",
+      "quote": "NASA's Voyager mission took advantage of a once-every-175-year alignment of the outer planets for a grand tour"
+    },
+    {
+      "claim": "The alignment occurs about once every 175 years (NASA history)",
+      "source": "NASA History Office, SP-4219, Chapter 11",
+      "url": "https://www.nasa.gov/history/SP-4219/Chapter11.html",
+      "quote": "The Grand Tour would take advantage of a once-every-175-year planetary alignment"
+    },
+    {
+      "claim": "Voyager 2 is still the only spacecraft to have visited Uranus and Neptune",
+      "source": "Wikipedia, List of missions to the outer planets",
+      "url": "https://en.m.wikipedia.org/wiki/List_of_missions_to_the_outer_planets",
+      "quote": "Only one spacecraft, Voyager 2, has visited Uranus and Neptune."
+    },
+    {
+      "claim": "Voyager 2 is still the only spacecraft to have visited Uranus and Neptune",
+      "source": "EarthSky",
+      "url": "https://earthsky.org/space/this-date-in-science-nasa-launched-voyager-2-space-probe/",
+      "quote": "Voyager 2 is still the only spacecraft to have visited the outer planets Uranus and Neptune."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 336,
+    "cacheWrite": 4597,
+    "cacheRead": 46093,
+    "output": 3761,
+    "searches": 2,
+    "usd": 0.138
+  }
+}

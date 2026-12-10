@@ -1,0 +1,72 @@
+{
+  "id": "pol-icj-two-election-bodies",
+  "topic": "pol",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Two UN bodies elect the same international judges",
+    "body": "The International Court of Justice has 15 judges with nine-year terms. Candidates need an absolute majority in both the UN General Assembly and the Security Council, which vote separately.",
+    "takeaway": "A candidate winning in one chamber still needs enough support in the other to take a seat.",
+    "source": "United Nations, Statute of the International Court of Justice, Articles 3 to 13",
+    "visual": "two separate groups of delegates seated in a formal assembly"
+  },
+  "after": {
+    "title": "A split between two UN votes left Britain off the World Court in 2017",
+    "body": "The International Court of Justice, or World Court, has 15 judges on nine-year terms. Each needs an absolute majority in both the UN General Assembly and the Security Council, voting separately. In 2017 the Assembly backed India's Dalveer Bhandari, the Council Britain's Christopher Greenwood, until Britain withdrew.",
+    "takeaway": "It left the court without a British judge for the first time since 1946. In these votes, the Council's permanent members have no veto.",
+    "source": "UN, ICJ Statute Articles 3 to 13; UN press release GA/11978, 2017; UK Foreign Affairs Committee",
+    "visual": "An empty high-backed judge's chair in the centre, a vast crowded assembly hall on one side and a small horseshoe council table on the other, a spotlight from above on the chair"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What does a World Court candidate need to be elected?",
+    "options": [
+      "Majorities in both the General Assembly and Security Council",
+      "A Security Council majority alone",
+      "Two-thirds of the General Assembly alone"
+    ],
+    "answer": 0
+  },
+  "changes": "The rule was right but the title was a label and the takeaway repeated the body. I kept the rule and added the 2017 Bhandari and Greenwood deadlock, which shows the two votes deciding a real outcome, plus the verified no-veto provision.",
+  "evidence": [
+    {
+      "claim": "In 2017 the Security Council backed Britain's Christopher Greenwood over India's Dalveer Bhandari",
+      "source": "Deccan Chronicle, 15 November 2017",
+      "url": "https://www.pressreader.com/india/deccan-chronicle/20171115/281526521344285",
+      "quote": "Greenwood of Britain received nine votes and Bhandari got five in the UN Security Council"
+    },
+    {
+      "claim": "In 2017 the General Assembly backed Dalveer Bhandari",
+      "source": "Lawfare, Arun M. Sukumar, 13 December 2017",
+      "url": "https://www.lawfaremedia.org/article/significance-dalveer-bhandaris-and-indias-recent-election-icj",
+      "quote": "Bhandari leading in all previous rounds of voting"
+    },
+    {
+      "claim": "Britain withdrew Greenwood after the deadlock",
+      "source": "United Nations press release GA/11978",
+      "url": "https://press.un.org/en/2017/ga11978.doc.htm",
+      "quote": "Greenwood had confirmed that his candidature for re-election to the Court should be withdrawn."
+    },
+    {
+      "claim": "The court was left without a British judge for the first time since 1946",
+      "source": "UK Parliament, Foreign Affairs Committee",
+      "url": "https://committees.parliament.uk/committee/78/foreign-affairs-committee/news/103324/loss-of-icj-judge-is-a-failure-of-uk-diplomacy/",
+      "quote": "without a UK judge for the first time since its creation in 1946"
+    },
+    {
+      "claim": "In these votes the Security Council's permanent members have no veto",
+      "source": "United Nations, Statute of the International Court of Justice, Article 10",
+      "url": "https://www.un.org/en/about-us/un-charter/statute-of-the-international-court-of-justice",
+      "quote": "shall be taken without any distinction between permanent and non-permanent members of the Security Council"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 12853,
+    "cacheRead": 105870,
+    "output": 5714,
+    "searches": 3,
+    "usd": 0.2521
+  }
+}

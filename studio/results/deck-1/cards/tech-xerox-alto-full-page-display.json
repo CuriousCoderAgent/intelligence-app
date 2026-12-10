@@ -1,0 +1,60 @@
+{
+  "id": "tech-xerox-alto-full-page-display",
+  "topic": "tech",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "The Xerox Alto put a page-shaped display on a desk",
+    "body": "Introduced as a research computer in 1973, the Alto used a portrait graphics display of 606 by 808 pixels. A mouse and keyboard let its user work with information shown on the screen.",
+    "takeaway": "A tall display suited documents that people already thought of as pages.",
+    "source": "Computer History Museum, Xerox Alto Source Code",
+    "visual": "an early desktop computer with a tall blank monochrome display and a wired mouse"
+  },
+  "after": {
+    "title": "The Xerox Alto's paper-shaped screen showed pages as they would print",
+    "body": "Introduced as a research computer in 1973, the Alto had a portrait screen of 606 by 808 dots that could show several fonts and italics, when most terminals showed 80 by 24 plain characters. Its editor, Bravo, is widely regarded as the first to show a page on screen exactly as it would print.",
+    "takeaway": "Xerox never sold the Alto. About 1,500 were built and used inside Xerox, at universities and at other sites.",
+    "source": "Computer History Museum, Xerox Alto Source Code and Revolution exhibit; IEEE Milestones",
+    "visual": "a tall monochrome screen on a desk showing a page of grey lines and a small picture, an identical printed sheet beside it, a wired mouse in front, daylight from a window at left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What could the Xerox Alto's Bravo editor show on its tall screen?",
+    "options": [
+      "A page exactly as it would print",
+      "A colour photograph of the user",
+      "Only 80 by 24 plain characters"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only said the screen was tall. It now explains why that mattered: dot-by-dot graphics and Bravo, widely regarded as the first editor to show a page exactly as it would print. The takeaway now adds a new fact, that Xerox never sold the Alto, instead of a guess about why the shape suited documents.",
+  "evidence": [
+    {
+      "claim": "The display could show several fonts and italics, when most terminals showed 80 by 24 plain characters",
+      "source": "Engineering and Technology History Wiki (IEEE Milestone: The Xerox Alto)",
+      "url": "https://ethw.org/Milestones:The_Xerox_Alto_Establishes_Personal_Networked_Computing,_1972-1983",
+      "quote": "bit-mapped with 606x808 pixels that allowed multiple fonts and type styles such as italics rather than the typical terminal that had an 80 by 24 character-only display"
+    },
+    {
+      "claim": "Bravo is widely regarded as the first editor to show a page on screen exactly as it would print",
+      "source": "Computer History Museum, Revolution exhibit",
+      "url": "https://www.computerhistory.org/revolution/input-output/14/347",
+      "quote": "BRAVO is widely regarded as the first WYSIWYG text editor, showing on the screen exactly how the page would appear when printed"
+    },
+    {
+      "claim": "Xerox never sold the Alto; about 1,500 were built and used inside Xerox, at universities and at other sites",
+      "source": "Computer History Museum, Xerox Alto Source Code",
+      "url": "https://computerhistory.org/blog/xerox-alto-source-code/",
+      "quote": "about 1500 of them were built and deployed throughout the Xerox Corporation, as well as at universities and other sites"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 310,
+    "cacheWrite": 9665,
+    "cacheRead": 50690,
+    "output": 3462,
+    "searches": 3,
+    "usd": 0.1691
+  }
+}

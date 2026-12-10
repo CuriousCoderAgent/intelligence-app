@@ -1,0 +1,78 @@
+{
+  "id": "tech-email-at-sign",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The @ in your email address was chosen in 1971",
+    "body": "Programmer Ray Tomlinson sent the first message between two computers on the ARPANET in 1971. He needed a symbol to separate the user's name from the machine's name and picked @ because it never appears in a person's name. He could not later remember what the message said.",
+    "takeaway": "A small choice made in an afternoon is now typed billions of times a day.",
+    "source": "Internet Hall of Fame",
+    "visual": "a bearded engineer at a 1970s teletype terminal between two room-sized computers joined by a single cable"
+  },
+  "after": {
+    "title": "The @ in email was picked in 1971 because it reads as at",
+    "body": "In late 1971 Ray Tomlinson, a programmer at the firm BBN, sent the first email between two computers over the ARPANET, the forerunner of the internet. The two machines sat side by side. To split a user's name from the machine's name he chose @, which appears in nobody's name and reads as at.",
+    "takeaway": "He later said the test messages were entirely forgettable, probably something like QWERTYUIOP, and that he had forgotten them.",
+    "source": "Internet Hall of Fame, 2012; EBSCO Research Starters; Wikipedia",
+    "visual": "two refrigerator-sized 1970s computers standing side by side in one room, a single short cable looping between them carrying a small glowing envelope, light from an overhead strip lamp"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why did Ray Tomlinson pick @ for email addresses in 1971?",
+    "options": [
+      "It is in nobody's name and reads as at",
+      "It was the only key left unused on teletypes",
+      "His employer used it as a company logo"
+    ],
+    "answer": 0
+  },
+  "changes": "Fixed the body, which wrongly called this the first message between ARPANET computers; it was the first network email. I added the verified detail that the two computers sat side by side and gave the reason for @ (it reads as at). The title now gives that reason, and the takeaway replaces an unverified generality with Tomlinson's own words about the forgotten first message.",
+  "evidence": [
+    {
+      "claim": "In late 1971 Tomlinson sent the first email between two computers that sat side by side",
+      "source": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/tomlinson-sends-first-e-mail/",
+      "quote": "Tomlinson, sometime in November or December of 1971, sent a test message between two computers that sat only a few feet apart."
+    },
+    {
+      "claim": "It was the first network email over the ARPANET; Tomlinson worked at BBN",
+      "source": "Wikipedia, Ray Tomlinson",
+      "url": "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+      "quote": "it was the first system able to send mail between users on different hosts connected to ARPANET"
+    },
+    {
+      "claim": "He chose @ because it appears in nobody's name and reads as at",
+      "source": "Internet Hall of Fame (Wired, 2012)",
+      "url": "https://www.internethalloffame.org/2012/07/30/meet-man-who-put-your-e-mail/",
+      "quote": "If every person had an '@' sign in their name, it wouldn't work too well."
+    },
+    {
+      "claim": "@ was chosen because it was not used in usernames and conveyed the intended meaning",
+      "source": "Wikipedia, Ray Tomlinson",
+      "url": "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+      "quote": "The symbol was chosen because it was not used in usernames or in TENEX programming, and it intuitively conveyed the intended meaning"
+    },
+    {
+      "claim": "He said the test messages were entirely forgettable, probably something like QWERTYUIOP",
+      "source": "Wikipedia, Ray Tomlinson",
+      "url": "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+      "quote": "The test messages were entirely forgettable and I have, therefore, forgotten them."
+    },
+    {
+      "claim": "The two machines sat side by side, at BBN in Cambridge",
+      "source": "Computer Timeline, Ray Tomlinson",
+      "url": "http://www.computer-timeline.com/timeline/ray-tomlinson/",
+      "quote": "sent between two machines, that were literally side by side"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 8992,
+    "cacheRead": 64642,
+    "output": 4231,
+    "searches": 3,
+    "usd": 0.1867
+  }
+}

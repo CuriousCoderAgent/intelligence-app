@@ -1,0 +1,41 @@
+{
+  "id": "pol-south-africa-three-capitals",
+  "topic": "pol",
+  "pack": "2026-11-capitals.json",
+  "before": {
+    "title": "South Africa has three official capitals",
+    "body": "South Africa divides its capital functions among three cities. The administration is based in Pretoria, Parliament sits in Cape Town, and the Supreme Court of Appeal sits in Bloemfontein, the judicial capital.",
+    "takeaway": "The country's highest court sits in a fourth city. The Constitutional Court is in Johannesburg.",
+    "source": "South African Government, South Africa at a glance",
+    "visual": "the columned facade of South Africa's Parliament in Cape Town, with Table Mountain behind it"
+  },
+  "after": {
+    "title": "South Africa has three official capitals",
+    "body": "South Africa divides its capital functions among three cities. The administration is based in Pretoria, Parliament sits in Cape Town, and the Supreme Court of Appeal sits in Bloemfontein, the judicial capital.",
+    "takeaway": "The country's highest court sits in a fourth city. The Constitutional Court is in Johannesburg.",
+    "source": "South African Government, South Africa at a glance",
+    "visual": "Three government buildings spaced far apart across a wide sunlit landscape: twin-towered sandstone offices, a columned parliament beneath a flat-topped mountain, and a courthouse between them, morning light from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Which South African city is the seat of Parliament?",
+    "options": [
+      "Cape Town",
+      "Pretoria",
+      "Johannesburg"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text alone: the title is a concrete surprise, the body backs it up and the takeaway adds a fourth-city twist. I only changed the visual so it shows all three seats of power instead of Parliament alone.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 316,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1403,
+    "searches": 0,
+    "usd": 0.0324
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "sci-wombat-cube-intestine",
+  "topic": "sci",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Wombats shape their cube-like droppings inside the intestine",
+    "body": "In 2021 investigators reported that stiff and soft sections of the bare-nosed wombat's intestine contract differently. Their study found that this variation helps mould the flat faces and corners before the droppings leave the body.",
+    "takeaway": "Repeated pressure from a soft tube can form corners without a square opening.",
+    "source": "Yang et al., Soft Matter (2021)",
+    "visual": "a bare-nosed wombat beside a small cube-shaped dropping in a patch of grass"
+  },
+  "after": {
+    "title": "Wombat droppings become cubes inside the gut, before they leave the body",
+    "body": "Dissecting bare-nosed wombats, a 2021 study found the cubes take shape within the last 17 percent of the intestine. The gut wall has stiff and soft sections; the researchers propose that the stiff parts contract faster than the soft ones, moulding flat faces and corners.",
+    "takeaway": "The wombat makes corners with no hard mould or square opening, only soft tissue squeezing unevenly.",
+    "source": "Yang et al., Soft Matter (2021)",
+    "visual": "a cutaway of a bare-nosed wombat's lower gut drawn as a soft pink tube, a neat row of small brown cubes forming inside it, warm light from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where do wombat droppings get their cube shape?",
+    "options": [
+      "Inside the intestine, before leaving the body",
+      "At a square-shaped exit opening",
+      "By drying into cubes after they land"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the surprise: the cube shape forms inside the gut. The body adds the paper's dissection finding (the last 17 percent of the intestine) and its proposed mechanism, framed as a proposal. The takeaway no longer just repeats the old abstract line, and the visual now shows the cubes forming inside the gut rather than a wombat next to a dropping.",
+  "evidence": [
+    {
+      "claim": "Dissecting bare-nosed wombats, the 2021 study found the cubes take shape within the last 17 percent of the intestine.",
+      "source": "Yang et al., Soft Matter 17(3), Royal Society of Chemistry (2021)",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2021/sm/d0sm01230k",
+      "quote": "Wombat dissections show that cubes are formed within the last 17 percent of the intestine."
+    },
+    {
+      "claim": "The researchers propose that the stiff parts of the gut wall contract faster than the soft ones, moulding the corners.",
+      "source": "PubMed record of Yang et al., Soft Matter (2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33289747/",
+      "quote": "The corners arise from faster contraction in the stiff regions and relatively slower movement in the center of the soft regions."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 318,
+    "cacheWrite": 6004,
+    "cacheRead": 25363,
+    "output": 3980,
+    "searches": 2,
+    "usd": 0.141
+  }
+}

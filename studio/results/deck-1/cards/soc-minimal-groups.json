@@ -1,0 +1,41 @@
+{
+  "id": "soc-minimal-groups",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "People favour their own group even when the group means nothing",
+    "body": "In 1971 schoolboys in Bristol were told they had been sorted by which of two painters they preferred. In fact the split was random. Asked to share out money, they gave more to their own group, and often chose to widen the gap over getting more in total.",
+    "takeaway": "It takes almost nothing to create us and them. Be wary of how easily a label becomes a loyalty.",
+    "source": "Tajfel, Billig, Bundy & Flament, European Journal of Social Psychology (1971)",
+    "visual": "two groups of schoolboys wearing badges of two different colours eyeing each other across a classroom"
+  },
+  "after": {
+    "title": "A random label was enough to make boys favour their own group, even at a cost",
+    "body": "In 1971 schoolboys in Bristol were told they had been sorted by which of two painters they preferred. In fact the split was random. Asked to share out money, they gave more to their own group, and often chose to widen the gap over getting more in total.",
+    "takeaway": "No shared history or real conflict was needed: a meaningless label alone was enough to start a rivalry.",
+    "source": "Tajfel, Billig, Bundy & Flament, European Journal of Social Psychology (1971)",
+    "visual": "A coin spinning in mid-air above a school desk, two small groups of boys in contrasting colours on either side each guarding a pile of coins, light falling from a high classroom window"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the 1971 Bristol study, how were the schoolboys actually split into two groups?",
+    "options": [
+      "At random",
+      "By which painter they preferred",
+      "By their exam results"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title to state the random split and the cost from the body, rather than a general claim. Replaced the takeaway, which repeated the title and gave advice, with a consequence. Made the visual show that the groups were random. Body and source unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 341,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2707,
+    "searches": 0,
+    "usd": 0.0586
+  }
+}

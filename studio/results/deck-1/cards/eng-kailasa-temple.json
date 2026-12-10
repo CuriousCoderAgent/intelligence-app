@@ -1,0 +1,41 @@
+{
+  "id": "eng-kailasa-temple",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A temple at Ellora was carved downward from a single rock",
+    "body": "The Kailasa temple in Maharashtra was not built up from blocks. In the 8th century workers cut into a basalt hillside from the top and removed the rock around and inside the temple, by one estimate 200,000 tonnes of it. A mistake could not be patched.",
+    "takeaway": "It is among the largest structures in the world carved from one piece of stone.",
+    "source": "UNESCO World Heritage Centre; Archaeological Survey of India",
+    "visual": "a monumental rock-cut temple with carved towers and elephants standing in a pit hewn out of a dark basalt cliff"
+  },
+  "after": {
+    "title": "A temple at Ellora was carved downward from a single rock",
+    "body": "The Kailasa temple in Maharashtra was not built up from blocks. In the 8th century workers cut into a basalt hillside from the top and removed the rock around and inside the temple, by one estimate 200,000 tonnes of it. A mistake could not be patched.",
+    "takeaway": "It is among the largest structures in the world carved from one piece of stone.",
+    "source": "UNESCO World Heritage Centre; Archaeological Survey of India",
+    "visual": "view from the rim of a dark basalt cliff looking down into a deep rectangular pit, where a towered temple with carved elephants stands free, still joined to the rock at its base, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "How was the Kailasa temple at Ellora made?",
+    "options": [
+      "Carved downward from a single rock",
+      "Built up from cut stone blocks",
+      "Cast from poured lime concrete"
+    ],
+    "answer": 0
+  },
+  "changes": "I kept the card as it was. The title states the surprise plainly, the body supports it with specifics and the takeaway adds a second fact. I only changed the picture brief so it shows the top-down carving, a temple standing free inside a pit cut into the hill, instead of just a rock-cut temple.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 348,
+    "cacheWrite": 2598,
+    "cacheRead": 25267,
+    "output": 2167,
+    "searches": 2,
+    "usd": 0.0878
+  }
+}

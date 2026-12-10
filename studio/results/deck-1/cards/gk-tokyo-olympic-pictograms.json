@@ -1,0 +1,84 @@
+{
+  "id": "gk-tokyo-olympic-pictograms",
+  "topic": "gk",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "Tokyo 1964 gave Olympic sports a shared visual language",
+    "body": "At the 1964 Olympics in Tokyo, designers standardised the little pictures used to identify sports and services. They reduced familiar actions to simple shapes that visitors could recognise across languages.",
+    "takeaway": "The same approach works for wayfinding when readers have only a glance to find what they need.",
+    "source": "International Olympic Committee, Olympic Games Marks",
+    "visual": "a silhouetted runner clearing a hurdle against an empty stadium backdrop"
+  },
+  "after": {
+    "title": "Every Olympic host since Tokyo 1964 has drawn its own sport pictograms",
+    "body": "Earlier Games sometimes used pictures for sports, but Tokyo 1964 built the first coordinated system: 20 sports silhouettes by Yamashita Yoshiro and 39 facility symbols from a team led by Tanaka Ikko, so visitors who read no Japanese could find their way. Western-style toilets and showers were among the hardest to draw.",
+    "takeaway": "Otl Aicher, designer of the Munich 1972 Games, consulted Tokyo's design director and based his famous stick figures partly on the 1964 set.",
+    "source": "Japan House London, 2025; Olympic Games Museum; Wikipedia on Otl Aicher",
+    "visual": "a single white stick-figure swimmer on a bold square tile, beside a second tile with a simple shower symbol, lit flat from above against a deep red background"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many sports pictograms did Tokyo 1964 design for its coordinated system?",
+    "options": [
+      "20",
+      "5",
+      "200"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only said pictograms were standardised. I rebuilt it around verified specifics: the first coordinated system, the 20 sports and 39 facility symbols and who designed them, and the hard-to-draw toilets. The title now states the lasting result, the takeaway adds the Munich 1972 connection, and the source line now credits Japan House and Wikipedia. I left out the claim that Tokyo invented the toilet sign because I could only find it quoted in a design magazine.",
+  "evidence": [
+    {
+      "claim": "Earlier Games sometimes used pictures for sports, but Tokyo 1964 built the first coordinated system",
+      "source": "Japan House London",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/designing-for-the-world-japanese-pictograms-at-the-tokyo-1964-olympics/",
+      "quote": "While earlier Olympic Games occasionally used images to identify sports, Tokyo 1964 marked the debut of the first coordinated system of sports pictograms."
+    },
+    {
+      "claim": "20 sports silhouettes by Yamashita Yoshiro",
+      "source": "Japan House London",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/designing-for-the-world-japanese-pictograms-at-the-tokyo-1964-olympics/",
+      "quote": "Yamashita developed a coordinated set of 20 sports pictograms."
+    },
+    {
+      "claim": "facility symbols from a team led by Tanaka Ikko, so visitors could find their way",
+      "source": "Japan House London",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/designing-for-the-world-japanese-pictograms-at-the-tokyo-1964-olympics/",
+      "quote": "Tanaka Ikko ... oversaw the creation of facility pictograms that allowed both athletes and spectators to find their way around with ease."
+    },
+    {
+      "claim": "39 facility symbols",
+      "source": "Typeroom (design magazine; a Substack essay attributes the same count to IOC records)",
+      "url": "https://www.typeroom.eu/tokyo-1964-the-emblem-the-posters-the-pictograms-and-the-film-that-changed-olympics-forever",
+      "quote": "the team created 39 facilities pictograms, while Yamashita's 20 sports symbols helped visitors seek out specific events."
+    },
+    {
+      "claim": "Western-style toilets and showers were among the hardest to draw",
+      "source": "Japan House London",
+      "url": "https://www.japanhouselondon.uk/read-and-watch/designing-for-the-world-japanese-pictograms-at-the-tokyo-1964-olympics/",
+      "quote": "several pictograms such as showers and western-style toilets proved particularly challenging."
+    },
+    {
+      "claim": "Every Olympic host since Tokyo 1964 has drawn its own sport pictograms",
+      "source": "Japan House London exhibition guide, 2025",
+      "url": "https://assets.japanhouselondon.uk/production/uploads/2025/11/Pictograms_Large-Print-Guide_Digital-use-FINAL.pdf",
+      "quote": "with every subsequent Olympic host city creating its own custom pictograms."
+    },
+    {
+      "claim": "Otl Aicher consulted Tokyo's design director and based his Munich 1972 pictograms partly on the 1964 set",
+      "source": "Wikipedia, Otl Aicher",
+      "url": "https://en.wikipedia.org/wiki/Otl_Aicher",
+      "quote": "Basing his work in part on iconography for the 1964 Games, Aicher created a set of pictograms"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 331,
+    "cacheWrite": 11795,
+    "cacheRead": 73698,
+    "output": 5223,
+    "searches": 3,
+    "usd": 0.2242
+  }
+}

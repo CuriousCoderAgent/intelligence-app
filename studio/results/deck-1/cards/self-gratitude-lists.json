@@ -1,0 +1,78 @@
+{
+  "id": "self-gratitude-lists",
+  "topic": "self",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Writing down what you are grateful for changed how people felt",
+    "body": "For ten weeks, one group of students listed five things each week that they were grateful for, and another listed five hassles. The gratitude group ended up more optimistic, reported fewer physical complaints, and exercised about an hour and a half more per week.",
+    "takeaway": "Once a week was enough in this study. The habit works by changing what you notice.",
+    "source": "Emmons & McCullough, Journal of Personality and Social Psychology (2003)",
+    "visual": "an open notebook with a short handwritten list on a windowsill at sunrise, a cup of tea steaming beside it"
+  },
+  "after": {
+    "title": "Students who counted blessings weekly felt better than those who counted hassles",
+    "body": "For ten weeks, students wrote five things a week they were grateful for, five hassles, or ordinary events. The gratitude group grew more optimistic, reported fewer physical complaints and exercised nearly 1.5 hours a week more than the hassles group, with the events group in between.",
+    "takeaway": "Reviews pooling over 20 later studies found the benefit real but small, and smaller still against neutral writing tasks.",
+    "source": "Emmons and McCullough, J Pers Soc Psychol (2003); Davis et al. (2016); Cregg and Cheavens (2021)",
+    "visual": "an open notebook with a short handwritten list on a windowsill at sunrise, a pair of laced running shoes beside it, warm light falling from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the ten-week study, which group exercised the most?",
+    "options": [
+      "Those listing things they were grateful for",
+      "Those listing hassles",
+      "Those listing ordinary events"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the study's third group, which listed ordinary events, so readers know the 1.5 hour exercise gap was measured against the hassles group only. I replaced the takeaway's unsupported claim about how the habit works with what later reviews of many studies found: the effect is real but small. The title now states the comparison exactly.",
+  "evidence": [
+    {
+      "claim": "The study had a third group listing ordinary life events",
+      "source": "Emmons and McCullough, Journal of Personality and Social Psychology (2003)",
+      "url": "https://emmons.faculty.ucdavis.edu/wp-content/uploads/sites/90/2015/08/2003_2-Emmons_McCullough_2003_JPSP.pdf",
+      "quote": "In addition to the listing of blessings, hassles, or life events, the weekly form included ratings"
+    },
+    {
+      "claim": "Gratitude group exercised nearly 1.5 hours a week more than the hassles group",
+      "source": "Emmons and McCullough, Journal of Personality and Social Psychology (2003)",
+      "url": "https://emmons.faculty.ucdavis.edu/wp-content/uploads/sites/90/2015/08/2003_2-Emmons_McCullough_2003_JPSP.pdf",
+      "quote": "spent significantly more time exercising (nearly 1.5 hr more per week) than those in the hassles condition"
+    },
+    {
+      "claim": "The events group's exercise fell between the other two groups",
+      "source": "Emmons and McCullough, Journal of Personality and Social Psychology (2003), Table 2",
+      "url": "https://emmons.faculty.ucdavis.edu/wp-content/uploads/sites/90/2015/08/2003_2-Emmons_McCullough_2003_JPSP.pdf",
+      "quote": "Hours of exercise | 4.35a | 3.01b | 3.74a"
+    },
+    {
+      "claim": "Later reviews pooling over 20 studies found a real but small benefit",
+      "source": "Cregg and Cheavens, Journal of Happiness Studies (2021)",
+      "url": "https://www.semanticscholar.org/paper/Gratitude-Interventions:-Effective-Self-help-A-of-Cregg-Cheavens/cc4f096cc8138711920eabf30d9311929d2df577",
+      "quote": "we examined the efficacy of gratitude interventions (k = 27, N = 3675)... Gratitude interventions had a small effect"
+    },
+    {
+      "claim": "The benefit is smaller against neutral writing tasks",
+      "source": "Davis et al., Journal of Counseling Psychology (2016)",
+      "url": "https://www.semanticscholar.org/paper/Thankful-for-the-little-things:-A-meta-analysis-of-Davis-Choe/a5192dd800bc3c83774badb77844a2258f954282",
+      "quote": "gratitude interventions outperformed an activity-matched comparison (d = .14; 95% CI [.01, .27]; k = 18)"
+    },
+    {
+      "claim": "The benefit is smaller against active tasks than against no-task controls",
+      "source": "Cregg and Cheavens, Journal of Happiness Studies (2021)",
+      "url": "https://www.semanticscholar.org/paper/Gratitude-Interventions:-Effective-Self-help-A-of-Cregg-Cheavens/cc4f096cc8138711920eabf30d9311929d2df577",
+      "quote": "effect sizes were larger for studies using waitlist, rather than active, control conditions"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 345,
+    "cacheWrite": 15109,
+    "cacheRead": 86105,
+    "output": 6243,
+    "searches": 3,
+    "usd": 0.2662
+  }
+}

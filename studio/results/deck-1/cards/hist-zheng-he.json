@@ -1,0 +1,54 @@
+{
+  "id": "hist-zheng-he",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "China sent giant fleets to Africa before Columbus was born",
+    "body": "Between 1405 and 1433 the admiral Zheng He led seven voyages for the Ming emperor, with hundreds of ships and about 27,000 men. They reached India, Arabia and the coast of East Africa. Then the court ended the voyages and let the fleet decay.",
+    "takeaway": "A state can abandon a lead it holds. Why China turned inward is still debated by historians.",
+    "source": "Edward Dreyer, Zheng He: China and the Oceans in the Early Ming Dynasty (2007)",
+    "visual": "an enormous many-masted Chinese treasure ship with red sails towering over smaller vessels on a calm tropical sea"
+  },
+  "after": {
+    "title": "China sent giant fleets to Africa before Columbus was born",
+    "body": "Between 1405 and 1433 the admiral Zheng He led seven voyages for the Ming emperor, with hundreds of ships and about 27,000 men. They reached India, Arabia and the coast of East Africa. Then the court ended the voyages and let the fleet decay.",
+    "takeaway": "After meeting the fleet in 1414, Malindi, in today's Kenya, sent China a giraffe, then another with a zebra and an oryx.",
+    "source": "Edward Dreyer, Zheng He: China and the Oceans in the Early Ming Dynasty (2007)",
+    "visual": "a towering many-masted Chinese treasure ship with red sails anchored off a palm-lined East African shore, small wooden dhows beside it, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which coast did Zheng He's fleets reach before Columbus was born?",
+    "options": [
+      "East Africa",
+      "The Americas",
+      "Australia"
+    ],
+    "answer": 0
+  },
+  "changes": "The title and body were already strong and are unchanged. I replaced the abstract takeaway with a verified second fact, the giraffes Malindi sent to China, and changed the picture to show the fleet off Africa. That new fact is why the evidence list isn't empty.",
+  "evidence": [
+    {
+      "claim": "In 1414 part of Zheng He's fleet met envoys from Malindi, in today's Kenya",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china",
+      "quote": "in 1414 they met envoys from the African coastal state of Malindi (now part of Kenya)"
+    },
+    {
+      "claim": "Malindi sent China a giraffe, then another with a zebra and an oryx",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china",
+      "quote": "A year later, Malindi sent another giraffe to China, along with a zebra and an oryx."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 372,
+    "cacheWrite": 6704,
+    "cacheRead": 53642,
+    "output": 4290,
+    "searches": 3,
+    "usd": 0.1723
+  }
+}

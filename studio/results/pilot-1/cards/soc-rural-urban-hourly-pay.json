@@ -1,0 +1,38 @@
+{
+  "id": "soc-rural-urban-hourly-pay",
+  "topic": "soc",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Rural workers earned less per hour in a study of 58 countries",
+    "body": "An International Labour Organization study published in 2024 compared rural and urban workers across 58 countries. Rural workers earned about 24% less per hour on average. Differences in education, experience and occupation explained roughly half the gap.",
+    "takeaway": "Where people work can mark a difference in earnings that comparing job titles alone will miss.",
+    "source": "Ananian and Dellaferrera, International Labour Organization Working Paper 107 (2024)",
+    "visual": "a rural workshop at the edge of a road leading towards a distant city"
+  },
+  "after": {
+    "title": "Across 58 countries, half the rural pay gap is unexplained by skills or job",
+    "body": "An International Labour Organization study published in 2024 compared rural and urban workers across 58 countries. Rural workers earned about 24% less per hour on average. Differences in education, experience and occupation explained roughly half the gap.",
+    "takeaway": "A rural worker with the same schooling, experience and type of job as a city worker is still paid less on average.",
+    "source": "Ananian and Dellaferrera, International Labour Organization Working Paper 107 (2024)",
+    "visual": "Two identical carpenters at matching workbenches split down the middle, one backed by fields and one by tower blocks, the city side's stack of coins clearly taller, soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "changes": "The title now leads with the card's real surprise, that half the 24 per cent gap is left after accounting for education, experience and occupation, and the takeaway spells out what that means for two workers with the same profile. Body and source are unchanged and match the ILO's own summary; the visual now shows equal workers paid unequally rather than just a rural scene.",
+  "evidence": [],
+  "drawing": {
+    "characters": 7585,
+    "shapes": 105,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 606,
+    "cacheWrite": 11896,
+    "cacheRead": 52412,
+    "output": 12449,
+    "searches": 2,
+    "usd": 0.3518
+  }
+}

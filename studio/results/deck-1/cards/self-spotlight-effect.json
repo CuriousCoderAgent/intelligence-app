@@ -1,0 +1,41 @@
+{
+  "id": "self-spotlight-effect",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "People notice you far less than you think",
+    "body": "Students were asked to walk into a room of classmates wearing an embarrassing T-shirt. They guessed that about half the room had noticed it. In fact about a quarter had. Psychologists call the gap the spotlight effect.",
+    "takeaway": "Most people are busy thinking about themselves. Your mistakes are less visible than they feel.",
+    "source": "Gilovich, Medvec & Savitsky, Journal of Personality and Social Psychology (2000)",
+    "visual": "a figure standing under an imagined spotlight in a busy room where everyone else is absorbed in their own small pools of light"
+  },
+  "after": {
+    "title": "Students in an embarrassing T-shirt thought twice as many people noticed",
+    "body": "Students were asked to walk into a room of classmates wearing an embarrassing T-shirt. They guessed that about half the room had noticed it. In fact about a quarter had. Psychologists call the gap the spotlight effect.",
+    "takeaway": "The feeling of being watched was a poor guide to who was watching: it doubled the real audience.",
+    "source": "Gilovich, Medvec & Savitsky, Journal of Personality and Social Psychology (2000)",
+    "visual": "a student in a bright yellow T-shirt standing in a doorway under a huge white spotlight beam from above, while most of the people seated at desks keep their heads down over their work"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the embarrassing T-shirt study, about what share of the room actually noticed the shirt?",
+    "options": [
+      "About a quarter",
+      "About half",
+      "Nearly everyone"
+    ],
+    "answer": 0
+  },
+  "changes": "The body and source are accurate and unchanged. The title now gives the study's concrete finding (twice as many people expected as noticed) instead of a broad claim about everyone. The takeaway now draws a conclusion from the numbers rather than adding an unsupported explanation, and the visual shows the gap rather than only the topic.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 341,
+    "cacheWrite": 4142,
+    "cacheRead": 24883,
+    "output": 2529,
+    "searches": 2,
+    "usd": 0.1026
+  }
+}

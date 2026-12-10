@@ -1,0 +1,41 @@
+{
+  "id": "gk-lego-tyres",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The world's biggest tyre maker is a toy company",
+    "body": "Counted by number, LEGO produces more tyres than any other company: over 300 million a year, all of them tiny. Guinness World Records confirmed the title in 2011. The company made its first rubber tyre in 1962.",
+    "takeaway": "How you count decides who wins. By weight or value, LEGO is nowhere near the top.",
+    "source": "Guinness World Records (2011)",
+    "visual": "a mountain of tiny black toy tyres pouring from a factory chute, one full-size car tyre standing beside it for scale"
+  },
+  "after": {
+    "title": "LEGO makes more tyres each year than any car tyre company",
+    "body": "Counted by number, LEGO produces more tyres than any other company: over 300 million a year, all of them tiny. Guinness World Records confirmed the title in 2011. The company made its first rubber tyre in 1962.",
+    "takeaway": "How you count decides who wins. By weight or value, LEGO is nowhere near the top.",
+    "source": "Guinness World Records (2011)",
+    "visual": "a towering heap of tiny black toy tyres spilling from a factory chute, a single full-size car tyre standing small beside it, warm light falling from a high factory window on the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Counted by number of tyres made each year, which company is the world's largest tyre maker?",
+    "options": [
+      "LEGO",
+      "Michelin",
+      "Bridgestone"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said 'biggest', which sounds like size or sales and misleads anyone who reads only the title. The new title says LEGO makes more tyres. I checked the body's facts against Guinness and LEGO and left them, the takeaway and the source unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 3307,
+    "cacheRead": 34256,
+    "output": 1979,
+    "searches": 2,
+    "usd": 0.0911
+  }
+}

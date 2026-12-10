@@ -1,0 +1,41 @@
+{
+  "id": "sci-ocean-sound-channel",
+  "topic": "sci",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "The ocean can bend sound back toward a hidden channel",
+    "body": "At some depths, sound moves more slowly than in the water above and below. Sound waves bend towards that slower layer, trapping some of the sound in a band called the SOFAR channel.",
+    "takeaway": "An underwater signal can reach distant listeners because the sea itself guides it.",
+    "source": "NOAA Ocean Service, What Is SOFAR?",
+    "visual": "a hydrophone suspended deep in a dark open ocean"
+  },
+  "after": {
+    "title": "Sound in the sea bends towards the layer where it moves slowest",
+    "body": "At some depths, sound moves more slowly than in the water above and below. Sound waves bend towards that slower layer, trapping some of the sound in a band called the SOFAR channel.",
+    "takeaway": "Sound caught in the channel is steered back each time it strays, so a signal can carry to listeners far away.",
+    "source": "NOAA Ocean Service, What Is SOFAR?",
+    "visual": "a cross-section of deep blue ocean with a darker band across the middle, wavy sound paths curving back into the band whenever they drift up or down, faint light from the surface above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the ocean, towards which layer of water do sound waves bend?",
+    "options": [
+      "The layer where sound moves slowest",
+      "The warm layer at the surface",
+      "The water just above the sea floor"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title around the body's surprising point, that sound bends towards the slowest layer, and made the takeaway explain why sound carries far. Body and source are unchanged. The body is thin because it has no distances, depths or history, but the web search failed so I added no facts. Please re-run this card when search works so it can be deepened.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 297,
+    "cacheWrite": 8993,
+    "cacheRead": 16272,
+    "output": 2222,
+    "searches": 1,
+    "usd": 0.1071
+  }
+}

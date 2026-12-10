@@ -1,0 +1,41 @@
+{
+  "id": "gk-arabic-coffee-refill",
+  "topic": "gk",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "A shake of the cup can decline more Arabic coffee",
+    "body": "In the Arabic coffee traditions listed by UNESCO, hosts serve older people and guests before others. A guest may signal that they have had enough by shaking the small cup.",
+    "takeaway": "The cup itself carries a social signal, so a guest can end the exchange without interrupting conversation.",
+    "source": "UNESCO Intangible Cultural Heritage, Arabic Coffee, a Symbol of Generosity",
+    "visual": "a guest gently tilting a small handleless coffee cup beside a brass pot"
+  },
+  "after": {
+    "title": "A shake of the cup can decline more Arabic coffee",
+    "body": "In the Arabic coffee traditions listed by UNESCO, hosts serve older people and guests before others. A guest may signal that they have had enough by shaking the small cup.",
+    "takeaway": "The cup itself carries a social signal, so a guest can end the exchange without interrupting conversation.",
+    "source": "UNESCO Intangible Cultural Heritage, Arabic Coffee, a Symbol of Generosity",
+    "visual": "a guest's hand gently shaking a small handleless coffee cup side to side, short motion lines around it, a host's long-spouted brass pot held poised to pour, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "In Arabic coffee tradition, how can a guest signal they have had enough?",
+    "options": [
+      "By shaking the small cup",
+      "By turning the cup upside down",
+      "By placing a hand over the pot"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title, body, takeaway and source as they were because the card is already concrete and accurate. I only rewrote the picture brief: it asked for the cup to be tilted, which looks like drinking, so now it shows the shake that the card is about.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 2447,
+    "cacheRead": 24509,
+    "output": 1580,
+    "searches": 1,
+    "usd": 0.065
+  }
+}

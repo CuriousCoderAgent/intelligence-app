@@ -1,0 +1,60 @@
+{
+  "id": "gk-chhau-mask-styles",
+  "topic": "gk",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Two of the three main Chhau styles use masks",
+    "body": "The eastern Indian dance tradition of Chhau has styles from Seraikella, Purulia and Mayurbhanj. Dancers wear masks in the first two styles. Mayurbhanj Chhau is performed with the face uncovered.",
+    "takeaway": "A shared dance tradition can tell related stories using different ways of showing character.",
+    "source": "UNESCO Intangible Cultural Heritage, Chhau Dance (2010)",
+    "visual": "a brightly painted Chhau mask resting on a wooden stand"
+  },
+  "after": {
+    "title": "One of India's three Chhau dance styles is danced with bare faces",
+    "body": "Chhau, a dance from eastern India, enacts episodes from the Mahabharata and Ramayana and grew out of local dance and martial practices. Of its three styles, from Seraikella, Purulia and Mayurbhanj, dancers wear masks in the first two. Mayurbhanj Chhau is performed with the face uncovered.",
+    "takeaway": "The martial roots still show: the two masked styles include mock combat moves, called khel.",
+    "source": "UNESCO Intangible Cultural Heritage, Chhau Dance (2010); Wikipedia, Chhau",
+    "visual": "A Chhau dancer mid-leap with a bare face, a brightly painted mask held out at arm's length beside him, warm festival torchlight from the left against a dark night sky"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which of the three Chhau dance styles is performed without masks?",
+    "options": [
+      "Mayurbhanj",
+      "Purulia",
+      "Seraikella"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the surprise, the one Chhau style danced without masks. The body adds UNESCO's facts on the epics and martial origins, and the abstract takeaway is replaced with a fact about khel combat moves.",
+  "evidence": [
+    {
+      "claim": "Chhau enacts episodes from the Mahabharata and Ramayana",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/chhau-dance-00337",
+      "quote": "enacts episodes from epics including the Mahabharata and Ramayana, local folklore and abstract themes"
+    },
+    {
+      "claim": "Chhau grew out of local dance and martial practices",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/chhau-dance-00337",
+      "quote": "Its origin is traceable to indigenous forms of dance and martial practices."
+    },
+    {
+      "claim": "The two masked styles include mock combat moves called khel",
+      "source": "Wikipedia, Chhau",
+      "url": "https://en.wikipedia.org/wiki/Chhau",
+      "quote": "The two styles of Chhau dance that use masks ... employing mock combat techniques (called khel)"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 5969,
+    "cacheRead": 45566,
+    "output": 3668,
+    "searches": 2,
+    "usd": 0.1428
+  }
+}

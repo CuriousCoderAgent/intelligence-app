@@ -1,0 +1,41 @@
+{
+  "id": "tech-qr-code",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The QR code was invented to track car parts",
+    "body": "Masahiro Hara designed it in 1994 at Denso Wave, a Toyota supplier, because barcodes held too little and scanned too slowly. The three corner squares let a scanner find it at any angle. Built-in error correction means a code can still be read with up to 30% of it damaged.",
+    "takeaway": "Denso chose not to enforce its patent, which is why QR codes are free to use everywhere.",
+    "source": "Denso Wave Incorporated",
+    "visual": "a factory conveyor of car components each tagged with a small square mosaic label, a scanner beam sweeping over them"
+  },
+  "after": {
+    "title": "The QR code was invented to track car parts",
+    "body": "Masahiro Hara designed it in 1994 at Denso Wave, a Toyota supplier, because barcodes held too little and scanned too slowly. The three corner squares let a scanner find it at any angle. Built-in error correction means a code can still be read with up to 30% of it damaged.",
+    "takeaway": "Denso chose not to enforce its patent, which is why QR codes are free to use everywhere.",
+    "source": "Denso Wave Incorporated",
+    "visual": "a single car gear on a factory conveyor in the centre, tagged with a square mosaic label with three corner squares, more parts receding behind, a red scanner beam falling on it from above"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What was the QR code first invented to do?",
+    "options": [
+      "Track car parts",
+      "Sell train tickets",
+      "Label supermarket food"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card unchanged apart from a sharper picture brief, because the card was already strong. Searches failed, so two things are flagged for you, not fixed: Denso Wave probably only became a separate company in about 2001 (in 1994 the work was likely done inside Denso), and 30% should be written as 30 per cent.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 1392,
+    "cacheRead": 24622,
+    "output": 1946,
+    "searches": 2,
+    "usd": 0.0771
+  }
+}

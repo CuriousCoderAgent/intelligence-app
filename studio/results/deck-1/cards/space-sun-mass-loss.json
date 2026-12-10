@@ -1,0 +1,41 @@
+{
+  "id": "space-sun-mass-loss",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Sun turns four million tonnes of itself into energy every second",
+    "body": "In the Sun's core, hydrogen nuclei fuse into helium, and a little mass becomes energy. That adds up to roughly 4 million tonnes a second. The Sun is so large, holding 99.86% of the solar system's mass, that it has enough fuel for about 5 billion more years.",
+    "takeaway": "All the sunlight Earth receives is a tiny sliver of that output, less than one part in two billion.",
+    "source": "NASA Goddard Space Flight Center",
+    "visual": "the blazing surface of the Sun with arcs of plasma leaping from it, a tiny dot of a planet far to one side"
+  },
+  "after": {
+    "title": "The Sun turns four million tonnes of itself into energy every second",
+    "body": "In the Sun's core, hydrogen nuclei fuse into helium, and a little mass becomes energy. That adds up to roughly 4 million tonnes a second. The Sun is so large, holding 99.86% of the solar system's mass, that it has enough fuel for about 5 billion more years.",
+    "takeaway": "All the sunlight Earth receives is a tiny sliver of that output, less than one part in two billion.",
+    "source": "NASA Goddard Space Flight Center",
+    "visual": "the blazing Sun filling the left of the frame with arcs of plasma, its light pouring outward in every direction, and far to the right a pinhead Earth catching one thin ray"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Roughly how much of its own mass does the Sun turn into energy every second?",
+    "options": [
+      "About 4 million tonnes",
+      "About 4 thousand tonnes",
+      "About 4 billion tonnes"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title, body, takeaway and source unchanged because the card is already concrete, accurate and self-contained. I only rewrote the visual brief so it shows how little of the Sun's light reaches Earth and says where the light comes from.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 354,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1447,
+    "searches": 0,
+    "usd": 0.0335
+  }
+}

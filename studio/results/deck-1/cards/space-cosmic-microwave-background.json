@@ -1,0 +1,41 @@
+{
+  "id": "space-cosmic-microwave-background",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The echo of the Big Bang was first mistaken for pigeon droppings",
+    "body": "In 1964 Arno Penzias and Robert Wilson could not get rid of a faint hiss in their radio antenna. They even scrubbed out the pigeon nests inside it. The hiss was the cosmic microwave background, light released about 380,000 years after the universe began.",
+    "takeaway": "It won them the 1978 Nobel Prize and remains the strongest evidence that the universe had a hot, dense beginning.",
+    "source": "Penzias & Wilson, Astrophysical Journal (1965)",
+    "visual": "two engineers beside a huge horn-shaped radio antenna on a hillside, a pair of pigeons perched on its rim"
+  },
+  "after": {
+    "title": "The Big Bang's afterglow was first blamed on pigeons",
+    "body": "In 1964 Arno Penzias and Robert Wilson could not get rid of a faint hiss in their radio antenna. They even scrubbed out the pigeon nests inside it. The hiss was the cosmic microwave background, light released about 380,000 years after the universe began.",
+    "takeaway": "It won them the 1978 Nobel Prize and remains the strongest evidence that the universe had a hot, dense beginning.",
+    "source": "Penzias & Wilson, Astrophysical Journal (1965)",
+    "visual": "a giant horn-shaped radio antenna on a grassy hilltop at dusk, two small figures with brooms at its open mouth, pigeons flapping away, the whole sky behind glowing a faint even orange"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What turned out to be causing the faint hiss in Penzias and Wilson's antenna?",
+    "options": [
+      "Light from the early universe",
+      "Pigeons nesting inside it",
+      "A nearby radio station"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said the signal was mistaken for pigeon droppings, but the scientists only suspected the birds were causing the noise, and the body mentions nests, not droppings. The new title is accurate and matches the body. The picture now shows the cleaning and the glow they were actually hearing. Body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 371,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2166,
+    "searches": 0,
+    "usd": 0.0479
+  }
+}

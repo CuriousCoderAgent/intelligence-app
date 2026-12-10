@@ -1,0 +1,66 @@
+{
+  "id": "math-square-triangular-36",
+  "topic": "math",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Thirty-six dots can make a square or a solid triangle",
+    "body": "A square array with six dots on each side uses 36 dots. A triangle with rows of one, two and so on up to eight dots also uses 36. Mathematicians call this a square triangular number.",
+    "takeaway": "Numbers can share two geometric patterns, even when the shapes are built in very different ways.",
+    "source": "Wolfram MathWorld, Square Triangular Number",
+    "visual": "two arrangements of small stones, one in a square and one in a filled triangle"
+  },
+  "after": {
+    "title": "36 dots fill both a square and a triangle; the next number that does is 1225",
+    "body": "Set 36 dots out six by six and they make a square; set them in rows of one, two, three and so on up to eight and they make a triangle. Numbers that do both are rare: after 1 and 36 come 1225 (35 by 35, or 49 rows) and then 41616.",
+    "takeaway": "They never run out. Leonhard Euler found a formula for every one of them in 1778.",
+    "source": "Wolfram MathWorld, Triangular Number; Wikipedia, Square triangular number",
+    "visual": "One heap of identical round pebbles in the centre, spilling into a neat six-by-six square on the left and an eight-row filled triangle on the right, soft light from the top left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "After 36, what is the next number of dots that can make both a square and a triangle?",
+    "options": [
+      "1225",
+      "100",
+      "49"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now says how rare these numbers are (1225 is next after 36, then 41616), and the abstract takeaway is replaced with Euler's 1778 formula and the fact that they never run out. The title now names the surprise instead of describing the subject.",
+  "evidence": [
+    {
+      "claim": "After 1 and 36 the next square triangular numbers are 1225 and then 41616",
+      "source": "Wolfram MathWorld, Triangular Number",
+      "url": "https://mathworld.wolfram.com/TriangularNumber.html",
+      "quote": "The positive numbers 1, 36, 1225, 41616, 1413721, 48024900"
+    },
+    {
+      "claim": "1225 is 35 by 35, or a triangle of 49 rows",
+      "source": "Wikiwand mirror of Wikipedia, Square triangular number",
+      "url": "https://www.wikiwand.com/en/Square_triangular_number",
+      "quote": "| 1225 | 35 | 49 |"
+    },
+    {
+      "claim": "Leonhard Euler found a formula for every square triangular number in 1778",
+      "source": "Wikiwand mirror of Wikipedia, Square triangular number",
+      "url": "https://www.wikiwand.com/en/articles/Square_triangular_number",
+      "quote": "In 1778 Leonhard Euler determined the explicit formula"
+    },
+    {
+      "claim": "Square triangular numbers never run out",
+      "source": "Wikiwand mirror of Wikipedia, Square triangular number",
+      "url": "https://www.wikiwand.com/en/articles/Square_triangular_number",
+      "quote": "Hence there are infinitely many solutions to any Pell equation for which there is one non-trivial one"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 307,
+    "cacheWrite": 8153,
+    "cacheRead": 39342,
+    "output": 3365,
+    "searches": 2,
+    "usd": 0.145
+  }
+}

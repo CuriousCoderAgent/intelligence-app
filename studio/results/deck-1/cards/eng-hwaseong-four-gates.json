@@ -1,0 +1,66 @@
+{
+  "id": "eng-hwaseong-four-gates",
+  "topic": "eng",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Suwon's fortress wall still stretches for nearly 6 km",
+    "body": "King Jeongjo built strong defences at Suwon near the end of Korea's 18th century. Hwaseong's walls include four gates and towers, and their design combined features from Eastern and Western military engineering.",
+    "takeaway": "Ideas can travel between building traditions and be combined in a single structure.",
+    "source": "UNESCO World Heritage Centre, Hwaseong Fortress (1997)",
+    "visual": "a stone fortress wall curving past a tiled gate tower in Suwon"
+  },
+  "after": {
+    "title": "Suwon's war-damaged fortress was restored from a record published in 1801",
+    "body": "King Jeongjo's Hwaseong fortress at Suwon, South Korea, went up in about two and a half years, from 1794 to 1796: 5.7 km of walls with gates and towers. Damaged under Japanese colonial rule and in the Korean War, it was restored in 1975 to 1979 using a detailed court record of its construction published in 1801.",
+    "takeaway": "Its design blended Eastern and Western military engineering, and the record kept enough detail to rebuild that design as it was.",
+    "source": "Korea Heritage Service; UNESCO World Heritage Centre (1997); Asia Society Korea",
+    "visual": "an open book of ink building drawings in the foreground with a stone fortress wall and tiled gate tower rising from its pages, soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Korea use to restore Suwon's Hwaseong fortress after war damage?",
+    "options": [
+      "A detailed construction record published in 1801",
+      "Aerial photographs taken in the 1940s",
+      "A scale model kept in the royal palace"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title only gave the wall's length and the takeaway was abstract. I rebuilt the card around the verified surprise that the war-damaged fortress was restored from its own 1801 construction record. The card keeps the walls, gates, the mix of Eastern and Western design, and King Jeongjo.",
+  "evidence": [
+    {
+      "claim": "Built in about two and a half years, from 1794 to 1796, with 5.7 km of walls",
+      "source": "Korea Heritage Service",
+      "url": "https://english.khs.go.kr/cop/bbs/selectBoardArticle.do?ctgryLrcls=CTGRY209&nttId=57995&bbsId=BBSMSTR_1205&uniq=0&mn=EN_03_01",
+      "quote": "completed in two and a half years from 1794 to 1796 ... the rampart that runs for 5.7 kilometers"
+    },
+    {
+      "claim": "Damaged under Japanese colonial rule and in the Korean War, then restored using the court record of its construction",
+      "source": "Korea Heritage Service",
+      "url": "https://english.khs.go.kr/cop/bbs/selectBoardArticle.do?ctgryLrcls=CTGRY209&nttId=57995&bbsId=BBSMSTR_1205&uniq=0&mn=EN_03_01",
+      "quote": "restored to its original shape, after the damage and destruction inflicted during the Japanese colonial rule and the Korean War"
+    },
+    {
+      "claim": "The record was published in 1801",
+      "source": "Wikipedia, Hwaseong Fortress",
+      "url": "https://en.wikipedia.org/wiki/Hwaseong_Fortress",
+      "quote": "was published in 1801, shortly after the death of King Jeongjo"
+    },
+    {
+      "claim": "Restored in 1975 to 1979",
+      "source": "Asia Society Korea",
+      "url": "https://asiasociety.org/korea/unesco-world-heritage-series-part-5-%E2%80%93-hwaseong-fortress",
+      "quote": "the restoration initiative between 1975 and 1979 helped return Hwaseong"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 8255,
+    "cacheRead": 87214,
+    "output": 4642,
+    "searches": 1,
+    "usd": 0.1803
+  }
+}

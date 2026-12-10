@@ -1,0 +1,78 @@
+{
+  "id": "space-ganymede-magnetic-field",
+  "topic": "space",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Jupiter's moon Ganymede has its own magnetic field",
+    "body": "In 1996 NASA's Galileo spacecraft measured a magnetic field around Ganymede. Unlike a field imposed entirely by Jupiter, the moon's own field creates a small region of magnetic influence around it.",
+    "takeaway": "A spacecraft can learn about a moon's hidden interior by measuring the space around it.",
+    "source": "NASA Science, Ganymede Facts",
+    "visual": "Jupiter's moon Ganymede against a dark backdrop, with faint auroral light near a pole"
+  },
+  "after": {
+    "title": "Ganymede is the only moon known to make its own magnetic field",
+    "body": "In 1996 NASA's Galileo spacecraft found that Ganymede, Jupiter's largest moon and the biggest in the solar system, generates its own magnetic field, thought to come from a molten iron core. It carves a small bubble inside Jupiter's far larger field and lights auroras around the moon's poles.",
+    "takeaway": "In 2015 Hubble saw those auroras rock by only 2 degrees rather than 6, evidence of a salty ocean beneath the ice.",
+    "source": "NASA Science, Ganymede; Kivelson et al., Nature, 1996; Saur et al., JGR Space Physics, 2015",
+    "visual": "Small icy Ganymede in the centre inside its own pale bubble of magnetic field lines, nested within vast faint curves of Jupiter's field, glowing auroral rings at both poles, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What makes Ganymede unique among the moons we know of?",
+    "options": [
+      "It generates its own magnetic field",
+      "It has no ice on its surface",
+      "It orbits Jupiter backwards"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the real surprise, that Ganymede is the only moon known to have its own field. The body adds the field's likely source, the bubble it makes and the polar auroras. The abstract takeaway is replaced by the 2015 Hubble aurora finding, which points to an underground salty ocean.",
+  "evidence": [
+    {
+      "claim": "Ganymede is the only moon known to have its own magnetic field, discovered by Galileo in 1996",
+      "source": "NASA Science, Ganymede Facts",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "quote": "Ganymede is the only moon known to have its own magnetic field - a discovery made by NASA's Galileo spacecraft in 1996."
+    },
+    {
+      "claim": "Ganymede is the largest moon in the solar system",
+      "source": "NASA Science, Ganymede Facts",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "quote": "Ganymede is the largest moon in our solar system"
+    },
+    {
+      "claim": "The field is thought to come from a molten iron core",
+      "source": "NASA Science, Ganymede; Wikipedia, Ganymede",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+      "quote": "Deep inside Ganymede, there's a metallic iron core that generates the moon's magnetic field."
+    },
+    {
+      "claim": "It carves a small bubble inside Jupiter's far larger field",
+      "source": "Kivelson et al., Nature 384, 1996",
+      "url": "https://ui.adsabs.harvard.edu/abs/1996Natur.384..537K",
+      "quote": "strong enough to carve out a magnetosphere with clearly defined boundaries within Jupiter's magnetosphere"
+    },
+    {
+      "claim": "The field lights auroras around the moon's poles",
+      "source": "NASA Science, Ganymede Facts",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "quote": "The magnetic field causes auroras ... in regions circling the north and south poles of the moon."
+    },
+    {
+      "claim": "In 2015 Hubble saw the auroras rock by only 2 degrees rather than 6, evidence of a salty ocean",
+      "source": "Astronomy Now, reporting Saur et al., JGR Space Physics, 2015",
+      "url": "https://astronomynow.com/2015/03/13/hubble-views-of-ganymedes-aurorae-suggests-a-vast-salty-subsurface-ocean/",
+      "quote": "reduces the rocking of the aurorae to 2 degrees, instead of 6 degrees if the ocean were not present"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 11545,
+    "cacheRead": 52057,
+    "output": 4125,
+    "searches": 3,
+    "usd": 0.1924
+  }
+}

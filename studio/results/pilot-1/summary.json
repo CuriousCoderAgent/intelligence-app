@@ -1,0 +1,28 @@
+{
+  "job": "pilot-1",
+  "model": "claude-opus-5-5",
+  "steps": [
+    "edit",
+    "draw",
+    "review"
+  ],
+  "cards": 24,
+  "notStarted": [],
+  "failed": [],
+  "verdicts": {
+    "keep": 5,
+    "sharpened": 8,
+    "deepened": 11,
+    "thin": 0
+  },
+  "usage": {
+    "requests": 60,
+    "input": 160704,
+    "cacheWrite": 301535,
+    "cacheRead": 1350997,
+    "output": 412348,
+    "searches": 70
+  },
+  "estimatedUsd": 11.64,
+  "usdPerCard": 0.485
+}

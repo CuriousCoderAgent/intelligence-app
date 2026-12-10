@@ -1,0 +1,41 @@
+{
+  "id": "gk-statue-of-liberty-colour",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The Statue of Liberty used to be brown",
+    "body": "The statue's skin is copper, about 2.4 mm thick, and it was the colour of a new coin when it was unveiled in 1886. Air and rain slowly turned it green, and by about 1920 the change was complete. The green layer protects the metal beneath.",
+    "takeaway": "In 1906 officials planned to repaint it. The public objected, and engineers found the green coat was doing useful work.",
+    "source": "US National Park Service",
+    "visual": "a colossal torch-bearing statue shown half in gleaming copper brown and half in weathered green against a harbour sky"
+  },
+  "after": {
+    "title": "The Statue of Liberty used to be brown",
+    "body": "The statue's skin is copper, about 2.4 mm thick, and it was the colour of a new coin when it was unveiled in 1886. Air and rain slowly turned it green, and by about 1920 the change was complete. The green layer protects the metal beneath.",
+    "takeaway": "In 1906 officials planned to repaint it. The public objected, and engineers found the green coat was doing useful work.",
+    "source": "US National Park Service",
+    "visual": "a colossal torch-bearing statue split down the middle, one half gleaming copper brown and the other weathered green, against a pale harbour sky lit by low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What colour was the Statue of Liberty when it was unveiled in 1886?",
+    "options": [
+      "Copper, like a new coin",
+      "Green, as it is today",
+      "Painted white"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged because it was already strong and the dates, thickness and 1906 episode all check out. I only added where the light comes from to the visual brief.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 5251,
+    "cacheRead": 24720,
+    "output": 1860,
+    "searches": 2,
+    "usd": 0.0947
+  }
+}

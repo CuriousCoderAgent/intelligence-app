@@ -1,0 +1,38 @@
+{
+  "id": "space-webb-telescope",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Webb telescope hides behind a sunshade the size of a tennis court",
+    "body": "The James Webb Space Telescope orbits 1.5 million km from Earth. Its 6.5-metre mirror is made of 18 beryllium segments coated in a film of gold weighing about 48 grams in all. A five-layer shield keeps the instruments colder than minus 220 degrees Celsius.",
+    "takeaway": "It sees infrared light, so it must be very cold: a warm telescope would be blinded by its own glow.",
+    "source": "NASA James Webb Space Telescope",
+    "visual": "a space telescope with a honeycomb of golden hexagonal mirrors above a wide silver kite-shaped sunshield in deep space"
+  },
+  "after": {
+    "title": "The Webb telescope hides behind a sunshade the size of a tennis court",
+    "body": "The James Webb Space Telescope orbits 1.5 million km from Earth. Its 6.5-metre mirror is made of 18 beryllium segments coated in a film of gold weighing about 48 grams in all. A five-layer shield keeps the instruments colder than minus 220 degrees Celsius.",
+    "takeaway": "It sees infrared light, so it must be very cold: a warm telescope would be blinded by its own glow.",
+    "source": "NASA James Webb Space Telescope",
+    "visual": "a golden honeycomb telescope mirror in cool blue shadow above a vast five-layer silver sunshield, harsh white sunlight striking the shield from below, black starry space all around"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "changes": "Left the text unchanged: the title is concrete, the body supports it with specifics, and the takeaway explains why the cold matters. Only the visual changed, so the light contrast now shows the shield's job rather than just the telescope.",
+  "evidence": [],
+  "drawing": {
+    "characters": 5897,
+    "shapes": 78,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 11445,
+    "cacheWrite": 0,
+    "cacheRead": 10083,
+    "output": 16066,
+    "searches": 0,
+    "usd": 0.3711
+  }
+}

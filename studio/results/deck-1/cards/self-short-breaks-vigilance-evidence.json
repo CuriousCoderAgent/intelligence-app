@@ -1,0 +1,72 @@
+{
+  "id": "self-short-breaks-vigilance-evidence",
+  "topic": "self",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Brief attention breaks helped in one test but not another",
+    "body": "A 2011 experiment found that rarely switching away from a long visual task helped people maintain performance. A 2012 study failed to find the same benefit in a different vigilance task.",
+    "takeaway": "Judge a break by whether it helps you return to the work, since the effect can depend on the task.",
+    "source": "Ariga and Lleras, Cognition (2011); Helton and Russell, Experimental Brain Research (2012)",
+    "visual": "a shaded desk with a paused task and an empty chair"
+  },
+  "after": {
+    "title": "Two short breaks stopped focus fading in one study but not in a later one",
+    "body": "In a 2011 University of Illinois experiment, people did a repetitive computer task for about an hour. Most got worse over time, but those who twice briefly switched to another task did not. A 2012 study of 498 people found no such benefit in a different vigilance task.",
+    "takeaway": "In 2011 news reports said brief diversions vastly improve focus; the later study suggests any benefit may depend on the task.",
+    "source": "Ariga and Lleras, Cognition (2011); Helton and Russell, Experimental Brain Research (2012)",
+    "visual": "A lone worker at a desk lit by the cool blue glow of a monitor in a dark room, with two small bright windows open in the wall beside the screen spilling warm light across the desk"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did the 2012 study of 498 people find about brief task-switch breaks?",
+    "options": [
+      "No clear benefit to focus",
+      "They doubled performance",
+      "They helped only for a full hour"
+    ],
+    "answer": 0
+  },
+  "changes": "Swapped the label title for the clash between the two studies, and added the specifics: about an hour on task, two brief breaks, and 498 people in the 2012 study. The new takeaway notes how the 2011 result was reported, so the card gives no advice and states no more than the evidence supports.",
+  "evidence": [
+    {
+      "claim": "In the 2011 experiment people did a repetitive computer task for about an hour.",
+      "source": "University of Illinois news release via ScienceDaily, February 2011",
+      "url": "https://www.sciencedaily.com/releases/2011/02/110208131529.htm",
+      "quote": "tested participants' ability to focus on a repetitive computerized task for about an hour"
+    },
+    {
+      "claim": "Most got worse over time, but those who twice briefly switched to another task did not.",
+      "source": "University of Illinois news release via ScienceDaily, February 2011",
+      "url": "https://www.sciencedaily.com/releases/2011/02/110208131529.htm",
+      "quote": "those in the switch group saw no drop in their performance over time. Simply having them take two brief breaks"
+    },
+    {
+      "claim": "The 2011 experiment was carried out at the University of Illinois.",
+      "source": "University of Illinois news release via ScienceDaily, February 2011",
+      "url": "https://www.sciencedaily.com/releases/2011/02/110208131529.htm",
+      "quote": "said University of Illinois psychology professor Alejandro Lleras, who led the new study"
+    },
+    {
+      "claim": "In 2011 news reports said brief diversions vastly improve focus.",
+      "source": "ScienceDaily, February 2011",
+      "url": "https://www.sciencedaily.com/releases/2011/02/110208131529.htm",
+      "quote": "Brief diversions vastly improve focus, researchers find"
+    },
+    {
+      "claim": "The 2012 study tested 498 people on a visual vigilance task with brief task switches.",
+      "source": "Helton and Russell, Experimental Brain Research 219, 37-46 (2012)",
+      "url": "https://link.springer.com/article/10.1007/s00221-012-3065-0",
+      "quote": "we had 498 participants perform a visual vigilance task with either the inclusion of brief task switches"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 8649,
+    "cacheRead": 48244,
+    "output": 4047,
+    "searches": 2,
+    "usd": 0.1648
+  }
+}

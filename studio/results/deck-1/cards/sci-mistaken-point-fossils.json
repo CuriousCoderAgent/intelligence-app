@@ -1,0 +1,72 @@
+{
+  "id": "sci-mistaken-point-fossils",
+  "topic": "sci",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Newfoundland preserves large fossils about 560 million years old",
+    "body": "At Mistaken Point, on Newfoundland's coast, rocks dating from roughly 580 to 560 million years ago preserve large organisms from the Ediacaran Period. The rocks formed under deep marine conditions.",
+    "takeaway": "The fossils record large life appearing after an immense span of Earth's history dominated by microbes.",
+    "source": "UNESCO World Heritage Centre, Mistaken Point (2016)",
+    "visual": "fern-like Ediacaran fossils in a slab of coastal rock"
+  },
+  "after": {
+    "title": "Volcanic ash buried Earth's oldest known large life forms where they lived",
+    "body": "At Mistaken Point, Newfoundland, soft-bodied organisms on the deep-sea floor 580 to 560 million years ago were buried by falls of volcanic ash, each layer an \"Ediacaran Pompeii\". Erosion has exposed over 100 fossil sea floors, some with up to 4,500 fossils. Shiva Balak Misra of India first found them in 1967.",
+    "takeaway": "They mark when life got big, after almost three billion years dominated by microbes. Some reached 2 metres long.",
+    "source": "UNESCO World Heritage Centre (2016); IUGS Geoheritage; The Canadian Encyclopedia",
+    "visual": "A deep, dim sea floor frozen in place under a falling veil of pale volcanic ash, tall feathery frond organisms standing upright in the centre, faint light filtering down from far above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What preserved the ancient sea-floor creatures at Mistaken Point in Newfoundland?",
+    "options": [
+      "Falls of volcanic ash",
+      "Freezing in glacial ice",
+      "Being trapped in tree resin"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now explains how the fossils were preserved (ash burial, an 'Ediacaran Pompeii'), how many there are, and who found them; the title leads with that image instead of a label. The central fact (oldest known large fossils, 580 to 560 million years old) is unchanged.",
+  "evidence": [
+    {
+      "claim": "Soft-bodied organisms on the deep-sea floor were buried by volcanic ash, each layer an 'Ediacaran Pompeii'",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1497/",
+      "quote": "buried and preserved in exceptional detail by influxes of volcanic ash – each layer of ash creating an \"Ediacaran Pompeii.\""
+    },
+    {
+      "claim": "Erosion has exposed over 100 fossil sea floors, some with up to 4,500 fossils",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1497/",
+      "quote": "Modern erosion has exhumed more than 100 fossil sea-floor surfaces ... up to 4,500 megafossils."
+    },
+    {
+      "claim": "Shiva Balak Misra of India first found them in 1967",
+      "source": "The Canadian Encyclopedia",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/mistaken-point",
+      "quote": "discovered in June 1967 by Shiva Balak Misra of India and his field assistant Paul Thompson."
+    },
+    {
+      "claim": "They mark when life got big, after almost three billion years dominated by microbes",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1497/",
+      "quote": "\"when life got big\" after almost three billion years of microbe-dominated evolution."
+    },
+    {
+      "claim": "Some reached 2 metres long",
+      "source": "IUGS Geoheritage",
+      "url": "https://iugs-geoheritage.org/geoheritage_sites/ediacaran-fossil-site-of-mistaken-point/",
+      "quote": "the oldest known examples of architecturally complex organisms up to 2 m in length"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 12615,
+    "cacheRead": 62774,
+    "output": 4343,
+    "searches": 3,
+    "usd": 0.2064
+  }
+}

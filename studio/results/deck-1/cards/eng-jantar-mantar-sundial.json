@@ -1,0 +1,41 @@
+{
+  "id": "eng-jantar-mantar-sundial",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A stone sundial in Jaipur tells the time to within two seconds",
+    "body": "The Samrat Yantra at the Jantar Mantar observatory, finished in 1734 for Maharaja Sawai Jai Singh II, is the world's largest stone sundial, 27 metres high. Its shadow moves about 1 mm every second along a finely marked marble scale.",
+    "takeaway": "Making the instrument enormous was the way to make it precise, long before precision machining existed.",
+    "source": "UNESCO World Heritage Centre",
+    "visual": "a giant triangular stone ramp casting a sharp shadow onto a curved marble arc in a sunlit Indian courtyard"
+  },
+  "after": {
+    "title": "A 27-metre stone sundial in Jaipur reads the Sun's time to within two seconds",
+    "body": "The Samrat Yantra at the Jantar Mantar observatory, finished in 1734 for Maharaja Sawai Jai Singh II, is the world's largest stone sundial, 27 metres high. Its shadow moves about 1 mm every second along a finely marked marble scale.",
+    "takeaway": "Making the instrument enormous was the way to make it precise, long before precision machining existed.",
+    "source": "UNESCO World Heritage Centre",
+    "visual": "a towering triangular stone ramp with a tiny visitor at its foot, its knife-sharp shadow edge crossing a finely ruled marble arc, low morning sun from the left in a sandstone courtyard"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how fast does the shadow of Jaipur's giant stone sundial move along its marble scale?",
+    "options": [
+      "About 1 mm every second",
+      "About 1 cm every second",
+      "About 1 mm every minute"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now says the sundial reads the Sun's time, not clock time, so title-only readers are not misled, and it puts the 27 metres up front; the body and source are unchanged. Note that the two-second figure traces to the Jantar Mantar research project (jantarmantar.org) rather than UNESCO, so the source line may be worth checking.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 364,
+    "cacheWrite": 7361,
+    "cacheRead": 47966,
+    "output": 2913,
+    "searches": 2,
+    "usd": 0.1357
+  }
+}

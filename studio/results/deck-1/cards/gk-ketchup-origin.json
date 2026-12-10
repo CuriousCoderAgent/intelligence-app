@@ -1,0 +1,41 @@
+{
+  "id": "gk-ketchup-origin",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Ketchup began as a fish sauce",
+    "body": "The word comes from ke-tsiap, a fermented fish sauce from the coast of southern China. British traders brought the idea home around 1700 and made versions from mushrooms, walnuts and oysters. Tomatoes first appear in an American recipe of 1812.",
+    "takeaway": "Recipes travel and change much faster than their names do.",
+    "source": "Dan Jurafsky, The Language of Food (2014)",
+    "visual": "clay jars of dark sauce on the deck of an old sailing ship in a southern Chinese harbour, a few ripe tomatoes beside them"
+  },
+  "after": {
+    "title": "Ketchup began as a fish sauce",
+    "body": "The word comes from ke-tsiap, a fermented fish sauce from the coast of southern China. British traders brought the idea home around 1700 and made versions from mushrooms, walnuts and oysters. Tomatoes first appear in an American recipe of 1812.",
+    "takeaway": "For about a century, English ketchup meant a dark sauce of mushrooms, walnuts or oysters, with no tomato in it at all.",
+    "source": "Dan Jurafsky, The Language of Food (2014)",
+    "visual": "a glazed clay jar of dark fermented fish sauce in the centre, a small silver fish curled against its base and one ripe red tomato at the edge, warm lantern light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What kind of sauce was the original ke-tsiap that gave ketchup its name?",
+    "options": [
+      "A fermented fish sauce from southern China",
+      "A tomato sauce from America",
+      "A mushroom sauce from Britain"
+    ],
+    "answer": 0
+  },
+  "changes": "Title, body and source are unchanged. The takeaway was a general statement, so I replaced it with a point the body implies: for about a century the word meant sauces with no tomato. I also changed the visual so it shows the change from fish to tomato.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 2714,
+    "cacheRead": 24828,
+    "output": 2006,
+    "searches": 2,
+    "usd": 0.085
+  }
+}

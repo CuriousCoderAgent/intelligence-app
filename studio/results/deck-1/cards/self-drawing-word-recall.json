@@ -1,0 +1,78 @@
+{
+  "id": "self-drawing-word-recall",
+  "topic": "self",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Drawing a word helped people remember it in a lab",
+    "body": "In experiments published in 2016, Jeffrey Wammes and colleagues asked people to draw or write words such as apple, then recall them. Participants tended to remember more of the words they had drawn.",
+    "takeaway": "A quick sketch can give a word another cue to bring it back to mind.",
+    "source": "Wammes et al., Quarterly Journal of Experimental Psychology (2016)",
+    "visual": "an unfinished pencil sketch of an apple beside a blunt pencil"
+  },
+  "after": {
+    "title": "Drawing a word, even badly, helped students recall it better than writing it",
+    "body": "In 2016 experiments, Jeffrey Wammes and colleagues gave students simple words such as apple and 40 seconds to either draw each one or write it out repeatedly. In a 60-second recall test, students often remembered more than twice as many drawn words as written ones.",
+    "takeaway": "Drawing skill did not seem to matter, and the advantage held with just 4 seconds per picture, though the tests used single words only.",
+    "source": "Wammes, Meade and Fernandes, Quarterly Journal of Experimental Psychology (2016)",
+    "visual": "a clumsy, wobbly pencil drawing of an apple glowing softly in the centre of a lined notebook page, surrounded by rows of faint grey scribbled lines fading away, light falling from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2016 drawing study, how did students' recall of drawn words compare with written ones?",
+    "options": [
+      "Often more than twice as many drawn words",
+      "About the same for both",
+      "More written words than drawn words"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the vague 'tended to remember more' with the study's specifics: 40 seconds per word, often more than double the recall, and the finding that drawing quality did not matter even with 4 seconds. The takeaway now adds a new fact and the single-words limit instead of repeating the body.",
+  "evidence": [
+    {
+      "claim": "Students were given 40 seconds to draw each word or write it out repeatedly",
+      "source": "ScienceDaily, reporting Wammes, Meade and Fernandes (2016)",
+      "url": "https://www.sciencedaily.com/releases/2016/04/160421133821.htm",
+      "quote": "The students were given 40 seconds to either draw the word, or write it out repeatedly."
+    },
+    {
+      "claim": "Recall test lasted 60 seconds",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2016/04/160421133821.htm",
+      "quote": "freely recall as many words as possible from the initial list in just 60 seconds"
+    },
+    {
+      "claim": "Students often remembered more than twice as many drawn words as written ones",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2016/04/160421133821.htm",
+      "quote": "Participants often recalled more than twice as many drawn than written words."
+    },
+    {
+      "claim": "Drawing skill did not seem to matter (title: even badly)",
+      "source": "Neuroscience News, quoting Wammes",
+      "url": "https://neurosciencenews.com/drawing-memory-recall-4094/",
+      "quote": "the quality of the drawings people made did not seem to matter"
+    },
+    {
+      "claim": "The advantage held with just 4 seconds per picture",
+      "source": "Neuroscience News, quoting Wammes",
+      "url": "https://neurosciencenews.com/drawing-memory-recall-4094/",
+      "quote": "even when they had just 4 seconds to draw their picture"
+    },
+    {
+      "claim": "The tests used single words only",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2016/04/160421133821.htm",
+      "quote": "the experiments were conducted with single words only"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 11127,
+    "cacheRead": 16637,
+    "output": 2674,
+    "searches": 2,
+    "usd": 0.137
+  }
+}

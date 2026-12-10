@@ -1,0 +1,66 @@
+{
+  "id": "eng-hoover-dam-cooling",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Hoover Dam would still be cooling if poured in one piece",
+    "body": "Concrete heats up as it sets. Engineers calculated that a single pour of the dam's 2.5 million cubic metres would take 125 years to cool and would crack as it shrank. So they cast it as interlocking blocks threaded with pipes carrying chilled river water.",
+    "takeaway": "On very large projects, managing heat can be a harder problem than managing weight.",
+    "source": "US Bureau of Reclamation",
+    "visual": "a colossal curved concrete dam under construction in a desert canyon, built from stepped rectangular blocks"
+  },
+  "after": {
+    "title": "Hoover Dam would still be cooling if poured in one piece",
+    "body": "Concrete heats up as it sets. Engineers calculated that a single pour of the dam's 2.5 million cubic metres would take 125 years to cool and would crack as it shrank. So they cast it as interlocking blocks threaded with pipes carrying river water, then ice-cold water from a refrigeration plant.",
+    "takeaway": "More than 930 km of those cooling pipes are still inside the dam, filled with grout once each block had cooled.",
+    "source": "US Bureau of Reclamation; National Ready Mixed Concrete Association",
+    "visual": "a cutaway of one concrete block in a curved dam, a coil of steel pipe inside glowing icy blue against warm orange concrete, desert canyon walls behind, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How long did engineers calculate Hoover Dam would take to cool if poured in one piece?",
+    "options": [
+      "125 years",
+      "12 years",
+      "1,250 years"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title alone. In the body I fixed 'chilled river water': the pipes carried river water first, then water from a refrigeration plant. I replaced the vague takeaway with a verified fact: more than 930 km of pipe is still inside the dam, filled with grout.",
+  "evidence": [
+    {
+      "claim": "The pipes carried river water first, then ice-cold water from a refrigeration plant",
+      "source": "National Ready Mixed Concrete Association",
+      "url": "https://www.nrmca.org/america250/hoover-dam/",
+      "quote": "1-inch steel pipes through which cool river water would be poured, followed by ice-cold water from a refrigeration plant"
+    },
+    {
+      "claim": "More than 930 km of cooling pipe is inside the dam (582 miles is about 937 km)",
+      "source": "National Ready Mixed Concrete Association",
+      "url": "https://www.nrmca.org/america250/hoover-dam/",
+      "quote": "More than 582 miles of cooling pipes were placed within the concrete."
+    },
+    {
+      "claim": "The pipes were filled with grout once each block had cooled",
+      "source": "National Ready Mixed Concrete Association",
+      "url": "https://www.nrmca.org/america250/hoover-dam/",
+      "quote": "When an individual block had cured and had stopped contracting, the pipes were filled with grout."
+    },
+    {
+      "claim": "Bureau of Reclamation engineers calculated 125 years to cool (existing fact, rechecked)",
+      "source": "Texas A&M course page reproducing the Bureau of Reclamation history",
+      "url": "http://aeweb.tamu.edu/whit/Classes/214_WEB/C_7_heatTransfer/A%20Hoover%20Dam%20History%20-%20Concrete.htm",
+      "quote": "it would have taken 125 years for the concrete to cool to ambient temperatures"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 340,
+    "cacheWrite": 8743,
+    "cacheRead": 34291,
+    "output": 3027,
+    "searches": 2,
+    "usd": 0.1393
+  }
+}

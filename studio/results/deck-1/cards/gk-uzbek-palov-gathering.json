@@ -1,0 +1,60 @@
+{
+  "id": "gk-uzbek-palov-gathering",
+  "topic": "gk",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Uzbek palov is cooked for gatherings as well as daily meals",
+    "body": "In Uzbekistan, palov combines rice, meat, vegetables and spices. Communities prepare it for ordinary meals and for shared events, including weddings and occasions when people support neighbours in need.",
+    "takeaway": "A large dish that can be portioned out becomes a practical way to host a gathering.",
+    "source": "UNESCO Intangible Cultural Heritage, Palov Culture and Tradition (2016)",
+    "visual": "a large cooking pot of rice and vegetables being served onto a platter"
+  },
+  "after": {
+    "title": "An Uzbek saying holds that guests may leave only once palov has been offered",
+    "body": "Palov is rice cooked with meat, vegetables and spices. A saying recorded by UNESCO holds that guests can leave a host's house only after palov has been offered. Uzbeks cook it for everyday meals and for shared events, including weddings and occasions when people help neighbours in need.",
+    "takeaway": "When UNESCO listed palov culture as heritage of humanity in 2016, it called conversation an indispensable part of the tradition.",
+    "source": "UNESCO Intangible Cultural Heritage, Palov Culture and Tradition (2016)",
+    "visual": "a host in a lit doorway holding out a steaming platter of golden rice palov to a departing guest in a coat, warm lamplight spilling from the house behind into the dusk"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to an Uzbek saying, when may guests leave their host's house?",
+    "options": [
+      "Only after palov has been offered",
+      "Only after tea has been poured three times",
+      "Only after the host has seen them to the gate"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was just a label and the takeaway was abstract. I put UNESCO's recorded saying (guests leave only after palov is offered) at the front of the body and kept the original facts. The new takeaway adds that UNESCO calls dialogue an indispensable part of palov culture.",
+  "evidence": [
+    {
+      "claim": "A saying recorded by UNESCO holds that guests can leave a host's house only after palov has been offered.",
+      "source": "UNESCO Intergovernmental Committee, Decision 11.COM 10.b.35 (2016)",
+      "url": "https://ich.unesco.org/en/Decisions/11.COM/10.b.35",
+      "quote": "There is a saying in Uzbekistan that guests can only leave their host's house after palov has been offered."
+    },
+    {
+      "claim": "UNESCO listed palov culture as heritage of humanity in 2016.",
+      "source": "UNESCO Intergovernmental Committee, Decision 11.COM 10.b.35 (2016)",
+      "url": "https://ich.unesco.org/en/Decisions/11.COM/10.b.35",
+      "quote": "Inscribes Palov culture and tradition on the Representative List of the Intangible Cultural Heritage of Humanity"
+    },
+    {
+      "claim": "UNESCO called conversation an indispensable part of the tradition.",
+      "source": "UNESCO Intergovernmental Committee, Decision 11.COM 10.b.35 (2016)",
+      "url": "https://ich.unesco.org/en/Decisions/11.COM/10.b.35",
+      "quote": "dialogue (as an indispensable part of palov culture)"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 9199,
+    "cacheRead": 64932,
+    "output": 3428,
+    "searches": 2,
+    "usd": 0.1619
+  }
+}

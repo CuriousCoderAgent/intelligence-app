@@ -1,0 +1,66 @@
+{
+  "id": "space-dart-orbit-change",
+  "topic": "space",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "A spacecraft cut 33 minutes off an asteroid's orbit time",
+    "body": "In September 2022 NASA's DART spacecraft hit Dimorphos, a small asteroid orbiting the larger Didymos. Observations after impact showed that Dimorphos took about 33 minutes less to complete each orbit.",
+    "takeaway": "A small change made far in advance can shift where an asteroid will be when it crosses Earth's path.",
+    "source": "NASA Science, Didymos and Dimorphos",
+    "visual": "a small rocky moonlet beside a larger asteroid with a faint plume lifting off its surface"
+  },
+  "after": {
+    "title": "Crashing a spacecraft into an asteroid shortened its orbit by 33 minutes",
+    "body": "In September 2022 NASA's DART spacecraft deliberately crashed into Dimorphos, a small asteroid that circled a larger one, Didymos, every 11 hours 55 minutes. Afterwards each orbit took about 33 minutes less. The team would have called a change of just 73 seconds a success.",
+    "takeaway": "It was the first time humans deliberately changed how a natural object moves in space, a rehearsal for pushing a dangerous asteroid aside.",
+    "source": "NASA Science, Didymos and Dimorphos; NASA and NASA JPL, October 2022",
+    "visual": "a tiny spacecraft streaking into a small rocky moonlet that circles a larger asteroid, a bright fan of debris bursting from the impact, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What change would the DART team have counted as a success?",
+    "options": [
+      "Just 73 seconds",
+      "At least a full hour",
+      "Exactly 33 minutes"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the orbit time before the impact and the 73-second success threshold so readers can see how big 33 minutes is. The takeaway now says this was the first deliberate change to a natural object's motion. The title now says the change came from a crash.",
+  "evidence": [
+    {
+      "claim": "Dimorphos circled Didymos every 11 hours 55 minutes before the impact",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/solar-system/nasa-dart-imagery-shows-changed-orbit-of-target-asteroid/",
+      "quote": "the eclipse timing differs from pre-impact period of 11 hours and 55 minutes"
+    },
+    {
+      "claim": "Afterwards each orbit took about 33 minutes less",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
+      "quote": "DART's 2022 impact shortened Dimorphos's orbital period around Didymos by about 33 minutes"
+    },
+    {
+      "claim": "The team would have called a change of just 73 seconds a success",
+      "source": "NASA JPL",
+      "url": "https://www.jpl.nasa.gov/edu/resources/teachable-moment/the-science-behind-nasas-first-attempt-at-redirecting-an-asteroid/",
+      "quote": "Scientists considered a change of 73 seconds to be the minimum amount for success"
+    },
+    {
+      "claim": "It was the first time humans deliberately changed how a natural object moves in space, a rehearsal for asteroid deflection",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/solar-system/nasa-dart-imagery-shows-changed-orbit-of-target-asteroid/",
+      "quote": "humanity's first time purposely changing the motion of a celestial object and the first full-scale demonstration of asteroid deflection technology"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 7325,
+    "cacheRead": 62073,
+    "output": 4274,
+    "searches": 3,
+    "usd": 0.1783
+  }
+}

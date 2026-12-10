@@ -1,0 +1,41 @@
+{
+  "id": "geo-lesotho-altitude",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "One country lies entirely above 1,400 metres",
+    "body": "Lesotho, a kingdom completely surrounded by South Africa, has the highest lowest point of any country: 1,400 metres above sea level. More than 80% of its land is higher than 1,800 metres.",
+    "takeaway": "Its mountains catch so much rain and snow that Lesotho sells water to South Africa.",
+    "source": "CIA World Factbook; Lesotho Highlands Development Authority",
+    "visual": "a horseman in a woven blanket riding along a high green ridge above the clouds, stone huts on the slope below"
+  },
+  "after": {
+    "title": "One country lies entirely above 1,400 metres",
+    "body": "Lesotho, a kingdom completely surrounded by South Africa, has the highest lowest point of any country: 1,400 metres above sea level. More than 80% of its land is higher than 1,800 metres.",
+    "takeaway": "Its mountains catch so much rain and snow that Lesotho sells water to South Africa.",
+    "source": "CIA World Factbook; Lesotho Highlands Development Authority",
+    "visual": "a horseman in a woven blanket on a green ridge, a river winding through the deepest valley below him still sitting above a sea of white cloud, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What makes Lesotho unique among the world's countries?",
+    "options": [
+      "Its lowest point is higher than any other country's",
+      "It has the tallest mountain in Africa",
+      "It lies entirely below sea level"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged: the facts check out against searches and the title, body and takeaway each do their job. Only the visual changed, so it shows the surprise: even the lowest valley sits above the clouds, with the light direction added.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 3403,
+    "cacheRead": 24889,
+    "output": 2082,
+    "searches": 3,
+    "usd": 0.0999
+  }
+}

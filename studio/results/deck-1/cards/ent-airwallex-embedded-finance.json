@@ -1,0 +1,60 @@
+{
+  "id": "ent-airwallex-embedded-finance",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Other companies build Airwallex accounts and cards into their own apps",
+    "body": "Embedded finance means a company that is not a bank offering financial services inside its own product, with a licensed provider working behind the scenes. Through Airwallex's APIs, the interfaces software uses to call it, a platform can open accounts and move money for its users, and issue cards in over 40 countries.",
+    "takeaway": "This is a second buyer: a platform's product and engineering heads, who care about API quality and coverage, not the FX rate.",
+    "source": "Airwallex, Embedded Finance and pricing pages, December 2026",
+    "visual": "a small engine set neatly inside the open casing of a much larger machine on a factory bench"
+  },
+  "after": {
+    "title": "Payroll sent from Australia through Rippling runs on Airwallex",
+    "body": "Embedded finance means a non-bank offering money services inside its own app, with a licensed provider behind it. Payroll firm Rippling is one: its payroll payments for funds originating in Australia are powered by Airwallex, under Airwallex's Australian financial services licence.",
+    "takeaway": "Users may never see the Airwallex name, yet Airwallex handles identity and anti-money-laundering checks for its embedded products.",
+    "source": "Rippling, Australian global payroll page; Contrary Research, Airwallex report, 2025",
+    "visual": "a payroll envelope sliding out of a bright app window on a phone, while behind the screen a hidden set of brass gears pushes it along, lit from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Whose payment rails carry Rippling's payroll payments from Australia?",
+    "options": [
+      "Airwallex",
+      "A central bank",
+      "Rippling's own bank licence"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the definition-only body with a verified, named example: Rippling's payroll payments from Australia run on Airwallex's licence. I swapped the sales-audience takeaway for a fact about the compliance checks Airwallex handles. I dropped the '40 countries' detail for space and replaced the source line, whose December 2026 date looked wrong.",
+  "evidence": [
+    {
+      "claim": "Rippling's payroll payments for funds originating in Australia are powered by Airwallex, under Airwallex's Australian financial services licence.",
+      "source": "Rippling",
+      "url": "https://www.rippling.com/en-AU/global-payroll-and-hiring-2",
+      "quote": "payroll payment rails for funds originating in Australia are powered by Airwallex Pty Ltd (ABN 37 609 653 312, AFSL No. 487221)"
+    },
+    {
+      "claim": "Rippling offers this as an app built on a licensed provider behind the scenes.",
+      "source": "Rippling",
+      "url": "https://www.rippling.com/en-AU/global-payroll-and-hiring-2",
+      "quote": "Your access to these services is arranged by People Center, Inc. as Airwallex's authorised representative"
+    },
+    {
+      "claim": "Airwallex handles identity and anti-money-laundering checks for its embedded products.",
+      "source": "Contrary Research",
+      "url": "https://research.contrary.com/company/airwallex",
+      "quote": "Airwallex handles compliance requirements for all its embedded finance products, including KYC, AML, sanctions screenings, and identity verification."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 380,
+    "cacheWrite": 4340,
+    "cacheRead": 76140,
+    "output": 4134,
+    "searches": 3,
+    "usd": 0.1664
+  }
+}

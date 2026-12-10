@@ -1,0 +1,60 @@
+{
+  "id": "gk-kumbh-mela-cities",
+  "topic": "gk",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "The Kumbh Mela rotates among four cities",
+    "body": "The Kumbh Mela gathers at four Indian cities: Prayagraj, Haridwar, Ujjain and Nashik. UNESCO's 2017 listing uses Prayagraj's former name, Allahabad. Ritual bathing is central to the gatherings.",
+    "takeaway": "The rotation gives the same tradition a different river setting in each city.",
+    "source": "UNESCO Intangible Cultural Heritage, Kumbh Mela (2017)",
+    "visual": "pilgrims gathering at broad stone steps leading down to a river at dawn"
+  },
+  "after": {
+    "title": "The largest gathering of pilgrims on earth moves between four cities",
+    "body": "The Kumbh Mela gathers at four Indian cities: Prayagraj, Haridwar, Ujjain and Nashik. UNESCO, listing it in 2017 under Prayagraj's former name, Allahabad, calls it the largest peaceful congregation of pilgrims on earth, where participants bathe in a sacred river.",
+    "takeaway": "India's government put the 2025 gathering at Prayagraj at over 660 million visitors in 45 days, a count The Wire, an Indian news site, has questioned.",
+    "source": "UNESCO Intangible Cultural Heritage, Kumbh Mela (2017); Government of India via The Wire (2025)",
+    "visual": "a wide river seen from above, packed edge to edge with tiny bathing figures, one broad flight of stone steps in the foreground, low dawn sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Among how many Indian cities does the Kumbh Mela rotate?",
+    "options": [
+      "Four",
+      "Two",
+      "Twelve"
+    ],
+    "answer": 0
+  },
+  "changes": "The old card only listed the four cities. I added UNESCO's description of the festival as the largest peaceful gathering of pilgrims on earth and put it in the title. The takeaway now gives the government's 2025 figure of 660 million visitors and says it is disputed. The cities and the Allahabad detail are kept.",
+  "evidence": [
+    {
+      "claim": "UNESCO calls the Kumbh Mela the largest peaceful congregation of pilgrims on earth, where participants bathe in a sacred river.",
+      "source": "UNESCO Intergovernmental Committee, Decision 12.COM 11.B.12",
+      "url": "https://ich.unesco.org/en/decisions/12.COM/11.B.12",
+      "quote": "Kumbh Mela (the festival of the sacred Pitcher) is the largest peaceful congregation of pilgrims on earth, during which participants bathe or take a dip in a sacred river."
+    },
+    {
+      "claim": "India's government put the 2025 gathering at Prayagraj at over 660 million visitors in 45 days.",
+      "source": "The Wire, reporting a Ministry of Information and Broadcasting statement",
+      "url": "https://m.thewire.in/article/government/66-crore-visitors-30-dead-in-stampede-why-govts-maha-kumbh-numbers-dont-add-up",
+      "quote": "the festival drew a total crowd of over 66 crore or 660 million since it began on January 13"
+    },
+    {
+      "claim": "The government's count has been questioned by The Wire.",
+      "source": "The Wire",
+      "url": "https://m.thewire.in/article/government/66-crore-visitors-30-dead-in-stampede-why-govts-maha-kumbh-numbers-dont-add-up",
+      "quote": "Why Govt's Maha Kumbh Numbers Don't Add Up"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 351,
+    "cacheWrite": 9496,
+    "cacheRead": 65035,
+    "output": 3831,
+    "searches": 2,
+    "usd": 0.1715
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "pol-swiss-double-majority",
+  "topic": "pol",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Swiss constitutional changes need two majorities",
+    "body": "A Swiss constitutional amendment needs a majority of the national popular vote and a majority in the tally of cantonal votes. A canton is a member state of the Swiss federation, and some count as half a vote.",
+    "takeaway": "A proposal can win more votes nationwide and still fail the regional test.",
+    "source": "SWI swissinfo.ch, How Swiss Direct Democracy Works",
+    "visual": "a ballot box before a relief map of Switzerland with regional boundaries"
+  },
+  "after": {
+    "title": "A Swiss proposal won 50.7 per cent of the vote and still failed",
+    "body": "Changing the Swiss constitution needs a majority of voters and a majority of cantons, the member states of the federation, some of which count as half a vote. In November 2020 a plan to make Swiss firms liable for abuses abroad won 50.7 per cent nationally but carried only 8.5 cantons, short of the 12 needed.",
+    "takeaway": "The cantonal test was written into the 1848 constitution to bring small rural Catholic cantons into the new federal state.",
+    "source": "SWI swissinfo.ch reporting, 2020 to 2025; peer-reviewed study of the 2020 vote, 2022",
+    "visual": "A balance scale where one pan holds a slightly larger crowd of tiny voters, yet the other pan, holding a row of small Alpine village houses, sinks lower, lit by morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why did the 2020 Swiss proposal on company liability fail despite winning 50.7 per cent of voters?",
+    "options": [
+      "It lost the majority of cantons",
+      "Turnout was below the legal minimum",
+      "Parliament overruled the result"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title only named the rule and the surprise sat in the takeaway with no example, so I built the body around the real 2020 vote that won 50.7 per cent and still failed on cantons. The takeaway now gives the rule's 1848 origin instead of repeating the body.",
+  "evidence": [
+    {
+      "claim": "In November 2020 a plan to make Swiss firms liable for abuses abroad won 50.7 per cent nationally but failed",
+      "source": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/business/swiss-to-vote-on-holding-companies-accountable-for-supply-chain-abuses/46184500",
+      "quote": "The majority of Switzerland's 26 cantons rejected the initiative. However, the initiative succeeded in capturing 50.7% of the popular vote."
+    },
+    {
+      "claim": "The proposal carried only 8.5 cantons",
+      "source": "Peer-reviewed paper on the Responsible Business Initiative, Taylor and Francis, 2022",
+      "url": "https://doi.org/10.1080/14747731.2022.2138262",
+      "quote": "eight cantons and one half-canton were in favour"
+    },
+    {
+      "claim": "Short of the 12 cantons needed",
+      "source": "Legal briefing on the 2020 vote, 7 December 2020",
+      "url": "https://www.hlc.com/en/publications/switzerland-responsible-business-initiative-narrowly-rejected-despite-gaining-507-of-popular-vote",
+      "quote": "it only received 8.5 of the required 12 regional majorities across the Swiss cantons"
+    },
+    {
+      "claim": "The cantonal test was written into the 1848 constitution to bring small rural Catholic cantons into the new federal state",
+      "source": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/swiss-politics/cantonal-majority-an-obstacle-that-could-scupper-the-swiss-eu-deal/91702829",
+      "quote": "enshrined in the Swiss constitution in 1848 to integrate the rural, Catholic cantons into the then newly founded federal state"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 314,
+    "cacheWrite": 8557,
+    "cacheRead": 48716,
+    "output": 3843,
+    "searches": 2,
+    "usd": 0.1604
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "tech-ibm-first-floppy",
+  "topic": "tech",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "IBM's first floppy disk held about 3,000 cards' worth of data",
+    "body": "In 1971 IBM shipped a drive that read an 80 KB flexible disk about 20 centimetres wide. The removable disk could store roughly as much data as 3,000 punched cards, which represented information with holes in stiff paper.",
+    "takeaway": "A single removable disk could replace boxes of cards for loading data onto a computer.",
+    "source": "Computer History Museum, Floppy Disk Loads Mainframe Computer Data (1971)",
+    "visual": "a large unmarked floppy disk propped beside a tall stack of punched cards"
+  },
+  "after": {
+    "title": "IBM's first floppy disk was read-only and held 3,000 punched cards' worth",
+    "body": "In 1971 IBM shipped a drive that read an 80 KB flexible disk about 20 centimetres wide. It was read-only, built to load microcode, the low-level instructions that run hardware, into IBM mainframes. It held roughly as much data as 3,000 punched cards, which stored information as holes in stiff paper.",
+    "takeaway": "IBM's own floppy drive that could also write data arrived in 1973, in a system built to replace punched-card data entry.",
+    "source": "Computer History Museum (Storage Engine, 1971); Wikipedia, History of the floppy disk",
+    "visual": "A single flexible disk in a plain square sleeve, lit from the upper left, beside a towering, tottering stack of punched cards that dwarfs it"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "IBM's first floppy disk, shipped in 1971, held about as much data as how many punched cards?",
+    "options": [
+      "About 3,000",
+      "About 30",
+      "About 300,000"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the 80 KB and 3,000-card facts. Added the verified detail that the first floppy was read-only and was built to load mainframe microcode. Replaced a takeaway that repeated the body with IBM's 1973 read-write drive, and added Wikipedia to the source line.",
+  "evidence": [
+    {
+      "claim": "The 1971 IBM floppy disk was read-only.",
+      "source": "Computer History Museum, republished by StorageNewsletter",
+      "url": "https://www.storagenewsletter.com/2018/03/15/history-1971-floppy-disk-loads-mainframe-data/",
+      "quote": "The 8-inch floppy disk drive with removable read-only, flexible 'memory disks' offered a storage capacity of 80KB"
+    },
+    {
+      "claim": "It was built to load microcode into IBM mainframes.",
+      "source": "Computer History Museum, republished by StorageNewsletter",
+      "url": "https://www.storagenewsletter.com/2018/03/15/history-1971-floppy-disk-loads-mainframe-data/",
+      "quote": "an inexpensive system for loading microcode into the controller for the IBM 3330 'Merlin'"
+    },
+    {
+      "claim": "IBM's own floppy drive that could also write data arrived in 1973, in a system built to replace punched-card data entry.",
+      "source": "Wikipedia, History of the floppy disk",
+      "url": "https://en.m.wikipedia.org/wiki/History_of_the_floppy_disk",
+      "quote": "The 33FD first shipped in May 1973 as a component of the 3740 Data Entry System, designed to directly replace IBM's punched card (\"keypunch\") data entry machines."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 346,
+    "cacheWrite": 11340,
+    "cacheRead": 54078,
+    "output": 4223,
+    "searches": 3,
+    "usd": 0.1942
+  }
+}

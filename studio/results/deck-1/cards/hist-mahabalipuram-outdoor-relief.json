@@ -1,0 +1,66 @@
+{
+  "id": "hist-mahabalipuram-outdoor-relief",
+  "topic": "hist",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Mahabalipuram's Pallava artists carved a story into open rock",
+    "body": "On Tamil Nadu's Coromandel coast, Pallava kings founded sanctuaries carved in the seventh and eighth centuries CE. The monumental Descent of the Ganges relief is exposed outdoors on the rock face.",
+    "takeaway": "An image on a cliff can be experienced as part of a public landscape, at a scale a portable object cannot match.",
+    "source": "UNESCO World Heritage Centre, Group of Monuments at Mahabalipuram (1984)",
+    "visual": "a broad rock face carved with an elephant and small figures on the Coromandel coast"
+  },
+  "after": {
+    "title": "Mahabalipuram's great rock relief may once have run with real water",
+    "body": "At Mahabalipuram on Tamil Nadu's Coromandel coast, Pallava sculptors of the seventh and eighth centuries carved a relief about 29 metres wide and 13 metres high across two granite boulders. Scholars believe water collected on top was sent down the natural cleft between them to play the falling Ganges.",
+    "takeaway": "The cleft is part of the story: half-snake water deities are carved gliding up it, and nearby a cat stands on one leg.",
+    "source": "UNESCO World Heritage Centre (1984); Smarthistory, The Great Relief at Mamallapuram",
+    "visual": "two huge granite boulders carved with elephants and small figures, a thin stream of water falling down the dark cleft between them, morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How is the Ganges thought to have been shown in the great relief at Mahabalipuram?",
+    "options": [
+      "Real water sent down a natural cleft in the rock",
+      "A river painted in blue across the boulders",
+      "A carved goddess pouring water from a jar"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only said the relief is outdoors, so I rebuilt the card around its size and the likely use of real water down the natural cleft. I kept the 'scholars believe' qualifier. The size figure and the water wording come from a page that copies Smarthistory's text, so check them against Smarthistory itself before publishing.",
+  "evidence": [
+    {
+      "claim": "The relief measures about 29 metres by 13 metres across two granite boulders, with a cleft in the centre",
+      "source": "The Mysterious India, reproducing Smarthistory, The Great Relief at Mamallapuram",
+      "url": "https://www.themysteriousindia.net/the-great-relief-at-mahabalipuram/",
+      "quote": "measuring 96 x 43 feet (29 m x 13 m meters), covering most of the faces of two adjoining boulders, with a large cleft in the center"
+    },
+    {
+      "claim": "Scholars believe water collected on top was sent down the natural cleft to represent the falling Ganges",
+      "source": "The Mysterious India, reproducing Smarthistory, The Great Relief at Mamallapuram",
+      "url": "https://www.themysteriousindia.net/the-great-relief-at-mahabalipuram/",
+      "quote": "Scholars believe that a concave depression in the top of the boulder collected water which was then sent down the central cleft"
+    },
+    {
+      "claim": "A water tank at the top of the rock released water to represent the Ganges",
+      "source": "Wikipedia, Descent of the Ganges (Mahabalipuram)",
+      "url": "https://en.wikipedia.org/wiki/Descent_of_the_Ganges_(Mahabalipuram)",
+      "quote": "A water tank was once located at the top of the rock to release water denoting the Ganges River."
+    },
+    {
+      "claim": "Half-snake figures are carved gliding up the cleft, and a cat stands on one leg",
+      "source": "Smarthistory, The Great Relief at Mamallapuram",
+      "url": "https://smarthistory.org/the-great-relief-at-mamallapuram/",
+      "quote": "cat standing on one leg, and half human-half snake figures slithering up the cleft in the stone"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 373,
+    "cacheWrite": 11160,
+    "cacheRead": 124884,
+    "output": 4739,
+    "searches": 2,
+    "usd": 0.222
+  }
+}

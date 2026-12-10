@@ -1,0 +1,63 @@
+{
+  "id": "self-sleep-odour-cue",
+  "topic": "self",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "A smell helped sleeping volunteers retain a spatial task",
+    "body": "In a 2007 study, volunteers learnt the positions of cards while smelling roses. When the odour returned during deep sleep, they remembered more of the locations than after sleep without that reminder.",
+    "takeaway": "The experiment gives researchers one way to probe which memories the sleeping brain is processing.",
+    "source": "Rasch et al., Science (2007)",
+    "visual": "a small rose on a bedside table in a dark sleep laboratory"
+  },
+  "after": {
+    "title": "A rose scent replayed in deep sleep helped people recall where cards lay",
+    "body": "In a 2007 study, volunteers learnt the positions of card pairs while smelling roses. When the scent returned during deep sleep, they recalled 97 percent of the locations the next day, against 86 percent for sleepers who got no scent.",
+    "takeaway": "The same scent did nothing in REM, the dreaming stage of sleep, or while awake, pointing to deep sleep as the stage that firms up such memories.",
+    "source": "Rasch et al., Science (2007); results as reported by Associated Press (2007)",
+    "visual": "a sleeper in a dark bedroom with a faint pink ribbon of rose scent drifting from a bedside vase to their head, face-down playing cards floating in a soft glow above, moonlight from a window at left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "Made the title state the concrete result, added the recall figures to the body, and replaced the abstract takeaway with the study's key twist: the scent did nothing during REM sleep or while awake. The 97 v 86 percent figures come from the AP report (Alzforum gives 85 percent because it pooled the control groups); check them against the paper's results table if you can.",
+  "evidence": [
+    {
+      "claim": "Volunteers who smelled the rose scent again during deep sleep recalled 97 percent of card locations the next day, against 86 percent for those who got no scent.",
+      "source": "Associated Press, via China Daily, 9 March 2007",
+      "url": "http://www.chinadaily.com.cn/world/2007-03/09/content_823886.htm",
+      "quote": "they answered correctly 97 percent of the time compared with 86 percent"
+    },
+    {
+      "claim": "The scent had no effect when given during REM sleep or while awake.",
+      "source": "Rasch, Buchel, Gais and Born, Science 315, 1426-1429 (2007), abstract",
+      "url": "https://science.sciencemag.org/content/315/5817/1426.abstract",
+      "quote": "Odor re-exposure was ineffective during rapid eye movement sleep or wakefulness"
+    },
+    {
+      "claim": "REM sleep is the dreaming stage of sleep.",
+      "source": "Associated Press, via China Daily, 9 March 2007",
+      "url": "http://www.chinadaily.com.cn/world/2007-03/09/content_823886.htm",
+      "quote": "the lighter dream stage of sleep known as REM sleep"
+    },
+    {
+      "claim": "Volunteers learnt card pairs (an object-location task) while smelling roses.",
+      "source": "Alzforum research news, 2007",
+      "url": "https://www.alzforum.org/news/research-news/smell-you-later-odors-help-consolidate-memory-overnight",
+      "quote": "remembering the location of 97 percent of the card pairs"
+    }
+  ],
+  "drawing": {
+    "characters": 7820,
+    "shapes": 67,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 597,
+    "cacheWrite": 21413,
+    "cacheRead": 56259,
+    "output": 12953,
+    "searches": 3,
+    "usd": 0.421
+  }
+}

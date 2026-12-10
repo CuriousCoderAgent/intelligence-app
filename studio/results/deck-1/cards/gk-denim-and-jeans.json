@@ -1,0 +1,66 @@
+{
+  "id": "gk-denim-and-jeans",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Denim and jeans are named after two European cities",
+    "body": "Denim comes from serge de Nîmes, a sturdy cloth from the French city of Nîmes. Jeans comes from Gênes, the French name for Genoa in Italy, whose sailors wore trousers of a similar fabric. Riveted jeans were patented in the United States in 1873 by Levi Strauss and Jacob Davis.",
+    "takeaway": "The rivets were added because miners kept tearing the pockets off their work trousers.",
+    "source": "Levi Strauss & Co. Archives",
+    "visual": "a pair of worn blue work trousers with copper rivets draped over a wooden crate in a nineteenth-century mining camp"
+  },
+  "after": {
+    "title": "Denim is named after a French city and jeans after an Italian one",
+    "body": "Denim comes from serge de Nîmes, a sturdy cloth from the French city of Nîmes. Jeans comes from Gênes, the French name for Genoa in Italy, a port that made and exported a heavy twilled cotton cloth. Riveted jeans were patented in the United States in 1873 by Levi Strauss and Jacob Davis.",
+    "takeaway": "The rivets began when a labourer's wife asked Davis, a tailor, for trousers that would not fall apart. He riveted the pocket corners.",
+    "source": "Oxford English Dictionary; Levi Strauss & Co., 2019",
+    "visual": "a pair of folded blue jeans in the centre, with the round Roman arena of Nimes behind one leg and the tall harbour lighthouse of Genoa behind the other, lit by low Mediterranean sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which city gave its name to jeans?",
+    "options": [
+      "Genoa",
+      "Nîmes",
+      "Reno"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the unsupported sailor story with the OED's reason for the name: Genoa made and exported twilled cotton. I also corrected the takeaway, because Levi's own history says the rivets came from a labourer's wife's request, not from miners tearing their pockets. The title now names France and Italy, and the picture shows the two cities instead of a mining camp.",
+  "evidence": [
+    {
+      "claim": "Jeans comes from Gênes, the French name for Genoa, a port that made and exported a heavy twilled cotton cloth.",
+      "source": "Oxford English Dictionary, entry for jean",
+      "url": "https://www.oed.com/dictionary/jean_adj",
+      "quote": "originates from the historical importance of Genoa in the manufacture and exporting of heavy twilled cotton fabric"
+    },
+    {
+      "claim": "Denim comes from serge de Nîmes, a cloth from Nîmes in France.",
+      "source": "Oxford English Dictionary, Material world: the language of textiles",
+      "url": "https://www.oed.com/discover/the-language-of-textiles/?tl=true",
+      "quote": "shortened from serge denim, or serge de Nime, a fabric originating in Nîmes in France"
+    },
+    {
+      "claim": "A labourer's wife asked Davis, a tailor, for trousers that would not fall apart.",
+      "source": "Levi Strauss & Co., The history of denim, 2019",
+      "url": "https://www.levistrauss.com/2019/07/04/the-history-of-denim/",
+      "quote": "the wife of a local laborer asked Jacob to make a pair of pants for her husband that wouldn't fall apart"
+    },
+    {
+      "claim": "He riveted the pocket corners.",
+      "source": "Levi Strauss & Co., The history of denim, 2019",
+      "url": "https://www.levistrauss.com/2019/07/04/the-history-of-denim/",
+      "quote": "put metal rivets at points of strain, like pocket corners and the base of the button fly"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 372,
+    "cacheWrite": 6581,
+    "cacheRead": 47090,
+    "output": 4369,
+    "searches": 2,
+    "usd": 0.1606
+  }
+}

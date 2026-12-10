@@ -1,0 +1,41 @@
+{
+  "id": "geo-indian-monsoon",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "India gets three quarters of its rain in four months",
+    "body": "Between June and September the south-west monsoon delivers about 75% of India's annual rainfall. The land heats faster than the sea in summer, pulling moist ocean air inland. Roughly half of the country's farmland has no irrigation and depends on it.",
+    "takeaway": "A monsoon that arrives late or weak is felt in food prices and the national economy within months.",
+    "source": "India Meteorological Department",
+    "visual": "towering dark monsoon clouds rolling in from the sea over green paddy fields, a farmer looking up at the first rain"
+  },
+  "after": {
+    "title": "India gets three quarters of its rain in four months",
+    "body": "Between June and September the south-west monsoon delivers about 75% of India's annual rainfall. The land heats faster than the sea in summer, pulling moist ocean air inland. Roughly half of the country's farmland has no irrigation and depends on it.",
+    "takeaway": "A monsoon that arrives late or weak is felt in food prices and the national economy within months.",
+    "source": "India Meteorological Department",
+    "visual": "towering dark monsoon clouds rolling in from the sea over bright green paddy fields, one farmer in the foreground looking up as the first heavy drops fall, low sunlight breaking under the cloud edge from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Roughly what share of India's yearly rain falls between June and September?",
+    "options": [
+      "About three quarters",
+      "About one quarter",
+      "About half"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the title, body, takeaway and source unchanged: the card already leads with a concrete surprise, backs it with specifics and gives a real consequence. Only the visual brief changed, adding a light source and one clear foreground subject.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1502,
+    "searches": 0,
+    "usd": 0.0345
+  }
+}

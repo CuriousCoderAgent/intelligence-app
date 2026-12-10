@@ -1,0 +1,66 @@
+{
+  "id": "econ-shipping-container",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A steel box cut the cost of loading a ship by 97%",
+    "body": "Before 1956 dockworkers loaded cargo piece by piece, at about 5.86 dollars a tonne. That April a trucking owner, Malcolm McLean, sent 58 loaded truck bodies by ship from New Jersey to Texas. Loading them cost about 16 cents a tonne.",
+    "takeaway": "Cheap shipping made it worthwhile to manufacture goods on one continent and sell them on another.",
+    "source": "Marc Levinson, The Box (2006)",
+    "visual": "a crane lowering a steel container onto the deck of a 1950s cargo ship, dockworkers watching from the quay"
+  },
+  "after": {
+    "title": "Packing cargo in boxes cut the cost of loading a ship by 97%",
+    "body": "In 1956, loading loose cargo piece by piece onto a medium-sized ship cost about 6.40 dollars a tonne. That April a trucking owner, Malcolm McLean, had 58 aluminium truck bodies craned onto the Ideal-X in Newark, bound for Houston. His accountants put the cost at about 17 cents a tonne.",
+    "takeaway": "Cheap shipping made it worthwhile to manufacture goods on one continent and sell them on another.",
+    "source": "Marc Levinson, The Box (2006); his US-ton figures converted to tonnes",
+    "visual": "a single crane lowering an aluminium box onto a 1950s tanker deck lined with identical boxes, beside it on the quay a heap of loose sacks and barrels, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "By about how much did McLean's first container voyage cut the cost of loading a ship?",
+    "options": [
+      "About 97 percent",
+      "About 50 percent",
+      "About 10 percent"
+    ],
+    "answer": 0
+  },
+  "changes": "Fixed the figures: the source gives 5.83 dollars per US short ton (not 5.86 per tonne) and 15.8 cents, so I converted both to tonnes. The 97 percent drop is unchanged. The boxes were aluminium, not steel, so the title no longer says steel. The ship, its route and the estimate's source are now named, and the visual shows the contrast with loose cargo.",
+  "evidence": [
+    {
+      "claim": "Loading loose cargo onto a medium-sized ship cost 5.83 dollars per US ton in 1956 (about 6.40 dollars a tonne), against 15.8 cents per ton (about 17 cents a tonne) for the Ideal-X",
+      "source": "USC Sea Grant, citing Marc Levinson",
+      "url": "https://dornsife.usc.edu/uscseagrant/2021/07/30/14-container-cranes-linking-ship-to-shore/",
+      "quote": "loading loose cargo on a medium-size cargo ship cost $5.83 per ton in 1956"
+    },
+    {
+      "claim": "The lower figure was an estimate by McLean's own people",
+      "source": "New York Review of Books, Shipping News (2006)",
+      "url": "https://www.nybooks.com/articles/2006/08/10/shipping-news/",
+      "quote": "the cost of loading a ton onto McLean's container ship, the Ideal-X, was 15.8 cents"
+    },
+    {
+      "claim": "58 aluminium truck bodies were craned onto the Ideal-X in Newark",
+      "source": "Marc Levinson, What It Means to Be American (2017)",
+      "url": "https://whatitmeanstobeamerican.org/journeys/the-north-carolina-trucker-who-brought-the-world-to-america-in-a-box/",
+      "quote": "a crane lifted 58 aluminum truck bodies onto the deck of an aging tanker ship moored in Newark, New Jersey"
+    },
+    {
+      "claim": "The Ideal-X sailed from Newark to Houston in April 1956",
+      "source": "Works That Work magazine",
+      "url": "https://worksthatwork.com/2/intermodal-container",
+      "quote": "this ship carried 58 containers from Newark, NJ to Houston, TX on its first voyage on 26 April, 1956"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 364,
+    "cacheWrite": 6845,
+    "cacheRead": 47126,
+    "output": 4132,
+    "searches": 2,
+    "usd": 0.1572
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "geo-sargasso-sea",
+  "topic": "geo",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "The Sargasso Sea has no coastline",
+    "body": "The Sargasso Sea lies in the North Atlantic. Ocean currents, including the Gulf Stream, mark its edges on every side. Within them, mats of floating Sargassum seaweed provide shelter for marine life.",
+    "takeaway": "A sea can have a recognisable habitat even when the lines around it are made of moving water.",
+    "source": "NOAA Ocean Service, What is the Sargasso Sea?",
+    "visual": "a floating mat of tangled seaweed seen from above in a broad expanse of dark ocean"
+  },
+  "after": {
+    "title": "The Sargasso Sea is the only named sea with no coastline",
+    "body": "The Sargasso Sea lies in the North Atlantic and is the only named sea with no land boundaries. Ocean currents, including the Gulf Stream, mark its edges on every side. Within them, mats of floating Sargassum seaweed provide shelter for marine life.",
+    "takeaway": "European eels are thought to breed there. In 2022 a study first tracked adult eels from the Azores into the sea.",
+    "source": "NOAA Ocean Service; Wikipedia; Wright et al., Scientific Reports, 2022",
+    "visual": "A calm disc of deep blue ocean ringed by swirling bands of faster current, golden floating seaweed at its centre and a slender eel gliding beneath it, sunlight falling from directly above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What marks the edges of the Sargasso Sea?",
+    "options": [
+      "Ocean currents",
+      "The coasts of four countries",
+      "A ring of coral reefs"
+    ],
+    "answer": 0
+  },
+  "changes": "I added that the Sargasso Sea is the only named sea with no land boundaries, which is why having no coastline matters. I also replaced the abstract takeaway with a verified 2022 finding: scientists tracked adult European eels into the sea for the first time. The original body sentences are kept.",
+  "evidence": [
+    {
+      "claim": "The Sargasso Sea is the only named sea with no land boundaries.",
+      "source": "Wikipedia, Sargasso Sea",
+      "url": "https://en.wikipedia.org/wiki/Sargasso_Sea",
+      "quote": "It is the only named sea without land boundaries."
+    },
+    {
+      "claim": "European eels are thought to breed in the Sargasso Sea.",
+      "source": "Argos system, Tracking Eels to the Sargasso Sea (citing Wright et al., Sci Rep 12, 15362, 2022)",
+      "url": "https://www.argos-system.org/tracking-eels-sargasso-sea/",
+      "quote": "They have a complex life-cycle with their spawning area thought to be in the Sargasso Sea."
+    },
+    {
+      "claim": "In 2022 a study first tracked adult eels from the Azores into the Sargasso Sea.",
+      "source": "Live Science, Where do eels come from?, 14 November 2022, reporting a study in Scientific Reports",
+      "url": "https://www.livescience.com/european-eel-spawning",
+      "quote": "by tagging adult eels at the waypoint of their migration in the Azores, Wright and her team were able to trace a few to the Sargasso Sea"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 3843,
+    "cacheRead": 35860,
+    "output": 3117,
+    "searches": 2,
+    "usd": 0.1172
+  }
+}

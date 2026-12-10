@@ -1,0 +1,41 @@
+{
+  "id": "ent-airwallex-take-rate",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Airwallex keeps a little under half a cent of each dollar it moves",
+    "body": "Divide Airwallex's $1.3 billion annualised revenue by its $287 billion annualised volume, both for March 2026, and the result is about 0.45%. Payments people call this the take rate: the share of money moved that the provider keeps. Wise reported a cross-border take rate of 0.52% for its year to March 2026.",
+    "takeaway": "Thin take rates make this a volume business. The prized customer moves large sums across borders, not many small ones.",
+    "source": "Airwallex newsroom, June 2026; Wise Group FY2026 results, June 2026; arithmetic from those figures",
+    "visual": "a wide river flowing past a small water wheel that diverts only a thin trickle into a side channel"
+  },
+  "after": {
+    "title": "Airwallex keeps a little under half a cent of each dollar it moves",
+    "body": "Divide Airwallex's $1.3 billion annualised revenue by its $287 billion annualised volume, both for March 2026, and the result is about 0.45%. Payments people call this the take rate: the share of money moved that the provider keeps. Wise reported a cross-border take rate of 0.52% for its year to March 2026.",
+    "takeaway": "Thin take rates make this a volume business. The prized customer moves large sums across borders, not many small ones.",
+    "source": "Airwallex newsroom, June 2026; Wise Group FY2026 results, June 2026; arithmetic from those figures",
+    "visual": "a wide river flowing past a small water wheel that diverts only a thin trickle into a side channel"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Roughly how much of each dollar it moves does Airwallex keep as revenue?",
+    "options": [
+      "A little under half a cent",
+      "About five cents",
+      "About twenty cents"
+    ],
+    "answer": 0
+  },
+  "changes": "Left unchanged: the title states a concrete, surprising figure, the body explains the take rate with checkable numbers and a comparison, and the takeaway adds a consequence. The figures and the 0.45% arithmetic match the reported numbers.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 398,
+    "cacheWrite": 2463,
+    "cacheRead": 24635,
+    "output": 2028,
+    "searches": 2,
+    "usd": 0.0843
+  }
+}

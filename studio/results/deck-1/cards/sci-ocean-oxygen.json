@@ -1,0 +1,66 @@
+{
+  "id": "sci-ocean-oxygen",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "About half the oxygen you breathe comes from the sea",
+    "body": "Microscopic floating organisms called phytoplankton carry out photosynthesis in sunlit ocean water. Scientists estimate that they produce at least half of the oxygen made on Earth each year. One kind, Prochlorococcus, is the most abundant photosynthesiser on the planet.",
+    "takeaway": "Rainforests matter, but the ocean is the larger lung, and its work is done by things too small to see.",
+    "source": "US National Oceanic and Atmospheric Administration",
+    "visual": "a sunlit patch of deep blue ocean seen from below the surface, filled with glowing green specks and rising bubbles"
+  },
+  "after": {
+    "title": "The sea makes half of Earth's new oxygen, then uses nearly all of it",
+    "body": "Microscopic drifting organisms called phytoplankton make at least half of the oxygen produced on Earth each year. Yet sea life uses roughly the same amount again, through breathing and the decay of dead plankton. So the ocean's net addition to the air is close to zero.",
+    "takeaway": "The oxygen in the air built up over hundreds of millions of years; if all photosynthesis stopped, we could keep breathing for millennia.",
+    "source": "US National Oceanic and Atmospheric Administration; ocean scientists writing in The Conversation",
+    "visual": "a cross-section of sunlit sea, green plankton specks near the surface releasing silver bubbles that curve back down into small fish and sinking flecks below, light falling from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to the card, what happens to most of the oxygen ocean plankton produce?",
+    "options": [
+      "Sea life uses it up again",
+      "It goes into the air we breathe",
+      "It freezes into polar sea ice"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said half the oxygen we breathe comes from the sea, which NOAA and ocean scientists say is misleading because marine life uses up about as much as it makes. I rebuilt the body and title around that fuller fact and added a verified takeaway about where breathable oxygen really comes from. I dropped the Prochlorococcus line because sources disagree on its share and it was a second idea.",
+  "evidence": [
+    {
+      "claim": "Phytoplankton make at least half of the oxygen produced on Earth each year, and sea life uses roughly the same amount again through breathing and decay",
+      "source": "US National Oceanic and Atmospheric Administration, National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+      "quote": "marine life also uses roughly the same amount of oxygen to breathe, for cellular respiration, and in the decomposition process"
+    },
+    {
+      "claim": "The ocean's net addition to the air is close to zero",
+      "source": "Sorbonne University (republished article by ocean scientists)",
+      "url": "https://www.sorbonne-universite.fr/en/news/humans-will-always-have-oxygen-breathe-we-cant-say-same-ocean-life",
+      "quote": "In fact, the net production of oxygen in the ocean is close to 0."
+    },
+    {
+      "claim": "The oxygen in the air built up over hundreds of millions of years",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/humans-will-always-have-oxygen-to-breathe-but-we-cant-say-the-same-for-ocean-life-165148",
+      "quote": "the burial of organic matter over very long time-scales - hundreds of millions of years"
+    },
+    {
+      "claim": "If all photosynthesis stopped, we could keep breathing for millennia",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/humans-will-always-have-oxygen-to-breathe-but-we-cant-say-the-same-for-ocean-life-165148",
+      "quote": "If photosynthesis in the ocean and on land stopped producing oxygen, we could continue breathing for millennia"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 7202,
+    "cacheRead": 34649,
+    "output": 3432,
+    "searches": 2,
+    "usd": 0.1399
+  }
+}

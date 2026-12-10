@@ -1,0 +1,60 @@
+{
+  "id": "pol-un-council-rotation",
+  "topic": "pol",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Half of the UN's elected council seats turn over each year",
+    "body": "The UN Security Council has 15 members, including five permanent members. The General Assembly elects the remaining 10 for staggered 2-year terms, so five elected seats come up each year.",
+    "takeaway": "Staggering terms changes who sits on the council without replacing every elected member at once.",
+    "source": "United Nations, Security Council Membership FAQ",
+    "visual": "semicircular desks and empty chairs in a softly lit council chamber"
+  },
+  "after": {
+    "title": "No elected UN Security Council member can serve two terms in a row",
+    "body": "The UN Security Council has 15 members: five permanent, and 10 elected by the General Assembly for staggered two-year terms, so five seats come up each year. Under Article 23 of the UN Charter, a retiring member cannot stand for immediate re-election.",
+    "takeaway": "Winners need a two-thirds vote in the General Assembly, and once seated they share a council presidency that rotates every month.",
+    "source": "United Nations Charter, Article 23; UN press release, 2026; Council on Foreign Relations",
+    "visual": "A horseshoe council table seen from above, five heavy chairs fixed in place, five light chairs staying, and five more being carried out a door as new ones come in, daylight from tall windows on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What can an elected UN Security Council member not do when its two-year term ends?",
+    "options": [
+      "Stand for immediate re-election",
+      "Vote in the General Assembly",
+      "Ever sit on the council again"
+    ],
+    "answer": 0
+  },
+  "changes": "I added the Charter rule that bars elected members from immediate re-election. It explains why half the elected seats change every year and gives the card a title worth repeating. The takeaway now adds two new facts, the two-thirds vote and the monthly rotating presidency, instead of restating the body.",
+  "evidence": [
+    {
+      "claim": "Under Article 23 of the UN Charter, a retiring member cannot stand for immediate re-election.",
+      "source": "United Nations, Repertory of Practice of United Nations Organs, Article 23",
+      "url": "https://legal.un.org/repertory/art23/english/rep_supp4_vol1_art23.pdf",
+      "quote": "A retiring member shall not be eligible for immediate re-election."
+    },
+    {
+      "claim": "Winners need a two-thirds vote in the General Assembly.",
+      "source": "United Nations press release GA/12762, 2026",
+      "url": "https://press.un.org/en/2026/ga12762.doc.htm",
+      "quote": "All, except Kyrgyzstan, obtained the required two-thirds majority in the first round of secret ballots."
+    },
+    {
+      "claim": "Council members share a presidency that rotates every month.",
+      "source": "Council on Foreign Relations, The UN Security Council backgrounder",
+      "url": "https://www.cfr.org/backgrounders/un-security-council",
+      "quote": "The Security Council's presidency rotates on a monthly basis among the fifteen members."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 299,
+    "cacheWrite": 13044,
+    "cacheRead": 38397,
+    "output": 3180,
+    "searches": 2,
+    "usd": 0.1654
+  }
+}

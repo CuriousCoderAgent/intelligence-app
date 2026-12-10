@@ -1,0 +1,66 @@
+{
+  "id": "hist-diamond-sutra-date",
+  "topic": "hist",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "A printed book from China carries the date 11 May 868",
+    "body": "The Diamond Sutra is a Buddhist text printed in China from carved wooden blocks. Its dated note at the end makes the scroll one of the earliest surviving examples of printing that can be placed on an exact day.",
+    "takeaway": "The date fixes an example of book printing centuries before Gutenberg's press.",
+    "source": "Jeremy Norman, History of Information, The Diamond Sutra",
+    "visual": "a partly rolled ancient paper scroll seen from the back beside a carved woodblock"
+  },
+  "after": {
+    "title": "The oldest dated printed book was made in 868 to be given away free",
+    "body": "The Diamond Sutra, a Buddhist text, was printed in China from carved wooden blocks onto seven sheets of paper glued into a scroll about 5 metres long. A note at its end dates it to 11 May 868 and says Wang Jie had it made for free distribution on behalf of his two parents.",
+    "takeaway": "Sponsoring printed copies earned Buddhist merit, so this free scroll earned merit for Wang Jie and both his parents.",
+    "source": "British Library, International Dunhuang Programme; University of Oxford; Linda Hall Library",
+    "visual": "a long unrolled paper scroll with a woodblock Buddha picture at one end, passed from one pair of hands to another above a carved woodblock, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to its closing note, why was the 868 Diamond Sutra scroll made?",
+    "options": [
+      "To be given away free on behalf of the sponsor's parents",
+      "To be sold to fund a temple",
+      "As a gift for the Tang emperor"
+    ],
+    "answer": 0
+  },
+  "changes": "I kept the date and the word 'dated', which the claim depends on. I added the scroll's own note saying Wang Jie had it made to give away for his parents, so the title and takeaway now explain why it was printed rather than repeating the date. I also added its physical form, and dropped the unchecked comparison with Gutenberg.",
+  "evidence": [
+    {
+      "claim": "The Diamond Sutra of 868 is the world's oldest dated printed book",
+      "source": "British Library, International Dunhuang Programme",
+      "url": "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra/",
+      "quote": "This copy of the Diamond Sutra is the world's earliest dated printed book, and was made in 868 CE."
+    },
+    {
+      "claim": "The note says Wang Jie had it made for free distribution on behalf of his two parents",
+      "source": "University of Oxford, Cabinet",
+      "url": "https://www.cabinet.ox.ac.uk/worlds-earliest-dated-printed-book-diamond-sutra-868-ce",
+      "quote": "Reverently made for universal free distribution by Wang Jie on behalf of his two parents"
+    },
+    {
+      "claim": "Printed on seven sheets of paper glued into a scroll about 5 metres long",
+      "source": "Linda Hall Library, Scientist of the Day",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/the-diamond-sutra/",
+      "quote": "printed on 7 sheets of paper that were glued up into a scroll about 16 feet long"
+    },
+    {
+      "claim": "Sponsoring the printing earned Buddhist merit for Wang Jie and both his parents",
+      "source": "British Library, International Dunhuang Programme",
+      "url": "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra/",
+      "quote": "By sponsoring the printing of this scroll in their names, Wang Jie would have acquired merit for both his parents and himself."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 8821,
+    "cacheRead": 60551,
+    "output": 4510,
+    "searches": 2,
+    "usd": 0.1798
+  }
+}

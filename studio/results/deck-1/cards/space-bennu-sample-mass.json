@@ -1,0 +1,72 @@
+{
+  "id": "space-bennu-sample-mass",
+  "topic": "space",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "NASA brought back 121.6 grams of asteroid Bennu",
+    "body": "OSIRIS-REx collected rocks and dust from Bennu's surface on 20 October 2020. The sample capsule returned to Earth in 2023, and NASA measured a total of 121.6 grams of asteroid material.",
+    "takeaway": "Bringing a sample home lets future instruments ask questions that the spacecraft could never have tested.",
+    "source": "NASA Science, OSIRIS-REx Frequently Asked Questions",
+    "visual": "a tray of small dark asteroid fragments under a laboratory lamp"
+  },
+  "after": {
+    "title": "NASA brought back twice as much of asteroid Bennu as it needed",
+    "body": "OSIRIS-REx scooped rocks and dust from asteroid Bennu on 20 October 2020. The mission needed at least 60 grams to meet its science goals. The capsule returned on 24 September 2023 holding 121.6 grams, the largest asteroid sample ever collected in space.",
+    "takeaway": "The goal was passed before the sampler was fully open: two stuck fasteners kept the main load sealed for over three months.",
+    "source": "NASA OSIRIS-REx blog, February 2024; NASA Science, OSIRIS-REx mission pages",
+    "visual": "an open wheel-shaped metal sampler heaped with black asteroid gravel spilling onto a white laboratory tray, lit by a cool lamp from directly above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How much asteroid material did OSIRIS-REx bring back compared with what it needed?",
+    "options": [
+      "About twice as much",
+      "About half as much",
+      "Exactly the amount needed"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was just a bare number. Now it compares the 121.6 grams with the 60 gram goal and says it was the largest asteroid sample ever collected in space. The abstract takeaway is replaced with the verified story of the stuck lid fasteners. The 121.6 gram figure and 2020 date stay unchanged.",
+  "evidence": [
+    {
+      "claim": "The mission needed at least 60 grams to meet its science goals.",
+      "source": "NASA OSIRIS-REx blog, 15 February 2024",
+      "url": "https://blogs.nasa.gov/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass/",
+      "quote": "The mission team needed at least 60 grams of material to meet the mission's science goals"
+    },
+    {
+      "claim": "The capsule returned on 24 September 2023 holding 121.6 grams, the largest asteroid sample ever collected in space (over twice the requirement).",
+      "source": "NASA OSIRIS-REx blog, 15 February 2024",
+      "url": "https://blogs.nasa.gov/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass/",
+      "quote": "returned to Earth on Sep. 24, 2023; the largest asteroid sample ever collected in space and over twice the mission's requirement"
+    },
+    {
+      "claim": "The goal was passed before the sampler was fully open.",
+      "source": "Phys.org, republishing NASA's announcement, February 2024",
+      "url": "https://phys.org/news/2024-02-nasa-osiris-rex-bulk-sample.html",
+      "quote": "an amount that had already been exceeded before the Touch-and-Go Sample Acquisition Mechanism (TAGSAM) head was completely opened"
+    },
+    {
+      "claim": "Two stuck fasteners kept the main load sealed.",
+      "source": "ScienceAlert, 24 January 2024",
+      "url": "https://www.sciencealert.com/its-open-breathtaking-first-look-at-the-contents-of-nasas-bennu-asteroid-sampler",
+      "quote": "two pesky fasteners that were holding the sampler lid in place, and were finally opened on January 10"
+    },
+    {
+      "claim": "The main load stayed sealed for over three months.",
+      "source": "Yahoo News, January 2024",
+      "url": "https://news.yahoo.com/nasa-finally-pries-open-stuck-160000250.html",
+      "quote": "It took about 3.5 months to safely access the container."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 8719,
+    "cacheRead": 49373,
+    "output": 4119,
+    "searches": 3,
+    "usd": 0.1771
+  }
+}

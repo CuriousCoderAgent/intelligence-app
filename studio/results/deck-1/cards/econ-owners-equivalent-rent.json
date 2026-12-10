@@ -1,0 +1,60 @@
+{
+  "id": "econ-owners-equivalent-rent",
+  "topic": "econ",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "US inflation statistics estimate the rent of owner-occupied homes",
+    "body": "The US Bureau of Labor Statistics includes owners' equivalent rent in its Consumer Price Index. It estimates changes in the rental value of the shelter a homeowner uses, even when no rent is paid.",
+    "takeaway": "The price of using a house and the price of buying that asset can move differently.",
+    "source": "US Bureau of Labor Statistics, Rent and Rental Equivalence in the CPI",
+    "visual": "the lit windows of two similar houses on a quiet street"
+  },
+  "after": {
+    "title": "About a quarter of the US consumer price index is rent homeowners never pay",
+    "body": "The US Consumer Price Index counts owners' equivalent rent: what homeowners would pay to rent their own homes. In December 2024 it carried 26.3 percent of the index's weight, against 7.5 percent for rent tenants actually pay. Its weight comes from asking owners what their home would rent for, unfurnished.",
+    "takeaway": "House purchase prices are left out as investment, so the index tracks the cost of living in a home, not of buying one.",
+    "source": "US Bureau of Labor Statistics, CPI relative importance tables, December 2024, and OER factsheet",
+    "visual": "a homeowner on a lamplit porch handing a blank rent envelope to an identical copy of themselves at the front door, warm light spilling from the windows behind"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly what share of the US Consumer Price Index's weight is owners' equivalent rent?",
+    "options": [
+      "About a quarter",
+      "About 2 percent",
+      "About three quarters"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only explained the term, so I added the verified fact that makes it surprising: imputed rent for homeowners carries about 26 percent of the index's weight, more than three times actual rent. I also replaced the abstract takeaway with a concrete one: house purchase prices are left out of the index as investment.",
+  "evidence": [
+    {
+      "claim": "In December 2024 owners' equivalent rent carried 26.3 percent of the index's weight, against 7.5 percent for rent tenants actually pay.",
+      "source": "US Bureau of Labor Statistics, Relative importance of components in the Consumer Price Indexes: U.S. city average, December 2024",
+      "url": "https://www.bls.gov/cpi/tables/relative-importance/2024.htm",
+      "quote": "Rent of primary residence | 7.499 ... Owners' equivalent rent of residences | 26.282"
+    },
+    {
+      "claim": "Its weight comes from asking owners what their home would rent for, unfurnished.",
+      "source": "US Bureau of Labor Statistics, CPI rent and owners equivalent rent (OER) questions and answers",
+      "url": "https://www.bls.gov/cpi/additional-resources/rent-oer-faq.htm",
+      "quote": "If someone were to rent your home today, how much do you think it would rent for monthly, unfurnished and without utilities?"
+    },
+    {
+      "claim": "House purchase prices are left out of the index as investment.",
+      "source": "Wikipedia, Consumer price index in the United States",
+      "url": "https://en.wikipedia.org/wiki/Consumer_price_index_in_the_United_States",
+      "quote": "house prices ... are considered to be investment items, not consumption"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 13390,
+    "cacheRead": 107250,
+    "output": 4579,
+    "searches": 3,
+    "usd": 0.2328
+  }
+}

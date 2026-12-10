@@ -1,0 +1,72 @@
+{
+  "id": "gk-washi-paper-mulberry",
+  "topic": "gk",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Traditional Japanese washi can be made from mulberry bark",
+    "body": "To make traditional washi, craft workers use fibres from the paper mulberry plant. They spread the fibres in water and lift them on a screen, letting the water drain so a new sheet forms.",
+    "takeaway": "A sheet of paper begins as interlaced fibres held together as they dry, rather than as a solid layer poured into shape.",
+    "source": "UNESCO Intangible Cultural Heritage, Washi (2014)",
+    "visual": "a papermaker lifting a wet sheet on a screen above a wooden vat"
+  },
+  "after": {
+    "title": "Japan's oldest dated sheet of paper is a family register from 702",
+    "body": "Washi, Japan's handmade paper, is usually made from paper mulberry bark fibres, spread in water and lifted on a screen. The oldest dated paper in Japan is washi from Mino: a family register from 702, still kept in the Shosoin repository in Nara.",
+    "takeaway": "Because it is strong, non-acidic and does not yellow, Mino washi is used today to conserve and repair old documents and artefacts.",
+    "source": "UNESCO Intangible Cultural Heritage (2014); Japan Tourism Agency, Mino Washi (2022)",
+    "visual": "a fragile ancient sheet of pale cream fibrous paper lying intact on a dark wooden table beside a sprig of paper mulberry, lit by soft daylight from a side window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Japan's oldest dated surviving sheet of paper is what kind of document from the year 702?",
+    "options": [
+      "A family register",
+      "A Buddhist sutra",
+      "A shogun's letter"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only described the process, so I kept the mulberry fact and added Japan's oldest dated paper, a Mino family register from 702 kept in the Shosoin in Nara. The takeaway now explains why washi lasts and is used in conservation, replacing a vague line about paper in general.",
+  "evidence": [
+    {
+      "claim": "Washi is usually made from paper mulberry fibres",
+      "source": "Wikipedia, Washi",
+      "url": "https://en.wikipedia.org/wiki/Washi",
+      "quote": "Paper mulberry is the most commonly used fiber in making Japanese paper."
+    },
+    {
+      "claim": "The oldest dated paper in Japan is from Mino: a family register from 702",
+      "source": "Japan Tourism Agency multilingual database, Mino Washi - A Versatile Material",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R4-00261.html",
+      "quote": "The oldest known extant paper in Japan is from Mino. It was used for a family register dating from 702."
+    },
+    {
+      "claim": "The 702 register is kept in the Shosoin repository in Nara",
+      "source": "Japan Tourism Agency multilingual database, Mino Washi: Layers of History",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R4-00260,html",
+      "quote": "The paper is stored at the Shosoin Repository in Nara Prefecture"
+    },
+    {
+      "claim": "It is the oldest surviving dated paper in Japan",
+      "source": "FutureLearn, Papermaking in Japan",
+      "url": "https://www.futurelearn.com/info/courses/japanese-book-paper/0/steps/47491",
+      "quote": "A family register written on paper made in Mino is the oldest surviving paper in Japan with a known date (702)."
+    },
+    {
+      "claim": "Mino washi is strong, non-acidic, does not yellow and is used to conserve and repair artefacts",
+      "source": "Japan Tourism Agency multilingual database, Mino Washi - A Versatile Material",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R4-00261.html",
+      "quote": "does not yellow with age, and is not acidic, which means it will not damage the artifacts being conserved and repaired"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 13339,
+    "cacheRead": 86615,
+    "output": 4224,
+    "searches": 3,
+    "usd": 0.2172
+  }
+}

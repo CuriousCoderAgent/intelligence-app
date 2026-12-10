@@ -1,0 +1,66 @@
+{
+  "id": "eng-china-grand-canal-network",
+  "topic": "eng",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "China joined centuries of canal works into one network",
+    "body": "Parts of China's Grand Canal date back to the fifth century BCE. The Sui dynasty first unified the system in the seventh century CE. At its peak under the Yuan dynasty, it included more than 2,000 km of artificial waterways.",
+    "takeaway": "The connections between old canals made it possible to move freight much farther by water.",
+    "source": "UNESCO World Heritage Centre, The Grand Canal (2014)",
+    "visual": "a freight barge on the Grand Canal between long stone embankments"
+  },
+  "after": {
+    "title": "UNESCO calls China's Grand Canal the largest pre-industrial engineering project",
+    "body": "Parts of China's Grand Canal date back to the fifth century BCE. The Sui dynasty first joined them into one system in the seventh century CE. By the 13th century it held more than 2,000 km of artificial waterways linking five of China's main river basins, including the Yellow River and the Yangtze.",
+    "takeaway": "China's big rivers generally flow west to east, so a canal running north from Ningbo to Beijing let boats pass between them.",
+    "source": "UNESCO World Heritage Centre (2014); China Ministry of Water Resources (2025)",
+    "visual": "A long wooden barge turning from a straight north-south canal into a broad river flowing across the scene, stone embankments either side, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why did China's Grand Canal matter for travel between its great rivers?",
+    "options": [
+      "It ran north-south, crossing rivers that flow west to east",
+      "It replaced the Yangtze, which had dried up",
+      "It carried boats from China's coast to Central Asia"
+    ],
+    "answer": 0
+  },
+  "changes": "The title is now UNESCO's own claim that this was the largest civil engineering project before the Industrial Revolution, with UNESCO named. The body adds that the canal links five river basins, and the takeaway explains why that mattered: the canal runs north-south across China's west-to-east rivers.",
+  "evidence": [
+    {
+      "claim": "UNESCO calls the Grand Canal the largest pre-industrial engineering project",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1443/",
+      "quote": "creating the world's largest and most extensive civil engineering project prior to the Industrial Revolution"
+    },
+    {
+      "claim": "By the 13th century it linked five of China's main river basins",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1443/",
+      "quote": "more than 2,000 km of artificial waterways, linking five of China's main river basins"
+    },
+    {
+      "claim": "The basins include the Yellow River and the Yangtze; China's big rivers generally flow west to east",
+      "source": "Ministry of Water Resources of the People's Republic of China",
+      "url": "http://www.mwr.gov.cn/english/Projects/MagnificentProjects/202510/t20251001_2073620.html",
+      "quote": "linking the Qiantang River, the Yangtze River (Taihu Lake), the Huai River, the Yellow River and the Hai River, all of which generally flow from the west"
+    },
+    {
+      "claim": "The canal runs north from Ningbo to Beijing",
+      "source": "Ministry of Water Resources of the People's Republic of China",
+      "url": "http://www.mwr.gov.cn/english/Projects/MagnificentProjects/202510/t20251001_2073620.html",
+      "quote": "Starting at Ningbo in Zhejiang Province, the Grand Canal extends northwards for a maximum of 2,000 kilometers before terminating at Beijing."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 321,
+    "cacheWrite": 5656,
+    "cacheRead": 36807,
+    "output": 4239,
+    "searches": 2,
+    "usd": 0.1491
+  }
+}

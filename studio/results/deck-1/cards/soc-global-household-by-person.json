@@ -1,0 +1,60 @@
+{
+  "id": "soc-global-household-by-person",
+  "topic": "soc",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "The size of the home you experience is weighted by its residents",
+    "body": "Pew's 2019 study of living arrangements reported household size from a person's perspective. A six-person home counts for six people in that average, while a person living alone counts once.",
+    "takeaway": "The typical person can live in a larger home than a count of typical households would suggest.",
+    "source": "Pew Research Center, Religion and Living Arrangements Around the World (2019)",
+    "visual": "a cross-section of two homes, one with a family dining together and one with a lone resident"
+  },
+  "after": {
+    "title": "The average household has 3.9 people, but the average person's has 4.9",
+    "body": "Pew's 2019 study of 130 countries found the world's average household has 3.9 members, yet the average person lives in a household of 4.9. The gap comes from counting people: a six-person home counts six times in the person-level average, while someone living alone counts once.",
+    "takeaway": "From a person's view, household size ranges from 2.7 people in Germany to 13.8 in Gambia.",
+    "source": "Pew Research Center, Religion and Living Arrangements Around the World (2019)",
+    "visual": "One large house with nine small figures in its lit windows beside a tiny cottage holding a single figure, warm lamplight glowing from the crowded house at dusk"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Pew's 2019 study, how big is the household the average person lives in?",
+    "options": [
+      "4.9 people",
+      "3.9 people",
+      "2.7 people"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body explained the averaging method but left out the result. I added Pew's own figures (3.9 per household against 4.9 per person) and moved the surprise into the title. The takeaway now gives the range between countries, from Germany to Gambia. The source line is unchanged because all facts come from the same report.",
+  "evidence": [
+    {
+      "claim": "The world's average household has 3.9 members, yet the average person lives in a household of 4.9",
+      "source": "Pew Research Center",
+      "url": "https://www.pewresearch.org/religion/2019/12/12/religion-and-living-arrangements-around-the-world/",
+      "quote": "Worldwide, the average household has 3.9 members, but the average person lives in a household of 4.9 members."
+    },
+    {
+      "claim": "The study covered 130 countries",
+      "source": "Pew Research Center",
+      "url": "https://www.pewresearch.org/religion/2019/12/12/household-patterns-by-region/",
+      "quote": "Pew Research Center analyzed data on living arrangements in 130 countries"
+    },
+    {
+      "claim": "Household size from a person's view ranges from 2.7 people in Germany to 13.8 in Gambia",
+      "source": "Pew Research Center",
+      "url": "https://www.pewresearch.org/religion/2019/12/12/religion-and-living-arrangements-around-the-world/",
+      "quote": "ranges from 2.7 people (in Germany) to 13.8 people (in Gambia)"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 305,
+    "cacheWrite": 5914,
+    "cacheRead": 46506,
+    "output": 2870,
+    "searches": 2,
+    "usd": 0.1268
+  }
+}

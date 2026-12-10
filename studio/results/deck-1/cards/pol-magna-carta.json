@@ -1,0 +1,72 @@
+{
+  "id": "pol-magna-carta",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Only a few lines of Magna Carta are still law",
+    "body": "The charter that English barons forced on King John in 1215 had 63 clauses, mostly about feudal taxes, forests and fish traps. Three remain in force in England. The most famous promises that no free man will be imprisoned except by lawful judgment.",
+    "takeaway": "Its lasting power is the principle it established: the ruler is under the law too.",
+    "source": "UK Parliament; British Library",
+    "visual": "a medieval parchment with a heavy wax seal on a wooden table, armoured barons standing in shadow around a seated king"
+  },
+  "after": {
+    "title": "Only three clauses of Magna Carta are still law",
+    "body": "The charter English barons forced on King John in 1215 had 63 clauses, mostly about feudal taxes, forests and fish traps. Three survive in force in England and Wales, through a 1297 reissue. The most famous promises that no free man will be imprisoned except by lawful judgment.",
+    "takeaway": "The original barely lasted a summer: Pope Innocent III annulled it within ten weeks of King John sealing it.",
+    "source": "UK Parliament; House of Commons Library; British Library; US National Archives",
+    "visual": "a long medieval parchment with a red wax seal on a wooden table, almost all of its surface faded to pale blank, three short bands of dark ink still sharp, lit by a candle from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many clauses of Magna Carta are still in force in England and Wales?",
+    "options": [
+      "Three",
+      "Thirty",
+      "All 63"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now gives the exact number instead of 'a few lines'. I corrected the body to say the clauses survive in England and Wales through the 1297 reissue, not the 1215 charter itself. The abstract takeaway is now a verified twist: the Pope annulled the original within ten weeks.",
+  "evidence": [
+    {
+      "claim": "Three clauses survive in force in England and Wales, through a 1297 reissue",
+      "source": "UK Parliament, Magna Carta and Parliament booklet",
+      "url": "https://www.parliament.uk/globalassets/documents/magna-carta-and-parliament-booklet.pdf",
+      "quote": "It is chapters of Henry's 1225 Charter (in Edward I's confirmation of 1297) which are still on the Statute Book"
+    },
+    {
+      "claim": "Only three clauses of Magna Carta are still law",
+      "source": "House of Commons Library, Magna Carta: Does it still matter?",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-11169/",
+      "quote": "Only three clauses of the Magna Carta remain in force"
+    },
+    {
+      "claim": "The surviving clauses are in force in England and Wales",
+      "source": "Law Society Gazette, Magna Carta: still relevant?",
+      "url": "https://www.lawgazette.co.uk/practice-points/magna-carta-still-relevant/5049573.article",
+      "quote": "It is the 1225 version that was later encoded into statute by Edward I's parliament in 1297"
+    },
+    {
+      "claim": "Pope Innocent III annulled the 1215 charter within ten weeks of King John sealing it",
+      "source": "House of Commons Library",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-11169/",
+      "quote": "Within 10 weeks of being sealed in 1215 it was annulled by Pope Innocent III"
+    },
+    {
+      "claim": "Pope Innocent III annulled the 1215 charter within ten weeks of King John sealing it",
+      "source": "US National Archives",
+      "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+      "quote": "Just 10 weeks later, Pope Innocent III nullified the agreement, and England plunged into internal war."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 8243,
+    "cacheRead": 24805,
+    "output": 3770,
+    "searches": 3,
+    "usd": 0.1578
+  }
+}

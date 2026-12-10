@@ -1,0 +1,66 @@
+{
+  "id": "pol-third-world-origin",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The Third World originally had nothing to do with poverty",
+    "body": "The French demographer Alfred Sauvy coined the phrase in 1952 for countries aligned with neither the capitalist First World nor the communist Second World in the Cold War. He was echoing the Third Estate, the commoners of the French Revolution.",
+    "takeaway": "Labels outlive the world that made them. Ask what a political term meant when it was coined.",
+    "source": "Alfred Sauvy, L'Observateur (14 August 1952)",
+    "visual": "a globe on a desk divided into three softly coloured regions, with two large chess pieces looming on either side of it"
+  },
+  "after": {
+    "title": "The Third World was named after the French Revolution's Third Estate",
+    "body": "French demographer Alfred Sauvy coined the term in 1952 for the underdeveloped countries that the capitalist and communist blocs competed over. His article ended by saying this Third World, ignored, exploited and despised like the Third Estate, the commoners of pre-revolutionary France, also wants to be something.",
+    "takeaway": "Sauvy joked that in his analogy the capitalist world played the nobility and the communist world the clergy.",
+    "source": "Alfred Sauvy, L'Observateur (14 August 1952); Collège de France",
+    "visual": "a plain globe on a wooden stool pushing upward against a gilded crown and a bishop's mitre pressing down from above, warm light from a low window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Alfred Sauvy's term Third World was an echo of which group?",
+    "options": [
+      "The Third Estate of pre-revolutionary France",
+      "The third-richest group of economies",
+      "A third military alliance of the Cold War"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was false. Sauvy's article explicitly described the Third World as the underdeveloped countries and talked about world hunger. I rebuilt the card around what was really behind the name: his closing line echoing the Third Estate, plus his own joke casting the capitalist world as the nobility and the communist world as the clergy. The abstract takeaway that told readers what to do is gone.",
+  "evidence": [
+    {
+      "claim": "Sauvy coined the term for the underdeveloped countries",
+      "source": "Global Intellectual History (Taylor and Francis), 'The Origins of the Third World: Alfred Sauvy and the Birth of a Key Global Post-War Concept'",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/23801883.2023.2166558",
+      "quote": "This is the group of what are called, in UN style, the underdeveloped countries"
+    },
+    {
+      "claim": "the capitalist and communist blocs competed over these countries",
+      "source": "Alfred Sauvy, Trois mondes, une planete, L'Observateur 14 August 1952 (full text)",
+      "url": "http://www.homme-moderne.org/societe/demo/sauvy/3mondes.html",
+      "quote": "la lutte pour la possession du troisieme monde ne permet pas aux deux autres de cheminer en chantant"
+    },
+    {
+      "claim": "His article ended by saying this Third World, ignored, exploited and despised like the Third Estate, also wants to be something",
+      "source": "Collège de France, Alfred Sauvy profile",
+      "url": "https://www.college-de-france.fr/en/person/alfred-sauvy",
+      "quote": "The article ended as follows : because at last, this Third World, ignored, exploited and despised like the Third State, also wants to be something"
+    },
+    {
+      "claim": "Sauvy joked that the capitalist world played the nobility and the communist world the clergy",
+      "source": "Collège de France, Alfred Sauvy profile",
+      "url": "https://www.college-de-france.fr/en/person/alfred-sauvy",
+      "quote": "one could equate the capitalist world with the nobility and the communist world with the clergy"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 13012,
+    "cacheRead": 53475,
+    "output": 4360,
+    "searches": 3,
+    "usd": 0.205
+  }
+}

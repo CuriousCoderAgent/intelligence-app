@@ -1,0 +1,66 @@
+{
+  "id": "geo-lake-argentino-icebergs",
+  "topic": "geo",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Three glaciers shed icebergs into the same Patagonian lake",
+    "body": "Lake Argentino in southern Argentina stretches roughly 160 km. At its western end, glaciers from the Andes reach the lake system and release icebergs into milky water carrying ground-up rock.",
+    "takeaway": "Icebergs can form far from the sea wherever a glacier ends in sufficiently deep water.",
+    "source": "UNESCO World Heritage Centre, Los Glaciares National Park",
+    "visual": "a blue glacier face shedding small blocks of ice into a milky Patagonian lake"
+  },
+  "after": {
+    "title": "Argentina's largest lake has icebergs, dropped by three glaciers",
+    "body": "Lake Argentino in Patagonia is 160 km long. At its far end three glaciers meet the milky grey water and drop icebergs into it. The best known, Perito Moreno, ends in a wall of ice up to 60 metres high that regularly calves blue icebergs into the lake.",
+    "takeaway": "Icebergs need no sea, only a glacier ending in water, and visitors come from around the world to watch Perito Moreno calve.",
+    "source": "UNESCO World Heritage Centre, Los Glaciares National Park; Wikipedia, Los Glaciares",
+    "visual": "a towering blue-white ice wall at the end of a long lake, one large chunk splashing into milky grey-green water, small icebergs drifting in front, low afternoon sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What drops icebergs into Lake Argentino in Patagonia?",
+    "options": [
+      "Three glaciers meeting at its far end",
+      "Sea ice drifting in from the Atlantic",
+      "Its own frozen surface breaking up each spring"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now says what the title promised (three glaciers meeting at the lake's far end) and adds UNESCO's 60-metre Perito Moreno ice wall. The title now opens with the lake being Argentina's largest, and the abstract takeaway is replaced with a concrete one.",
+  "evidence": [
+    {
+      "claim": "Lake Argentino is the largest lake in Argentina",
+      "source": "Wikipedia, Los Glaciares National Park",
+      "url": "https://en.wikipedia.org/wiki/Los_Glaciares_National_Park",
+      "quote": "Lake Argentino, 1,466 km2 (566 sq mi) and the largest in Argentina, is in the south"
+    },
+    {
+      "claim": "At its far end three glaciers meet the milky grey water and drop icebergs into it",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/145/",
+      "quote": "three glaciers meet to dump their effluvia into the milky grey glacial water, launching massive igloo icebergs into the lake"
+    },
+    {
+      "claim": "Perito Moreno ends in a wall of ice up to 60 metres high that regularly calves blue icebergs into the lake",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/145/",
+      "quote": "The vast front of the slowly and constantly moving glacier, up to 60 metres high, regularly calves bluish icebergs"
+    },
+    {
+      "claim": "Visitors come from around the world to watch Perito Moreno calve",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/145/",
+      "quote": "an audiovisual spectacle attracting visitors from all over the world"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 7724,
+    "cacheRead": 81808,
+    "output": 4890,
+    "searches": 1,
+    "usd": 0.1805
+  }
+}

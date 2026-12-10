@@ -1,0 +1,48 @@
+{
+  "id": "eng-konkan-railway",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Konkan Railway crosses about 2,000 bridges and 90 tunnels",
+    "body": "The 741 km line along India's west coast, between Maharashtra and Karnataka, had been thought too difficult to build for a century. It runs through the Western Ghats, across wide rivers and through soft, landslide-prone soil. It opened in 1998 after about seven years of construction.",
+    "takeaway": "It cut the rail journey between Mumbai and Mangalore by many hours.",
+    "source": "Konkan Railway Corporation Limited",
+    "visual": "a train crossing a tall viaduct between two tunnel mouths in lush green hills during the monsoon"
+  },
+  "after": {
+    "title": "The Konkan Railway crosses about 2,000 bridges and 90 tunnels",
+    "body": "The 741 km line along India's west coast, between Maharashtra and Karnataka, had been thought too difficult to build for a century. It runs through the Western Ghats, across wide rivers and through soft, landslide-prone soil. It opened in 1998 after about seven years of construction.",
+    "takeaway": "When it opened, it made the Mumbai to Mangalore rail route 1,127 km shorter and the journey about 26 hours faster.",
+    "source": "Konkan Railway Corporation Limited; Business Standard, 1998",
+    "visual": "a short train coming out of one tunnel mouth onto a tall slender viaduct that leads straight into a second tunnel in a steep green hillside, a river far below, monsoon clouds with light breaking through from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many bridges does the Konkan Railway cross?",
+    "options": [
+      "About 2,000",
+      "About 200",
+      "About 20,000"
+    ],
+    "answer": 0
+  },
+  "changes": "The title and body are unchanged. The vague takeaway ('by many hours') now gives the saving the line delivered, checked against Business Standard's 1998 report, and the source line names that report. The picture brief now shows how close together the tunnels and bridges are.",
+  "evidence": [
+    {
+      "claim": "When it opened, it made the Mumbai to Mangalore rail route 1,127 km shorter and the journey about 26 hours faster.",
+      "source": "Business Standard, 1998",
+      "url": "https://www.business-standard.com/article/specials/konkan-railway-ghost-line-in-the-making-198050201019_1.html",
+      "quote": "reduces the distance between Mumbai and Mangalore by 1,127 km and the time by 26 hours"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 350,
+    "cacheWrite": 9550,
+    "cacheRead": 34123,
+    "output": 3245,
+    "searches": 3,
+    "usd": 0.1577
+  }
+}

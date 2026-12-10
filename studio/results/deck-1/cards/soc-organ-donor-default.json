@@ -1,0 +1,66 @@
+{
+  "id": "soc-organ-donor-default",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A tick box decides whether 12% or 99% of people consent to organ donation",
+    "body": "Germany asks people to opt in to organ donation and about 12% have agreed. Neighbouring Austria presumes consent unless you opt out, and about 99% remain donors. A 2003 study found the same split across eleven European countries.",
+    "takeaway": "Most people stick with whatever is preselected. Whoever designs the form is making part of the decision.",
+    "source": "Johnson & Goldstein, Science (2003)",
+    "visual": "two identical paper forms side by side on a desk, one with an empty checkbox and one already ticked, a pen between them"
+  },
+  "after": {
+    "title": "Defaults put organ donor consent at 12% in Germany and 99% in Austria",
+    "body": "A 2003 study found that Germany, which asked people to opt in to organ donation, had an effective consent rate of 12%. Neighbouring Austria, which presumed consent unless people opted out, had 99.98%. The same split held across eleven European countries.",
+    "takeaway": "Consent is not a transplant: a 2024 study found actual donation rates did not rise after five countries switched to opt-out.",
+    "source": "Johnson and Goldstein, Science (2003); Dallacker et al., Public Health (2024)",
+    "visual": "two neighbouring houses under one evening sky separated by a low fence, one with a single lit window and the other with every window glowing, soft light from a streetlamp between them"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2003 study, what was Austria's organ donor consent rate under its opt-out system?",
+    "options": [
+      "99.98%",
+      "12%",
+      "56%"
+    ],
+    "answer": 0
+  },
+  "changes": "I put the 12% and 99.98% figures in 2003, where they belong, and called them effective consent rates rather than present-day agreement. I also took out the tick-box wording, since Austria uses no tick box. The new takeaway adds the 2024 finding that switching to opt-out did not raise real donation rates. Both papers should be checked at source, because my evidence comes from secondary write-ups.",
+  "evidence": [
+    {
+      "claim": "A 2003 study found Germany's opt-in system had an effective consent rate of 12%",
+      "source": "Neil Bendle, Marketing Thought, citing Johnson and Goldstein (2003)",
+      "url": "https://neilbendle.com/defaults-matter/",
+      "quote": "In Germany, opt-in, the effective consent rate was 12% while in Austria, opt-out, the effective consent rate was 99.98%"
+    },
+    {
+      "claim": "Austria, which presumed consent unless people opted out, had 99.98%",
+      "source": "Ryan Kuffner, The Default Effect, citing Johnson and Goldstein, Science 302 (2003)",
+      "url": "https://ryankuffner.substack.com/p/week-13-the-default-effect",
+      "quote": "Germany had an organ donation consent rate of 12%, whereas Austria's was 99.98%"
+    },
+    {
+      "claim": "The study is Johnson and Goldstein, Science, 2003",
+      "source": "Science",
+      "url": "https://www.science.org/doi/10.1126/science.1091721",
+      "quote": "Do Defaults Save Lives? Eric J. Johnson and Daniel Goldstein. Science, 21 Nov 2003"
+    },
+    {
+      "claim": "A 2024 study found actual donation rates did not rise after five countries switched to opt-out",
+      "source": "Jakob Nielsen, Default Dominance, citing Dallacker et al., Public Health (2024)",
+      "url": "https://jakobnielsenphd.substack.com/p/defaults",
+      "quote": "deceased donation rates didn't increase after 5 countries switched to opt-out"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 346,
+    "cacheWrite": 5072,
+    "cacheRead": 58537,
+    "output": 4858,
+    "searches": 3,
+    "usd": 0.1773
+  }
+}

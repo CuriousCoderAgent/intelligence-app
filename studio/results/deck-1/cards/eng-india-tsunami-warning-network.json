@@ -1,0 +1,78 @@
+{
+  "id": "eng-india-tsunami-warning-network",
+  "topic": "eng",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "India built a tsunami warning centre after the 2004 Indian Ocean disaster",
+    "body": "The Indian National Centre for Ocean Information Services set up a tsunami early warning system after the earthquake and tsunami of 26 December 2004. It uses seismic information and sea-level observations to assess the threat.",
+    "takeaway": "An earthquake reading can trigger a check, while sea measurements help show whether a wave is actually travelling.",
+    "source": "INCOIS, Indian Tsunami Early Warning System",
+    "visual": "an offshore ocean monitoring buoy in low light"
+  },
+  "after": {
+    "title": "India's tsunami centre can spot a dangerous quake within 10 minutes",
+    "body": "The 26 December 2004 tsunami found India with no warning system. On 15 October 2007 a warning centre opened at INCOIS in Hyderabad, linking seismic stations, ocean buoys and tide gauges. It can detect a tsunami-causing earthquake within 10 minutes.",
+    "takeaway": "Since 2011 it has been one of three regional tsunami advisers for the Indian Ocean, serving all 25 rim countries.",
+    "source": "INCOIS; UNESCO IOC; Mongabay India (2018); PreventionWeb",
+    "visual": "A tall ocean buoy riding dark swells at the centre, a thin radio beam arcing from its mast towards a distant lit coastline, dawn light rising behind the horizon"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How quickly can India's tsunami warning centre detect a tsunami-causing earthquake?",
+    "options": [
+      "Within 10 minutes",
+      "Within 2 hours",
+      "Within 24 hours"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a label and the body only described the method, so I researched and rebuilt the card. It now leads with the verified 10-minute detection time, adds the 2007 opening date and the equipment, and uses the takeaway for the centre's role advising 25 Indian Ocean countries since 2011.",
+  "evidence": [
+    {
+      "claim": "It can detect a tsunami-causing earthquake within 10 minutes.",
+      "source": "INCOIS (ESSO), Indian Tsunami Early Warning System",
+      "url": "https://tsunami.incois.gov.in/TEWS/abouttsunamiready.jsp",
+      "quote": "capable of detecting tsunamigenic earthquakes occurring in the Indian Ocean ... within 10 minutes of the occurrence of the earthquake"
+    },
+    {
+      "claim": "On 15 October 2007 a warning centre opened at INCOIS",
+      "source": "PreventionWeb",
+      "url": "https://www.preventionweb.net/news/india-fine-tunes-tsunami-warning-system",
+      "quote": "the system became operational on October 15, 2007"
+    },
+    {
+      "claim": "linking seismic stations, ocean buoys and tide gauges",
+      "source": "Geospatial World (Issuu)",
+      "url": "https://issuu.com/geospatialworld/docs/indian_experience_in_alignment_with_united_nations/s/17070376",
+      "quote": "a real-time network of seismic stations, Tsunami buoys, tide gauges and 24 X 7 operational Warning Centre"
+    },
+    {
+      "claim": "The 26 December 2004 tsunami found India with no warning system.",
+      "source": "Mongabay India, 2018",
+      "url": "https://india.mongabay.com/2018/08/india-develops-real-time-tsunami-prediction-system/",
+      "quote": "India's apparatus to detect any such event or its extent was found lacking."
+    },
+    {
+      "claim": "in Hyderabad; since 2011 one of three regional tsunami advisers for the Indian Ocean",
+      "source": "UNESCO Intergovernmental Oceanographic Commission",
+      "url": "https://www.ioc.unesco.org/en/articles/india-deepens-its-66-year-partnership-ioc-us1-million-pledge",
+      "quote": "Since 2011, the warning centre run by ... (INCOIS) in Hyderabad has been one of three regional tsunami service providers"
+    },
+    {
+      "claim": "serving all 25 rim countries",
+      "source": "Mongabay India, 2018",
+      "url": "https://india.mongabay.com/2018/08/india-develops-real-time-tsunami-prediction-system/",
+      "quote": "providing tsunami advisories and related services to all countries in the Indian Ocean Rim (25 Countries)."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 7618,
+    "cacheRead": 69996,
+    "output": 4262,
+    "searches": 2,
+    "usd": 0.1727
+  }
+}

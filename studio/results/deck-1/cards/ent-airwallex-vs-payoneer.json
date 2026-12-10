@@ -1,0 +1,41 @@
+{
+  "id": "ent-airwallex-vs-payoneer",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Payoneer, a rival built for marketplace sellers, agreed a sale in 2026",
+    "body": "Payoneer grew by paying freelancers and online sellers who earn from marketplaces abroad. In June 2026 the payments company Nuvei agreed to buy it for $7.40 a share, about $2.75 billion, with completion expected by mid-2027. Payoneer reported revenue of $274 million for the second quarter of 2026.",
+    "takeaway": "Match the rival to the customer: Payoneer for marketplace sellers, Wise for simple transfers, Stripe for online checkout.",
+    "source": "Nuvei and Payoneer announcement, June 2026; Payoneer Q2 2026 results",
+    "visual": "a row of small market stalls under canvas at the edge of a busy container port at dawn"
+  },
+  "after": {
+    "title": "Nuvei agreed to buy Payoneer, paymaster to online sellers, for $2.75 billion",
+    "body": "Payoneer grew by paying freelancers and online sellers who earn from marketplaces abroad. In June 2026 the payments company Nuvei agreed to buy it for $7.40 a share, about $2.75 billion, with completion expected by mid-2027. Payoneer reported revenue of $274 million for the second quarter of 2026.",
+    "takeaway": "The price is about ten times the $274 million in revenue Payoneer earned in a single quarter of 2026.",
+    "source": "Nuvei and Payoneer announcement, June 2026; Payoneer Q2 2026 results",
+    "visual": "a small cargo boat stacked with parcels being towed on a line towards a much larger ship in a calm harbour, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which company agreed in June 2026 to buy Payoneer?",
+    "options": [
+      "Nuvei",
+      "Stripe",
+      "Wise"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title to say who is buying and for how much. The old takeaway told readers which provider to use and named rivals the body never mentions; the new one compares the price with quarterly revenue, using only the card's own figures. The body and source are unchanged. I checked their facts against the deal announcement and the Q2 2026 results.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 412,
+    "cacheWrite": 10950,
+    "cacheRead": 35754,
+    "output": 3081,
+    "searches": 3,
+    "usd": 0.1623
+  }
+}

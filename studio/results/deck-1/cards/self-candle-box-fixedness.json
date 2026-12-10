@@ -1,0 +1,41 @@
+{
+  "id": "self-candle-box-fixedness",
+  "topic": "self",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "An object's usual job can hide another use for it",
+    "body": "In Karl Duncker's candle problem, a small box could be pinned to a wall as a shelf. Solvers had more difficulty seeing that use when the box was presented full of tacks rather than empty.",
+    "takeaway": "If you are stuck, describe the object's shape or material before naming what it is usually for.",
+    "source": "German and Defeyter, Psychonomic Bulletin & Review (2000)",
+    "visual": "a small box used as a candle shelf on a plain wall"
+  },
+  "after": {
+    "title": "People miss that a box can be a shelf when it arrives full of tacks",
+    "body": "In Karl Duncker's candle problem, a small box could be pinned to a wall as a shelf. Solvers had more difficulty seeing that use when the box was presented full of tacks rather than empty.",
+    "takeaway": "The box was the same either way. Showing it as a container was enough to hide its other use.",
+    "source": "German and Defeyter, Psychonomic Bulletin & Review (2000)",
+    "visual": "an empty small cardboard box pinned to a plain wall as a shelf holding a lit candle, a second box brimming with tacks on the table below, warm light from the candle flame"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In Duncker's candle problem, when did people find it harder to see the box as a shelf?",
+    "options": [
+      "When it was full of tacks",
+      "When it was empty",
+      "When the candle was already lit"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title so the box full of tacks is the hook. Replaced the takeaway because its technique was not in the body and search was unavailable to verify it. Body and source are unchanged, but please check that the German and Defeyter citation matches Duncker's finding.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 305,
+    "cacheWrite": 1045,
+    "cacheRead": 15602,
+    "output": 2025,
+    "searches": 0,
+    "usd": 0.0532
+  }
+}

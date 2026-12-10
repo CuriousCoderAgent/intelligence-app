@@ -1,0 +1,41 @@
+{
+  "id": "math-sizes-of-infinity",
+  "topic": "math",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Some infinities are bigger than others",
+    "body": "Georg Cantor proved in the 1870s that the whole numbers and the fractions can be paired off one to one, so those two infinities are the same size. But the decimal numbers between 0 and 1 cannot be listed at all. There are strictly more of them.",
+    "takeaway": "Many of his peers attacked the idea. It is now part of the foundation of modern mathematics.",
+    "source": "Georg Cantor, Journal für die reine und angewandte Mathematik (1874)",
+    "visual": "two endless staircases rising into the clouds side by side, one visibly wider and denser than the other"
+  },
+  "after": {
+    "title": "Some infinities are bigger than others",
+    "body": "Georg Cantor proved in the 1870s that the whole numbers and the fractions can be paired off one to one, so those two infinities are the same size. But the decimal numbers between 0 and 1 cannot be listed at all. There are strictly more of them.",
+    "takeaway": "Many of his peers attacked the idea. It is now part of the foundation of modern mathematics.",
+    "source": "Georg Cantor, Journal für die reine und angewandte Mathematik (1874)",
+    "visual": "a row of separate glowing beads, each tied by a thread to a partner bead below, beside a solid unbroken golden bar whose countless loose threads hang unmatched, lit softly from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What did Cantor show about the decimal numbers between 0 and 1?",
+    "options": [
+      "There are strictly more of them than whole numbers",
+      "They pair off one to one with the whole numbers",
+      "There are exactly as many as there are fractions"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the card alone because the title is a striking true claim, the body backs it up accurately, and the takeaway adds new information. I only rewrote the visual brief so it shows the pairing-off idea instead of just 'bigger'.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2111,
+    "searches": 0,
+    "usd": 0.0467
+  }
+}

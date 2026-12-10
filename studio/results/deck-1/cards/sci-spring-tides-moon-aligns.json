@@ -1,0 +1,41 @@
+{
+  "id": "sci-spring-tides-moon-aligns",
+  "topic": "sci",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Spring tides can happen in any season",
+    "body": "Near a new moon or full moon, the Sun, Earth and Moon roughly line up. The Sun and Moon then reinforce each other's tidal effects, producing a larger range between high and low water, called a spring tide.",
+    "takeaway": "The name describes water springing higher, rather than the time of year.",
+    "source": "NOAA Ocean Service, What Are Spring and Neap Tides?",
+    "visual": "a very high tide washing around rocks beneath a full moon"
+  },
+  "after": {
+    "title": "Spring tides can happen in any season",
+    "body": "Near a new moon or full moon, the Sun, Earth and Moon roughly line up. The Sun and Moon then reinforce each other's tidal effects, producing a larger range between high and low water, called a spring tide.",
+    "takeaway": "The name describes water springing higher, rather than the time of year.",
+    "source": "NOAA Ocean Service, What Are Spring and Neap Tides?",
+    "visual": "a high tide surging over snow-covered rocks on a frozen winter shore, bare trees behind, a bright full moon overhead lighting the water from above"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "When do spring tides happen?",
+    "options": [
+      "Near a new or full moon",
+      "Only from March to May",
+      "Only at the spring equinox"
+    ],
+    "answer": 0
+  },
+  "changes": "The card already works: a surprising, true title, a clear explanation and a takeaway that adds where the name comes from. Only the visual changed, to a winter scene, so the picture shows the surprise and not just a high tide.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 300,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1286,
+    "searches": 0,
+    "usd": 0.03
+  }
+}

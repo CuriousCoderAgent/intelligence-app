@@ -1,0 +1,48 @@
+{
+  "id": "self-recalling-related-items",
+  "topic": "self",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Practising one memory can make a related one harder to recall",
+    "body": "In a 1994 study, people learnt words in groups such as fruit. When they practised recalling only some of a group's words, unpractised words from that group were harder to recall later with the category as a clue.",
+    "takeaway": "When reviewing related terms, rotate which ones you practise so a few familiar answers do not dominate.",
+    "source": "Anderson, Bjork and Bjork, Journal of Experimental Psychology (1994)",
+    "visual": "a bowl of fruit with a single orange set apart on a desk"
+  },
+  "after": {
+    "title": "Recalling some memories can make you forget related ones",
+    "body": "In a 1994 study, people learnt words in groups such as fruit. When they practised recalling only some of a group's words, unpractised words from that group were harder to recall later with the category as a clue.",
+    "takeaway": "In a 1995 eyewitness study, repeated questions about some crime-scene details made the unasked details harder to recall.",
+    "source": "Anderson, Bjork and Bjork, Journal of Experimental Psychology (1994)",
+    "visual": "a single orange lifted into a warm spotlight above a fruit bowl, the apples and bananas left in the bowl fading into cool grey shadow, light falling from directly above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the 1994 study, what happened to unpractised words from a group whose other words were practised?",
+    "options": [
+      "They became harder to recall",
+      "They became easier to recall",
+      "Recall of them was unchanged"
+    ],
+    "answer": 0
+  },
+  "changes": "Body and source untouched. The title now states the surprise (remembering causes forgetting). The untested study tip in the takeaway is replaced with a verified 1995 finding showing the same effect in witness questioning.",
+  "evidence": [
+    {
+      "claim": "In a 1995 eyewitness study, repeated questions about some crime-scene details made the unasked details harder to recall.",
+      "source": "Shaw, Bjork and Handal, Psychonomic Bulletin and Review 2, 249-253 (1995), abstract via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/Retrieval-induced-forgetting-in-an-paradigm-Shaw-Bjork/e70fc1a03ffc70dd9ed879e473f6577684667d0f",
+      "quote": "Repeated interrogation of a witness can modify the witness's memory-enhancing the recall of certain details while inducing the forgetting of other details"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 318,
+    "cacheWrite": 4610,
+    "cacheRead": 24963,
+    "output": 3268,
+    "searches": 3,
+    "usd": 0.1297
+  }
+}

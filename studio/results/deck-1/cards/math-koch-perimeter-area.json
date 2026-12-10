@@ -1,0 +1,41 @@
+{
+  "id": "math-koch-perimeter-area",
+  "topic": "math",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "The Koch snowflake fits infinite perimeter inside finite area",
+    "body": "Start with an equilateral triangle and replace the middle third of each edge with two sides of a smaller triangle. Repeat forever. Each step lengthens the edge, but the final area is only 1.6 times the original triangle's area.",
+    "takeaway": "A boundary can get longer indefinitely even while the extra area at each step shrinks quickly.",
+    "source": "Wolfram MathWorld, Koch Snowflake",
+    "visual": "a delicate snowflake outline assembled from tiny triangular points"
+  },
+  "after": {
+    "title": "The Koch snowflake fits infinite perimeter inside finite area",
+    "body": "Start with an equilateral triangle and replace the middle third of each edge with two sides of a smaller triangle. Repeat forever. Each step lengthens the edge, but the final area is only 1.6 times the original triangle's area.",
+    "takeaway": "You could never trace all the way round its edge, yet enough paint for 1.6 of the starting triangles would fill it completely.",
+    "source": "Wolfram MathWorld, Koch Snowflake",
+    "visual": "a spiky white snowflake made of ever smaller triangular points on deep blue, its inside filled from one small tipped paint pot, a thin gold thread endlessly winding its edge, light from top left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "The Koch snowflake's final area is about how many times the area of its starting triangle?",
+    "options": [
+      "1.6 times",
+      "Infinitely large",
+      "16 times"
+    ],
+    "answer": 0
+  },
+  "changes": "I kept the title, body and source because they are accurate and strong. I rewrote the takeaway, which restated the title in the abstract, as a concrete paradox built only from the card's own facts. I also changed the visual so it shows finite paint against an endless edge.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 320,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1613,
+    "searches": 0,
+    "usd": 0.0367
+  }
+}

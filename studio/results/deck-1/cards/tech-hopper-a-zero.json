@@ -1,0 +1,72 @@
+{
+  "id": "tech-hopper-a-zero",
+  "topic": "tech",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Grace Hopper's A-0 helped replace numeric instructions with words",
+    "body": "In 1952 Grace Hopper completed A-0, a system that could assemble previously prepared routines into a program. It let the operator specify routines using a more human-readable notation than the computer's raw instructions.",
+    "takeaway": "Reusing prepared pieces of code means each new program need not start from the machine's smallest operations.",
+    "source": "Computer History Museum, Timeline of Computer History (1952)",
+    "visual": "a programmer's hand beside an early mainframe tape drive"
+  },
+  "after": {
+    "title": "In 1952 Grace Hopper made a computer stitch together its own programs",
+    "body": "In 1952 Grace Hopper completed A-0. She put the routines she had collected over the years on tape; a programmer wrote a list of call numbers, and the computer found each routine and joined them into a program. It took two years for the idea to be accepted.",
+    "takeaway": "Words came later: by the end of 1956 her FLOW-MATIC let UNIVAC computers understand twenty English-like statements, a foundation of COBOL.",
+    "source": "Computer History Museum (1952); Centre for Computing History; IEEE Spectrum",
+    "visual": "a reel of magnetic tape at the centre, short strips of code peeling off it and clicking together into one long ribbon, lit from the side by the glow of a mainframe console"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did a programmer write to tell Grace Hopper's A-0 which stored routines to use?",
+    "options": [
+      "A list of call numbers",
+      "Sentences in plain English",
+      "Hand-drawn flowcharts"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said A-0 replaced numbers with words, but A-0 actually used call numbers; English-like words came later with FLOW-MATIC. I rebuilt the body around how A-0 worked (routines on tape, call numbers, the computer assembling the program) and its slow acceptance, moved the shift to words into the takeaway, and avoided the disputed 'first compiler' label.",
+  "evidence": [
+    {
+      "claim": "Hopper put the routines she had collected over the years on tape",
+      "source": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/5487/Grace-Hopper-completes-the-A-0-Compiler/",
+      "quote": "In producing A-0, Hopper took all the subroutines she had been collecting over the years and put them on tape."
+    },
+    {
+      "claim": "A programmer wrote a list of call numbers and the computer found each routine on the tape",
+      "source": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/5487/Grace-Hopper-completes-the-A-0-Compiler/",
+      "quote": "All I had to do was to write down a set of call numbers, let the computer find them on the tape"
+    },
+    {
+      "claim": "It took two years for the idea to be accepted",
+      "source": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/5487/Grace-Hopper-completes-the-A-0-Compiler/",
+      "quote": "It took two years for the compiler to become accepted."
+    },
+    {
+      "claim": "By the end of 1956 FLOW-MATIC let UNIVAC computers understand twenty English-like statements",
+      "source": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/5487/Grace-Hopper-completes-the-A-0-Compiler/",
+      "quote": "By the end of 1956, Hopper had UNIVAC I & II understanding twenty English-like statements using FLOW-MATIC."
+    },
+    {
+      "claim": "FLOW-MATIC was a foundation of COBOL",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/from-punch-cards-to-python/about-grace-hopper",
+      "quote": "Hopper's Flow-Matic formed the foundation of COBOL"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 324,
+    "cacheWrite": 4346,
+    "cacheRead": 54377,
+    "output": 3889,
+    "searches": 1,
+    "usd": 0.1326
+  }
+}

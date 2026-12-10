@@ -1,0 +1,72 @@
+{
+  "id": "tech-ethernet-original-memo",
+  "topic": "tech",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Ethernet began as a way to connect nearby computers",
+    "body": "On 22 May 1973, Robert Metcalfe wrote a memo at Xerox's research centre proposing Ethernet. Its early use was to connect computers and other devices such as printers on a local network.",
+    "takeaway": "A network inside one building can serve a different purpose from a network that links cities.",
+    "source": "Computer History Museum, Xerox Researcher Proposes Ethernet",
+    "visual": "a cable connecting neighbouring early office computers on wooden desks"
+  },
+  "after": {
+    "title": "Ethernet is named after the ether, a substance physics found does not exist",
+    "body": "On 22 May 1973, Robert Metcalfe wrote a memo at Xerox's research centre in California proposing Ethernet, to link its Alto computers to a new laser printer. He named it after the luminiferous ether, a medium that 19th-century physicists wrongly believed carried light and radio waves.",
+    "takeaway": "The name was a promise: like the imagined ether, the network would carry signals over any medium, from copper cable to radio.",
+    "source": "Centre for Computing History; Computer History Museum; IEEE History Center oral history with Metcalfe",
+    "visual": "a single glowing cable winding from a 1970s office computer to a bulky laser printer, both floating in a faint starry void of drifting wave lines, soft light from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where does the name Ethernet come from?",
+    "options": [
+      "A substance 19th-century physicists wrongly believed in",
+      "A Greek word for a copper wire",
+      "The name of the first building it was installed in"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label and the takeaway was abstract, and the body had nothing worth repeating. I kept the 1973 memo as the central fact and added the verified story of the name, the disproved luminiferous ether, plus the memo's purpose of linking Alto computers to a laser printer, and Metcalfe's reason for the name as the takeaway.",
+  "evidence": [
+    {
+      "claim": "Metcalfe named Ethernet after the luminiferous ether, a medium 19th-century physicists wrongly believed carried light and radio waves",
+      "source": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/5823/Bob%20Metcalfe%20invents%20Ethernet",
+      "quote": "Ethernet is named after \"luminiferous ether\", a since-disproven theoretical substance believed to be the medium for the propagation of electromagnetic waves in the late 1800s."
+    },
+    {
+      "claim": "The memo proposed Ethernet to link Xerox's Alto computers to a new laser printer",
+      "source": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/5823/Bob%20Metcalfe%20invents%20Ethernet",
+      "quote": "The primary motivation for developing Ethernet was to allow the many Alto workstations at Xerox PARC to connect to the the world's first networked laser printer."
+    },
+    {
+      "claim": "Xerox's research centre was in California and the laser printer was new",
+      "source": "Geschichte der Informatik, Bob Metcalfe and Ethernet",
+      "url": "https://www.geschichte-der-informatik.de/articles/bob_metcalfe_and_ethernet/",
+      "quote": "Those Altos needed to communicate with each other and with shared printers, particularly the new laser printer that Gary Starkweather had developed."
+    },
+    {
+      "claim": "The name signalled that the network could carry signals over any medium, from copper cable to radio",
+      "source": "Wikipedia, Ethernet; Metcalfe quoted in DEV Community",
+      "url": "https://en.wikipedia.org/wiki/Ethernet",
+      "quote": "calling it Ethernet emphasized its ability to run over any transmission medium"
+    },
+    {
+      "claim": "Metcalfe's own explanation of the name lists copper cable types and radio",
+      "source": "DEV Community, Why Ethernet Is Named After a Physics Myth",
+      "url": "https://dev.to/fluidwire/why-ethernet-is-named-after-a-physics-myth-44ae",
+      "quote": "We called it Ethernet because the ether could be coax, twisted pair, radio, optical fibers, power line, whatever you wanted."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 12189,
+    "cacheRead": 43060,
+    "output": 4177,
+    "searches": 3,
+    "usd": 0.193
+  }
+}

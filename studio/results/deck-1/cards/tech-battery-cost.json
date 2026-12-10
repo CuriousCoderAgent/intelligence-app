@@ -1,0 +1,41 @@
+{
+  "id": "tech-battery-cost",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Lithium-ion batteries are 97% cheaper than in 1991",
+    "body": "When Sony sold the first lithium-ion cells in 1991 they cost thousands of dollars for each kilowatt-hour of storage. By 2018 the price had fallen by about 97%, allowing for inflation. Three scientists behind the battery shared the 2019 Nobel Prize in Chemistry.",
+    "takeaway": "That price collapse is what made smartphones, electric cars and grid storage practical.",
+    "source": "Ziegler & Trancik, Energy & Environmental Science (2021)",
+    "visual": "a row of battery cells shrinking in size from a bulky early pack to a slim modern cell, with a steep descending slope behind"
+  },
+  "after": {
+    "title": "Lithium-ion batteries are 97% cheaper than in 1991",
+    "body": "When Sony sold the first lithium-ion cells in 1991 they cost thousands of dollars for each kilowatt-hour of storage. By 2018 the price had fallen by about 97%, allowing for inflation. Three scientists behind the battery shared the 2019 Nobel Prize in Chemistry.",
+    "takeaway": "That price collapse is what made smartphones, electric cars and grid storage practical.",
+    "source": "Ziegler & Trancik, Energy & Environmental Science (2021)",
+    "visual": "two identical battery cells side by side, one beside a towering stack of gold coins, the other beside a small handful, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Allowing for inflation, how much did the price of lithium-ion battery storage fall between 1991 and 2018?",
+    "options": [
+      "About 97%",
+      "About 50%",
+      "About 20%"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the text alone because the title, body and takeaway already make a clear, repeatable claim with a number and a source. I only changed the visual so it shows the price falling rather than the cells getting smaller.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 366,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1590,
+    "searches": 0,
+    "usd": 0.0364
+  }
+}

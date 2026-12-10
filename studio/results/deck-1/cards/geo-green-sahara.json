@@ -1,0 +1,41 @@
+{
+  "id": "geo-green-sahara",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The Sahara was green 8,000 years ago",
+    "body": "Between about 11,000 and 5,000 years ago a slow wobble in Earth's orbit strengthened the African monsoon. The Sahara had lakes, grassland, hippos and crocodiles, and people who painted swimmers on rocks that now stand in open desert.",
+    "takeaway": "Climate can transform a region within a few centuries. This cycle returns roughly every 21,000 years.",
+    "source": "deMenocal et al., Quaternary Science Reviews (2000)",
+    "visual": "a desert rock face with ancient paintings of swimmers and giraffes, and behind it a faint mirage of lakes and grassland"
+  },
+  "after": {
+    "title": "The Sahara was green 8,000 years ago",
+    "body": "Between about 11,000 and 5,000 years ago a slow wobble in Earth's orbit strengthened the African monsoon. The Sahara had lakes, grassland, hippos and crocodiles, and people who painted swimmers on rocks that now stand in open desert.",
+    "takeaway": "The return to desert took only a few centuries, and the orbital wobble behind it comes round roughly every 21,000 years.",
+    "source": "deMenocal et al., Quaternary Science Reviews (2000)",
+    "visual": "a sunlit sandstone rock face painted with small swimming figures and a hippo, standing alone in bare dunes, with a pale ghost of a blue lake and green grassland behind it"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What turned the Sahara green between about 11,000 and 5,000 years ago?",
+    "options": [
+      "A wobble in Earth's orbit strengthening the monsoon",
+      "A series of large volcanic eruptions",
+      "Rivers diverted by early farmers"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the title and body, which are concrete and strong. Rewrote the takeaway to replace a general line with the card's own concrete twist (a quick return to desert, a cycle of about 21,000 years), and made the visual show water animals in the desert.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 352,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2343,
+    "searches": 0,
+    "usd": 0.0514
+  }
+}

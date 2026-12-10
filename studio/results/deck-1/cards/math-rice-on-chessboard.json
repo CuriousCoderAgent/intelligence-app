@@ -1,0 +1,41 @@
+{
+  "id": "math-rice-on-chessboard",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Doubling a grain of rice 63 times outgrows the world's harvest",
+    "body": "A legend tells of an inventor who asked a king for one grain of rice on the first square of a chessboard, two on the second, four on the third and so on. The total for all 64 squares is 18,446,744,073,709,551,615 grains, hundreds of times the rice the world grows in a year.",
+    "takeaway": "Doubling looks harmless for a long time. The last square alone holds more than all the others together.",
+    "source": "Ibn Khallikan, Biographical Dictionary (1256)",
+    "visual": "a chessboard with rice grains piling higher on each square until the far squares are buried under mountains of rice"
+  },
+  "after": {
+    "title": "Doubling a grain of rice 63 times outgrows the world's harvest",
+    "body": "A legend tells of an inventor who asked a king for one grain of rice on the first square of a chessboard, two on the second, four on the third and so on. The total for all 64 squares is 18,446,744,073,709,551,615 grains, hundreds of times the rice the world grows in a year.",
+    "takeaway": "Doubling looks harmless for a long time. The last square alone holds more than all the others together.",
+    "source": "Ibn Khallikan, Biographical Dictionary (1256)",
+    "visual": "a chessboard seen from a low angle, single grains and small heaps on the near squares, the far corner square buried under a rice mountain dwarfing the rest of the board, warm light from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "In the chessboard legend, how does the total rice compare with the world's yearly rice harvest?",
+    "options": [
+      "Hundreds of times larger",
+      "About the same amount",
+      "About a tenth of it"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card as it is: the total is correct, the harvest comparison holds at about 25 mg a grain, and the takeaway adds a true second fact. The visual now shows the last square's pile next to the small heaps. Note that Ibn Khallikan's 1256 version is about wheat, not rice, and the harvest comparison is modern, so the source line could later name both the legend and an FAO harvest figure.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 359,
+    "cacheWrite": 4519,
+    "cacheRead": 35396,
+    "output": 3347,
+    "searches": 2,
+    "usd": 0.1251
+  }
+}

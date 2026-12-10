@@ -1,0 +1,84 @@
+{
+  "id": "geo-jeju-lava-tubes",
+  "topic": "geo",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Jeju has lava caves lined with pale carbonate deposits",
+    "body": "South Korea's Jeju Island has a network of lava tubes called Geomunoreum. Their dark lava walls contrast with coloured carbonate formations on the ceilings and floors.",
+    "takeaway": "A cave can take shape in volcanic rock and later acquire mineral features more often associated with limestone caves.",
+    "source": "UNESCO World Heritage Centre, Jeju Volcanic Island and Lava Tubes (2007)",
+    "visual": "a wide dark lava tunnel with pale mineral formations along its roof"
+  },
+  "after": {
+    "title": "Seashell sand blown inland grows stalactites inside Jeju's lava caves",
+    "body": "Jeju's Geomunoreum lava tubes, called by UNESCO the finest such cave system in the world, hold stalactites like those of limestone caves. The lime comes from dunes of broken shells and red algae, blown in from nearby beaches, that lie on top of some caves; rainwater carries it down into the dark lava.",
+    "takeaway": "Plant roots steer that rainwater, so many formations in Yongcheon Cave grow in shapes seen in no limestone cave.",
+    "source": "UNESCO World Heritage Centre (2007); cave studies by Woo and colleagues",
+    "visual": "a dark basalt lava tunnel seen in cross-section, pale cream stalactites hanging from its roof, a sunlit dune of white shell sand and grass roots above, light falling from the top"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where does the lime for the stalactites in Jeju's lava caves come from?",
+    "options": [
+      "Shell sand dunes lying on top of the caves",
+      "Lava that cooled into limestone",
+      "Seawater flooding the caves at high tide"
+    ],
+    "answer": 0
+  },
+  "changes": "The old card only described what the caves look like. I researched why limestone-style stalactites grow in volcanic caves: beach sand made of broken shells covers some of them, and rainwater carries the lime down. The title, body, takeaway and source now explain that, and the visual shows it.",
+  "evidence": [
+    {
+      "claim": "UNESCO calls the Geomunoreum lava tubes the finest such cave system in the world",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1264/",
+      "quote": "The Geomunoreum lava tube system, which is regarded as the finest such cave system in the world"
+    },
+    {
+      "claim": "The caves hold stalactites and other carbonate formations",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1264/",
+      "quote": "a spectacular array of secondary carbonate speleothems (stalactites and other decorations)"
+    },
+    {
+      "claim": "The formations resemble those of limestone caves and come from overlying carbonate sand dunes",
+      "source": "Woo and colleagues, Quaternary International, on Dangcheomul Cave",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1040618207001231",
+      "quote": "Carbonate sand dunes overlying the lava tube are responsible for the formation of calcite speleothems."
+    },
+    {
+      "claim": "The dunes were blown in from nearby beaches",
+      "source": "Woo and colleagues, Quaternary International, on Dangcheomul Cave",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1040618207001231",
+      "quote": "The carbonate sand dunes should have been blown by wind from beaches and shallow seas nearby"
+    },
+    {
+      "claim": "The dune sand is made of broken shells and red algae",
+      "source": "Woo and colleagues, study of Yongcheon Cave",
+      "url": "https://www.semanticscholar.org/paper/Geological-Heritage-Values-of-the-Yongcheon-Cave-Woo-Kim/709d75055a157a12eb822739a6f1e56ec6db2bc9",
+      "quote": "mostly composed of mollusk and coralline red algae fragments up to 60~70%"
+    },
+    {
+      "claim": "The dunes lie on top of some caves, for example over parts of Yongcheon Cave",
+      "source": "Woo and colleagues, Geoheritage, on Yongcheon Cave",
+      "url": "https://link.springer.com/article/10.1007/s12371-018-0315-y",
+      "quote": "Carbonate sand dunes were formed by transportation of beach sands nearby and partially overlie two parts of the cave passage."
+    },
+    {
+      "claim": "Plant roots carry rainwater into Yongcheon Cave, so many formations there have shapes seen in no limestone cave",
+      "source": "Woo and colleagues, Geoheritage, on Yongcheon Cave",
+      "url": "https://link.springer.com/article/10.1007/s12371-018-0315-y",
+      "quote": "erratic morphologies that cannot be seen in any limestone caves elsewhere ... plant roots which helped to transport rainwater into the cave"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 340,
+    "cacheWrite": 10624,
+    "cacheRead": 50906,
+    "output": 4151,
+    "searches": 3,
+    "usd": 0.1879
+  }
+}

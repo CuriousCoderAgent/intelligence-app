@@ -1,0 +1,66 @@
+{
+  "id": "soc-young-adults-parents-2020",
+  "topic": "soc",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "In July 2020, most US adults aged 18 to 29 lived with a parent",
+    "body": "A Pew analysis of US survey data found 52% of adults aged 18 to 29 lived with one or both parents in July 2020, up from 47% that February. The rise came during the first months of the COVID-19 pandemic.",
+    "takeaway": "Households can change quickly when work, education and housing arrangements change at once.",
+    "source": "Pew Research Center, A Majority of Young Adults in the U.S. Live With Their Parents (2020)",
+    "visual": "a young adult carrying a suitcase through the doorway of a family home"
+  },
+  "after": {
+    "title": "A bigger share of young Americans lived with parents in 2020 than in 1940",
+    "body": "A Pew analysis of US survey data found 52% of adults aged 18 to 29 lived with one or both parents in July 2020, up from 47% that February, as COVID-19 spread. The highest share measured before was 48%, in the 1940 census at the end of the Great Depression.",
+    "takeaway": "The five-month jump added 2.6 million young adults to parental homes, for 26.6 million in all, though the survey somewhat overcounts students.",
+    "source": "Pew Research Center analysis of US Census Bureau survey data, September 2020",
+    "visual": "A warm family dinner table under a hanging lamp, grown children in modern hoodies crowding the seats, a vintage 1940s radio glowing on the sideboard behind them, dusk light from a side window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In July 2020, what share of US adults aged 18 to 29 lived with one or both parents?",
+    "options": [
+      "52%",
+      "38%",
+      "75%"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the 52% central fact but added Pew's comparison with the 1940 census (48%), which makes 2020 the highest share ever measured. The new title is built on that. I replaced the abstract takeaway with the 2.6 million increase and Pew's caveat about counting students.",
+  "evidence": [
+    {
+      "claim": "The highest share measured before was 48%, in the 1940 census at the end of the Great Depression.",
+      "source": "Pew Research Center report, quoted by WLWT",
+      "url": "https://www.wlwt.com/article/52-of-young-adults-in-the-us-are-living-with-their-parents/33932063",
+      "quote": "the highest measured value was in the 1940 census at the end of the Great Depression, when 48% of young adults lived with their parents"
+    },
+    {
+      "claim": "2.6 million more young adults, for 26.6 million in all",
+      "source": "Pew Research Center report, reported by HousingWire",
+      "url": "https://www.housingwire.com/articles/more-young-adults-live-at-home-now-than-during-the-great-depression/",
+      "quote": "The number of young adults living with parents grew to 26.6 million, an increase of 2.6 million from February."
+    },
+    {
+      "claim": "the survey somewhat overcounts students",
+      "source": "Pew Research Center",
+      "url": "https://www.pewresearch.org/short-reads/2020/09/04/a-majority-of-young-adults-in-the-u-s-live-with-their-parents-for-the-first-time-since-the-great-depression/",
+      "quote": "The CPS somewhat overstates the number of young adult college students who live with their parents."
+    },
+    {
+      "claim": "Source: Pew analysis of US Census Bureau survey data, September 2020",
+      "source": "Pew Research Center, reported by WLWT",
+      "url": "https://www.wlwt.com/article/52-of-young-adults-in-the-us-are-living-with-their-parents/33932063",
+      "quote": "Pew's analysis of monthly Census Bureau data notes that this is higher than any previous measurement."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 5648,
+    "cacheRead": 58012,
+    "output": 3901,
+    "searches": 2,
+    "usd": 0.1508
+  }
+}

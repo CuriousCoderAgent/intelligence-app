@@ -1,0 +1,72 @@
+{
+  "id": "soc-sukur-work-and-belief",
+  "topic": "soc",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "A Nigerian landscape preserves ironworking alongside sacred fields",
+    "body": "At Sukur, in Nigeria, a hilltop chief's palace overlooks villages and terraced fields marked with sacred symbols. Remains of iron production survive within the same landscape.",
+    "takeaway": "Traces of work and belief can survive together in the layout of a community.",
+    "source": "UNESCO World Heritage Centre, Sukur Cultural Landscape (1999)",
+    "visual": "stone field terraces below a hilltop palace amid Nigerian mountains"
+  },
+  "after": {
+    "title": "Sukur in Nigeria was Africa's first World Heritage cultural landscape",
+    "body": "In 1999 UNESCO listed Sukur, a hilltop settlement in Adamawa State, where terraced fields carry ritual features such as sacred trees. It also has a recorded history of iron smelting and trade going back to the 16th century.",
+    "takeaway": "Its chief, the Hidi, is both political and spiritual head, and shrines cluster in and around his dry-stone palace.",
+    "source": "UNESCO World Heritage Centre, Sukur Cultural Landscape (1999) and later conservation reports",
+    "visual": "a dry-stone hilltop palace ringed by small shrines, stone terraces and a sacred tree stepping down the slope, an old clay iron furnace at the foot, morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Besides farming on sacred terraces, what work does Sukur have a recorded history of since the 16th century?",
+    "options": [
+      "Iron smelting",
+      "Salt mining",
+      "Glassmaking"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label, so it now leads with Sukur being Africa's first World Heritage cultural landscape. That claim comes from Wikipedia and a heritage blog because I could not open UNESCO's own page, so please check it there before publishing. The body now gives the 16th-century date for iron smelting and trade and names the sacred trees, and the abstract takeaway now says the Hidi is both political and spiritual head, with shrines around his palace.",
+  "evidence": [
+    {
+      "claim": "Sukur was Africa's first cultural landscape on the World Heritage List, inscribed in 1999",
+      "source": "Wikipedia, Sukur; Kentake Page",
+      "url": "https://kentakepage.com/the-sukur-cultural-landscape-a-living-mountain-heritage/",
+      "quote": "In 1999 it became Africa's first cultural landscape inscribed on the UNESCO World Heritage List"
+    },
+    {
+      "claim": "Sukur is a hilltop settlement in Adamawa State",
+      "source": "Wikipedia, Sukur",
+      "url": "https://en.wikipedia.org/wiki/Sukur",
+      "quote": "located on a hill above the village of Sukur in the Adamawa State of Nigeria"
+    },
+    {
+      "claim": "Terraced fields carry ritual features such as sacred trees",
+      "source": "UNESCO World Heritage Centre, Sukur Cultural Landscape property document",
+      "url": "https://whc.unesco.org/document/217487",
+      "quote": "the spiritual content of the terraces, with their ritual features such as sacred trees"
+    },
+    {
+      "claim": "Recorded history of iron smelting and trade going back to the 16th century",
+      "source": "UNESCO World Heritage Centre, Sukur Cultural Landscape property document",
+      "url": "https://whc.unesco.org/document/217487",
+      "quote": "recorded history of iron smelting technology, flourishing trade, and strong political institution dating back to the 16th century"
+    },
+    {
+      "claim": "The Hidi is both political and spiritual head, with shrines in and around his dry-stone palace",
+      "source": "UNESCO World Heritage Centre, Sukur Cultural Landscape conservation report",
+      "url": "https://whc.unesco.org/document/177310",
+      "quote": "the Hidi as the political and spiritual head of the community ... his palace, in and around which is a concentration of shrines"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 6158,
+    "cacheRead": 47431,
+    "output": 4995,
+    "searches": 2,
+    "usd": 0.171
+  }
+}

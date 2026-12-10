@@ -1,0 +1,41 @@
+{
+  "id": "sci-blue-whale-heart",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A blue whale's heart can beat just twice a minute",
+    "body": "Scientists attached a heart monitor to a wild blue whale by suction cups in 2018. During deep dives its heart slowed to as few as 2 beats a minute. Back at the surface it raced at up to 37. The heart weighs about 180 kg.",
+    "takeaway": "At the surface the heart works close to its limit, which may be why no animal has grown larger.",
+    "source": "Goldbogen et al., Proceedings of the National Academy of Sciences (2019)",
+    "visual": "a blue whale diving into deep dark water, a slow pulse of light glowing from its chest"
+  },
+  "after": {
+    "title": "A blue whale's heart can beat just twice a minute",
+    "body": "Scientists attached a heart monitor to a wild blue whale by suction cups in 2018. During deep dives its heart slowed to as few as 2 beats a minute. Back at the surface it raced at up to 37. The heart weighs about 180 kg.",
+    "takeaway": "At the surface the heart works close to its limit, which may be why no animal has grown larger.",
+    "source": "Goldbogen et al., Proceedings of the National Academy of Sciences (2019)",
+    "visual": "a blue whale gliding head-down into dark deep water, a single dim heart-shaped glow in its chest, faint sunlight from the surface far above fading behind it"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "How slowly did the tagged blue whale's heart beat during its deep dives?",
+    "options": [
+      "As few as 2 beats a minute",
+      "About 37 beats a minute",
+      "About 20 beats a minute"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card's text unchanged because it is already strong and makes no claims it can't support. I only rewrote the visual so it shows the slow heartbeat in the deep, not just a whale diving.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1675,
+    "searches": 0,
+    "usd": 0.038
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "soc-towel-social-proof",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Telling hotel guests what other guests do changes what they do",
+    "body": "A hotel tested cards asking guests to reuse towels. One appealed to the environment. Another said that most guests reuse their towels, and it raised reuse from 35% to 44%. Saying that most guests in this very room had done so raised it to 49%.",
+    "takeaway": "People follow those they see as most like themselves. What similar people do often persuades more than reasons.",
+    "source": "Goldstein, Cialdini & Griskevicius, Journal of Consumer Research (2008)",
+    "visual": "a neatly folded white towel hanging on a hotel bathroom rail beside a small printed card, soft warm light"
+  },
+  "after": {
+    "title": "Hotel guests reused more towels when told others in their room had done so",
+    "body": "In a 2008 US hotel study, a card saying most guests reuse their towels got 44% to do so, against 35% for an environmental appeal. Saying most earlier guests of this very room had done so reached 49%. A 2014 German replication found no effect, though pooled studies still support one.",
+    "takeaway": "The room message beat cards naming fellow citizens, men and women, or guests in general, which averaged about 43% together.",
+    "source": "Goldstein et al., J. Consumer Research (2008); Bohner & Schlüter, PLOS ONE (2014); Scheibehenne et al. (2016)",
+    "visual": "a single folded white towel on a hotel bathroom rail, with faint translucent silhouettes of earlier guests of the same room each hanging a towel there, soft light from a frosted window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2008 hotel study, which card got the most guests to reuse their towels?",
+    "options": [
+      "Most earlier guests of this room reused towels",
+      "Reusing towels helps protect the environment",
+      "Your fellow citizens reuse their towels"
+    ],
+    "answer": 0
+  },
+  "changes": "I fixed the takeaway, which claimed people copy those most like themselves. The study found the opposite: strangers from the same room beat fellow citizens and men and women. I also added the 2014 German failure to replicate and the later pooled support, and stopped the 35% and 49% from two different experiments reading as one comparison.",
+  "evidence": [
+    {
+      "claim": "Saying most earlier guests of this very room had done so reached 49% (in a second experiment)",
+      "source": "Goldstein, Cialdini & Griskevicius, Journal of Consumer Research (2008)",
+      "url": "https://www.researchgate.net/publication/23547467_A_Room_with_a_Viewpoint_Using_Social_Norms_to_Motivate_Environmental_Conservation_in_Hotels",
+      "quote": "norm condition yielded a significantly higher towel reuse rate (49.3%) than the other three descriptive norm conditions combined (42.8%)"
+    },
+    {
+      "claim": "The other cards named fellow citizens, men and women, or guests in general",
+      "source": "Goldstein, Cialdini & Griskevicius (2008), paper PDF",
+      "url": "https://cdn.prod.website-files.com/59faaf5b01b9500001e95457/5bc554ae47aade1d1d60a3b0_Goldstein,%20Cialdini,%20&%20Griskevicius,%202008.pdf",
+      "quote": "JOIN YOUR FELLOW CITIZENS IN HELPING TO ... condition stated JOIN THE MEN AND WOMEN"
+    },
+    {
+      "claim": "The other three cards together averaged about 43%",
+      "source": "Goldstein, Cialdini & Griskevicius, Journal of Consumer Research (2008)",
+      "url": "https://www.researchgate.net/publication/23547467_A_Room_with_a_Viewpoint_Using_Social_Norms_to_Motivate_Environmental_Conservation_in_Hotels",
+      "quote": "than the other three descriptive norm conditions combined (42.8%)"
+    },
+    {
+      "claim": "A 2014 replication in Germany found no effect",
+      "source": "Journal of Behavioral and Experimental Economics, via ScienceDirect, citing Bohner & Schlüter (2014)",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S016748701500149X",
+      "quote": "they found that descriptive norms per se did not result in higher towel reuse rates compared to a standard message"
+    },
+    {
+      "claim": "The 2014 replication was in German hotels and published in PLOS ONE",
+      "source": "Bohner & Schlüter, PLOS ONE (2014), via ResearchGate",
+      "url": "https://www.researchgate.net/publication/250308847_A_room_with_a_viewpoint_revisited_Descriptive_norms_and_hotel_guests'_towel_reuse_behavior",
+      "quote": "Bohner and Schlüter (2014) ran an extended replication of Goldstein et al. (2008) in two German hotels."
+    },
+    {
+      "claim": "Pooled studies still support an effect",
+      "source": "Summary of Scheibehenne, Jamil & Wagenmakers, Psychological Science (2016)",
+      "url": "https://www.researchgate.net/publication/303890747_Bayesian_Evidence_Synthesis_Can_Reconcile_Seemingly_Inconsistent_Results_The_Case_of_Hotel_Towel_Reuse",
+      "quote": "the studies, taken together, provide strong support for the effect of social norms on towel reuse"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 370,
+    "cacheWrite": 15180,
+    "cacheRead": 171976,
+    "output": 7100,
+    "searches": 3,
+    "usd": 0.3182
+  }
+}

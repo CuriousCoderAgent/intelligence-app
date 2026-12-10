@@ -1,0 +1,66 @@
+{
+  "id": "sci-rain-and-ocean-salt",
+  "topic": "sci",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Some of the ocean's salt starts on land",
+    "body": "Rainwater is slightly acidic because it absorbs carbon dioxide from air. As it breaks down rock, it releases charged particles that rivers carry to the ocean. Sodium and chloride are the most abundant dissolved ions in seawater.",
+    "takeaway": "The chemistry of the sea reflects processes that begin far inland.",
+    "source": "NOAA Ocean Service, Why Is the Ocean Salty?",
+    "visual": "a river flowing through a rocky valley toward a dark sea"
+  },
+  "after": {
+    "title": "Much of the sea's salt was dissolved out of rock by rain",
+    "body": "Rain absorbs carbon dioxide from the air, which makes it slightly acidic, so over time it dissolves rock. Rivers carry the freed charged particles, called ions, to the sea, billions of tonnes a year by USGS estimates. NOAA names rocks on land as the major source of sea salt; vents in the seafloor add more.",
+    "takeaway": "Evaporation lifts water off the sea but leaves the salt behind, so the sea stays salty while the rivers feeding it are fresh.",
+    "source": "NOAA Ocean Service, Why Is the Ocean Salty?; US Geological Survey, Why Is the Ocean Salty?",
+    "visual": "a raindrop striking a grey boulder beside a stream, tiny white salt crystals trickling from the rock into the water, which winds towards a distant blue sea under soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to the card, what lets rain slowly dissolve rock?",
+    "options": [
+      "Carbon dioxide makes it slightly acidic",
+      "Sea salt it picks up from the air",
+      "Heat it carries from the Sun"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said only 'some' sea salt starts on land, but NOAA calls land rocks the major source. I rewrote the title around rain dissolving rock and added how much salt rivers carry and the seafloor vents. The takeaway now explains why the sea is salty when rivers are fresh. I dropped the sodium and chloride line to keep the card to one idea.",
+  "evidence": [
+    {
+      "claim": "NOAA names rocks on land as the major source of sea salt",
+      "source": "NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/whysalty.html",
+      "quote": "Rocks on land are the major source of salts dissolved in seawater."
+    },
+    {
+      "claim": "vents in the seafloor add more",
+      "source": "NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/whysalty.html",
+      "quote": "Another source of salts in the ocean is hydrothermal fluids, which come from vents in the seafloor."
+    },
+    {
+      "claim": "Rivers carry billions of tonnes of dissolved salt to the sea a year by USGS estimates",
+      "source": "US Geological Survey leaflet Why Is the Ocean Salty, hosted by San Diego State University",
+      "url": "https://ponce.sdsu.edu/usgs_why_is_the_ocean_salty/usgs_why_is_the_ocean_salty.html",
+      "quote": "rivers carry an estimated 4 billion tons of dissolved salts to the ocean annually"
+    },
+    {
+      "claim": "Evaporation leaves the salt behind, so the sea stays salty while the rivers feeding it are fresh",
+      "source": "US Geological Survey leaflet Why Is the Ocean Salty, hosted by San Diego State University",
+      "url": "https://ponce.sdsu.edu/usgs_why_is_the_ocean_salty/usgs_why_is_the_ocean_salty.html",
+      "quote": "The ocean, then, is not fresh like river water because of the huge accumulation of salts by evaporation"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 9729,
+    "cacheRead": 78098,
+    "output": 4863,
+    "searches": 3,
+    "usd": 0.2085
+  }
+}

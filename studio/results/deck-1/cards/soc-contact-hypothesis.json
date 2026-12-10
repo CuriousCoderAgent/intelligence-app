@@ -1,0 +1,66 @@
+{
+  "id": "soc-contact-hypothesis",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Meeting people from another group usually reduces prejudice",
+    "body": "A review pooled 515 studies involving over 250,000 people in 38 countries. In 94% of the samples, more contact between groups went with less prejudice. The effect was strongest when the groups met as equals and worked towards a shared goal.",
+    "takeaway": "Hostility between groups feeds on distance. Mixed schools, teams and neighbourhoods do measurable good.",
+    "source": "Pettigrew & Tropp, Journal of Personality and Social Psychology (2006)",
+    "visual": "two groups of people in differently coloured clothes building a wooden bridge together from opposite banks of a stream"
+  },
+  "after": {
+    "title": "Contact with another group tends to ease prejudice towards the whole group",
+    "body": "A 2006 review pooled 515 studies of over 250,000 people in 38 countries. In 94% of samples, more contact went with less prejudice, not only towards the people met but towards their whole group. The link was modest, and strongest when groups met as equals working towards a shared goal.",
+    "takeaway": "A stricter 2019 review of randomised experiments still backed the idea, but found almost none testing racial or ethnic prejudice in adults.",
+    "source": "Pettigrew & Tropp, J Pers Soc Psychol (2006); Paluck, Green & Green, Behavioural Public Policy (2019)",
+    "visual": "two people in differently coloured clothes shaking hands mid-way across a wooden footbridge, while crowds on both banks behind them in matching colours lean in and smile, soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2006 review, how far did reduced prejudice usually reach?",
+    "options": [
+      "Towards the whole other group",
+      "Only towards the people actually met",
+      "Only towards people met as children"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the paper's most surprising finding: contact eases prejudice towards the whole group, not just the people met. The body now says the link was modest. The takeaway replaces an unsupported policy claim with the 2019 randomised-trial review, which found the evidence still holds but has gaps.",
+  "evidence": [
+    {
+      "claim": "Contact effects extended beyond the people met to their whole group",
+      "source": "Pettigrew & Tropp, Journal of Personality and Social Psychology (2006), abstract",
+      "url": "https://scholar.google.com/scholar_lookup?title=A+meta-analytic+test+of+intergroup+contact+theory&author=T.+F.+Pettigrew&author=L.+R.+Tropp&publication_year=2006",
+      "quote": "These contact effects typically generalize to the entire outgroup"
+    },
+    {
+      "claim": "The link between contact and prejudice was modest",
+      "source": "Pettigrew & Tropp (2006), discussion",
+      "url": "https://ideas.wharton.upenn.edu/wp-content/uploads/2018/07/Pettigrew-Tropp.pdf",
+      "quote": "greater intergroup contact is generally associated with lower levels of prejudice (mean r .215)"
+    },
+    {
+      "claim": "A stricter 2019 review of randomised experiments still backed the idea",
+      "source": "Paluck, Green & Green, Behavioural Public Policy 3(2), 2019",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/142C913E7FA9E121277B29E994124EC5/S2398063X18000258a.pdf/the-contact-hypothesis-re-evaluated.pdf",
+      "quote": "In sum, meta-analysis offers qualified support for the contact hypothesis."
+    },
+    {
+      "claim": "That review found almost no experiments testing racial or ethnic prejudice in adults",
+      "source": "FORRT Open Social Psychology, chapter 12, summarising Paluck et al. (2019)",
+      "url": "https://forrt.org/open-social-psychology/chapter12.html",
+      "quote": "an almost complete lack of field experiments focused on adult populations dealing with racial or ethnic prejudice"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 358,
+    "cacheWrite": 10199,
+    "cacheRead": 72928,
+    "output": 5292,
+    "searches": 3,
+    "usd": 0.2174
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "pol-constitution-lifespan",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The typical national constitution lasts about 19 years",
+    "body": "A study of every national constitution written since 1789 found that half had been replaced within 19 years. The United States constitution, in force since 1789, is the great exception. India's, in force since 1950, has outlived most of its generation.",
+    "takeaway": "Constitutions that were widely debated when written and can be amended without a crisis tend to survive longer.",
+    "source": "Elkins, Ginsburg & Melton, The Endurance of National Constitutions (2009)",
+    "visual": "a row of stone tablets stretching into the distance, most cracked or fallen, a few still standing upright"
+  },
+  "after": {
+    "title": "The typical national constitution lasts about 19 years",
+    "body": "A study of every national constitution written since 1789 found that half had been replaced within 19 years. The United States constitution, in force since 1789, is the great exception. India's, in force since 1950, has outlived most of its generation.",
+    "takeaway": "Constitutions that were widely debated when written and can be amended without a crisis tend to survive longer.",
+    "source": "Elkins, Ginsburg & Melton, The Endurance of National Constitutions (2009)",
+    "visual": "a wide plain of toppled and cracked stone tablets, two weathered tablets still standing upright in the centre, low morning sun from the left casting their long shadows across the fallen ones"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "A study of national constitutions written since 1789 found that half were replaced within how many years?",
+    "options": [
+      "19 years",
+      "75 years",
+      "5 years"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the title, body, takeaway and source alone because the card already leads with a concrete, surprising number and backs it up. Rewrote the picture brief so it shows the few survivors among many fallen tablets. The search tool was unavailable, so I could not check the 19-year figure and added no new facts.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 1610,
+    "cacheRead": 24693,
+    "output": 2052,
+    "searches": 2,
+    "usd": 0.0803
+  }
+}

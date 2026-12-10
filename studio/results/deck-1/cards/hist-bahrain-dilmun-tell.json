@@ -1,0 +1,66 @@
+{
+  "id": "hist-bahrain-dilmun-tell",
+  "topic": "hist",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Centuries of rebuilding made a mound at Bahrain's ancient port",
+    "body": "Qal'at al-Bahrain was a harbour and capital of the Dilmun civilisation. Buildings and other remains from successive settlements accumulated at the site, creating an artificial mound archaeologists call a tell.",
+    "takeaway": "An excavation can read the mound vertically, with different levels preserving different periods of the same port.",
+    "source": "UNESCO World Heritage Centre, Qal'at al-Bahrain (2005)",
+    "visual": "an archaeological trench showing stacked layers beside ancient stone walls"
+  },
+  "after": {
+    "title": "About 3,800 years of rebuilding raised a 12-metre hill in Bahrain",
+    "body": "Qal'at al-Bahrain, harbour and capital of the Dilmun civilisation, is a tell: a mound built from the remains of town upon town. Its layers, spread over 300 by 600 metres, record people living there continuously from about 2300 BC to the 16th century AD. A Portuguese fort on top gave the site its name: qal'a means fort.",
+    "takeaway": "Only about a quarter has been dug, yet it holds Dilmun's richest known remains, a civilisation once known only from Sumerian writings.",
+    "source": "UNESCO World Heritage Centre and ICOMOS evaluation, Qal'at al-Bahrain (2005)",
+    "visual": "a tall earthen mound cut away in cross-section to show stacked bands of mudbrick and stone walls, a small stone fort on its summit, calm sea behind, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Over what span did people live continuously at Qal'at al-Bahrain, according to its layers?",
+    "options": [
+      "About 2300 BC to the 16th century AD",
+      "About 500 BC to AD 200",
+      "About AD 900 to the 19th century"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only defined a tell. I added UNESCO's figures for the mound's size, height and 2300 BC to 16th century AD span, plus the fort that named it. The takeaway now says only a quarter is excavated, instead of repeating the layers idea.",
+  "evidence": [
+    {
+      "claim": "Its layers, spread over 300 by 600 metres, record people living there continuously from about 2300 BC to the 16th century AD.",
+      "source": "UNESCO World Heritage Centre, Qal'at al-Bahrain",
+      "url": "https://whc.unesco.org/en/list/1192/",
+      "quote": "strata of the 300 x 600 m tell testify to continuous human presence from about 2300 BC to the 16th century AD"
+    },
+    {
+      "claim": "A 12-metre hill (title) with a Portuguese fort on top that gave the site its name: qal'a means fort.",
+      "source": "ICOMOS advisory evaluation for UNESCO, Qal'at al-Bahrain No 1192",
+      "url": "https://whc.unesco.org/document/151996",
+      "quote": "On the top of the 12 m mound there is the impressive Portuguese fort, which gave the whole site its name, qal'a (fort)."
+    },
+    {
+      "claim": "Only about a quarter has been dug.",
+      "source": "ICOMOS advisory evaluation for UNESCO, Qal'at al-Bahrain No 1192",
+      "url": "https://whc.unesco.org/document/151996",
+      "quote": "About 25% of the site has been excavated"
+    },
+    {
+      "claim": "It holds Dilmun's richest known remains, a civilisation once known only from Sumerian writings.",
+      "source": "ICOMOS advisory evaluation for UNESCO, Qal'at al-Bahrain No 1192",
+      "url": "https://whc.unesco.org/document/151996",
+      "quote": "It contains the richest remains inventoried of this civilization, which was hitherto only known from written Sumerian references."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 345,
+    "cacheWrite": 7659,
+    "cacheRead": 63294,
+    "output": 3932,
+    "searches": 2,
+    "usd": 0.1636
+  }
+}

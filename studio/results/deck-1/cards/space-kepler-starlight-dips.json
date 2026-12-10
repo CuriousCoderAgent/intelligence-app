@@ -1,0 +1,72 @@
+{
+  "id": "space-kepler-starlight-dips",
+  "topic": "space",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Kepler searched for planets by watching stars grow briefly dimmer",
+    "body": "Launched in 2009, NASA's Kepler telescope watched a patch of sky to catch repeated dips in a star's light. A planet passing in front of its star blocks a little of that light for a short time.",
+    "takeaway": "This method can find a planet even when the telescope never sees light from the planet itself.",
+    "source": "NASA Science, How We Find and Characterize Exoplanets",
+    "visual": "a tiny dark planet silhouetted against the disc of a bright star"
+  },
+  "after": {
+    "title": "Kepler was built to catch a star dimming by less than a hundredth of a percent",
+    "body": "Launched in 2009, NASA's Kepler telescope stared at about 150,000 stars in one patch of sky near the constellations Cygnus and Lyra. An Earth-size planet crossing a Sun-like star blocks just 84 parts per million of its light, like a gnat crawling across a car headlight seen from kilometres away.",
+    "takeaway": "Hunting for these tiny, repeating dips, Kepler found more than 2,600 planets before NASA retired it in 2018.",
+    "source": "NASA Kepler press kit, 2009; NASA JPL via Phys.org, 2012; NASA retirement release, 2018",
+    "visual": "a huge glowing star filling the frame, a minute black planet crossing its face, a small telescope watching from dark space at lower left, light pouring from the star"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how much of a Sun-like star's light does an Earth-size planet block as it crosses?",
+    "options": [
+      "84 parts per million",
+      "About 1 percent",
+      "About 10 percent"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only explained the transit method. I rebuilt it around the surprising part, how tiny the dip is (84 parts per million, a gnat against a headlight), plus the 150,000 stars Kepler watched. The takeaway now gives its result: more than 2,600 planets by 2018.",
+  "evidence": [
+    {
+      "claim": "An Earth-size planet crossing a Sun-like star blocks just 84 parts per million of its light, less than a hundredth of a percent",
+      "source": "NASA / JPL, Kepler launch press kit, 2009",
+      "url": "https://www.jpl.nasa.gov/news/press_kits/Kepler-presskit-2-19-smfile.pdf",
+      "quote": "brightness is only 84 parts per million (ppm). That is less than 1/100th of 1%."
+    },
+    {
+      "claim": "like a gnat crawling across a car headlight seen from kilometres away",
+      "source": "NASA JPL, republished by Phys.org, 2012",
+      "url": "https://phys.org/news/2012-06-venus-transit-worlds.html",
+      "quote": "the equivalent of the amount of light blocked if a gnat crawled across a car's headlight viewed from several miles away"
+    },
+    {
+      "claim": "Kepler stared at about 150,000 stars",
+      "source": "Kepler space telescope, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Keppler_mission",
+      "quote": "around 150,000 stars were selected for observation"
+    },
+    {
+      "claim": "in one patch of sky near the constellations Cygnus and Lyra",
+      "source": "The Astrophysical Journal (IOPscience), 2016",
+      "url": "https://iopscience.iop.org/article/10.3847/0004-637X/831/1/27",
+      "quote": "The ~100 deg^2 field was located between the constellations of Cygnus and Lyra"
+    },
+    {
+      "claim": "Kepler found more than 2,600 planets before NASA retired it in 2018",
+      "source": "NASA news release, 30 October 2018",
+      "url": "https://www.nasa.gov/news-release/nasa-retires-kepler-space-telescope-passes-planet-hunting-torch",
+      "quote": "Kepler leaves a legacy of more than 2,600 exoplanet discoveries."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 9596,
+    "cacheRead": 49988,
+    "output": 3890,
+    "searches": 3,
+    "usd": 0.177
+  }
+}

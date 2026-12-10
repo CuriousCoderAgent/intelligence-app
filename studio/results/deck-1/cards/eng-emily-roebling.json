@@ -1,0 +1,41 @@
+{
+  "id": "eng-emily-roebling",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Brooklyn Bridge was finished under a woman with no engineering degree",
+    "body": "Chief engineer Washington Roebling was crippled by decompression sickness from working in the bridge's underwater foundations. For eleven years his wife Emily carried his instructions to the site, mastered cable calculations and stress analysis, and dealt with officials and contractors.",
+    "takeaway": "When the bridge opened in 1883, she was the first person to cross it.",
+    "source": "American Society of Civil Engineers; David McCullough, The Great Bridge (1972)",
+    "visual": "a woman in 1880s dress standing on an unfinished suspension bridge deck holding rolled plans, towers and cables above her"
+  },
+  "after": {
+    "title": "For 11 years, the Brooklyn Bridge's engineering went through a self-taught woman",
+    "body": "Chief engineer Washington Roebling was crippled by decompression sickness from working in the bridge's underwater foundations. For eleven years his wife Emily carried his instructions to the site, mastered cable calculations and stress analysis, and dealt with officials and contractors.",
+    "takeaway": "When the bridge opened in 1883, she was the first person to cross it.",
+    "source": "American Society of Civil Engineers; David McCullough, The Great Bridge (1972)",
+    "visual": "a woman in 1880s dress at a desk by a tall window, cable diagrams and rolled plans spread before her, the unfinished bridge towers seen through the glass, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Why did Emily Roebling carry the chief engineer's instructions to the Brooklyn Bridge site?",
+    "options": [
+      "He had decompression sickness from the foundations",
+      "He had been killed in an accident on the bridge",
+      "He was in Europe buying steel cable"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said the bridge was finished under Emily. That overstated her role, because Washington stayed chief engineer throughout. The new title states what the body says: the engineering passed through a self-taught woman for 11 years. I also changed the picture brief to show that surprise.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 362,
+    "cacheWrite": 3827,
+    "cacheRead": 24757,
+    "output": 2163,
+    "searches": 2,
+    "usd": 0.0937
+  }
+}

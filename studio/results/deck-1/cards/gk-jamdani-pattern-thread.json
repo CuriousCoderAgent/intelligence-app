@@ -1,0 +1,60 @@
+{
+  "id": "gk-jamdani-pattern-thread",
+  "topic": "gk",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Jamdani weavers put extra threads only where a motif needs them",
+    "body": "In Bangladeshi jamdani, weavers add small portions of extra thread across the fine base cloth. The pattern threads need not run all the way from one side of the loom to the other.",
+    "takeaway": "Local extra threads let a pattern stand out against a cloth that stays fine between its motifs.",
+    "source": "Bangladesh's UNESCO nomination for the Traditional Art of Jamdani Weaving (2013)",
+    "visual": "a hand guiding a small bobbin through fine cloth on a loom"
+  },
+  "after": {
+    "title": "Jamdani weavers add every motif by hand, with nothing drawn on the cloth",
+    "body": "In Bangladeshi jamdani, two weavers sit side by side at the loom and add each motif separately by hand, laying extra thread into the fine base cloth only where a motif sits. Nothing is sketched or outlined first, and the traditional motifs have no written record.",
+    "takeaway": "With no written record, the craft passes mainly from parents to children in home workshops, UNESCO notes.",
+    "source": "Bangladesh's UNESCO nomination and UNESCO decision (2013); ICHCAP, Jamdani: The Art of Weaving (2017)",
+    "visual": "two pairs of hands side by side at a bamboo loom, slipping a tiny coloured spool into sheer white cloth where a single flower motif blooms, soft window light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How do jamdani weavers create the motifs in the cloth?",
+    "options": [
+      "By hand, one motif at a time, with nothing sketched first",
+      "By printing the motifs onto the woven cloth",
+      "By embroidering them after following a drawn outline"
+    ],
+    "answer": 0
+  },
+  "changes": "The original body only described the technique. I kept that fact and added verified details: each motif is added by hand by two weavers working together, nothing is sketched first and the motifs have no written record. The takeaway now adds how the craft is passed on, according to UNESCO.",
+  "evidence": [
+    {
+      "claim": "Two weavers sit side by side at the loom and add each motif separately by hand",
+      "source": "ICHCAP (Saifur Rashid), Jamdani: The Art of Weaving, 2017, on Google Arts and Culture",
+      "url": "https://artsandculture.google.com/story/jamdani-the-art-of-weaving-ichcap/MAUhKvXXi00LLg?hl=en",
+      "quote": "Two weavers sit alongside each other at the loom and add every discontinuous supplementary weft motifs separately by hand"
+    },
+    {
+      "claim": "Nothing is sketched or outlined first, and the traditional motifs have no written record",
+      "source": "ICHCAP (Saifur Rashid), Jamdani: The Art of Weaving, 2017, on Google Arts and Culture",
+      "url": "https://artsandculture.google.com/story/jamdani-the-art-of-weaving-ichcap/MAUhKvXXi00LLg?hl=en",
+      "quote": "There is no written document for the innumerable motifs used in Jamdani. ... Nothing is sketched or outlined."
+    },
+    {
+      "claim": "The craft passes mainly from parents to children in home workshops, UNESCO notes",
+      "source": "UNESCO Intergovernmental Committee, Decision 8.COM 8.4, 2013",
+      "url": "https://ich.unesco.org/en/decisions/8.COM/8.4",
+      "quote": "Jamdani weaving is principally transmitted by parents to children in home workshops."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 12996,
+    "cacheRead": 72993,
+    "output": 4059,
+    "searches": 3,
+    "usd": 0.2067
+  }
+}

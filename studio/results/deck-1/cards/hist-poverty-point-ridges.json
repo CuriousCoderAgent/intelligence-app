@@ -1,0 +1,78 @@
+{
+  "id": "hist-poverty-point-ridges",
+  "topic": "hist",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Poverty Point's giant earthworks were built by foragers",
+    "body": "People who hunted, fished and gathered in the lower Mississippi Valley built the Poverty Point complex more than 3,000 years ago. It includes five mounds and six nested ridges around a central plaza.",
+    "takeaway": "Large construction projects could bring together communities whose food came from wild resources.",
+    "source": "UNESCO World Heritage Centre, Monumental Earthworks of Poverty Point (2014)",
+    "visual": "an elevated view of broad curved earthen ridges around an open grassy space"
+  },
+  "after": {
+    "title": "Foragers likely raised a giant mound at Poverty Point in under 90 days",
+    "body": "People who hunted, fished and gathered in the lower Mississippi Valley built Poverty Point more than 3,000 years ago: five mounds and six nested ridges around a plaza. A 2013 study found its massive Mound A went up in less than 90 days, perhaps in as few as 30.",
+    "takeaway": "The builders had no draft animals or wheelbarrows, and archaeologists estimate the job took at least 3,000 labourers carrying earth by the basket.",
+    "source": "UNESCO World Heritage Centre (2014); Ortmann and Kidder, Geoarchaeology (2013)",
+    "visual": "Dawn over a half-built earthen mound, long lines of small figures carrying baskets of soil up its slopes, curved grassy ridges behind, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to a 2013 study, how long did it take to build Poverty Point's Mound A?",
+    "options": [
+      "Less than 90 days",
+      "About 30 years",
+      "Over 300 years"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the card's central fact (foragers built Poverty Point) and added the 2013 Geoarchaeology finding that Mound A went up in under 90 days, which makes that fact concrete. Replaced the vague takeaway with the labour estimate, and the title says 'likely' because this is one study's estimate.",
+  "evidence": [
+    {
+      "claim": "A 2013 study found Mound A went up in less than 90 days, perhaps in as few as 30",
+      "source": "Washington University in St. Louis, The Source (January 2013)",
+      "url": "https://source.washu.edu/2013/01/archaic-native-americans-built-massive-louisiana-mound-in-less-than-90-days-research-confirms/",
+      "quote": "was built in less than 90 days, and perhaps as quickly as 30 days, according to new research in the journal Geoarchaeology"
+    },
+    {
+      "claim": "The study is by Ortmann and Kidder in Geoarchaeology (2013), and the builders relied on wild food",
+      "source": "Ortmann and Kidder, Building Mound A at Poverty Point, Louisiana, Geoarchaeology (2013), via ResearchGate",
+      "url": "https://www.researchgate.net/publication/263213175_Building_Mound_A_at_Poverty_Point_Louisiana_Monumental_Public_Architecture_Ritual_Practice_and_Implications_for_Hunter-Gatherer_Complexity",
+      "quote": "constructed in approximately 90 days or fewer by a large population solely reliant on wild food"
+    },
+    {
+      "claim": "Mound A is a massive earthen mound",
+      "source": "Tristram Kidder, Washington University Geoarchaeology lab",
+      "url": "https://pages.wustl.edu/kidder/poverty-point",
+      "quote": "Mound A was built over a low swampy depression and its construction involved a massive effort"
+    },
+    {
+      "claim": "The builders had no draft animals or wheelbarrows",
+      "source": "Phys.org, reporting Washington University research (January 2013)",
+      "url": "https://phys.org/news/2013-01-archaic-native-americans-built-massive.html",
+      "quote": "built by people who had no access to domesticated draft animals, no wheelbarrows"
+    },
+    {
+      "claim": "Archaeologists estimate the job took at least 3,000 labourers",
+      "source": "Archaeology Magazine, May/June 2013",
+      "url": "https://archaeology.org/issues/may-june-2013/digs-discoveries/louisiana-poverty-point-mound-a-construction/",
+      "quote": "the mound was built in 90 days, or even fewer, and that it took at least 3,000 laborers to construct it"
+    },
+    {
+      "claim": "Earth was carried by the basket",
+      "source": "World Heritage USA, Monumental Earthworks of Poverty Point",
+      "url": "https://worldheritageusa.org/sites/monumental-earthworks-of-poverty-point/",
+      "quote": "Hand by hand and basketful by basketful, men and women shaped nearly 2 million cubic yards of soil"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 12822,
+    "cacheRead": 61568,
+    "output": 5219,
+    "searches": 3,
+    "usd": 0.2244
+  }
+}

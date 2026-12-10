@@ -1,0 +1,66 @@
+{
+  "id": "hist-mongol-relay-post",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The Mongols ran a relay post across Asia",
+    "body": "The Mongol Empire, the largest connected land empire in history, set up stations called yam about a day's ride apart. Each kept fresh horses, food and lodging. Riders with urgent messages changed horses at each one and could cover around 200 km in a day.",
+    "takeaway": "The same network sheltered merchants and envoys, which is how Marco Polo was able to cross Asia.",
+    "source": "Thomas Allsen, Culture and Conquest in Mongol Eurasia (2001)",
+    "visual": "a rider galloping across open steppe toward a small station of felt tents where fresh horses wait"
+  },
+  "after": {
+    "title": "Mongol couriers covered about 200 km a day by changing horses",
+    "body": "The Mongol Empire, the largest connected land empire in history, set up relay stations called yam, roughly 30 to 50 km apart. Each kept fresh horses, food and lodging. Riders with urgent messages changed horses at each one and could cover around 200 km in a day.",
+    "takeaway": "Merchants with Mongol passes used the stations too. Marco Polo was one, and he claimed the network kept more than 300,000 horses.",
+    "source": "Thomas Allsen (2001); Federal Reserve Bank of Richmond, Econ Focus (2021)",
+    "visual": "a dusty courier leaping from his tired horse onto a fresh saddled one held ready at a small felt-tent station on open steppe, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did Mongol couriers manage to cover about 200 km in a single day?",
+    "options": [
+      "By changing to fresh horses at relay stations",
+      "By riding one specially bred horse without stopping",
+      "By sailing along rivers between cities"
+    ],
+    "answer": 0
+  },
+  "changes": "Corrected the station spacing from 'a day's ride apart' to about 30 to 50 km, because the old wording contradicted the 200 km a day figure. Rewrote the title around the speed. Replaced the overstated Marco Polo takeaway with what the source supports: he used the stations as a pass-holding merchant and claimed they kept over 300,000 horses.",
+  "evidence": [
+    {
+      "claim": "Yam relay stations were roughly 30 to 50 km apart",
+      "source": "Federal Reserve Bank of Richmond, Econ Focus, 'Genghis Khan, Trade Warrior' (2021)",
+      "url": "https://www.richmondfed.org/publications/research/econ_focus/2021/q4_economic_history",
+      "quote": "a sort of medieval pony express with stations positioned at intervals of 20-30 miles"
+    },
+    {
+      "claim": "Station spacing (supporting source) and courier speed of around 200 km a day",
+      "source": "Wikipedia, Yam (route)",
+      "url": "https://en.wikipedia.org/wiki/Yam_(route)",
+      "quote": "usually around 20–40 miles (32–64 km) apart ... they covered 200–300 kilometres (120–190 mi) per day"
+    },
+    {
+      "claim": "Merchants with Mongol passes, Marco Polo among them, used the stations",
+      "source": "Federal Reserve Bank of Richmond, Econ Focus (2021)",
+      "url": "https://www.richmondfed.org/publications/research/econ_focus/2021/q4_economic_history",
+      "quote": "For passport-holding merchants, such as Marco Polo, the Yam system provided indispensable support."
+    },
+    {
+      "claim": "Marco Polo claimed the network kept more than 300,000 horses",
+      "source": "Federal Reserve Bank of Richmond, Econ Focus (2021), quoting Marco Polo",
+      "url": "https://www.richmondfed.org/publications/research/econ_focus/2021/q4_economic_history",
+      "quote": "on all these posts taken together there are more than 300,000 horses kept up"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 350,
+    "cacheWrite": 10646,
+    "cacheRead": 55114,
+    "output": 4688,
+    "searches": 3,
+    "usd": 0.2004
+  }
+}

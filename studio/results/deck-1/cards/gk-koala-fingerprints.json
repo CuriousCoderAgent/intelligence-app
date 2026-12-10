@@ -1,0 +1,66 @@
+{
+  "id": "gk-koala-fingerprints",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Koala fingerprints can be mistaken for human ones",
+    "body": "Koalas have loops, whorls and arches on their fingertips so similar to ours that even under a microscope they are hard to tell apart. Koalas and humans last shared an ancestor over 100 million years ago, so the feature evolved separately in each.",
+    "takeaway": "When unrelated animals face the same problem, here gripping and feeling, evolution often lands on the same answer.",
+    "source": "Henneberg, Lambert & Leigh, Natural Science (1997)",
+    "visual": "a koala's paw gripping a eucalyptus branch in close view, the fine ridges on its fingertips catching the light"
+  },
+  "after": {
+    "title": "Koalas have fingerprints remarkably like human ones",
+    "body": "Koala fingertips carry loops, whorls and fine ridges like ours. A 1997 University of Adelaide study found them similar to human prints both by eye and under the microscope, though a fingerprint expert notes differences in size and shape, and no crime-scene mix-up is on record.",
+    "takeaway": "Wombats and kangaroos, the koala's close relatives, lack fingerprints, so koalas evolved theirs independently of ours.",
+    "source": "Henneberg, Lambert & Leigh, Natural Science (1997); Live Science; Snopes (2024)",
+    "visual": "a koala's paw and a human fingertip almost touching on a eucalyptus branch, the same whorled ridges visible on both, soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Whose fingerprints do koala fingerprints closely resemble?",
+    "options": [
+      "Humans",
+      "Kangaroos",
+      "Wombats"
+    ],
+    "answer": 0
+  },
+  "changes": "I fixed an overclaim. The title and body said koala and human prints are hard to tell apart and can be mistaken for each other, but no such case is recorded and an expert cites differences in size and shape. I also replaced the general takeaway with a verified fact: the koala's close relatives have no fingerprints.",
+  "evidence": [
+    {
+      "claim": "A 1997 University of Adelaide study found koala prints similar to human prints both by eye and under the microscope",
+      "source": "University of Adelaide, Adelaide Research & Scholarship repository",
+      "url": "https://drmc.library.adelaide.edu.au/dspace/handle/2440/5433",
+      "quote": "dermatoglyphes, microscopically and macroscopically similar to those of humans, on the fingers and toes of the tree-climbing marsupial"
+    },
+    {
+      "claim": "A fingerprint expert notes differences in size and shape",
+      "source": "Snopes, 9 May 2024",
+      "url": "https://www.snopes.com/fact-check/koala-fingerprints-crime-scene/",
+      "quote": "she's \"not aware of them being mistaken\" at crime scenes, due to key differences between size and shape"
+    },
+    {
+      "claim": "No crime-scene mix-up is on record",
+      "source": "Snopes, 9 May 2024",
+      "url": "https://www.snopes.com/fact-check/koala-fingerprints-crime-scene/",
+      "quote": "the claim that crime-scene investigators have confused the two is unfounded"
+    },
+    {
+      "claim": "Wombats and kangaroos, the koala's close relatives, lack fingerprints, so koalas evolved theirs independently",
+      "source": "Live Science",
+      "url": "https://www.livescience.com/14007-koalas-human-fingerprints.html",
+      "quote": "most of its close relatives (such as wombats and kangaroos) lack them"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 8698,
+    "cacheRead": 49446,
+    "output": 4328,
+    "searches": 2,
+    "usd": 0.1713
+  }
+}

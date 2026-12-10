@@ -1,0 +1,41 @@
+{
+  "id": "self-background-speech-order",
+  "topic": "self",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Background speech can disrupt recall of a sequence",
+    "body": "In a 2023 paper, researchers asked children and adults to remember visually presented items in order. Overheard sequences of syllables hurt recall of the verbal items, but the study found no such effect for spatial positions.",
+    "takeaway": "If you need to keep a sequence of words straight, a conversation nearby may matter more than it seems.",
+    "source": "Leist et al., Memory & Cognition (2023)",
+    "visual": "a person trying to recall a sequence while two figures speak in the distance"
+  },
+  "after": {
+    "title": "Background speech disrupts memory for the order of words, not of places",
+    "body": "In a 2023 paper, researchers asked children and adults to remember visually presented items in order. Overheard sequences of syllables hurt recall of the verbal items, but the study found no such effect for spatial positions.",
+    "takeaway": "Since places were spared, the speech seems to clash with holding words in mind specifically, not to drain attention in general.",
+    "source": "Leist et al., Memory & Cognition (2023)",
+    "visual": "a person at a desk beside a row of small picture cards tumbling out of line, next to a neat grid of dots holding still, empty speech bubbles drifting in from two figures behind, light from a left window"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the 2023 study, overheard syllables hurt people's memory for the order of what?",
+    "options": [
+      "Verbal items",
+      "Spatial positions",
+      "Both equally"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title states the study's surprising split between words and places instead of a general label. The new takeaway gives the inference the body points to, which is also the authors' reading. Body and source are unchanged, and I checked them against the published paper.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 315,
+    "cacheWrite": 6619,
+    "cacheRead": 48058,
+    "output": 2694,
+    "searches": 2,
+    "usd": 0.1275
+  }
+}

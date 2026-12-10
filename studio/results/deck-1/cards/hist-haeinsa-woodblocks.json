@@ -1,0 +1,60 @@
+{
+  "id": "hist-haeinsa-woodblocks",
+  "topic": "hist",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Korea's Tripitaka Koreana was carved into about 80,000 blocks",
+    "body": "Korean carvers engraved Buddhist texts on about 80,000 woodblocks between 1237 and 1248. Special buildings at Haeinsa Temple have housed the collection since the 15th century.",
+    "takeaway": "Preserving the blocks preserves the source from which another copy can be printed.",
+    "source": "UNESCO World Heritage Centre, Haeinsa Temple Janggyeong Panjeon",
+    "visual": "rows of stacked wooden printing blocks viewed from their uncarved edges"
+  },
+  "after": {
+    "title": "Self-ventilating halls have kept 80,000 Korean woodblocks safe for 500 years",
+    "body": "Korean carvers engraved Buddhist texts on about 80,000 woodblocks between 1237 and 1248, during the Mongol invasions. Since the 15th century the blocks have been kept at Haeinsa Temple in halls designed to ventilate themselves and even out temperature and humidity.",
+    "takeaway": "UNESCO credits the halls' design with keeping rodents and insects out of the wooden blocks for over 500 years.",
+    "source": "UNESCO World Heritage Centre, Haeinsa Temple Janggyeong Panjeon; Korea JoongAng Daily",
+    "visual": "long rows of dark wooden printing blocks on open shelves inside a timber hall, cool air and soft daylight streaming in through slatted windows on both sides"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What has protected the Haeinsa woodblocks from damp and pests for over 500 years?",
+    "options": [
+      "The design of the halls that house them",
+      "A modern air-conditioning system",
+      "Burying them in sealed stone vaults"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the surprise: the halls protect the blocks through their design, with no machinery. The body adds the Mongol-invasion setting and explains what made the buildings special. The vague takeaway is replaced with UNESCO's finding that the design kept pests out for over 500 years.",
+  "evidence": [
+    {
+      "claim": "The blocks were carved during the Mongol invasions.",
+      "source": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/lifestyle/ancient-woodblocks-draw-you-in-the-sounds-of-mount-gaya-make-you-stay/12887121",
+      "quote": "The Tripitaka Koreana was carved while Goryeo's royal court was on Ganghwa Island during the Mongol invasions."
+    },
+    {
+      "claim": "The halls at Haeinsa Temple were designed to ventilate themselves and even out temperature and humidity.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/737/",
+      "quote": "specially designed to provide natural ventilation and to modulate temperature and humidity, adapted to climatic conditions"
+    },
+    {
+      "claim": "The halls' design has kept rodents and insects out of the blocks for over 500 years.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/737/",
+      "quote": "resulted in the protection of the woodblocks for over 500 years from rodent and insect infestation"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 11089,
+    "cacheRead": 58571,
+    "output": 4508,
+    "searches": 3,
+    "usd": 0.2004
+  }
+}

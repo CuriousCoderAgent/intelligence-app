@@ -1,0 +1,66 @@
+{
+  "id": "space-trappist-seven-planets",
+  "topic": "space",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A small star called TRAPPIST-1 has seven Earth-sized planets",
+    "body": "Observations announced in 2017 showed seven planets around the cool dwarf star TRAPPIST-1. Three orbit in the range where a rocky planet could have liquid water on its surface under suitable conditions.",
+    "takeaway": "A planet's distance from its own star matters more for potential warmth than how close that orbit looks compared with Earth's.",
+    "source": "NASA Science, NASA Telescope Reveals Earth-Size Planets Around Single Star (2017)",
+    "visual": "a compact family of small rocky planets around a dim red star"
+  },
+  "after": {
+    "title": "Seven Earth-sized planets circle TRAPPIST-1 closer than Mercury circles the Sun",
+    "body": "Observations announced in 2017 showed seven Earth-sized planets around the cool dwarf star TRAPPIST-1, all orbiting closer to it than Mercury does to the Sun. Their years last from 1.5 to about 19 days. Three orbit where a rocky planet could have liquid surface water under suitable conditions.",
+    "takeaway": "Webb telescope readings suggest the two innermost planets, b and c, have little or no atmosphere left.",
+    "source": "NASA (2017); NASA Science, Webb TRAPPIST-1 explainer; NASA JPL on Webb results",
+    "visual": "A small dim red star at the centre with seven rocky planets crowded into tight, nested orbits around it, lit only by the star's warm red glow against black space"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How close do TRAPPIST-1's seven planets orbit their star?",
+    "options": [
+      "All closer than Mercury is to the Sun",
+      "About as far as Earth is from the Sun",
+      "Farther than Jupiter is from the Sun"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the system's most striking verified fact (all seven orbits are tighter than Mercury's, with years of 1.5 to about 19 days) and made it the title. Replaced the abstract takeaway with Webb's finding that the two inner planets have little or no atmosphere. Kept the original habitable-zone claim and its qualifier.",
+  "evidence": [
+    {
+      "claim": "All seven planets orbit closer to TRAPPIST-1 than Mercury does to the Sun",
+      "source": "NASA news release, 2017",
+      "url": "https://www.nasa.gov/news-release/nasa-telescope-reveals-largest-batch-of-earth-size-habitable-zone-planets-around-single-star/",
+      "quote": "All seven of the TRAPPIST-1 planetary orbits are closer to their host star than Mercury is to our sun."
+    },
+    {
+      "claim": "Their years last from 1.5 to about 19 days",
+      "source": "NASA Science, What is Webb Revealing About the TRAPPIST-1 System?",
+      "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-is-webb-revealing-about-the-trappist-1-system/",
+      "quote": "The planets' orbital periods range from 1.5 to roughly 19 days."
+    },
+    {
+      "claim": "Webb readings suggest TRAPPIST-1 b has little or no atmosphere",
+      "source": "NASA Science, Webb Measures the Temperature of a TRAPPIST-1 Exoplanet",
+      "url": "https://science.nasa.gov/universe/exoplanets/webb-measures-the-temperature-of-a-trappist-1-exoplanet/",
+      "quote": "suggests that the planet does not have any substantial atmosphere"
+    },
+    {
+      "claim": "Webb readings suggest TRAPPIST-1 c has little or no atmosphere",
+      "source": "NASA JPL, Webb Rules Out Thick Carbon Dioxide Atmosphere for Rocky Exoplanet",
+      "url": "https://www.jpl.nasa.gov/news/webb-rules-out-thick-carbon-dioxide-atmosphere-for-rocky-exoplanet/",
+      "quote": "the planet has either a bare rocky surface or a very thin carbon dioxide atmosphere"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 346,
+    "cacheWrite": 8549,
+    "cacheRead": 64988,
+    "output": 4309,
+    "searches": 3,
+    "usd": 0.1863
+  }
+}

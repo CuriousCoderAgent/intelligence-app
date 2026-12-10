@@ -1,0 +1,41 @@
+{
+  "id": "sci-trex-timeline",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Tyrannosaurus lived closer in time to us than to Stegosaurus",
+    "body": "Stegosaurus lived about 150 million years ago. Tyrannosaurus rex lived about 67 million years ago, roughly 83 million years later. Only 66 million years separate T. rex from the present day.",
+    "takeaway": "Dinosaurs ruled for so long that most of them never coexisted. Birds are the one branch that survives.",
+    "source": "Natural History Museum, London",
+    "visual": "a towering Tyrannosaurus in a forest looking at the fossilised plated skeleton of a Stegosaurus half buried in rock"
+  },
+  "after": {
+    "title": "Tyrannosaurus lived closer in time to us than to Stegosaurus",
+    "body": "Stegosaurus lived about 150 million years ago. Tyrannosaurus rex lived about 67 million years ago, roughly 83 million years later. Only 66 million years separate T. rex from the present day.",
+    "takeaway": "Dinosaurs ruled for so long that most of them never coexisted. Birds are the one branch that survives.",
+    "source": "Natural History Museum, London",
+    "visual": "a towering Tyrannosaurus in a fern-filled Cretaceous forest peering down at the fossilised plated skeleton of a Stegosaurus half buried in a rock face, low evening sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Which is closer in time to Tyrannosaurus rex?",
+    "options": [
+      "People alive today",
+      "Stegosaurus",
+      "They are about equally distant"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged: the title is a strong, true surprise, and the dates match the Natural History Museum (Stegosaurus about 150 million years ago) and standard T. rex dating (67 to 66 million years ago). I only added a setting and a light source to the visual.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 3096,
+    "cacheRead": 24826,
+    "output": 2048,
+    "searches": 2,
+    "usd": 0.0877
+  }
+}

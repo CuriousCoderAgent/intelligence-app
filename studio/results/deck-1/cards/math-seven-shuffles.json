@@ -1,0 +1,60 @@
+{
+  "id": "math-seven-shuffles",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "It takes seven shuffles to mix a deck of cards",
+    "body": "Mathematicians analysed the ordinary riffle shuffle, in which the deck is split and the halves are interleaved. After five or six, traces of the original order remain. At seven the deck becomes close to random, and further shuffles add little.",
+    "takeaway": "Most people stop at three or four. A skilled player can exploit what an under-shuffled deck still remembers.",
+    "source": "Bayer & Diaconis, Annals of Applied Probability (1992)",
+    "visual": "two hands riffling a deck of cards together in mid-air, the cards arcing between them under a single lamp"
+  },
+  "after": {
+    "title": "It takes seven riffle shuffles to mix a 52-card deck",
+    "body": "Mathematicians analysed the riffle shuffle, in which a 52-card deck is split and the two halves are interleaved. After five or six riffles, traces of the original order remain. At seven the deck becomes close to random, and further shuffles add little.",
+    "takeaway": "The overhand shuffle, passing small packets from hand to hand, mixes far worse: in one simulation many cards had barely moved after 100 of them.",
+    "source": "Bayer and Diaconis, Annals of Applied Probability (1992); SAS simulation (2018)",
+    "visual": "two hands riffling a deck of cards in mid-air, the two halves interlacing into a single arc, one red card standing out among black ones, lit by a single lamp from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many riffle shuffles does it take to bring a 52-card deck close to random?",
+    "options": [
+      "Seven",
+      "Three",
+      "Twenty"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now says the result applies to riffle shuffles of a 52-card deck, so it no longer misleads if read alone. I removed the unsourced claim that most people stop at three or four shuffles and replaced it with a sourced comparison: the overhand shuffle mixes far worse. The body only gains the deck size.",
+  "evidence": [
+    {
+      "claim": "The seven-shuffle result applies to riffle shuffles of a 52-card deck",
+      "source": "SAS Blogs, The DO Loop (2018)",
+      "url": "https://blogs.sas.com/content/iml/2018/09/19/overhand-shuffle-riffle.html",
+      "quote": "Bayer and Diaconis (1992) showed that it takes seven riffle shuffles to randomize a 52-card deck"
+    },
+    {
+      "claim": "In one simulation, many cards had barely moved after 100 overhand shuffles",
+      "source": "SAS Blogs, The DO Loop (2018)",
+      "url": "https://blogs.sas.com/content/iml/2018/09/19/overhand-shuffle-riffle.html",
+      "quote": "Even after 100 overhand shuffles (with p=0.5), the positions of many cards are only slightly different from their initial positions"
+    },
+    {
+      "claim": "The overhand shuffle moves small packets of cards",
+      "source": "SAS Blogs, The DO Loop (2018)",
+      "url": "https://blogs.sas.com/content/iml/2018/09/19/overhand-shuffle-riffle.html",
+      "quote": "results in packets that are typically sized, 1, 2, and 3"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 4173,
+    "cacheRead": 35071,
+    "output": 4284,
+    "searches": 1,
+    "usd": 0.1319
+  }
+}

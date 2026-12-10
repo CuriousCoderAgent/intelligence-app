@@ -1,0 +1,78 @@
+{
+  "id": "pol-nota-india",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Indian voters can reject every candidate, but it changes nothing",
+    "body": "Since a Supreme Court ruling in 2013, every Indian ballot has had a None of the Above option. It is counted, but it has no effect on the result: the candidate with the most votes wins even if NOTA gets more. In Indore in 2024 it drew over 218,000 votes.",
+    "takeaway": "It lets a voter register dissatisfaction in secret, which the court held to be part of free expression.",
+    "source": "Supreme Court of India, PUCL v. Union of India (2013); Election Commission of India",
+    "visual": "a finger with an ink mark hovering over the last button of a voting machine, which is marked with a plain crossed symbol"
+  },
+  "after": {
+    "title": "Indian voters can reject every candidate, but None of the Above never wins",
+    "body": "Since a 2013 Supreme Court ruling, ballots in India's direct elections have offered None of the Above. It is counted but cannot win: the top candidate wins even if NOTA gets more. In Indore in 2024, after the Congress candidate withdrew, it drew a record 218,674 votes, beating all 13 other candidates.",
+    "takeaway": "The court saw a secret rejection as free expression, but in 2018 kept NOTA out of indirect polls such as the upper house, the Rajya Sabha.",
+    "source": "Supreme Court of India, PUCL (2013) and Parmar (2018) rulings; Election Commission of India, 2024 results",
+    "visual": "a voting machine seen from the front, its last button marked with a plain cross lit by a spotlight from above and pressed by an ink-marked finger, while a winner's garland hangs over a different button"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In an Indian election, what happens if None of the Above gets more votes than any candidate?",
+    "options": [
+      "The top candidate still wins",
+      "The election is held again",
+      "The seat is left empty"
+    ],
+    "answer": 0
+  },
+  "changes": "Corrected 'every Indian ballot', since the Supreme Court removed NOTA from Rajya Sabha polls in 2018. Added why Indore's NOTA vote was a record (the Congress candidate withdrew, and NOTA came second). Made the title state the exact rule, and gave the takeaway the 2018 limit instead of repeating the body.",
+  "evidence": [
+    {
+      "claim": "NOTA drew a record 218,674 votes in Indore in 2024",
+      "source": "Association for Democratic Reforms, citing Election Commission of India data",
+      "url": "http://adrindia.org/content/lok-sabha-election-2024-result-indore-registers-highest-ever-nota-votes",
+      "quote": "highest ever number of NOTA votes polled at 218674, as per the Election Commission of India (ECI) data"
+    },
+    {
+      "claim": "This followed the withdrawal of the Congress candidate",
+      "source": "Association for Democratic Reforms",
+      "url": "http://adrindia.org/content/lok-sabha-election-2024-result-indore-registers-highest-ever-nota-votes",
+      "quote": "the Congress candidate from Indore, Akshay Kanti Bamb, had withdrawn his name during nominations and subsequently joined the BJP"
+    },
+    {
+      "claim": "NOTA beat all 13 other candidates",
+      "source": "Association for Democratic Reforms",
+      "url": "http://adrindia.org/content/lok-sabha-election-2024-result-indore-registers-highest-ever-nota-votes",
+      "quote": "All the 13 other candidates in Indore have so far received less votes than NOTA."
+    },
+    {
+      "claim": "The candidate with the most votes wins even if NOTA gets more",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/elections/lok-sabha-election/lok-sabha-elections-2024-result-indore-gets-record-1-7-lakh-nota-votes-124060400705_1.html",
+      "quote": "Even if it gets the highest number of votes, the candidate getting the most of the remaining votes is declared the win"
+    },
+    {
+      "claim": "In 2018 the Supreme Court kept NOTA out of Rajya Sabha polls (the Parmar petition)",
+      "source": "Bar & Bench",
+      "url": "https://barandbench.com/nota-rajya-sabha-elections-sc-quashes-election-commission-notification/",
+      "quote": "ruled that the None of The Above (NOTA) option cannot be made applicable for voting in Rajya Sabha elections"
+    },
+    {
+      "claim": "NOTA is limited to direct elections, not indirect ones",
+      "source": "Drishti IAS",
+      "url": "https://www.drishtiias.com/daily-news-analysis/sc-scraps-nota-for-rajya-sabha",
+      "quote": "NOTA option is meant only for universal adult suffrage and direct elections"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 367,
+    "cacheWrite": 8426,
+    "cacheRead": 49040,
+    "output": 4176,
+    "searches": 3,
+    "usd": 0.1767
+  }
+}

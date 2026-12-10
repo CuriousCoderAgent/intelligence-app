@@ -1,0 +1,78 @@
+{
+  "id": "gk-panama-pintao-fibres",
+  "topic": "gk",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Panama's pintao hat combines several fibre-working techniques",
+    "body": "Making a traditional pintao hat involves preparing plant fibres, colouring some of them and weaving them into patterned strips. Artisans then assemble the strips into the hat's striped form.",
+    "takeaway": "The pattern belongs to the fibres and weave, rather than being printed onto a finished hat.",
+    "source": "UNESCO Intangible Cultural Heritage, Pintao Hat Weaving (2017)",
+    "visual": "a striped woven Panamanian hat beside loose plant fibres"
+  },
+  "after": {
+    "title": "The black stripes on Panama's pintao hat are dyed with swamp mud",
+    "body": "Panama's pintao hat is made by hand from the fibres of five plants. For its dark stripes, junco and chonta fibres are boiled with chisna leaves, which turn them reddish, then sunk in swamp mud until they turn black. The braids are sewn together with thread from the pita plant.",
+    "takeaway": "The famous Panama hat is actually made in Ecuador. The pintao is Panama's own, worn for traditional dances and festivals.",
+    "source": "UNESCO Intangible Cultural Heritage (2017); Panama Ministry of Culture",
+    "visual": "a clay pot of boiling reddish fibres beside a dark swamp pool where pale strands emerge black, a half-finished striped hat on a wooden block between them, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What turns the fibres for the black stripes on Panama's pintao hat black?",
+    "options": [
+      "Swamp mud",
+      "Squid ink",
+      "Charcoal from burnt palm leaves"
+    ],
+    "answer": 0
+  },
+  "changes": "The original body was a generic list of craft steps, so I researched how the fibres are coloured and rebuilt the card around the surprising part: the black stripes come from fibres boiled with chisna leaves and then sunk in swamp mud. I left out how long the fibres stay in the mud because sources disagree (overnight, two days, three days), and the new takeaway says the Panama hat actually comes from Ecuador.",
+  "evidence": [
+    {
+      "claim": "The pintao hat is made by hand from the fibres of five plants, using swamp mud",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/artisanal-processes-and-plant-fibers-techniques-for-talcos-crinejas-and-pintas-weaving-of-the-pintao-hat-01272",
+      "quote": "a manual process carried out using five plants and swamp mud"
+    },
+    {
+      "claim": "Junco and chonta fibres are boiled with chisna leaves, which turn them reddish",
+      "source": "Panama Ministry of Culture (SiCultura)",
+      "url": "https://sicultura.gob.pa/manifestaciones-culturales/tecnicas-artesanales-y-procesos-vegetales-para-la-confeccion-del-sombrero-pintao",
+      "quote": "se cocinan con hojas de chisna (Arrabidaea Chica) para tenirlas de un color rojizo"
+    },
+    {
+      "claim": "The fibres are then sunk in swamp mud until they turn black, and are used for the dark stripes",
+      "source": "Panama Ministry of Culture (SiCultura)",
+      "url": "https://sicultura.gob.pa/manifestaciones-culturales/tecnicas-artesanales-y-procesos-vegetales-para-la-confeccion-del-sombrero-pintao",
+      "quote": "Luego, al ser sumergidas en lodo de cienaga, adquieren el color negro."
+    },
+    {
+      "claim": "The braids are sewn together with thread from the pita plant",
+      "source": "Panama Ministry of Culture (SiCultura)",
+      "url": "https://sicultura.gob.pa/manifestaciones-culturales/tecnicas-artesanales-y-procesos-vegetales-para-la-confeccion-del-sombrero-pintao",
+      "quote": "se unen cosidas con un fino hilo obtenido de la pita (Furcraea Cabuya)"
+    },
+    {
+      "claim": "The famous Panama hat is actually made in Ecuador",
+      "source": "Associated Press, via Daily Herald (2017)",
+      "url": "https://www.dailyherald.com/20171225/business/unesco-recognizes-panamas-hats-_-no-not-those-ones/?print",
+      "quote": "The widely known \"Panama hat\" is a brimmed hat traditionally made in Ecuador"
+    },
+    {
+      "claim": "The pintao is worn for traditional dances and festivals",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/artisanal-processes-and-plant-fibers-techniques-for-talcos-crinejas-and-pintas-weaving-of-the-pintao-hat-01272",
+      "quote": "an integral part of regional outfits throughout the country worn during traditional dances and community festivities"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 336,
+    "cacheWrite": 12815,
+    "cacheRead": 75454,
+    "output": 4148,
+    "searches": 3,
+    "usd": 0.2086
+  }
+}

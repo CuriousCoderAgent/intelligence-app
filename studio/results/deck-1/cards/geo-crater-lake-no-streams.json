@@ -1,0 +1,72 @@
+{
+  "id": "geo-crater-lake-no-streams",
+  "topic": "geo",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "The deepest US lake has no streams flowing in or out",
+    "body": "Crater Lake in Oregon reaches about 594 metres deep. It fills part of the basin left by Mount Mazama's collapse roughly 7,700 years ago. Precipitation feeds it without a river entering the basin.",
+    "takeaway": "A lake can be sustained by rain and snow even when its map shows no incoming river.",
+    "source": "US Geological Survey, Geology and Ecology of Crater Lake National Park",
+    "visual": "deep still water enclosed by the steep rim of Mount Mazama's caldera"
+  },
+  "after": {
+    "title": "The deepest US lake has no streams flowing in or out",
+    "body": "Crater Lake in Oregon reaches about 594 metres deep, filling part of the basin left when the volcano Mount Mazama collapsed about 7,700 years ago. No river enters or leaves it: rain and snow supply the water, and it escapes only by evaporating or seeping out through the rock.",
+    "takeaway": "About 70 percent of the water it loses leaks away underground, yet gains and losses balance so closely the level barely changes year to year.",
+    "source": "US Geological Survey; US National Park Service; Live Science",
+    "visual": "Cutaway of a deep blue lake inside a steep volcanic caldera, snow falling onto its surface, thin threads of water seeping out through the rock beneath, pale winter light from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "With no river flowing out, how does water leave Crater Lake?",
+    "options": [
+      "Evaporation and seepage through rock",
+      "A waterfall over the caldera rim",
+      "Pumping for nearby farms"
+    ],
+    "answer": 0
+  },
+  "changes": "The title promised no streams in or out, but the body only explained how water gets in and the takeaway restated the body. I added how water leaves (evaporation and seepage) and turned the takeaway into a new fact: most of the loss is seepage, and the level stays almost steady.",
+  "evidence": [
+    {
+      "claim": "No river enters or leaves it; water escapes only by evaporating or seeping out",
+      "source": "US National Park Service (Glimpses of Our National Parks, via npshistory.com)",
+      "url": "https://www.npshistory.com/publications/glimpses/parks/glimpses7.htm",
+      "quote": "The lake has no direct inlet or outlet. Its annual inflow is entirely by precipitation ... Annual loss is by seepage and evaporation."
+    },
+    {
+      "claim": "The level barely changes from year to year",
+      "source": "US National Park Service (Glimpses of Our National Parks, via npshistory.com)",
+      "url": "https://www.npshistory.com/publications/glimpses/parks/glimpses7.htm",
+      "quote": "From year to year there is essentially no change in lake level."
+    },
+    {
+      "claim": "Gains and losses balance",
+      "source": "US National Park Service, NPS Geodiversity Atlas",
+      "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-crater-lake-national-park.htm",
+      "quote": "Crater Lake is maintained by a balance between precipitation/inflow and surface evaporation/seepage"
+    },
+    {
+      "claim": "About 70 percent of the water it loses leaks away underground",
+      "source": "Live Science",
+      "url": "https://livescience.com/amp/56796-crater-lake.html",
+      "quote": "About 30 percent of the lake's water loss is caused by evaporation; the rest is from seepage"
+    },
+    {
+      "claim": "About 594 metres deep, deepest in the US, caldera from eruption 7,700 years ago",
+      "source": "US Geological Survey",
+      "url": "https://www.usgs.gov/volcanoes/crater-lake",
+      "quote": "Having a maximum depth of 594 m (1,949 ft), Crater Lake is the deepest lake in the United States"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 8062,
+    "cacheRead": 48454,
+    "output": 3924,
+    "searches": 2,
+    "usd": 0.1595
+  }
+}

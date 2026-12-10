@@ -1,0 +1,38 @@
+{
+  "id": "hist-antikythera-mechanism",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A 2,000-year-old Greek device modelled the heavens with gears",
+    "body": "Divers found the Antikythera mechanism in a shipwreck in 1901. Built around the second century BCE, it used at least 30 bronze gears to show the positions of the Sun and Moon, the phases of the Moon and the dates of eclipses.",
+    "takeaway": "Nothing as mechanically complex is known again for more than a thousand years. Knowledge can be lost.",
+    "source": "Freeth et al., Nature (2006)",
+    "visual": "a corroded bronze device of interlocking gears resting on the seabed among amphorae, shafts of light from above"
+  },
+  "after": {
+    "title": "Ancient Greeks built a geared machine that predicted eclipses",
+    "body": "Divers found the Antikythera mechanism in a shipwreck in 1901. Built around the second century BCE, it used at least 30 bronze gears to show the positions of the Sun and Moon, the phases of the Moon and the dates of eclipses.",
+    "takeaway": "Nothing as mechanically complex is known again for more than a thousand years: the skill behind it vanished from the record.",
+    "source": "Freeth et al., Nature (2006)",
+    "visual": "a corroded bronze gear wheel on a dark seabed, its pointer aimed at a small golden Sun disc half covered by a dark Moon disc, shafts of light falling from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "changes": "The title now leads with eclipse prediction, the most surprising fact the body already contains, instead of the vaguer 'modelled the heavens'. I removed the abstract 'Knowledge can be lost' from the takeaway and changed the visual so it shows the eclipse, not just the shipwreck. Body and source are unchanged.",
+  "evidence": [],
+  "drawing": {
+    "characters": 6619,
+    "shapes": 57,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 11720,
+    "cacheWrite": 5772,
+    "cacheRead": 36702,
+    "output": 17381,
+    "searches": 2,
+    "usd": 0.458
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "hist-railway-time",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Railways are the reason clocks agree",
+    "body": "Until the 1800s every town set its clocks by the local Sun, so noon in Bristol came about ten minutes after noon in London. Train timetables made that unworkable. Britain's railways adopted London time in 1847, and an 1884 conference made Greenwich the world's reference for time.",
+    "takeaway": "India adopted a single standard time, five and a half hours ahead of Greenwich, in 1906.",
+    "source": "Royal Museums Greenwich",
+    "visual": "a Victorian railway station with a steam train at the platform beneath a large clock, a stationmaster checking a pocket watch"
+  },
+  "after": {
+    "title": "Until trains came, Bristol's clocks ran ten minutes behind London's",
+    "body": "Until the 1800s every town set its clocks by the local Sun, so noon in Bristol came about ten minutes after noon in London. Train timetables made that unworkable. Britain's railways adopted London time in 1847, and an 1884 conference made Greenwich the world's reference for time.",
+    "takeaway": "India set a standard time five and a half hours ahead of Greenwich in 1906, but Bombay kept its own local time until 1955.",
+    "source": "Royal Museums Greenwich",
+    "visual": "a weathered stone clock face with no numerals and two minute hands set a few minutes apart, one black and one red, above a steam train pulling out below, lit by low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Before railway time, how did noon in Bristol compare with noon in London?",
+    "options": [
+      "About ten minutes later",
+      "About ten minutes earlier",
+      "At exactly the same moment"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the card's most vivid fact (Bristol's ten-minute gap) instead of a broad claim, and the visual shows Bristol's two-minute-hand clock. The takeaway corrected a misleading line: India's 1906 standard time was not adopted everywhere, as Bombay kept its own time until 1955. That new fact is listed in evidence.",
+  "evidence": [
+    {
+      "claim": "India's standard time, set in 1906, was not adopted by Bombay until 1955",
+      "source": "Encyclopaedia Britannica, Indian time zone",
+      "url": "https://www.britannica.com/science/Indian-time-zone",
+      "quote": "Calcutta would adopt IST in 1948, and Bombay would follow suit only in 1955"
+    },
+    {
+      "claim": "Indian standard time took effect in 1906",
+      "source": "Live History India",
+      "url": "https://www.livehistoryindia.com/story/eras/indian-standard-time",
+      "quote": "it took effect on 1st January 1906"
+    },
+    {
+      "claim": "Bristol has a clock with two minute hands showing railway time and local time (visual only)",
+      "source": "Who Do You Think You Are? Magazine",
+      "url": "https://www.whodoyouthinkyouaremagazine.com/feature/when-was-greenwich-mean-time-established",
+      "quote": "Bristol's Corn Exchange still boasts a clock with hands pointing to Greenwich Mean Time and Bristol time"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 4014,
+    "cacheRead": 24989,
+    "output": 3223,
+    "searches": 2,
+    "usd": 0.1159
+  }
+}

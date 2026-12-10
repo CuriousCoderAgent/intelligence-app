@@ -1,0 +1,78 @@
+{
+  "id": "space-apollo-visit-surveyor",
+  "topic": "space",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Apollo 12 astronauts visited a robot already on the Moon",
+    "body": "Surveyor 3 landed on the Moon in 1967. In November 1969, Apollo 12 astronauts walked to it and removed components, including its camera, to bring back to Earth.",
+    "takeaway": "The visit turned an earlier mission into a test of how equipment weathers on the lunar surface.",
+    "source": "NASA Science, Surveyor 3",
+    "visual": "a lunar astronaut beside a small uncrewed lander in a shallow crater"
+  },
+  "after": {
+    "title": "Apollo 12 landed a short walk from a robot already on the Moon",
+    "body": "Surveyor 3 landed in the Moon's Ocean of Storms in April 1967. In November 1969, Apollo 12 touched down about 160 metres from it, the first precise landing by humans on another world, and the astronauts walked over and removed its camera to bring home.",
+    "takeaway": "Scientists later found a common human mouth bacterium in foam inside that camera, but NASA notes it may have got in on the trip home.",
+    "source": "NASA, Apollo 12 mission pages and Life Sciences Data Archive",
+    "visual": "a small spidery robot lander on the slope of a shallow grey crater, an astronaut in a white suit beside it, a lunar module standing on the crater rim behind, low sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how far from the Surveyor 3 robot did Apollo 12 land on the Moon?",
+    "options": [
+      "About 160 metres",
+      "About 16 kilometres",
+      "About 1,600 kilometres"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the body so the card leads with its biggest surprise: Apollo 12 landed close enough to walk over to Surveyor 3, which NASA calls the first precise landing by humans on another world. I replaced the abstract takeaway with the bacterium-in-the-camera twist and kept NASA's warning that it was possibly contamination.",
+  "evidence": [
+    {
+      "claim": "Surveyor 3 landed in April 1967 and Apollo 12 made a pinpoint landing near it in November 1969",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/lunar-reconnaissance-orbiter-looks-at-apollo-12-surveyor-3-landing-sites/",
+      "quote": "Apollo 12 demonstrated the lunar module's capability to make a pinpoint landing"
+    },
+    {
+      "claim": "Surveyor 3 landed in the Ocean of Storms",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/humans-in-space/lunar-encore-leads-to-first-precision-extraterrestrial-landing/",
+      "quote": "touched down on the slope of a shallow crater in the moon's Ocean of Storms region on April 20, 1967"
+    },
+    {
+      "claim": "Apollo 12 touched down about 160 metres from Surveyor 3 (NASA gives 155 metres and 538 feet)",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/humans-in-space/lunar-encore-leads-to-first-precision-extraterrestrial-landing/",
+      "quote": "landed a scant 538 feet from the Surveyor 3"
+    },
+    {
+      "claim": "the first precise landing by humans on another world",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/humans-in-space/lunar-encore-leads-to-first-precision-extraterrestrial-landing/",
+      "quote": "history's first attempt at precisely landing humans on another celestial world"
+    },
+    {
+      "claim": "A common human mouth bacterium was found in foam inside the camera",
+      "source": "NASA Life Sciences Data Archive",
+      "url": "https://nlsp.nasa.gov/search/data/details/da777f29-568a-5be6-a2ea-c6836788d376?dataType=EXPERIMENTS",
+      "quote": "found a small amount of the bacterium Streptococcus mitis in a piece of foam from inside the TV camera"
+    },
+    {
+      "claim": "It may have got in on the trip home",
+      "source": "NASA Life Sciences Data Archive",
+      "url": "https://nlsp.nasa.gov/search/data/details/da777f29-568a-5be6-a2ea-c6836788d376?dataType=EXPERIMENTS",
+      "quote": "possible that it was contaminated by the astronauts and the environment in the Apollo 12 capsule itself"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 311,
+    "cacheWrite": 5744,
+    "cacheRead": 24455,
+    "output": 3366,
+    "searches": 2,
+    "usd": 0.1271
+  }
+}

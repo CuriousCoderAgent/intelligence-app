@@ -1,0 +1,41 @@
+{
+  "id": "econ-prisoners-dilemma",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Two people acting sensibly can both end up worse off",
+    "body": "Two suspects are questioned apart. If both stay silent each gets a short sentence. If one talks he goes free and the other gets a long one. If both talk both get medium sentences. Talking is the best move whatever the other does, so both talk, and both lose.",
+    "takeaway": "Devised in 1950, it explains arms races, price wars and overfishing. Trust and repeated dealings are the way out.",
+    "source": "Merrill Flood & Melvin Dresher, RAND Corporation (1950)",
+    "visual": "two figures in separate bare cells divided by a wall, each glancing toward a door standing slightly open"
+  },
+  "after": {
+    "title": "Two suspects who each make the smart choice both get longer sentences",
+    "body": "Two suspects are questioned apart. If both stay silent each gets a short sentence. If one talks he goes free and the other gets a long one. If both talk both get medium sentences. Talking is the best move whatever the other does, so both talk, and both lose.",
+    "takeaway": "Devised at RAND in 1950, it is used to explain arms races, price wars and overfishing. When the same players meet repeatedly, cooperating can pay.",
+    "source": "Merrill Flood & Melvin Dresher, RAND Corporation (1950)",
+    "visual": "two figures in separate cells either side of a thick wall, each leaning to whisper to a guard at the bars, one bare bulb hanging above the wall lighting both cells"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the prisoner's dilemma, what do both suspects end up doing?",
+    "options": [
+      "Both talk",
+      "Both stay silent",
+      "One talks and one stays silent"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the card's surprise, that each suspect's best move leaves both worse off, instead of a general statement. The takeaway's claim that trust and repeated dealings are 'the way out' was softened to what is true, that repetition can make cooperation pay. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 2,
+    "input": 2807,
+    "cacheWrite": 0,
+    "cacheRead": 15602,
+    "output": 2856,
+    "searches": 0,
+    "usd": 0.0746
+  }
+}

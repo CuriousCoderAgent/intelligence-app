@@ -1,0 +1,41 @@
+{
+  "id": "econ-gdp-warning",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The inventor of GDP warned against using it to measure wellbeing",
+    "body": "Simon Kuznets built the first national income accounts for the United States in 1934, to gauge the damage of the Great Depression. In his report to Congress he wrote that the welfare of a nation can scarcely be inferred from a measure of national income.",
+    "takeaway": "GDP counts what is bought and sold. It leaves out unpaid care, leisure, inequality and damage to nature.",
+    "source": "Simon Kuznets, National Income 1929-1932, report to the US Senate (1934)",
+    "visual": "a tall stack of ledgers and an adding machine on a 1930s desk, and outside the window a family in a garden unnoticed"
+  },
+  "after": {
+    "title": "The inventor of GDP warned against using it to measure wellbeing",
+    "body": "Simon Kuznets built the first national income accounts for the United States in 1934, to gauge the damage of the Great Depression. In his report to Congress he wrote that the welfare of a nation can scarcely be inferred from a measure of national income.",
+    "takeaway": "GDP mostly counts what is bought and sold, so it leaves out unpaid care, leisure, inequality and damage to nature.",
+    "source": "Simon Kuznets, National Income 1929-1932, report to the US Senate (1934)",
+    "visual": "a 1930s desk piled with ledgers and an adding machine under a cold green lamp, and through the window behind it a family tending a garden in warm afternoon sunlight, unseen"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did Simon Kuznets, who built the first US national income accounts, warn about them?",
+    "options": [
+      "They could scarcely show a nation's welfare",
+      "They would overstate the Great Depression",
+      "They should be kept secret from Congress"
+    ],
+    "answer": 0
+  },
+  "changes": "Added 'mostly' to the takeaway because GDP also counts non-market items like government services, so the original wording wasn't quite true. Gave the visual a light source and a contrast. The title, body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2053,
+    "searches": 0,
+    "usd": 0.0456
+  }
+}

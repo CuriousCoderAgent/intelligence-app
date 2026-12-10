@@ -1,0 +1,60 @@
+{
+  "id": "self-mednick-nap-texture",
+  "topic": "self",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "A nap helped people improve at a visual task in one study",
+    "body": "In a 2003 experiment, people practised distinguishing visual textures. Participants whose 60 to 90 minute naps included both deep and rapid eye movement sleep showed improved performance after the nap.",
+    "takeaway": "Some changes from practice occur after a session ends, including during daytime sleep.",
+    "source": "Mednick, Nakayama and Stickgold, Nature Neuroscience (2003)",
+    "visual": "a shaded window beside a resting chair in a sleep laboratory"
+  },
+  "after": {
+    "title": "In one study, a midday nap did as much for a visual skill as a night's sleep",
+    "body": "In a 2003 experiment, people practised telling visual textures apart. Those who then took a 60 to 90 minute nap with both deep and rapid eye movement (dreaming) sleep improved about as much as people usually do after an 8-hour night. Those who skipped the nap got worse by evening.",
+    "takeaway": "Gains stacked: a nap plus that night's sleep gave as much improvement in 24 hours as normally takes two nights.",
+    "source": "Mednick, Nakayama and Stickgold, Nature Neuroscience (2003)",
+    "visual": "a person asleep on a sofa in a sunlit afternoon room, a small glowing patch of striped texture floating above their head, warm light from a side window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2003 study, a 60 to 90 minute nap improved a visual skill about as much as what?",
+    "options": [
+      "A full night of sleep",
+      "Ten extra minutes of practice",
+      "A cup of strong coffee"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only said the nappers improved. The paper's actual finding is that the nap matched a full night's sleep, and that people who skipped the nap got worse, so the card now leads with that. I kept 'in one study' and 'a visual skill' so the title does not overclaim, and the source line is unchanged.",
+  "evidence": [
+    {
+      "claim": "A 60 to 90 minute nap with deep and REM sleep improved performance about as much as an 8-hour night",
+      "source": "Mednick, Nakayama and Stickgold, Nature Neuroscience 6, 697-698 (2003)",
+      "url": "https://www.nature.com/articles/nn1078",
+      "quote": "This nap-dependent learning closely resembled that previously reported for an 8-h night of sleep in terms of magnitude"
+    },
+    {
+      "claim": "Those who skipped the nap got worse by evening",
+      "source": "Mednick, Nakayama and Stickgold, Nature Neuroscience (2003), full text hosted by Harvard Vision Lab",
+      "url": "https://visionlab.harvard.edu/members/ken/Papers/118natneuro_mednick_brief.pdf",
+      "quote": "The no-nap group showed deterioration at 19:00"
+    },
+    {
+      "claim": "A nap plus that night's sleep gave as much improvement in 24 hours as normally takes two nights",
+      "source": "Mednick, Nakayama and Stickgold, Nature Neuroscience 6, 697-698 (2003)",
+      "url": "https://www.nature.com/articles/nn1078",
+      "quote": "performance over 24 h showed as much learning as is normally seen after twice that length of time"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 5450,
+    "cacheRead": 59793,
+    "output": 3110,
+    "searches": 2,
+    "usd": 0.1347
+  }
+}

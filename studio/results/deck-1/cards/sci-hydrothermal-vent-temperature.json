@@ -1,0 +1,60 @@
+{
+  "id": "sci-hydrothermal-vent-temperature",
+  "topic": "sci",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Some deep-sea vents emit water above 400 degrees Celsius",
+    "body": "Water circulates down into the ocean floor and is heated by hot rock. At some hydrothermal vents it reaches more than 400 degrees Celsius, yet the pressure at depth prevents it from boiling as it would at the surface.",
+    "takeaway": "Whether water boils depends on its pressure as well as its temperature.",
+    "source": "NOAA Ocean Exploration, Hydrothermal Vents Fact Sheet",
+    "visual": "a dark plume rising from a chimney on the ocean floor"
+  },
+  "after": {
+    "title": "Water at some deep-sea vents tops 400 degrees Celsius without boiling",
+    "body": "Water circulates down into the ocean floor and is heated by hot rock. At some hydrothermal vents it reaches more than 400 degrees Celsius, yet the pressure at depth prevents it from boiling as it would at the surface.",
+    "takeaway": "The dark smoke is minerals turning solid as vent water meets near-freezing seawater; black iron sulfide builds the chimneys.",
+    "source": "NOAA Ocean Exploration, Hydrothermal Vents Fact Sheet",
+    "visual": "a tall black mineral chimney on a dark seabed pouring out a dark plume with no bubbles, pale shrimp clustered on its sides, lit by a single submersible lamp from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Why does water at some deep-sea vents stay liquid above 400 degrees Celsius?",
+    "options": [
+      "The pressure at depth stops it boiling",
+      "Salt in the seawater stops it boiling",
+      "It cools down before it leaves the vent"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the surprise (over 400 degrees Celsius and still not boiling), and the takeaway no longer repeats the body. It now explains where the black smoke and chimneys come from, using the NOAA fact sheet already cited. Body and source unchanged.",
+  "evidence": [
+    {
+      "claim": "As vent water meets near-freezing seawater, minerals turn solid, and the dark smoke is caused by these minerals",
+      "source": "NOAA Ocean Exploration, Hydrothermal Vents Fact Sheet",
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/10/hydrothermal-vents-fact-sheet.pdf",
+      "quote": "they mix with near-freezing seawater. Rapid chemical reactions cause sulfur and other minerals to precipitate."
+    },
+    {
+      "claim": "Black iron sulfide builds the chimneys",
+      "source": "NOAA Ocean Exploration, Hydrothermal Vents Fact Sheet",
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/10/hydrothermal-vents-fact-sheet.pdf",
+      "quote": "Black smokers are chimneys formed from deposits of iron sulfide, which is black."
+    },
+    {
+      "claim": "The dark smoke is minerals coming out of the vent water",
+      "source": "NOAA Pacific Marine Environmental Laboratory",
+      "url": "https://www.pmel.noaa.gov/eoi/chemistry/circulation.html",
+      "quote": "many hydrothermal minerals precipitate within seconds to form the dense particle plumes characteristic of black smokers"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 7202,
+    "cacheRead": 44560,
+    "output": 3167,
+    "searches": 2,
+    "usd": 0.1385
+  }
+}

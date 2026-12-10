@@ -1,0 +1,41 @@
+{
+  "id": "geo-lake-baikal",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "One lake holds a fifth of the world's unfrozen fresh water",
+    "body": "Lake Baikal in Siberia is the deepest lake on Earth, reaching 1,642 metres. It holds about 23,600 cubic kilometres of water, roughly 20% of all the unfrozen fresh water on the planet's surface.",
+    "takeaway": "It is also the oldest lake, about 25 million years old, which is why most of its species live nowhere else.",
+    "source": "UNESCO World Heritage Centre; US Geological Survey",
+    "visual": "a vast frozen lake with clear turquoise ice cracked into geometric plates, dark forested mountains on the far shore"
+  },
+  "after": {
+    "title": "One lake holds a fifth of the world's unfrozen fresh water",
+    "body": "Lake Baikal in Siberia is the deepest lake on Earth, reaching 1,642 metres. It holds about 23,600 cubic kilometres of water, roughly 20% of all the unfrozen fresh water on the planet's surface.",
+    "takeaway": "It is also the oldest lake, about 25 million years old, which is why most of its species live nowhere else.",
+    "source": "UNESCO World Heritage Centre; US Geological Survey",
+    "visual": "a cutaway of a narrow lake between steep forested mountains, its water plunging into deep layered blues far below, a tiny wooden boat on the surface for scale, cold light from above"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "About how much of the world's unfrozen surface fresh water is in Lake Baikal?",
+    "options": [
+      "About a fifth",
+      "About half",
+      "About a hundredth"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the text unchanged because the title, body and takeaway are concrete, accurate and each says something different. The only change is the picture: the old one showed the lake frozen over, and the new one shows a cutaway of the lake with a tiny boat over very deep water.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 351,
+    "cacheWrite": 3820,
+    "cacheRead": 24726,
+    "output": 1998,
+    "searches": 2,
+    "usd": 0.0904
+  }
+}

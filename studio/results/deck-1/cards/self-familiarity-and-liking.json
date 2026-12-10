@@ -1,0 +1,54 @@
+{
+  "id": "self-familiarity-and-liking",
+  "topic": "self",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Repeated exposure can make a new thing more likeable",
+    "body": "A 2017 review combined experiments on the mere exposure effect. On average people tended to like things more after seeing them again, though the gains did not keep rising without limit.",
+    "takeaway": "Give an unfamiliar song a few listens before deciding whether your first impression holds up.",
+    "source": "Montoya et al., Psychological Bulletin (2017)",
+    "visual": "a hand returning a plain record to a turntable"
+  },
+  "after": {
+    "title": "Seeing something again makes you like it more, up to a point",
+    "body": "A 2017 meta-analysis, a study that pools earlier experiments, combined 268 results from 81 articles on the mere exposure effect. Liking rose with repeated exposure, then levelled off and fell back: an inverted U, not a steady climb.",
+    "takeaway": "The rise-then-fall curve appeared for every type of visual stimulus in the review, but not for sounds.",
+    "source": "Montoya et al., Psychological Bulletin (2017)",
+    "visual": "A row of identical plain framed prints along a gallery wall, a warm glow brightening on each frame toward the middle of the row and fading again at the far end, soft light from a skylight above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to a 2017 review, how does liking change as people see the same thing more and more times?",
+    "options": [
+      "It rises, then falls back: an inverted U",
+      "It keeps climbing with no limit",
+      "It drops from the second viewing on"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title and body lead with the review's main finding: liking rises and then falls, an inverted U. They also give its size (268 results from 81 articles). I replaced the song-listening advice with a second verified fact: the review found the curve for images but not for sounds, so the old takeaway pointed to the wrong example.",
+  "evidence": [
+    {
+      "claim": "The 2017 meta-analysis combined 268 results from 81 articles, and liking rose with exposure then fell back in an inverted U",
+      "source": "Montoya, Horton, Vevea, Citkowicz and Lauber, Psychological Bulletin 143(5), 2017 (abstract via Semantic Scholar)",
+      "url": "https://www.semanticscholar.org/paper/A-Re-Examination-of-the-Mere-Exposure-Effect:-The-Montoya-Horton/a4aaa2f11cd308ba9de96293961dbb9f029f502e",
+      "quote": "268 curve estimates drawn from 81 articles ... consistent with an inverted-U shaped curve"
+    },
+    {
+      "claim": "The rise-then-fall curve appeared for every type of visual stimulus but not for sounds",
+      "source": "Montoya et al., Psychological Bulletin 2017 (abstract via Semantic Scholar)",
+      "url": "https://www.semanticscholar.org/paper/A-Re-Examination-of-the-Mere-Exposure-Effect:-The-Montoya-Horton/a4aaa2f11cd308ba9de96293961dbb9f029f502e/figure/4",
+      "quote": "such curves were associated with (a) all visual, but not auditory stimuli"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 293,
+    "cacheWrite": 6612,
+    "cacheRead": 33647,
+    "output": 2691,
+    "searches": 2,
+    "usd": 0.1215
+  }
+}

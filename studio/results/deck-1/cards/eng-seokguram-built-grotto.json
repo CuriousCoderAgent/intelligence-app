@@ -1,0 +1,72 @@
+{
+  "id": "eng-seokguram-built-grotto",
+  "topic": "eng",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Korea's Seokguram Grotto was assembled from granite blocks",
+    "body": "The eighth-century Buddhist grotto on Mount Toham is an artificial cave. Builders used granite to create an entrance chamber, a passage and a circular room containing a large Buddha statue.",
+    "takeaway": "Cave-like spaces can be designed by assembling stone as well as by removing it.",
+    "source": "UNESCO World Heritage Centre, Seokguram Grotto and Bulguksa Temple",
+    "visual": "a stone Buddha inside a round chamber lined with granite blocks"
+  },
+  "after": {
+    "title": "Korea's Seokguram is a built granite cave that a concrete repair made damp",
+    "body": "The eighth-century Buddhist grotto on Mount Toham is an artificial cave: builders assembled granite into an entrance chamber, a passage and a round room holding a large Buddha. A 1913 to 1915 repair under Japanese rule encased it in concrete, and humidity began building up inside.",
+    "takeaway": "Drainage pipes and asphalt followed; a 1960s Korean restoration finally turned to mechanical systems to control the humidity.",
+    "source": "UNESCO World Heritage Centre; The Korea Times, Temple Adventures: Seokguram Grotto",
+    "visual": "Cross-section of a round granite chamber with a seated stone Buddha at its centre, a grey concrete shell around the outer stones, moisture beading on the inner walls, soft light from the passage on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did a 1913 to 1915 repair wrap Korea's Seokguram Grotto in, causing humidity inside?",
+    "options": [
+      "Concrete",
+      "Bronze sheeting",
+      "Fired brick"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only described the layout. It now keeps that fact and adds the verified story of the 1913 to 1915 concrete repair that made the grotto damp. The takeaway now tells how the damp was eventually controlled, not a general statement about stone.",
+  "evidence": [
+    {
+      "claim": "A 1913 to 1915 repair encased the grotto in concrete",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/www/nation/2025/02/113_355118.html",
+      "quote": "The first of these repairs lasted from 1913 to 1915 ... by encasing it in concrete"
+    },
+    {
+      "claim": "The concrete caused humidity to build up inside",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/www/nation/2025/02/113_355118.html",
+      "quote": "Unfortunately, this led to humidity building up in the grotto."
+    },
+    {
+      "claim": "The repairs were carried out under Japanese rule",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/www/nation/2025/02/113_355118.html",
+      "quote": "in 1927 and 1928, the Japanese did the now unthinkable"
+    },
+    {
+      "claim": "Drainage pipes and asphalt followed",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/www/nation/2025/02/113_355118.html",
+      "quote": "drainage pipes were added ... waterproof asphalt was added to the surface of the concrete"
+    },
+    {
+      "claim": "A 1960s Korean restoration used mechanical systems to control the humidity",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/www/nation/2025/02/113_355118.html",
+      "quote": "The Korean restoration project led to the past problem being resolved by using mechanical systems."
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input": 5423,
+    "cacheWrite": 2649,
+    "cacheRead": 41881,
+    "output": 4450,
+    "searches": 2,
+    "usd": 0.1607
+  }
+}

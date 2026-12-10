@@ -1,0 +1,78 @@
+{
+  "id": "math-konigsberg-bridges",
+  "topic": "math",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A puzzle about seven bridges created a new branch of maths",
+    "body": "People in Königsberg wondered whether they could walk through the city crossing each of its seven bridges exactly once. In 1736 Leonhard Euler proved it impossible by reducing the city to dots joined by lines. Only the connections mattered, not the distances.",
+    "takeaway": "That idea became graph theory, which now runs route planners, social networks and the internet.",
+    "source": "Leonhard Euler, Commentarii academiae scientiarum Petropolitanae (1736)",
+    "visual": "an eighteenth-century river city with two islands linked to the banks by seven stone bridges, seen from above"
+  },
+  "after": {
+    "title": "Proving a walk over seven bridges impossible began graph theory",
+    "body": "People in Königsberg wondered whether they could walk through the city crossing each of its seven bridges exactly once. In 1735 Leonhard Euler proved it impossible: all four land masses were touched by an odd number of bridges, and such a walk allows at most two. Only the connections mattered, not the distances.",
+    "takeaway": "Euler wrote the land masses as letters; that idea of pure connections became graph theory, used today in route planners and social networks.",
+    "source": "Leonhard Euler, Commentarii academiae scientiarum Petropolitanae (talk 1735, printed 1741)",
+    "visual": "an eighteenth-century river city seen from above, two islands joined to the banks by seven stone bridges, a dotted walking trail that stops at the water's edge before the last bridge, light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why did Euler say the Königsberg bridge walk was impossible?",
+    "options": [
+      "Every land mass had an odd number of bridges",
+      "The bridges were too far apart to cross in a day",
+      "Two of the bridges were closed to walkers"
+    ],
+    "answer": 0
+  },
+  "changes": "The body claimed Euler reduced the city to dots and lines, but his paper used letters; I replaced that with the actual reason the walk fails (every land mass has an odd number of bridges) and corrected the date to the 1735 talk, 1741 print. The title now leads with the surprise and the takeaway carries the letters detail.",
+  "evidence": [
+    {
+      "claim": "All four land masses were touched by an odd number of bridges",
+      "source": "Wikipedia, Seven Bridges of Königsberg",
+      "url": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+      "quote": "all four of the land masses in the original problem are touched by an odd number of bridges"
+    },
+    {
+      "claim": "Such a walk allows at most two land masses with an odd number of bridges",
+      "source": "Wikipedia, Seven Bridges of Königsberg",
+      "url": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+      "quote": "Since, at most, two land masses can serve as the"
+    },
+    {
+      "claim": "Euler proved it in 1735; the paper was printed in 1741 in the Commentarii",
+      "source": "Euler Archive, University of the Pacific",
+      "url": "https://scholarlycommons.pacific.edu/euler-works/53/",
+      "quote": "Published Date 1741 Written Date 1735"
+    },
+    {
+      "claim": "Euler presented the solution in 1735",
+      "source": "arXiv history of mathematics paper",
+      "url": "https://arxiv.org/pdf/2607.28626",
+      "quote": "Euler presented his solution ... on August 26, 1735 to the Russian Academy at St. Petersburg"
+    },
+    {
+      "claim": "Euler wrote the land masses as letters",
+      "source": "MAA Convergence, Leonard Euler's Solution to the Königsberg Bridge Problem (PDF copy)",
+      "url": "https://www.abc-web.be/wp-content/uploads/2014/11/Thebridgesofkonigsberg.pdf",
+      "quote": "He used capital letters to represent landmasses, and lowercase letters to represent bridges"
+    },
+    {
+      "claim": "The work began graph theory",
+      "source": "Euler Archive, University of the Pacific",
+      "url": "https://scholarlycommons.pacific.edu/euler-works/53/",
+      "quote": "It is often cited as the earliest paper in both topology and graph theory."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 8615,
+    "cacheRead": 75141,
+    "output": 5653,
+    "searches": 2,
+    "usd": 0.2076
+  }
+}

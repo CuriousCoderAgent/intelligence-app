@@ -1,0 +1,60 @@
+{
+  "id": "sci-platypus-uv-fur",
+  "topic": "sci",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Platypus fur can fluoresce blue-green under ultraviolet light",
+    "body": "In a 2021 study, researchers shone ultraviolet light on three preserved platypus specimens. The otherwise brown fur emitted visible blue-green light. The researchers did not establish whether the effect has a role in the wild.",
+    "takeaway": "Fluorescence needs an outside source of light, unlike the glow an animal makes by a chemical reaction.",
+    "source": "Anich et al., Mammalia (2021)",
+    "visual": "a preserved platypus specimen glowing faint blue-green in a dark museum lab"
+  },
+  "after": {
+    "title": "Platypus fur can fluoresce blue-green under ultraviolet light",
+    "body": "In a 2021 study, researchers shone ultraviolet light on three preserved platypus specimens, and the otherwise brown fur glowed blue-green. A 2023 study confirmed the faint glow and found fluorescence in at least 125 mammal species, most often in nocturnal ones.",
+    "takeaway": "Fluorescence turns invisible ultraviolet into visible colour; whether the platypus glow serves any purpose in the wild is still unknown.",
+    "source": "Anich et al., Mammalia (2021); Travouillon et al., Royal Society Open Science (2023)",
+    "visual": "a brown platypus lying on a dark museum tray under a violet ultraviolet lamp shining from above, its fur glowing a faint blue-green against the shadows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What colour did platypus fur glow under ultraviolet light?",
+    "options": [
+      "Blue-green",
+      "Deep red",
+      "Bright yellow"
+    ],
+    "answer": 0
+  },
+  "changes": "Title kept. The body now adds the 2023 study that confirmed the platypus glow and found fluorescence in at least 125 mammal species, so the card no longer rests on three specimens alone. The takeaway now explains fluorescence in one sentence and still says the glow's purpose is unknown.",
+  "evidence": [
+    {
+      "claim": "A 2023 study confirmed the faint glow in platypus specimens",
+      "source": "Sci.News, reporting Travouillon et al., Royal Society Open Science (2023)",
+      "url": "https://www.sci.news/biology/mammalian-fluorescence-12326.html",
+      "quote": "We photographed preserved and frozen platypus specimens under UV light and observed a fluorescent (although rather faint) glow."
+    },
+    {
+      "claim": "found fluorescence in at least 125 mammal species",
+      "source": "Sci.News, reporting Travouillon et al., Royal Society Open Science (2023)",
+      "url": "https://www.sci.news/biology/mammalian-fluorescence-12326.html",
+      "quote": "They identified examples of the phenomena among 125 species representing 79 families and 27 orders"
+    },
+    {
+      "claim": "most often in nocturnal ones",
+      "source": "Sci.News, reporting Travouillon et al., Royal Society Open Science (2023)",
+      "url": "https://www.sci.news/biology/mammalian-fluorescence-12326.html",
+      "quote": "fluorescence was most common and most intense among nocturnal species"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 5450,
+    "cacheRead": 36661,
+    "output": 3894,
+    "searches": 2,
+    "usd": 0.1411
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "pol-singapore-nominated-mps",
+  "topic": "pol",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Singapore's Parliament includes appointed members",
+    "body": "A parliamentary committee in Singapore can nominate up to nine people for appointment by the president as Nominated Members of Parliament. Their term is two and a half years.",
+    "takeaway": "Appointment adds a route into the chamber distinct from winning an electoral district.",
+    "source": "Parliament of Singapore, Special Select Committee and Educational Resources",
+    "visual": "a semicircle of empty chairs in a modern parliamentary chamber"
+  },
+  "after": {
+    "title": "Singapore's law on supporting elderly parents came from an unelected MP",
+    "body": "Since 1990 Singapore's Parliament has included non-partisan Nominated Members, appointed rather than elected. In 1994 one of them, law academic Walter Woon, tabled the Maintenance of Parents Bill. Passed in 1995, it was the first law to start as a private member's bill, not a government one, since independence in 1965.",
+    "takeaway": "It lets parents aged 60 and over who cannot support themselves ask a tribunal to order their children to pay maintenance.",
+    "source": "National Library Board Singapore, BiblioAsia (2025) and Infopedia; Institute of Policy Studies",
+    "visual": "an elderly parent's hand and an adult child's hand meeting over a single bowl of rice on a wooden table, beneath a curved parliamentary dome, warm light falling from a high window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "The original title was a label and the body only described the scheme, so I researched the subject and rebuilt the card around its best-known result: an appointed MP's private member's bill became the Maintenance of Parents Act, the first such law since independence. The takeaway now says what the law does, and the source line names the National Library Board and the Institute of Policy Studies.",
+  "evidence": [
+    {
+      "claim": "The Nominated Member of Parliament scheme began in 1990 to bring non-partisan views into Parliament",
+      "source": "National Library Board Singapore, Infopedia",
+      "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=58b7a48d-d88c-4831-a7b6-c862c586507b",
+      "quote": "The Nominated Member of Parliament (NMP) scheme was introduced in 1990"
+    },
+    {
+      "claim": "In 1994 Walter Woon, a law academic and Nominated MP, tabled the Maintenance of Parents Bill",
+      "source": "National Library Board Singapore, BiblioAsia, Jan-Mar 2025",
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-20-issue-4-jan-mar-2025-nominated-member-of-parliament-nmp/",
+      "quote": "On 23 May 1994, Walter Woon, then vice-dean of the Faculty of Law, National University of Singapore"
+    },
+    {
+      "claim": "The bill was passed in 1995",
+      "source": "National Library Board Singapore, BiblioAsia, Jan-Mar 2025",
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-20-issue-4-jan-mar-2025-nominated-member-of-parliament-nmp/",
+      "quote": "The bill was passed without debate at its third reading on 2 November 1995."
+    },
+    {
+      "claim": "It was the first law to start as a private member's bill since independence in 1965",
+      "source": "National Library Board Singapore, BiblioAsia, Jan-Mar 2025",
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-20-issue-4-jan-mar-2025-nominated-member-of-parliament-nmp/",
+      "quote": "the first public law that originated from a private member's bill since Singapore's independence in 1965"
+    },
+    {
+      "claim": "Parents aged 60 and over who cannot support themselves can claim maintenance from their children",
+      "source": "Institute of Policy Studies, IPS Commons",
+      "url": "https://ipscommons.sg/maintenance-of-parents-repairing-of-family-relationships/",
+      "quote": "allows Singapore residents aged 60 and above who are unable to subsist on their own to claim maintenance from their children"
+    },
+    {
+      "claim": "Claims are made by applying to a tribunal",
+      "source": "Institute of Policy Studies, IPS Commons",
+      "url": "https://ipscommons.sg/maintenance-of-parents-repairing-of-family-relationships/",
+      "quote": "a parent who is unable to maintain himself financially can apply to a tribunal"
+    }
+  ],
+  "drawing": {
+    "characters": 6683,
+    "shapes": 50,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 621,
+    "cacheWrite": 14926,
+    "cacheRead": 86153,
+    "output": 13541,
+    "searches": 4,
+    "usd": 0.4224
+  }
+}

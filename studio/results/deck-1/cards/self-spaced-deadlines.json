@@ -1,0 +1,72 @@
+{
+  "id": "self-spaced-deadlines",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Deadlines you set yourself help, but evenly spaced ones help more",
+    "body": "MIT students had to hand in three papers. Those given evenly spaced deadlines scored best. Those allowed to choose their own did better than those with a single final deadline, but most spaced them too late to get the full benefit.",
+    "takeaway": "Break big work into dated chunks, and ask someone else to hold you to the dates.",
+    "source": "Ariely & Wertenbroch, Psychological Science (2002)",
+    "visual": "a long road at dusk with three evenly spaced glowing milestones leading toward a distant finish gate"
+  },
+  "after": {
+    "title": "Weekly deadlines beat self-set ones in a 2002 study, but a retest found no gain",
+    "body": "In a 2002 study, 60 students were paid to proofread three passages in three weeks, earning a dime per error found and losing a dollar per day late. Those given one deadline a week found the most errors, those who set their own came next, and those with one final deadline found the fewest.",
+    "takeaway": "A later replication of the proofreading study found no evidence that evenly spaced deadlines improved performance.",
+    "source": "Ariely and Wertenbroch, Psychological Science (2002); later replication paper on SSRN",
+    "visual": "three identical stacks of paper spaced along a long wooden desk, a magnifying glass on each, with a faded shadow copy of the same desk behind them, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2002 proofreading study, which group found the fewest errors?",
+    "options": [
+      "One final deadline for all three",
+      "Deadlines they set themselves",
+      "One deadline each week"
+    ],
+    "answer": 0
+  },
+  "changes": "The original body merged two separate experiments: the MIT paper-writing study had no single-final-deadline group. It also said most students set deadlines too late, which the paper doesn't support. I rebuilt the body around the proofreading study that does show the three-way result, swapped the advice-style takeaway for the failed replication, and changed the title so a reader who sees only the title knows the finding is disputed.",
+  "evidence": [
+    {
+      "claim": "60 students were paid to proofread three passages",
+      "source": "Association for Psychological Science",
+      "url": "https://www.psychologicalscience.org/news/self-imposed-deadlines-dont-stop-procrastination-heres-what-might.html",
+      "quote": "researchers Dan Ariely and Klaus Wertenbroch hired 60 students to proofread three passages"
+    },
+    {
+      "claim": "earning a dime per error found and losing a dollar per day late",
+      "source": "Association for Psychological Science",
+      "url": "https://www.psychologicalscience.org/news/self-imposed-deadlines-dont-stop-procrastination-heres-what-might.html",
+      "quote": "The readers got a dime for every error they detected but were docked a dollar for every day they were late."
+    },
+    {
+      "claim": "in three weeks, with one deadline a week for the weekly group",
+      "source": "Ariely and Wertenbroch, Psychological Science (2002), author copy at MIT",
+      "url": "https://web.mit.edu/ariely/www/MIT/Papers/deadlines.pdf",
+      "quote": "participants had to submit one of the three texts every 7 days; in the end-deadline condition, they had to submit all three texts at the end of 3 weeks"
+    },
+    {
+      "claim": "Weekly deadlines found the most errors, self-set came next, one final deadline found the fewest",
+      "source": "Ariely and Wertenbroch, Psychological Science (2002), author copy at MIT",
+      "url": "https://web.mit.edu/ariely/www/MIT/Papers/deadlines.pdf",
+      "quote": "highest in the evenly-spaced-deadlines condition, followed by the self-imposed-deadlines condition, with the lowest performance in the end-deadline condition"
+    },
+    {
+      "claim": "A later replication of the proofreading study found no evidence that evenly spaced deadlines improved performance",
+      "source": "Replication working paper (SSRN 5053636), hosted on an NYU faculty page",
+      "url": "https://wp.nyu.edu/albertobisin/files/2025/04/ssrn-5053636.pdf",
+      "quote": "Our results fail to replicate the main finding of Ariely and Wertenbroch (2002)."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 13378,
+    "cacheRead": 81077,
+    "output": 5503,
+    "searches": 3,
+    "usd": 0.2407
+  }
+}

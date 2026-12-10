@@ -1,0 +1,41 @@
+{
+  "id": "space-far-side-of-moon",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Moon has a far side, but not a dark side",
+    "body": "The Moon turns once for every orbit of Earth, so we always see the same face. The far side gets just as much sunlight as the near side. Nobody had seen it until a Soviet probe photographed it in 1959. China made the first landing there in 2019.",
+    "takeaway": "Earth's gravity slowed the Moon's spin until one face locked towards us. Most large moons are locked the same way.",
+    "source": "NASA Lunar Reconnaissance Orbiter",
+    "visual": "the heavily cratered far side of the Moon in full sunlight with the small blue Earth just rising beyond its edge"
+  },
+  "after": {
+    "title": "The Moon has a far side, but not a dark side",
+    "body": "The Moon turns once for every orbit of Earth, so we always see the same face. The far side gets just as much sunlight as the near side. Nobody had seen it until a Soviet probe photographed it in 1959. China made the first landing there in 2019.",
+    "takeaway": "Earth's gravity slowed the Moon's spin until one face locked towards us. Most large moons are locked the same way.",
+    "source": "NASA Lunar Reconnaissance Orbiter",
+    "visual": "the heavily cratered far side of the Moon brightly lit by sunlight falling from the left, with a small blue Earth just peeking out behind its edge against black space"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Why is it wrong to call the Moon's far side its dark side?",
+    "options": [
+      "It gets as much sunlight as the near side",
+      "It glows from heat inside the Moon",
+      "It is lit by light reflected off Earth"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the title, body, takeaway and source unchanged because the card is accurate, concrete and has a clear hook. I only added a light direction to the picture brief so the illustration shows that the far side is sunlit.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 341,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1962,
+    "searches": 0,
+    "usd": 0.0437
+  }
+}

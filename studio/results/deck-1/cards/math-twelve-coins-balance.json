@@ -1,0 +1,41 @@
+{
+  "id": "math-twelve-coins-balance",
+  "topic": "math",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Three weighings can find an odd coin among twelve",
+    "body": "Take 12 coins with one of a different weight. By comparing carefully chosen sets on a balance, three weighings can identify the coin and tell whether it is heavier or lighter.",
+    "takeaway": "Each weighing has three outcomes, so a balance can answer a richer question than a device that only says yes or no.",
+    "source": "Wolfram MathWorld, Weighing",
+    "visual": "a balance scale with small piles of unmarked coins in its pans"
+  },
+  "after": {
+    "title": "Three weighings find the odd coin among 12, and whether it is heavier or lighter",
+    "body": "Take 12 coins with one of a different weight. By comparing carefully chosen sets on a balance, three weighings can identify the coin and tell whether it is heavier or lighter.",
+    "takeaway": "Three weighings give 27 possible outcomes, just enough to cover the 24 answers: any of 12 coins, heavier or lighter.",
+    "source": "Wolfram MathWorld, Weighing",
+    "visual": "a brass balance scale tipped to one side in the centre, twelve identical coins spread around its base, one coin glowing softly, warm light falling from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How many weighings on a balance are enough to find the odd coin among 12?",
+    "options": [
+      "Three",
+      "Six",
+      "Eleven"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title to include the most surprising part, that the method also shows whether the coin is heavier or lighter. I replaced the abstract takeaway with simple arithmetic from the body (27 outcomes against 24 possible answers). The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 297,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1598,
+    "searches": 0,
+    "usd": 0.0363
+  }
+}

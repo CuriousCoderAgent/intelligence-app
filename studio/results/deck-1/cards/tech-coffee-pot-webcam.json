@@ -1,0 +1,54 @@
+{
+  "id": "tech-coffee-pot-webcam",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The first webcam watched a coffee pot",
+    "body": "In 1991 researchers at the University of Cambridge pointed a camera at their shared coffee machine so that they could check from their desks whether the pot was full. In 1993 the picture went onto the web, where millions looked at it until it was switched off in 2001.",
+    "takeaway": "Many technologies begin as a fix for a small, local annoyance.",
+    "source": "University of Cambridge Computer Laboratory",
+    "visual": "an early 1990s video camera on a tripod pointed at a glass coffee pot in a cluttered computer lab corridor"
+  },
+  "after": {
+    "title": "The first webcam watched a coffee pot",
+    "body": "In 1991 researchers at the University of Cambridge pointed a camera at their shared coffee machine so that they could check from their desks whether the pot was full. In 1993 the picture went onto the web, where millions looked at it until it was switched off in 2001.",
+    "takeaway": "When the camera went dark in 2001, the longest-serving pot was sold on eBay to Spiegel Online for 3,350 pounds.",
+    "source": "University of Cambridge Computer Laboratory; Guinness World Records",
+    "visual": "a lone glass coffee pot on a hotplate in a dim corridor, a small grey camera clamped to a laboratory retort stand staring at it, cool light from distant computer screens"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did the first webcam, set up at the University of Cambridge, show?",
+    "options": [
+      "A shared coffee pot",
+      "A university car park",
+      "A fish tank in the lab"
+    ],
+    "answer": 0
+  },
+  "changes": "Title and body kept; both check out against Cambridge and Guinness. I swapped the abstract takeaway for a verified second fact (the pot's eBay sale), added Guinness to the source line, and made the visual show the camera watching the pot. Marked deepened only because the new takeaway fact needs evidence.",
+  "evidence": [
+    {
+      "claim": "When the camera went dark in 2001, the longest-serving pot was sold on eBay to Spiegel Online for 3,350 pounds.",
+      "source": "University of Cambridge Computer Laboratory, Trojan Room Coffee Pot timeline",
+      "url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+      "quote": "Longest-serving pot is auctioned on eBay to raise money for coffee facilities in the new lab. Sold to Spiegel Online for £3350"
+    },
+    {
+      "claim": "The Trojan Room coffee pot camera is the first webcam (supports the title and the added source)",
+      "source": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/114885-first-webcam",
+      "quote": "Who: Trojan Room Coffee machine webcam"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 332,
+    "cacheWrite": 6522,
+    "cacheRead": 34300,
+    "output": 3620,
+    "searches": 2,
+    "usd": 0.1401
+  }
+}

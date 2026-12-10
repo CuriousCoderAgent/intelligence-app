@@ -1,0 +1,78 @@
+{
+  "id": "self-write-exam-worries",
+  "topic": "self",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Writing about exam worries helped in a 2011 study",
+    "body": "Gerardo Ramirez and Sian Beilock asked students to write about worries just before taking a test. In their experiments, scores rose most clearly among students who usually felt anxious about exams.",
+    "takeaway": "A short note can turn a diffuse worry into something you can name before returning to the task.",
+    "source": "Ramirez and Beilock, Science (2011)",
+    "visual": "a student writing privately at a desk before a test"
+  },
+  "after": {
+    "title": "Writing out exam worries lifted scores in 2011, then failed to replicate",
+    "body": "In a 2011 Science paper, Gerardo Ramirez and Sian Beilock reported that 10 minutes of writing about worries just before a test raised scores, most clearly among usually anxious students. In 2018, a project re-running 21 Nature and Science studies repeated their lab experiment twice and found no benefit.",
+    "takeaway": "Other studies, including one in a college classroom, also found no benefit: one striking result in a top journal is a starting point.",
+    "source": "Ramirez and Beilock, Science (2011); Camerer et al., Nature Human Behaviour (2018)",
+    "visual": "a page of scribbled worry lines beside a blank exam sheet on a school desk, a large magnifying glass hovering over both, cool daylight from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What happened when researchers repeated the 2011 exam-worry writing experiment?",
+    "options": [
+      "They found no benefit",
+      "They found an even bigger benefit",
+      "It helped only calm students"
+    ],
+    "answer": 0
+  },
+  "changes": "The card reported the 2011 finding but left out that a 2018 large-scale replication project tried it twice and found no benefit, so the title now states the failed replication. Body and source were updated with the 10-minute detail and the replication, and the takeaway notes that other studies also found no effect.",
+  "evidence": [
+    {
+      "claim": "The writing lasted 10 minutes just before the test",
+      "source": "National Geographic (Ed Yong, Not Exactly Rocket Science)",
+      "url": "https://www.nationalgeographic.com/science/article/writing-about-exam-worries-for-10-minutes-improves-student-results",
+      "quote": "students do better in exams if they spend the prior ten minutes writing about their worries"
+    },
+    {
+      "claim": "Published in Science in 2011",
+      "source": "Science",
+      "url": "https://www.science.org/doi/10.1126/science.1199427",
+      "quote": "Science 14 Jan 2011 Vol 331, Issue 6014 pp. 211-213"
+    },
+    {
+      "claim": "In 2018 a replication project repeated their lab experiment twice and found no benefit",
+      "source": "PubMed Central, college classroom study of expressive writing and test anxiety",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192598/",
+      "quote": "both of their amply-powered experiments failed to find a benefit of expressive writing on test performance"
+    },
+    {
+      "claim": "The project re-ran 21 Nature and Science studies",
+      "source": "Learning and the Brain blog",
+      "url": "https://www.learningandthebrain.com/blog/do-we-actually-know-what-we-think-we-know/",
+      "quote": "this group of researchers tried to replicate all 21 studies published in Nature and Science between 2010 and 2015"
+    },
+    {
+      "claim": "The replication was by Camerer et al. in Nature Human Behaviour, 2018",
+      "source": "FORRT Replication Atlas",
+      "url": "https://forrt.org/flora-replication-atlas/doi/10.1126/science.1199427/",
+      "quote": "Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015, Camerer et al. (2018). Outcome recorded: failed."
+    },
+    {
+      "claim": "Other studies, including one in a college classroom, also found no benefit",
+      "source": "PubMed Central, college classroom study of expressive writing and test anxiety",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192598/",
+      "quote": "they are consistent with other studies that have also found no benefit of expressive writing for test anxiety"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 302,
+    "cacheWrite": 9601,
+    "cacheRead": 83598,
+    "output": 4516,
+    "searches": 2,
+    "usd": 0.193
+  }
+}

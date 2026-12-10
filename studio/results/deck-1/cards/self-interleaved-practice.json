@@ -1,0 +1,66 @@
+{
+  "id": "self-interleaved-practice",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Mixing up practice feels worse and works better",
+    "body": "Students learned to calculate the volumes of four shapes. One group practised one shape at a time. The other had the problems shuffled. On a test a week later the shuffled group scored 63% and the one-at-a-time group scored 20%.",
+    "takeaway": "Shuffle problem types when you practise. Choosing the right method is part of the skill.",
+    "source": "Rohrer & Taylor, Instructional Science (2007)",
+    "visual": "four different geometric solids tumbling together in mid-air above a desk, lit from one side"
+  },
+  "after": {
+    "title": "Shuffled practice scored lower on the day and three times higher a week later",
+    "body": "College students learned to find the volumes of four unfamiliar shapes. One group practised one shape at a time; the other had the problems shuffled. In practice the one-at-a-time group got 89% right, the shufflers 60%. On a test a week later it flipped: 63% for the shufflers, 20% for the others.",
+    "takeaway": "Shuffling forces you to work out which formula each problem needs, the step that one-shape-at-a-time practice lets you skip.",
+    "source": "Rohrer & Taylor, Instructional Science (2007)",
+    "visual": "four different geometric solids, a wedge, a cone, a half cone and a squashed sphere, tumbling together in mid-air above a student's desk, lit by a desk lamp from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the study, which group scored higher on the test a week later?",
+    "options": [
+      "The group with shuffled problems",
+      "The group that did one shape at a time",
+      "Both groups scored about the same"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the verified practice scores (89% versus 60%) to the body so it now supports the title, and rewrote the title around that reversal; the old title claimed students felt worse, which was never measured. The takeaway no longer tells readers what to do; it explains how shuffling works.",
+  "evidence": [
+    {
+      "claim": "During practice the one-at-a-time group got 89% right and the shufflers 60%",
+      "source": "Rohrer and Taylor, Instructional Science (2007), authors' PDF via ResearchGate",
+      "url": "https://www.researchgate.net/publication/227181272_The_shuffling_of_mathematics_problems_improves_learning",
+      "quote": "of 89% (SE = 4%) statistically exceeded the Mixers' average of 60% (SE = 7%)"
+    },
+    {
+      "claim": "The participants were college students, and shuffling tripled test scores (63% versus 20%) while lowering practice accuracy (60% versus 89%)",
+      "source": "Taylor and Rohrer, Applied Cognitive Psychology (2010), authors' PDF",
+      "url": "http://uweb.cas.usf.edu/~drohrer/pdfs/Taylor&Rohrer2010ACP.pdf",
+      "quote": "Interleaving of practice tripled test scores (63% vs. 20%) ... interleaving sharply impaired accuracy during practice, 60% vs. 89%"
+    },
+    {
+      "claim": "One-shape-at-a-time practice lets students skip working out which formula each problem needs",
+      "source": "Memmo magazine, summary of Rohrer and Taylor (2007)",
+      "url": "https://www.memmo.org/en/magazine/interleaving",
+      "quote": "Blocked practice lets you skip the hardest step."
+    },
+    {
+      "claim": "Choosing the right formula is the step that matters: test errors were mainly picking the wrong formula",
+      "source": "Learning Design Alliance learning wiki, summary of Rohrer and Taylor (2007)",
+      "url": "https://github.com/Learning-Design-Alliance/learning-wiki/pull/462",
+      "quote": "Nearly every test error was the choice of the wrong formula."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 8905,
+    "cacheRead": 64564,
+    "output": 4446,
+    "searches": 2,
+    "usd": 0.1806
+  }
+}

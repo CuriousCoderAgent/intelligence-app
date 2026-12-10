@@ -1,0 +1,66 @@
+{
+  "id": "soc-bali-subak-water-temples",
+  "topic": "soc",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Balinese water temples help organise a shared irrigation system",
+    "body": "Bali's subak system, which dates to the ninth century, coordinates water for rice farms through canals and weirs. Water temples are focal points in this cooperative management system.",
+    "takeaway": "A working water network needs an agreement about sharing the flow as well as channels that carry it.",
+    "source": "UNESCO World Heritage Centre, Cultural Landscape of Bali Province (2012)",
+    "visual": "a small water temple above stepped Balinese rice fields"
+  },
+  "after": {
+    "title": "Bali's water temple priests time rice planting to keep pests in check",
+    "body": "Bali's subak system, which dates to the ninth century, shares water among rice farms through canals and weirs. Temple priests set planting dates so a patchwork of wet and fallow fields stops pests spreading. A computer model by Stephen Lansing and Jim Kremer found this the best balance of water and pest control.",
+    "takeaway": "After the 1970s Green Revolution brought fast-growing rice, pest plagues and water fights followed, though some scholars dispute the cause.",
+    "source": "UNESCO World Heritage Centre (2012); Lansing and Kremer's research, reported by Mongabay (2024)",
+    "visual": "a small stone water temple on a hillside above a chequerboard of flooded and dry rice terraces, a cloud of insects stopped at the edge of a dry plot, morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Besides sharing water, what does the Balinese water temples' planting schedule help control?",
+    "options": [
+      "Rice pests",
+      "Soil erosion from monsoon floods",
+      "The price of rice at market"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a label and the body never said what the temples actually achieve. I kept the ninth-century date and the canals and weirs, and added the verified reason the system matters: priests stagger planting so flooded and empty fields together stop pests. The takeaway now covers the Green Revolution breakdown and notes that its cause is disputed.",
+  "evidence": [
+    {
+      "claim": "Temple priests set planting dates so a patchwork of wet and fallow fields stops pests spreading.",
+      "source": "Mongabay (2024)",
+      "url": "https://news.mongabay.com/2024/08/in-bali-water-temple-priests-guide-a-sustainable-rice-production-system/",
+      "quote": "ensure there's a balanced patchwork of wet and dry fields so pests can't spread"
+    },
+    {
+      "claim": "A computer model by Stephen Lansing and Jim Kremer found this the best balance of water and pest control.",
+      "source": "Mongabay (2024)",
+      "url": "https://news.mongabay.com/2024/08/in-bali-water-temple-priests-guide-a-sustainable-rice-production-system/",
+      "quote": "water temple management provided the optimal balance between low pest levels and sufficient water"
+    },
+    {
+      "claim": "After the 1970s Green Revolution brought fast-growing rice, pest plagues and water fights followed.",
+      "source": "Mongabay (2024)",
+      "url": "https://news.mongabay.com/2024/08/in-bali-water-temple-priests-guide-a-sustainable-rice-production-system/",
+      "quote": "Plagues of rice pests, fights between subak groups, and water shortages followed."
+    },
+    {
+      "claim": "Some scholars dispute the cause.",
+      "source": "Comment on Lansing and de Vet's paper, PubMed Central",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3377892/",
+      "quote": "other possible causes than those given by Lansing for the pest explosion"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 319,
+    "cacheWrite": 7623,
+    "cacheRead": 85158,
+    "output": 4675,
+    "searches": 1,
+    "usd": 0.177
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "tech-ada-lovelace",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The first computer program was published in 1843",
+    "body": "Ada Lovelace translated a paper on Charles Babbage's planned Analytical Engine and added notes three times its length. One set out, step by step, how the machine could calculate Bernoulli numbers. The engine was never built, so the program never ran.",
+    "takeaway": "She also saw that such a machine could handle music and symbols as well as numbers, a century before computers existed.",
+    "source": "Ada Lovelace, Notes on the Analytical Engine, Scientific Memoirs (1843)",
+    "visual": "a Victorian woman writing at a desk by lamplight beside an intricate brass machine of gears and columns"
+  },
+  "after": {
+    "title": "A computer program was published in 1843, for a machine never built",
+    "body": "Ada Lovelace translated a paper on Charles Babbage's planned Analytical Engine and added notes three times its length. One set out, step by step, how the machine could calculate Bernoulli numbers. The engine was never built, so the program never ran.",
+    "takeaway": "She also saw that such a machine could handle music and symbols as well as numbers, a century before computers existed.",
+    "source": "Ada Lovelace, Notes on the Analytical Engine, Scientific Memoirs (1843)",
+    "visual": "a Victorian woman writing at a lamplit desk, warm light from the left, while behind her a large machine of gears and columns appears only as a faint unfinished outline drawn in pale lines"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Why did Ada Lovelace's 1843 program for calculating Bernoulli numbers never run?",
+    "options": [
+      "The machine it was written for was never built",
+      "The notes were lost before publication",
+      "Babbage refused to let it be tested"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title to drop 'first', which is disputed because Babbage and Menabrea had written earlier examples. It now leads with the program written for a machine that never existed. The visual now shows that missing machine. Body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 346,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2249,
+    "searches": 0,
+    "usd": 0.0495
+  }
+}

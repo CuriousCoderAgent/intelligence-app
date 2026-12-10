@@ -1,0 +1,41 @@
+{
+  "id": "sci-lunar-day-tides",
+  "topic": "sci",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "The Moon crosses a local meridian about every 24 hours 50 minutes",
+    "body": "Earth spins as the Moon moves around it in the same direction. The Moon therefore takes an average of 24 hours and 50 minutes to cross the same north-south line in the sky again.",
+    "takeaway": "This extra time helps explain why a coast's high tide generally comes later by the clock on successive days.",
+    "source": "NOAA Ocean Service, How Frequent Are Tides?",
+    "visual": "a still shoreline in moonlight with the Moon reflected on the water"
+  },
+  "after": {
+    "title": "The Moon falls about 50 minutes behind the clock every day",
+    "body": "Earth spins as the Moon moves around it in the same direction. The Moon therefore takes an average of 24 hours and 50 minutes to cross the same north-south line in the sky again.",
+    "takeaway": "This extra time helps explain why a coast's high tide generally comes later by the clock on successive days.",
+    "source": "NOAA Ocean Service, How Frequent Are Tides?",
+    "visual": "a sandy shore at night with a bright Moon over the sea and, a little beside it, a faint pale outline of the Moon where it stood at the same hour the night before, moonlight falling from above onto low waves"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "On average, how long does the Moon take to cross the same north-south line in the sky again?",
+    "options": [
+      "24 hours and 50 minutes",
+      "Exactly 24 hours",
+      "23 hours and 56 minutes"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title to say the body's surprising fact plainly (the Moon runs about 50 minutes behind a 24-hour day) instead of the jargon label 'crosses a local meridian'. Changed the visual so it shows the daily shift. Body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1993,
+    "searches": 0,
+    "usd": 0.0442
+  }
+}

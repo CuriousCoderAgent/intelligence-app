@@ -1,0 +1,41 @@
+{
+  "id": "gk-marathon-distance",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The marathon is 42.195 km because of a royal viewing box",
+    "body": "Early Olympic marathons were about 40 km. For the 1908 London Games the route was set to start at Windsor Castle and finish in front of the royal box in the stadium, which came to 26 miles 385 yards. In 1921 that odd figure was made the official distance.",
+    "takeaway": "Many exact-looking standards began as one event's convenience.",
+    "source": "World Athletics; International Olympic Committee",
+    "visual": "an exhausted runner in 1908 kit entering a packed stadium, a canopied royal box overlooking the finish line"
+  },
+  "after": {
+    "title": "The marathon is 42.195 km because of a royal viewing box",
+    "body": "Early Olympic marathons were about 40 km. For the 1908 London Games the route was set to start at Windsor Castle and finish in front of the royal box in the stadium, which came to 26 miles 385 yards. In 1921 that odd figure was made the official distance.",
+    "takeaway": "So every marathon run today is about 2 km longer than the early Olympic races, because of one route drawn up in 1908.",
+    "source": "World Athletics; International Olympic Committee",
+    "visual": "an exhausted runner in 1908 kit crossing a chalk finish line directly beneath a canopied royal box, packed stadium stands around, late afternoon sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Why does the marathon end at an odd 42.195 km?",
+    "options": [
+      "The 1908 route finished in front of the royal box",
+      "It matches the run of an ancient Greek soldier exactly",
+      "It was set to fit 105 laps of a standard track"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the abstract takeaway with a concrete result worked out from the body's own numbers: modern marathons are about 2 km longer than the early ones. I also sharpened the visual. The title, body and source were checked against Britannica and World Athletics and are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 336,
+    "cacheWrite": 4180,
+    "cacheRead": 25148,
+    "output": 2284,
+    "searches": 2,
+    "usd": 0.098
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "tech-daguerreotype-no-negative",
+  "topic": "tech",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "A daguerreotype is a photograph with no original negative",
+    "body": "Announced in 1839, Louis Daguerre's process made an image directly on a silver-coated copper plate. Each plate was a unique photograph, without a separate negative for printing duplicates.",
+    "takeaway": "Copies needed another act of photography, rather than another print from the same negative.",
+    "source": "Smithsonian National Museum of American History, Photograph of Louis Daguerre",
+    "visual": "a reflective photographic plate inside the open case of an early camera"
+  },
+  "after": {
+    "title": "Every daguerreotype is a one-off, with no negative to print copies from",
+    "body": "Announced in 1839, Louis Daguerre's process made an image directly on a silver-coated copper plate. Each plate was a unique photograph, without a separate negative for printing duplicates, and its picture was normally reversed left to right, as in a mirror.",
+    "takeaway": "Photographers could fit a mirror or prism to the camera to unflip the scene, and a copy meant photographing the plate itself.",
+    "source": "Smithsonian National Museum of American History; The Daguerreian Society FAQ; Wikipedia, Louis Daguerre",
+    "visual": "A small open hinged case holding a mirror-bright silver plate, a faint portrait showing only where the plate tilts away from the glare, lit by a single window from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why could a daguerreotype not be printed in multiple copies?",
+    "options": [
+      "There was no negative; the plate was the photo",
+      "The silver plate melted after one print",
+      "Daguerre's patent banned copies"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the surprise (each plate is a one-off) instead of a definition. The body adds one verified fact: the image was normally mirror-reversed. The takeaway now gives the fix and keeps the original point about copies instead of repeating the body.",
+  "evidence": [
+    {
+      "claim": "A daguerreotype's picture was normally reversed left to right, as in a mirror.",
+      "source": "The Daguerreian Society",
+      "url": "https://www.daguerre.org/FAQ",
+      "quote": "Daguerreotypes are normally a reversed (or, correctly stated, a laterally-reversed) image."
+    },
+    {
+      "claim": "Photographers could fit a mirror or prism to the camera to unflip the scene.",
+      "source": "Wikipedia, Louis Daguerre",
+      "url": "https://en.wikipedia.org/wiki/Louis_Daguerre",
+      "quote": "The image was laterally reversed—as images in mirrors are—unless a mirror or inverting"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 310,
+    "cacheWrite": 4294,
+    "cacheRead": 34083,
+    "output": 3359,
+    "searches": 2,
+    "usd": 0.1235
+  }
+}

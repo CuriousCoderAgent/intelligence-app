@@ -1,0 +1,41 @@
+{
+  "id": "math-handshake-odd-count",
+  "topic": "math",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "The number of guests with odd handshake counts is always even",
+    "body": "Count everyone's handshakes and add the totals. Every handshake is in two totals, so the sum is even. That means an odd total for one guest must be matched by an odd total for another.",
+    "takeaway": "The same rule applies to a diagram of roads, where the points are junctions and the connections are roads.",
+    "source": "Wolfram MathWorld, Handshaking Lemma",
+    "visual": "several hands meeting in pairs around the edge of a dark table"
+  },
+  "after": {
+    "title": "At any party, an even number of guests have shaken an odd number of hands",
+    "body": "Count everyone's handshakes and add the totals. Every handshake is in two totals, so the sum is even. That means an odd total for one guest must be matched by an odd total for another.",
+    "takeaway": "It holds for any network, including road maps: dead ends and other junctions with an odd number of roads always number even.",
+    "source": "Wolfram MathWorld, Handshaking Lemma",
+    "visual": "a ring of six party guests seen from above, curved lines joining pairs who shook hands, two guests glowing amber among the rest, warm light from a lamp hanging overhead"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "At any party, how many guests can have shaken an odd number of hands?",
+    "options": [
+      "Always an even number",
+      "Always an odd number",
+      "Any number at all"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title puts the abstract rule at a concrete party. The takeaway now applies it to dead ends on road maps instead of just saying it also applies to roads. The visual now shows the surprise itself, not only hands meeting. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 295,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1864,
+    "searches": 0,
+    "usd": 0.0416
+  }
+}

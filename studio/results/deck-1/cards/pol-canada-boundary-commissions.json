@@ -1,0 +1,78 @@
+{
+  "id": "pol-canada-boundary-commissions",
+  "topic": "pol",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Canada gives federal map drawing to independent commissions",
+    "body": "After each 10-year census, independent electoral boundaries commissions in Canada's provinces redraw their federal electoral districts. The process takes account of changes in population and in the distribution of seats.",
+    "takeaway": "An election law can assign drawing the boundaries to people who are independent of those contesting the seats.",
+    "source": "Elections Canada, Political Financing Handbook (2024)",
+    "visual": "a plain map with fine district lines on a commission meeting table"
+  },
+  "after": {
+    "title": "Canada took election map drawing away from its own MPs in 1964",
+    "body": "Until the 1950s, a committee of Canada's House of Commons drew federal districts, often bending them to help the governing party. Since 1964, after each 10-year census, a three-member panel in each province redraws them, chaired by a judge chosen by the province's chief justice. Sitting legislators cannot serve.",
+    "takeaway": "MPs can file objections to a draft map, but the commission, not Parliament, makes the final decision on the boundaries.",
+    "source": "Elections Canada; The Canadian Encyclopedia; House of Commons Procedure and Practice",
+    "visual": "a long meeting table holding an unlabelled province map cut into districts, a judge's black robe draped over the central chair, an empty politician's chair pushed back, light from a tall window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Since 1964, who chairs each panel that redraws Canada's federal electoral districts in a province?",
+    "options": [
+      "A judge",
+      "The province's premier",
+      "The longest-serving local MP"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only explained the process, so I added the history behind it: MPs used to draw their own districts, often to favour the governing party, until judge-led commissions took over in 1964. I also added who sits on the commissions and that they, not Parliament, have the final say. The source line now names the bodies that confirm these facts.",
+  "evidence": [
+    {
+      "claim": "Until the 1950s, a committee of Canada's House of Commons drew federal districts",
+      "source": "Elections Canada, Representation in the House of Commons of Canada",
+      "url": "https://redecoupage-federal-redistribution.ca/content.asp?section=info&dir=his/rep&document=p2&lang=e",
+      "quote": "Up to and including the boundary adjustment following the 1951 Census, the House of Commons itself was responsible for fixing the boundaries"
+    },
+    {
+      "claim": "often bending them to help the governing party",
+      "source": "The Canadian Encyclopedia, Redistribution of Federal Electoral Districts",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/redistribution",
+      "quote": "These arrangements frequently resulted in outright gerrymandering"
+    },
+    {
+      "claim": "Since 1964, after each 10-year census, a panel in each province redraws them",
+      "source": "Elections Canada, The Electoral System of Canada",
+      "url": "https://www.elections.ca/content.aspx?section=res&dir=ces&document=part1&lang=e",
+      "quote": "Since 1964, independent commissions have been entrusted with adjusting electoral district boundaries based on population changes identified in every 10-year census."
+    },
+    {
+      "claim": "a three-member panel chaired by a judge chosen by the province's chief justice",
+      "source": "Elections Canada, The Electoral System of Canada",
+      "url": "https://www.elections.ca/content.aspx?section=res&dir=ces&document=part1&lang=e",
+      "quote": "The three-member electoral boundaries commissions are usually chaired by a judge, chosen by the chief justice of the province."
+    },
+    {
+      "claim": "Sitting legislators cannot serve",
+      "source": "Elections Canada, History of Representation in the House of Commons of Canada",
+      "url": "https://www.elections.ca/content.aspx?section=res&dir=cir/red/book&document=rep2&lang=e",
+      "quote": "no sitting member of the Senate or of a federal, provincial or territorial legislature can be appointed to a commission"
+    },
+    {
+      "claim": "MPs can file objections, but the commission makes the final decision on the boundaries",
+      "source": "Elections Canada, The Electoral System of Canada",
+      "url": "https://www.elections.ca/content.aspx?section=res&dir=ces&document=part1&lang=e",
+      "quote": "All final decisions about the new electoral boundaries are made by the commissions"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 9769,
+    "cacheRead": 184474,
+    "output": 5777,
+    "searches": 2,
+    "usd": 0.2595
+  }
+}

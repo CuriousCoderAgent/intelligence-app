@@ -1,0 +1,78 @@
+{
+  "id": "tech-whirlwind-core-memory",
+  "topic": "tech",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Whirlwind stored its working memory in tiny magnetic rings",
+    "body": "In 1953 the MIT Whirlwind computer acquired its first working bank of magnetic core memory, with space for 2,048 words of data. Each small ring retained a bit through the direction of its magnetisation.",
+    "takeaway": "A computer could keep its working bits in physical states that persisted without constant power.",
+    "source": "Computer History Museum, Whirlwind Computer Debuts Core Memory (1953)",
+    "visual": "a close view of a grid of tiny dark magnetic rings threaded with copper wires"
+  },
+  "after": {
+    "title": "Tiny magnetic rings doubled the speed of MIT's Whirlwind computer in 1953",
+    "body": "In August 1953 MIT's Whirlwind computer swapped its unreliable electrostatic storage tubes for magnetic core memory: 2,048 words held in tiny rings, each storing a bit by the direction of its magnetisation. Operating speed doubled, and memory maintenance fell from four hours a day to two hours a week.",
+    "takeaway": "Reliable core memory helped computers spread into industry, and rings like these stayed the main form of computer memory into the 1970s.",
+    "source": "MIT Lincoln Laboratory; Computer History Museum; Bit by Bit, Haverford College; Centre for Computing History",
+    "visual": "a glowing grid of tiny dark magnetic rings strung on crossing copper wires, a burnt-out glass storage tube lying discarded beside it, warm light from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What happened to Whirlwind's operating speed when it switched to magnetic core memory in 1953?",
+    "options": [
+      "It doubled",
+      "It fell by half",
+      "It stayed the same"
+    ],
+    "answer": 0
+  },
+  "changes": "The card kept its facts (1953, 2,048 words, bits stored as magnetisation) but missed the payoff. I added the verified results of the switch: double the speed, far less maintenance, and core's long run as the main form of computer memory. I rewrote the title and takeaway around those results.",
+  "evidence": [
+    {
+      "claim": "In August 1953 Whirlwind replaced its electrostatic storage tube memory with core memory",
+      "source": "Wikipedia, MIT Lincoln Laboratory history",
+      "url": "https://en.wikipedia.org/wiki/Lincoln_Labs",
+      "quote": "The first bank of core memory was installed in Whirlwind on August 8, 1953"
+    },
+    {
+      "claim": "The storage tubes it replaced were unreliable",
+      "source": "MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/history/sage-semi-automatic-ground-environment-air-defense-system",
+      "quote": "These tubes were large and slow, and worst of all, they were unreliable."
+    },
+    {
+      "claim": "Operating speed doubled",
+      "source": "MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/history/sage-semi-automatic-ground-environment-air-defense-system",
+      "quote": "The improvement in Whirlwind's performance was dramatic. Operating speed doubled; the input data rate quadrupled."
+    },
+    {
+      "claim": "Memory maintenance fell from four hours a day to two hours a week",
+      "source": "Bit by Bit, Haverford College",
+      "url": "http://ds-wordpress.haverford.edu/bitbybit/bit-by-bit-contents/chapter-seven/7-2-the-whirlwind-project/",
+      "quote": "maintenance time on the memory banks fell from four hours a day to two hours a week"
+    },
+    {
+      "claim": "Reliable core memory helped computers spread into industry",
+      "source": "MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/history/sage-semi-automatic-ground-environment-air-defense-system",
+      "quote": "the key development leading to the widespread adoption of computers for industrial applications"
+    },
+    {
+      "claim": "Core memory stayed the main form of computer memory into the 1970s",
+      "source": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/5488/Jay-Forrester-installs-magnetic-core-memory-at-MIT/",
+      "quote": "This technology remained the predominant form of computer memory storage into the 1970s."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 8029,
+    "cacheRead": 62071,
+    "output": 4047,
+    "searches": 2,
+    "usd": 0.1673
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sci-socotra-endemic-reptiles",
+  "topic": "sci",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "About 90% of Socotra's reptiles occur nowhere else",
+    "body": "The Socotra Archipelago lies off the Horn of Africa in the northwestern Indian Ocean. UNESCO reports that about 90% of its reptile species and 37% of its plant species are found nowhere else.",
+    "takeaway": "Protecting an isolated set of islands can preserve lineages with no second home elsewhere on Earth.",
+    "source": "UNESCO World Heritage Centre, Socotra Archipelago (2008)",
+    "visual": "a small reptile on a rock under a dragon blood tree on Socotra"
+  },
+  "after": {
+    "title": "About nine in ten of Socotra's reptile species live nowhere else on Earth",
+    "body": "The Socotra Archipelago lies off the Horn of Africa in the northwestern Indian Ocean. UNESCO reports that about 90% of its reptile species and 37% of its plant species are found nowhere else.",
+    "takeaway": "For these species, disappearing from Socotra would mean disappearing from the wild altogether.",
+    "source": "UNESCO World Heritage Centre, Socotra Archipelago (2008)",
+    "visual": "a single small lizard on a pale boulder beneath an umbrella-shaped dragon's blood tree, on a lone island ringed by open blue sea, low sun from the left casting long shadows"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "According to UNESCO, about what share of Socotra's reptile species are found nowhere else?",
+    "options": [
+      "About 90%",
+      "About 37%",
+      "About 10%"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the abstract takeaway as a concrete consequence of the body's own fact. Made the title easier to repeat without changing its meaning. Made the visual show isolation rather than just the topic. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 332,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2047,
+    "searches": 0,
+    "usd": 0.0454
+  }
+}

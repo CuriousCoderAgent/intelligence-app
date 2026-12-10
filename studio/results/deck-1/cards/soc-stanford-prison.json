@@ -1,0 +1,41 @@
+{
+  "id": "soc-stanford-prison",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The Stanford prison experiment was not what it seemed",
+    "body": "The 1971 study is famous for showing that ordinary students given the role of guards turned cruel by themselves. Recordings examined later show that the researchers coached the guards to be tough, and one prisoner has said his breakdown was put on.",
+    "takeaway": "The most dramatic studies are the ones to double-check. This was never a controlled experiment.",
+    "source": "Thibault Le Texier, American Psychologist (2019)",
+    "visual": "a mock prison corridor in a university basement, a director's chair and clipboard visible in the shadows behind the guards"
+  },
+  "after": {
+    "title": "The Stanford prison guards were coached to be tough",
+    "body": "The 1971 study is famous for showing that ordinary students given the role of guards turned cruel by themselves. Recordings examined later show that the researchers coached the guards to be tough, and one prisoner has said his breakdown was put on.",
+    "takeaway": "Long held up as proof that a role alone can turn people cruel, it may instead show how readily people do what they are asked.",
+    "source": "Thibault Le Texier, American Psychologist (2019)",
+    "visual": "a researcher in a lab coat leaning in to give instructions to a young guard in mirrored sunglasses holding a baton, in a basement corridor of barred doors lit by one bare overhead bulb"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did later recordings reveal about the guards in the Stanford prison experiment?",
+    "options": [
+      "Researchers coached them to be tough",
+      "They were professional actors",
+      "They refused to follow any orders"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title to state the body's main revelation, that the guards were coached, instead of only hinting at it. I replaced the takeaway with one that draws a conclusion from the body. I also redrew the visual to show the coaching. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2096,
+    "searches": 0,
+    "usd": 0.0464
+  }
+}

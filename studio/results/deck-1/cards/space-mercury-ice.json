@@ -1,0 +1,41 @@
+{
+  "id": "space-mercury-ice",
+  "topic": "space",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The planet closest to the Sun has ice",
+    "body": "Mercury's daytime surface reaches about 430 degrees Celsius. But the planet barely tilts, so craters at its poles never see sunlight and stay below minus 170. NASA's MESSENGER probe confirmed water ice inside them in 2012.",
+    "takeaway": "In space, temperature is a matter of sunlight and shadow. With no air to carry heat, a few metres separate furnace from freezer.",
+    "source": "NASA MESSENGER mission (2012)",
+    "visual": "a deep crater on a grey sun-scorched planet, its floor in permanent black shadow with a faint glint of ice"
+  },
+  "after": {
+    "title": "Mercury, the planet closest to the Sun, keeps ice in its craters",
+    "body": "Mercury's daytime surface reaches about 430 degrees Celsius. But the planet barely tilts, so craters at its poles never see sunlight and stay below minus 170. NASA's MESSENGER probe confirmed water ice inside them in 2012.",
+    "takeaway": "With no air to carry heat, only sunlight warms the ground, so a crater's own rim can keep ice frozen on a world that bakes.",
+    "source": "NASA MESSENGER mission (2012)",
+    "visual": "a deep polar crater on a grey planet, low sunlight from one side blazing white on the far rim while the crater floor below lies in black shadow holding a pale glint of ice"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Why can water ice survive on Mercury, the planet closest to the Sun?",
+    "options": [
+      "Craters at its poles never see sunlight",
+      "A thick atmosphere shields its surface",
+      "Its days are colder than Earth's"
+    ],
+    "answer": 0
+  },
+  "changes": "Title now names Mercury and says where the ice is. The takeaway dropped an unsupported 'a few metres' claim and now makes a new point: the crater rim makes the shade that keeps the ice frozen. Body and source checked against NASA and left unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 348,
+    "cacheWrite": 4072,
+    "cacheRead": 25121,
+    "output": 2505,
+    "searches": 2,
+    "usd": 0.1019
+  }
+}

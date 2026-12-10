@@ -1,0 +1,41 @@
+{
+  "id": "soc-eight-billion",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The first billion people took all of history. The latest took 12 years.",
+    "body": "The human population reached 1 billion around 1804. It passed 8 billion on 15 November 2022, about 12 years after reaching 7 billion. Growth is slowing: the United Nations expects a peak of about 10.3 billion in the 2080s, followed by a gradual decline.",
+    "takeaway": "Children born today are likely to see the end of population growth, a turning point without precedent.",
+    "source": "UN World Population Prospects (2024)",
+    "visual": "the Earth at night seen from space with city lights spreading across the continents like growing constellations"
+  },
+  "after": {
+    "title": "The first billion people took all of history. The latest took 12 years.",
+    "body": "The human population reached 1 billion around 1804. It passed 8 billion on 15 November 2022, about 12 years after reaching 7 billion. Growth is slowing: the United Nations expects a peak of about 10.3 billion in the 2080s, followed by a gradual decline.",
+    "takeaway": "If the projection holds, a child born today would be about 60 years old when the number of humans stops rising.",
+    "source": "UN World Population Prospects (2024)",
+    "visual": "a lone walker on a road that runs flat for a very long way to the horizon, then turns sharply into a steep staircase packed with small figures that levels into a plateau at the top, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how long did it take the world population to grow from 7 billion to 8 billion?",
+    "options": [
+      "About 12 years",
+      "About 50 years",
+      "About 120 years"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the takeaway because 'without precedent' was false: the world population fell after the Black Death. It also repeated the body. The new takeaway draws a personal consequence from the body's own dates. I also changed the visual so it shows the long flat stretch, the sudden climb and the levelling off, not just the Earth.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 5972,
+    "cacheRead": 34557,
+    "output": 2709,
+    "searches": 3,
+    "usd": 0.1292
+  }
+}

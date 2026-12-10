@@ -1,0 +1,66 @@
+{
+  "id": "geo-sangha-parks-border",
+  "topic": "geo",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Three national parks meet in a single Congo Basin forest",
+    "body": "The Sangha Trinational property joins adjoining parks in Cameroon, the Central African Republic and the Republic of the Congo. Together the parks protect about 7,500 square kilometres of largely intact forest.",
+    "takeaway": "Connecting protected areas leaves room for forest animals to move beyond the limits of any one park.",
+    "source": "UNESCO World Heritage Centre, Sangha Trinational (2012)",
+    "visual": "an unbroken canopy of Congo Basin forest split by a meandering river"
+  },
+  "after": {
+    "title": "Chimpanzees in a three-country forest watched researchers instead of fleeing",
+    "body": "The Sangha Trinational joins national parks in Cameroon, the Central African Republic and the Republic of the Congo, about 7,500 square kilometres of largely intact forest. In 2003 researchers on the Congo side found chimpanzees that met them with curiosity instead of hiding, a sign they had rarely if ever met humans.",
+    "takeaway": "By 2012 that research had led the Republic of the Congo to enlarge its park there to take in the chimpanzees' corner, the Goualougo Triangle.",
+    "source": "UNESCO World Heritage Centre (2012); Washington University in St. Louis (2003, 2012)",
+    "visual": "a chimpanzee mother and infant on a low branch peering down with curiosity at a small researcher figure on the forest floor, dense rainforest canopy all around, shafts of light falling from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did chimpanzees in the Sangha Trinational first react to researchers in 2003?",
+    "options": [
+      "With curiosity instead of hiding",
+      "By attacking the researchers",
+      "By fleeing across the border"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title and takeaway were generic statements, so I kept the three-country park and its size and added what makes the forest remarkable: in 2003 researchers found chimpanzees that were curious about people instead of afraid, and that research later led to the park being enlarged. The wording keeps the researchers' own doubt ('rarely if ever') and says 'on the Congo side' because the area may not have been inside the park in 2003.",
+  "evidence": [
+    {
+      "claim": "In 2003 researchers on the Congo side found chimpanzees that met them with curiosity instead of hiding",
+      "source": "Washington University in St. Louis, The Source (May 2003)",
+      "url": "https://source.washu.edu/2003/05/chimps-with-little-or-no-human-contact-discovered-in-remote-african-rain-forest/",
+      "quote": "the chimpanzees didn't run and hide"
+    },
+    {
+      "claim": "a sign they had rarely if ever met humans",
+      "source": "Washington University in St. Louis, The Source (May 2003)",
+      "url": "https://source.washu.edu/2003/05/chimps-with-little-or-no-human-contact-discovered-in-remote-african-rain-forest/",
+      "quote": "the naive contacts suggest that the chimpanzees had had little or no contact with humans"
+    },
+    {
+      "claim": "By 2012 the research had led the Republic of the Congo to enlarge its park to take in the Goualougo Triangle",
+      "source": "Washington University in St. Louis, via Phys.org (March 2012)",
+      "url": "https://phys.org/news/2012-03-wustl-anthropologists-prompts-republic-congo.html",
+      "quote": "has spurred the Republic of Congo to enlarge its Nouabale-Ndoki National Park boundaries to include the Goualougo Triangle"
+    },
+    {
+      "claim": "about 7,500 square kilometres (checking the original figure)",
+      "source": "Wikidata entry for Sangha Trinational, citing UNESCO listing 1380",
+      "url": "https://www.wikidata.org/wiki/Q2580451",
+      "quote": "746,309 hectare applies to part World Heritage Site"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 16327,
+    "cacheRead": 159565,
+    "output": 6447,
+    "searches": 3,
+    "usd": 0.3058
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "gk-shortest-flight",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The world's shortest scheduled flight lasts about 90 seconds",
+    "body": "Loganair flies between the Scottish islands of Westray and Papa Westray, 2.7 km apart. The timetable allows two minutes, and with a tailwind the hop has been done in 53 seconds. The distance is shorter than the runway at many large airports.",
+    "takeaway": "It is a lifeline, not a stunt. Teachers, patients and schoolchildren depend on it.",
+    "source": "Loganair; Guinness World Records",
+    "visual": "a tiny propeller plane crossing a narrow strip of grey sea between two low green islands"
+  },
+  "after": {
+    "title": "The world's shortest scheduled flight has been flown in 53 seconds",
+    "body": "Loganair flies between the Scottish islands of Westray and Papa Westray, 2.7 km apart. The timetable allows two minutes, and with a tailwind the hop has been done in 53 seconds. The distance is shorter than the runway at many large airports.",
+    "takeaway": "It is a lifeline, not a stunt: people on Papa Westray fly it to reach healthcare and schooling on Westray.",
+    "source": "Loganair; Guinness World Records",
+    "visual": "a tiny propeller plane that has barely left one low green island and is already descending towards a second island just across a narrow strip of grey sea, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What is the fastest recorded time for the world's shortest scheduled flight?",
+    "options": [
+      "53 seconds",
+      "Five minutes",
+      "Twelve minutes"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the 53-second record from the body; the old 90-second title clashed with the body's two minutes. The takeaway now matches what I could verify: healthcare and schooling, without naming teachers or patients. I could not check the 'with a tailwind' detail in the body, so that is worth checking.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 4322,
+    "cacheRead": 48284,
+    "output": 3671,
+    "searches": 2,
+    "usd": 0.1357
+  }
+}

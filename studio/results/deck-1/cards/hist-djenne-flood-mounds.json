@@ -1,0 +1,66 @@
+{
+  "id": "hist-djenne-flood-mounds",
+  "topic": "hist",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Djenne's traditional houses stand on small hills above floods",
+    "body": "Djenne in Mali grew into a market on the trans-Saharan trade route. Nearly 2,000 traditional houses survived at the time of UNESCO's account, built on local mounds to keep them above seasonal floodwater.",
+    "takeaway": "The shape of the ground can be part of a city's flood protection, house by house.",
+    "source": "UNESCO World Heritage Centre, Old Towns of Djenne (1988)",
+    "visual": "earthen houses clustered on raised ground above a flooded plain"
+  },
+  "after": {
+    "title": "Each flood season, the Malian town of Djenne becomes an island",
+    "body": "Djenne in Mali grew into a market on the trans-Saharan trade route. It sits on small natural hills called toguere in the floodplain between the Bani and Niger rivers, and the seasonal floods turn it into an island. Nearly 2,000 traditional houses built on these mounds survived at the time of UNESCO's account.",
+    "takeaway": "Earlier towns used the same refuge: the World Heritage site also protects the remains of four pre-Islamic towns on nearby mounds.",
+    "source": "UNESCO World Heritage Centre, Old Towns of Djenne (1988); Encyclopaedia Britannica, Djenne",
+    "visual": "a tight cluster of earthen mud-brick houses on a low rounded hill, surrounded on every side by wide still floodwater, low evening sun from the left reflecting off the water"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What happens to the town of Djenne in Mali during the seasonal floods?",
+    "options": [
+      "It becomes an island",
+      "Its people move upriver for the season",
+      "Its houses are rebuilt on stilts"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label, so it now leads with the verified fact that the floods turn Djenne into an island. The body names the toguere mounds and the two rivers, and the abstract takeaway is replaced by a real second fact: the same flood refuges hold the remains of four earlier towns.",
+  "evidence": [
+    {
+      "claim": "Djenne sits on small hills called toguere in the floodplain between the Bani and Niger rivers, and the seasonal floods turn it into an island.",
+      "source": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Djenne",
+      "quote": "The city is situated on small hills known as toguère, becoming an island during seasonal flooding."
+    },
+    {
+      "claim": "Djenne lies in the floodplain between the Bani and Niger rivers.",
+      "source": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Djenne",
+      "quote": "It sits on the Bani River, in a floodplain between the Bani and Niger rivers"
+    },
+    {
+      "claim": "The floods leave the hillocks dry, and these mounds were a natural refuge from floodwater for earlier settlements.",
+      "source": "ICOMOS advisory body evaluation for UNESCO, as quoted on worldheritagesite.org",
+      "url": "https://www.worldheritagesite.org/list/djenne/?full=",
+      "quote": "All these tells, which were a natural refuge from the flood waters, are potential archaeological sites"
+    },
+    {
+      "claim": "The World Heritage site also protects the remains of four pre-Islamic towns.",
+      "source": "worldheritagesite.org, summarising the UNESCO inscription",
+      "url": "https://www.worldheritagesite.org/list/djenne/?full=",
+      "quote": "the archeological sites of four pre-Islamic towns"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 5372,
+    "cacheRead": 47741,
+    "output": 3803,
+    "searches": 2,
+    "usd": 0.1433
+  }
+}

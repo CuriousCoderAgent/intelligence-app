@@ -1,0 +1,41 @@
+{
+  "id": "geo-ring-of-fire",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Most of the world's earthquakes happen along one horseshoe",
+    "body": "The Ring of Fire runs for about 40,000 km around the edge of the Pacific, from New Zealand through Indonesia and Japan to Alaska and down to Chile. About 90% of the world's earthquakes and 75% of its active volcanoes lie along it.",
+    "takeaway": "It marks where ocean plates dive beneath their neighbours. Hundreds of millions of people live on top of it.",
+    "source": "US Geological Survey",
+    "visual": "a dark ocean seen from space ringed by a glowing chain of volcanoes along its coasts"
+  },
+  "after": {
+    "title": "Nine in ten earthquakes strike along one horseshoe around the Pacific",
+    "body": "The Ring of Fire runs for about 40,000 km around the edge of the Pacific, from New Zealand through Indonesia and Japan to Alaska and down to Chile. About 90% of the world's earthquakes and 75% of its active volcanoes lie along it.",
+    "takeaway": "It marks where ocean plates dive beneath their neighbours. Hundreds of millions of people live on top of it.",
+    "source": "US Geological Survey",
+    "visual": "the Pacific Ocean seen from space as a deep blue basin, rimmed by an open horseshoe of small glowing orange volcanoes along its coasts, the gap facing south, sunlight falling from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About what share of the world's earthquakes happen along the Ring of Fire?",
+    "options": [
+      "About 90%",
+      "About 40%",
+      "About 15%"
+    ],
+    "answer": 0
+  },
+  "changes": "The title said 'most' when the body says about 90%, and it didn't say where the horseshoe is. It now gives the figure and names the Pacific. Body, takeaway and source are unchanged, and the picture brief now shows the horseshoe shape itself.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 341,
+    "cacheWrite": 5080,
+    "cacheRead": 34513,
+    "output": 2286,
+    "searches": 2,
+    "usd": 0.1063
+  }
+}

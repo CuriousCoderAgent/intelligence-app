@@ -1,0 +1,60 @@
+{
+  "id": "tech-datar-bowling-trackball",
+  "topic": "tech",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "An early trackball used a Canadian bowling ball",
+    "body": "Around 1952, Canada's DATAR naval defence system used a ball from five-pin bowling as a controller for radar displays. The operator rolled the ball in place to guide the pointer.",
+    "takeaway": "A trackball gives the operator two dimensions of control while the base stays put, useful at a crowded console.",
+    "source": "Computer History Museum, DATAR trackball (circa 1952)",
+    "visual": "a smooth bowling ball cradled in a steel console beside the glow of a round radar display"
+  },
+  "after": {
+    "title": "Canada's navy built one of the first trackballs from a bowling ball",
+    "body": "Around 1952, Canada's DATAR naval defence system used a ball from five-pin bowling, about 12 centimetres across, as a controller for radar displays. The ball floated on a cushion of air, and the operator rolled it in place to guide the pointer.",
+    "takeaway": "A British engineer, Ralph Benjamin, had designed a roller ball for Royal Navy radar in 1946, so the title of first trackball is contested.",
+    "source": "Computer History Museum, DATAR trackball (circa 1952); American Scientist, Jan-Feb 2019",
+    "visual": "a small bowling ball floating on a faint cushion of air in a steel naval console, an operator's hand resting on top, lit by the green glow of a round radar screen"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Canada's DATAR system use as the ball in its early trackball?",
+    "options": [
+      "A five-pin bowling ball",
+      "A billiard ball",
+      "A cricket ball"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the ball's size and the air cushion it floated on, and replaced the vague takeaway with Ralph Benjamin's 1946 roller ball. The title says 'one of the first' because who came first is disputed.",
+  "evidence": [
+    {
+      "claim": "The ball was about 12 centimetres across and floated on a cushion of air",
+      "source": "American Scientist, Computing Outside the Box, Jan-Feb 2019",
+      "url": "https://www.americanscientist.org/article/computing-outside-the-box",
+      "quote": "The first trackball used a Canadian five-pin bowling ball (about 12 centimeters in diameter), floating on a cushion of air"
+    },
+    {
+      "claim": "Ralph Benjamin designed a roller ball for Royal Navy radar in 1946",
+      "source": "American Scientist, Computing Outside the Box, Jan-Feb 2019",
+      "url": "https://www.americanscientist.org/article/computing-outside-the-box",
+      "quote": "A British engineer named Ralph Benjamin designed the first prototype trackball while working on a radar project for the Royal Navy Scientific Service in 1946."
+    },
+    {
+      "claim": "The DATAR trackball was one of the first trackballs",
+      "source": "Computer History Museum, DATAR trackball",
+      "url": "https://www.computerhistory.org/revolution/input-output/14/350/1881",
+      "quote": "Using a ball from the Canadian 5-pin bowling game, this was likely the first trackball."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 321,
+    "cacheWrite": 5034,
+    "cacheRead": 35687,
+    "output": 3111,
+    "searches": 2,
+    "usd": 0.1229
+  }
+}

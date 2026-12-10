@@ -1,0 +1,41 @@
+{
+  "id": "pol-speaker-tie-convention",
+  "topic": "pol",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "The Commons Speaker can break a tied vote",
+    "body": "If a division in the UK House of Commons is tied, the Speaker casts the deciding vote. By convention the Speaker favours further debate where possible, or leaves the existing position in place when a final decision is required.",
+    "takeaway": "The convention asks a tied chamber to find its own majority before making a lasting change.",
+    "source": "UK Parliament, Erskine May, Principles on the Speaker's Casting Vote",
+    "visual": "an empty Speaker's chair overlooking two facing rows of benches"
+  },
+  "after": {
+    "title": "The Speaker breaks Commons ties by rule, not by personal opinion",
+    "body": "If a division in the UK House of Commons is tied, the Speaker casts the deciding vote. By convention the Speaker favours further debate where possible, or leaves the existing position in place when a final decision is required.",
+    "takeaway": "A tie goes to whatever keeps the question open, so any final change still needs a real majority of members, not the Speaker.",
+    "source": "UK Parliament, Erskine May, Principles on the Speaker's Casting Vote",
+    "visual": "A tall green Speaker's chair at the head of two facing rows of green benches, a perfectly level brass balance scale resting on its seat, soft light falling from high windows above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "When a UK Commons vote is tied, how does the Speaker usually cast the deciding vote?",
+    "options": [
+      "For further debate or the existing position",
+      "With the government of the day",
+      "With the Speaker's own former party"
+    ],
+    "answer": 0
+  },
+  "changes": "Body and source left as they were. The title now states the surprise, a casting vote cast by fixed rule rather than opinion. The takeaway gives the consequence instead of restating the body, and the visual now shows an evenly balanced tie.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1882,
+    "searches": 0,
+    "usd": 0.042
+  }
+}

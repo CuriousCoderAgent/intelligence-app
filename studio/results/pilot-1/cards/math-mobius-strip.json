@@ -1,0 +1,38 @@
+{
+  "id": "math-mobius-strip",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A strip of paper can have only one side",
+    "body": "Give a paper strip a half twist and join its ends. You can now draw a line along its whole surface without lifting the pen or crossing an edge. Two German mathematicians, August Möbius and Johann Listing, described it independently in 1858.",
+    "takeaway": "Cut it down the middle and it does not fall into two. Some conveyor belts are made this way so that both faces wear evenly.",
+    "source": "Clifford Pickover, The Möbius Strip (2006)",
+    "visual": "a twisted loop of pale paper floating in darkness with a small ant walking along its single continuous surface"
+  },
+  "after": {
+    "title": "A strip of paper can have only one side",
+    "body": "Give a paper strip a half twist and join its ends. You can now draw a line along its whole surface without lifting the pen or crossing an edge. Two German mathematicians, August Möbius and Johann Listing, described it independently in 1858.",
+    "takeaway": "Cut it down the middle and it does not fall into two. Some conveyor belts are made this way so that both faces wear evenly.",
+    "source": "Clifford Pickover, The Möbius Strip (2006)",
+    "visual": "a half-twisted loop of pale paper floating against a deep blue background, lit softly from the upper left, with one unbroken pencil line running round its surface and a small ant following the line"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "changes": "Left the title, body, takeaway and source unchanged: the card already makes one concrete, surprising, accurate claim and has a takeaway that adds new facts. Only the visual changed: it now says where the light comes from and shows an unbroken pencil line for the ant to follow, so the picture shows the one-sided surface rather than just the strip.",
+  "evidence": [],
+  "drawing": {
+    "characters": 4848,
+    "shapes": 32,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 29719,
+    "cacheWrite": 0,
+    "cacheRead": 10083,
+    "output": 36320,
+    "searches": 0,
+    "usd": 0.8493
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "eng-dujiangyan-bypass",
+  "topic": "eng",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "An ancient Chinese irrigation system splits a river without a dam",
+    "body": "In the third century BCE, Li Bing began work on Dujiangyan in what is now Sichuan. Channels and a diversion embankment split the flow so some water could reach fields while the river continued downstream.",
+    "takeaway": "Diverting part of a flow can supply a plain without stopping the whole river at a wall.",
+    "source": "UNESCO World Heritage Centre, Dujiangyan Irrigation System Nomination",
+    "visual": "a river branching around a tapered stone embankment at Dujiangyan"
+  },
+  "after": {
+    "title": "A 2,200-year-old river splitter sends more water to the fields in drought",
+    "body": "In the third century BCE, Li Bing began Dujiangyan in what is now Sichuan. Instead of a dam, a pointed levee called the Fish Mouth splits the Min River in two. Its shape sends about 60 percent of the flow towards the fields in the dry season, but only about 40 percent in floods.",
+    "takeaway": "It still waters the Chengdu Plain today: about 680,000 hectares of farmland in a 2004 estimate.",
+    "source": "UNESCO World Heritage Centre; Journal of Hydro-environment Research (2009); Travel China",
+    "visual": "a pointed stone levee shaped like a fish head parting a blue river into a narrow deep channel and a wide shallow one, green rice fields beyond, morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the dry season, about how much of the Min River does Dujiangyan's Fish Mouth levee send towards the fields?",
+    "options": [
+      "About 60 percent",
+      "About 10 percent",
+      "All of it, behind a dam"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now explains how the split works: the Fish Mouth levee sends the fields more of the river in drought and less in floods. The takeaway now says the system still waters about 680,000 hectares. The 60/40 figure comes from China's official tourism site and Wikipedia, not a peer-reviewed source, and the journal name in the source line should be checked before publishing.",
+  "evidence": [
+    {
+      "claim": "The Fish Mouth levee sends about 60 percent of the flow towards the fields in the dry season and about 40 percent in floods",
+      "source": "Travel China (China's official tourism site)",
+      "url": "https://www.travelchina.org.cn/en/article/DJSNZlDhUmV4",
+      "quote": "In dry seasons, 60% of the river's flow is directed into the inner channel for irrigation, while during floods, 60% is diverted to the outer channel"
+    },
+    {
+      "claim": "The levee splits the river into a deep, narrow channel and a wide, shallow one, carrying about 60 percent into irrigation in the dry season and 40 percent in floods",
+      "source": "Wikipedia, Dujiangyan",
+      "url": "https://en.wikipedia.org/wiki/Dujiangyan",
+      "quote": "the inner stream carries approximately 60% of the river's flow into the irrigation system during dry season. While during flood, this amount decreases to 40%"
+    },
+    {
+      "claim": "It still waters the Chengdu Plain today",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1001/documents/",
+      "quote": "This system still controls the waters of the Minjiang River and distributes it to the fertile farmland of the Chengdu plains."
+    },
+    {
+      "claim": "About 680,000 hectares of farmland in a 2004 estimate",
+      "source": "Dujiangyan Irrigation System, a world cultural heritage corresponding to concepts of modern hydraulic science (ScienceDirect, 2009)",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1570644309000719",
+      "quote": "based on actual irrigation area of 0.68 million ha at present (Sun, 2004)"
+    },
+    {
+      "claim": "The system is about 2,200 years old",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/dujiangyan-water-releasing-festival-was-successfully-held",
+      "quote": "2024 marks the 2280th anniversary of Dujiangyan Irrigation System."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 10314,
+    "cacheRead": 83215,
+    "output": 4481,
+    "searches": 2,
+    "usd": 0.1958
+  }
+}

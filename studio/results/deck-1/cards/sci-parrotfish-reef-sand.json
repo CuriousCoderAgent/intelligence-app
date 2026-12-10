@@ -1,0 +1,60 @@
+{
+  "id": "sci-parrotfish-reef-sand",
+  "topic": "sci",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Some reef sand has passed through a parrotfish",
+    "body": "Parrotfish scrape algae from rock and dead coral. When their guts grind the calcium carbonate they swallow with it, the material passes out as fine grains that can contribute to nearby sand.",
+    "takeaway": "The sand near a reef can come from an animal feeding, as well as from rock worn by waves.",
+    "source": "NOAA Ocean Service, How Does Sand Form?",
+    "visual": "a parrotfish scraping a reef above a patch of pale sand"
+  },
+  "after": {
+    "title": "Parrotfish made most of the new sand on a Maldives island's reef",
+    "body": "Parrotfish scrape algae from rock and dead coral, grind the calcium carbonate they swallow, and pass it out as fine grains. A 2015 study at Vakkaru in the Maldives found they made more than 85 per cent of the new sand-grade sediment on the outer reef flat each year.",
+    "takeaway": "Low reef islands like Vakkaru are built from that sand, so part of the ground underfoot was once fish food.",
+    "source": "Perry et al., Geology, 2015; NOAA Ocean Service, How Does Sand Form?",
+    "visual": "a large parrotfish biting a coral head, a fine cloud of white grains trailing behind it and settling onto a pale sandbank, sunlight slanting down from the surface above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "At a Maldives reef studied in 2015, about how much of the new sand did parrotfish make?",
+    "options": [
+      "More than 85 per cent",
+      "About 10 per cent",
+      "Almost none"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the hedged title and the number-free body with the main finding of a peer-reviewed 2015 Maldives study: parrotfish produced more than 85 per cent of the new sand on the outer reef flat. I left out the popular per-fish sand figures because sources disagree on them by more than tenfold.",
+  "evidence": [
+    {
+      "claim": "A 2015 study at Vakkaru in the Maldives",
+      "source": "Phys.org, reporting University of Exeter research published in Geology",
+      "url": "https://phys.org/news/2015-04-parrotfish-critical-coral-reef-island.html",
+      "quote": "explored the links between reef ecology and sediment production around the island of Vakkaru in the Maldives"
+    },
+    {
+      "claim": "they made more than 85 per cent of the new sand-grade sediment on the outer reef flat each year",
+      "source": "Perry, Kench, O'Leary, Morgan and Januchowski-Hartley, Geology 43(6), 2015",
+      "url": "https://www.researchgate.net/publication/276132133_Linking_reef_ecology_to_island_building_Parrotfish_identified_as_major_producers_of_island-building_sediment_in_the_Maldives",
+      "quote": "generating >85% of the 5.7 kg m-2 of new sand-grade sediment produced on the outer reef flat each year"
+    },
+    {
+      "claim": "Low reef islands like Vakkaru are built from that sand",
+      "source": "Phys.org, University of Exeter image caption",
+      "url": "https://phys.org/news/2015-04-parrotfish-critical-coral-reef-island.html",
+      "quote": "excrete the rest as sand, which can then be used in island building"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 7107,
+    "cacheRead": 37971,
+    "output": 3069,
+    "searches": 3,
+    "usd": 0.1434
+  }
+}

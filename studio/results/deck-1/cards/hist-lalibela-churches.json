@@ -1,0 +1,72 @@
+{
+  "id": "hist-lalibela-churches",
+  "topic": "hist",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Eleven churches at Lalibela were cut from living rock",
+    "body": "In the Ethiopian highlands, workers carved 11 churches into bedrock at Lalibela. UNESCO describes the medieval complex as a 13th-century New Jerusalem, with churches set below ground level and approached through excavated passages.",
+    "takeaway": "The spaces between the churches took excavation too. Corridors and trenches are part of the design.",
+    "source": "UNESCO World Heritage Centre, Rock-Hewn Churches of Lalibela",
+    "visual": "a cross-shaped stone church seen from above inside a deep square trench"
+  },
+  "after": {
+    "title": "Eleven Ethiopian churches were carved whole from rock below ground",
+    "body": "In the Ethiopian highlands, workers hewed 11 churches from living volcanic rock at Lalibela, each a monolith set below ground level. UNESCO calls it a 13th-century New Jerusalem and credits King Lalibela, who reigned 1181 to 1221; a maze of tunnels links the churches to hermit caves.",
+    "takeaway": "About 800 years on they are still working churches, visited by some 100,000 pilgrims a year.",
+    "source": "UNESCO World Heritage Centre; World Monuments Fund",
+    "visual": "a cross-shaped stone church roof seen from above, sunk in a deep square trench cut into red rock, tiny white-robed pilgrims at the rim, low morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How were the medieval churches at Lalibela in Ethiopia made?",
+    "options": [
+      "Carved whole from rock below ground",
+      "Built from stone blocks on a hilltop",
+      "Assembled from timber and clay"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the surprise: each church is one block of rock, carved where it stands below ground. The body adds UNESCO's details on the king, the volcanic rock and the tunnels. The takeaway now adds a new fact, that the churches still draw about 100,000 pilgrims a year, instead of repeating the excavation point.",
+  "evidence": [
+    {
+      "claim": "Each church is a monolith hewn from living rock",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/18/",
+      "quote": "The churches were not constructed in a traditional way but rather were hewn from the living rock of monolithic blocks."
+    },
+    {
+      "claim": "The churches are credited to King Lalibela, who reigned 1181 to 1221",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/activities/160/",
+      "quote": "King Lalibela (1181-1221) of the Zagwe Dynasty ... The construction of eleven rock-hewn churches is attributed to King Lalibela."
+    },
+    {
+      "claim": "Volcanic rock, and a maze of tunnels linking the churches to hermit caves",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/activities/160/",
+      "quote": "carved from a sloping mass of red volcanic scoria ... interconnected by a maze of tunnels and passages with openings to hermit caves"
+    },
+    {
+      "claim": "Cut about 800 years ago",
+      "source": "World Monuments Fund",
+      "url": "https://www.wmf.org/projects/rock-hewn-churches",
+      "quote": "a unique complex of 11 churches cut out of the living rock some 800 years ago"
+    },
+    {
+      "claim": "Some 100,000 pilgrims visit a year",
+      "source": "World Monuments Fund",
+      "url": "https://www.wmf.org/monuments/rock-hewn-churches",
+      "quote": "Some 100,000 pilgrims flock to the Ethiopian highlands each year to visit Lalibela"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 10085,
+    "cacheRead": 50513,
+    "output": 4674,
+    "searches": 2,
+    "usd": 0.1855
+  }
+}

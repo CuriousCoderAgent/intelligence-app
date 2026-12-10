@@ -1,0 +1,41 @@
+{
+  "id": "space-europa-ocean",
+  "topic": "space",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A moon of Jupiter holds more water than Earth",
+    "body": "Europa is slightly smaller than our Moon, but beneath its shell of ice lies a salty ocean thought to be 60 to 150 km deep. That is about twice the volume of all Earth's oceans. Jupiter's gravity flexes the moon and keeps the water liquid.",
+    "takeaway": "Liquid water, energy and chemistry make it one of the best places to look for life. NASA's Europa Clipper is due there in 2030.",
+    "source": "NASA Europa Clipper mission",
+    "visual": "a cutaway of an icy moon showing a cracked white shell over a deep glowing blue ocean, a giant striped planet behind it"
+  },
+  "after": {
+    "title": "A moon smaller than ours may hold twice the water of all Earth's oceans",
+    "body": "Europa is slightly smaller than our Moon, but beneath its shell of ice lies a salty ocean thought to be 60 to 150 km deep. That is about twice the volume of all Earth's oceans. Jupiter's gravity flexes the moon and keeps the water liquid.",
+    "takeaway": "Liquid water, energy and chemistry make it one of the best places to look for life. NASA's Europa Clipper is due there in 2030.",
+    "source": "NASA Europa Clipper mission",
+    "visual": "a small icy moon cut open to reveal a thin cracked white shell over a thick glowing blue ocean, a huge striped Jupiter filling the background, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Europa's hidden ocean may hold about how much water compared with all of Earth's oceans?",
+    "options": [
+      "About twice as much",
+      "About a tenth as much",
+      "About the same amount"
+    ],
+    "answer": 0
+  },
+  "changes": "The title said Europa holds more water than Earth, but NASA's estimate compares it with Earth's oceans only, so it now says that and keeps 'may' because the ocean's size is an estimate. The body, takeaway and source are unchanged, and the picture now shows how thick the ocean is under the ice.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 369,
+    "cacheWrite": 4622,
+    "cacheRead": 54054,
+    "output": 2627,
+    "searches": 2,
+    "usd": 0.1187
+  }
+}

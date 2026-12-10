@@ -1,0 +1,72 @@
+{
+  "id": "ent-airwallex-vs-stripe",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Stripe began with online checkout; Airwallex began with cross-border transfers",
+    "body": "Stripe's core product accepts payments online, and businesses on Stripe processed $1.9 trillion in 2025. Airwallex started with foreign exchange and multi-currency accounts and added checkout later; its annualised volume was $287 billion in March 2026. In 2018 it turned down a reported $1 billion offer from Stripe.",
+    "takeaway": "Stripe is several times larger and the default for developers. Airwallex competes where a business is international from day one.",
+    "source": "Stripe 2025 annual letter; Airwallex newsroom, June 2026; Sydney Morning Herald, 2021",
+    "visual": "two bridges of different widths spanning the same river, one begun from each bank"
+  },
+  "after": {
+    "title": "Airwallex turned down a 1.2 billion dollar Stripe offer on 2 million in revenue",
+    "body": "In 2018 Stripe, built on online checkout, offered 1.2 billion US dollars for Airwallex, an Australian-founded firm built on currency exchange and multi-currency accounts. Airwallex said no. By March 2026 it handled 287 billion dollars a year in transactions; Stripe processed 1.9 trillion in 2025.",
+    "takeaway": "By June 2026 Airwallex was valued at 11 billion dollars, though Stripe still processes more than six times its volume.",
+    "source": "Jack Zhang to CNBC, February 2026; Stripe 2025 annual letter; Airwallex newsroom, June 2026",
+    "visual": "a small hand calmly pushing a large open briefcase of gold coins back across a desk, a tall stack of coins rising behind the small hand, light from a window at left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How much did Stripe offer to buy Airwallex for in 2018?",
+    "options": [
+      "1.2 billion dollars",
+      "287 million dollars",
+      "11 billion dollars"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the card's most surprising fact, the rejected Stripe offer. The offer is corrected from a reported 1 billion to the 1.2 billion the CEO himself has stated, and Airwallex's 2 million dollar revenue at the time is added. The vague 'default for developers' takeaway is replaced with the verified 11 billion dollar valuation and the size gap between the two companies.",
+  "evidence": [
+    {
+      "claim": "In 2018 Stripe offered 1.2 billion US dollars for Airwallex, and Airwallex said no",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/video/2026/02/22/how-airwallex-turned-a-1-million-investment-into-8-billion.html",
+      "quote": "In 2018, Stripe offered to buy fintech company Airwallex for $1.2 billion. They said no."
+    },
+    {
+      "claim": "Airwallex's revenue was 2 million dollars at the time of the offer",
+      "source": "ChainCatcher, quoting Jack Zhang's post",
+      "url": "https://www.chaincatcher.com/en/article/2227480",
+      "quote": "In 2018, Stripe offered to acquire us for $1.2 billion when our revenue was only $2 million."
+    },
+    {
+      "claim": "Airwallex is Australian-founded",
+      "source": "TNGlobal",
+      "url": "https://technode.global/2026/06/26/airwallex-raises-320-million-series-h-valuation-jumps-to-11b/",
+      "quote": "Airwallex, the Australian-founded financial platform"
+    },
+    {
+      "claim": "By June 2026 Airwallex was valued at 11 billion dollars",
+      "source": "Airwallex newsroom",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
+      "quote": "bringing the company's valuation to $11 billion"
+    },
+    {
+      "claim": "Stripe processes more than six times Airwallex's volume (1.9 trillion versus 287 billion dollars a year)",
+      "source": "Airwallex newsroom; Stripe figures as reported by Cryptonews",
+      "url": "https://cryptonews.net/news/finance/32477000/",
+      "quote": "generated $1.9 trillion in payments in 2025"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 404,
+    "cacheWrite": 7665,
+    "cacheRead": 63326,
+    "output": 4634,
+    "searches": 3,
+    "usd": 0.188
+  }
+}

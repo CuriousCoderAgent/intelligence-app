@@ -1,0 +1,60 @@
+{
+  "id": "soc-south-africa-pension-households",
+  "topic": "soc",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Who got a pension mattered for children in one South African study",
+    "body": "In the early 1990s South Africa expanded its social pension for Black residents. Esther Duflo found that pensions paid to women were associated with better growth measures for girls in their households, an effect not seen for pensions paid to men.",
+    "takeaway": "Money entering a household need not be shared in the same way regardless of who receives it.",
+    "source": "Esther Duflo, World Bank Economic Review (2003)",
+    "visual": "an older woman and a young girl preparing a meal in a South African home"
+  },
+  "after": {
+    "title": "In one South African study, girls grew better when a pension went to a woman",
+    "body": "In the early 1990s South Africa expanded its old-age pension for Black residents; by 1993 it paid about twice the median income per head in rural areas. Esther Duflo found that pensions paid to women were linked to better height and weight for girls in the household. Pensions paid to men showed no such link.",
+    "takeaway": "Duflo read this as evidence that a household does not pool money as one unit, so who receives a cash transfer can shape its effect.",
+    "source": "Esther Duflo, NBER working paper (2000) and World Bank Economic Review (2003)",
+    "visual": "a grandmother in a rural South African kitchen handing a full bowl of food to a small girl, a pension envelope on the table beside her, warm light from an open doorway"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Duflo's South African pension study, which pensions were linked to better growth in girls?",
+    "options": [
+      "Pensions paid to women",
+      "Pensions paid to men",
+      "Pensions paid to either equally"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title to state the finding, with 'in one study' kept. Added two verified details, the pension's size and the height and weight measures, plus Duflo's conclusion that households do not pool income. Left out the standard-deviation effect sizes because they differ between versions of the research.",
+  "evidence": [
+    {
+      "claim": "By 1993 the pension paid about twice the median income per head in rural areas",
+      "source": "Esther Duflo, NBER Working Paper 8061, abstract on SSRN",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=254022",
+      "quote": "In 1993, the benefits were about twice the median income per capita in rural areas."
+    },
+    {
+      "claim": "Pensions paid to women were linked to better height and weight for girls; pensions paid to men showed no such link",
+      "source": "Esther Duflo, NBER Working Paper 8061, abstract on SSRN",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=254022",
+      "quote": "pensions received by women had a large impact on the anthropometric status of girls ... I found no similar effect for pensions received by men."
+    },
+    {
+      "claim": "Duflo read this as evidence that a household does not pool money as one unit",
+      "source": "Esther Duflo, NBER working paper abstract, quoted on Google Books",
+      "url": "https://books.google.com.sa/books/about/Grandmothers_and_Granddaughters_Old_Age.html?id=pwIEkAEACAAJ",
+      "quote": "This suggests that the household does not function as a unitary entity"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 7280,
+    "cacheRead": 50433,
+    "output": 3209,
+    "searches": 2,
+    "usd": 0.142
+  }
+}

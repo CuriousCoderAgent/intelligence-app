@@ -1,0 +1,72 @@
+{
+  "id": "eng-thames-rotating-gates",
+  "topic": "eng",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "London's flood gates rise from the riverbed",
+    "body": "Since 1982, the Thames Barrier has protected London from high tides and storm surges. The 520-metre structure uses 10 movable gates that can be raised to block water coming up the river from the North Sea.",
+    "takeaway": "Leaving the gates down between closures lets boats pass and the tide follow its usual course.",
+    "source": "Institution of Engineering and Technology, Flood Defence",
+    "visual": "a curved steel gate rising between the piers of the Thames Barrier"
+  },
+  "after": {
+    "title": "The Thames Barrier's main gates weigh 3,300 tonnes and lie on the riverbed",
+    "body": "Since 1982, the Thames Barrier has protected London from high tides and storm surges. Its four main gates each weigh 3,300 tonnes and lie flat on the riverbed while open. To close, they rotate upwards until each stands as high as a five-storey building and as wide as the opening of Tower Bridge.",
+    "takeaway": "The barrier was prompted by the North Sea flood of 1953, which killed over 2,500 people across four countries.",
+    "source": "Environment Agency, GOV.UK; Institution of Engineering and Technology, E&T, May 2024",
+    "visual": "a huge curved steel gate swinging up out of dark river water between two steel-roofed concrete piers, a small tugboat beside it for scale, low dawn light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where do the Thames Barrier's main gates sit while the barrier is open?",
+    "options": [
+      "Flat on the riverbed",
+      "Hanging above the river from a bridge",
+      "Stored in sheds on the riverbank"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body described the barrier but missed its surprise: the 3,300-tonne main gates lie on the riverbed and rotate up to the height of a five-storey building. The new takeaway explains why the barrier was built (the deadly 1953 flood), instead of restating how the gates work. The title and body only say this about the four main gates, because the other four gates are a different type.",
+  "evidence": [
+    {
+      "claim": "Each of the four main gates weighs 3,300 tonnes",
+      "source": "GOV.UK (Environment Agency press release)",
+      "url": "https://www.gov.uk/government/news/thames-barrier-visit-for-climate-change-secretary-on-world-environment-day",
+      "quote": "Each main gate weighs 3,300 tonnes."
+    },
+    {
+      "claim": "When raised, each main gate stands as high as a five-storey building and as wide as the opening of Tower Bridge",
+      "source": "GOV.UK (Environment Agency press release)",
+      "url": "https://www.gov.uk/government/news/thames-barrier-visit-for-climate-change-secretary-on-world-environment-day",
+      "quote": "When raised, the main gates stand as high as a 5-storey building and as wide as the opening of Tower Bridge."
+    },
+    {
+      "claim": "There are four main gates, and while the barrier is open they lie flat on the riverbed",
+      "source": "Designing Buildings Wiki",
+      "url": "https://www.designingbuildings.co.uk/wiki/Thames_barrier",
+      "quote": "When open, the gates lie flat on the river floor, the Thames flows freely and ships are able to pass through."
+    },
+    {
+      "claim": "The gates rotate upwards to close the river",
+      "source": "Britannica Students",
+      "url": "https://kids.britannica.com/students/assembly/view/106713",
+      "quote": "Six of the gates lie in a recessed chamber in the riverbed when the barrier is fully open"
+    },
+    {
+      "claim": "The barrier was prompted by the North Sea flood of 1953, which killed over 2,500 people across four countries",
+      "source": "Institution of Engineering and Technology, E&T, May 2024",
+      "url": "https://eandt.theiet.org/2024/05/09/thames-barrier-hits-40-officials-say-it-will-need-adaptations-rising-sea-levels",
+      "quote": "spurred by the North Sea flood of 1953, which killed over 2,500 people across four countries."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 16436,
+    "cacheRead": 64143,
+    "output": 4580,
+    "searches": 2,
+    "usd": 0.2207
+  }
+}

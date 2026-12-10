@@ -1,0 +1,41 @@
+{
+  "id": "math-hanoi-doubling-moves",
+  "topic": "math",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "One extra Hanoi disc more than doubles the work",
+    "body": "In the three-peg Tower of Hanoi, a larger disc cannot sit on a smaller one. With three discs the shortest solution takes seven moves. With four discs it takes 15, because the smaller stack must be moved twice around the largest disc's one move.",
+    "takeaway": "A simple change in input can make a problem grow exponentially.",
+    "source": "Wolfram MathWorld, Tower of Hanoi",
+    "visual": "a short stack of graduated wooden discs on one of three pegs"
+  },
+  "after": {
+    "title": "A 20-disc Tower of Hanoi needs more than a million moves",
+    "body": "In the three-peg Tower of Hanoi, a larger disc cannot sit on a smaller one. With three discs the shortest solution takes seven moves. With four discs it takes 15, because the smaller stack must be moved twice around the largest disc's one move.",
+    "takeaway": "Each extra disc doubles the count and adds one, so 10 discs need at least 1,023 moves and 20 discs need 1,048,575.",
+    "source": "Wolfram MathWorld, Tower of Hanoi",
+    "visual": "a towering stack of twenty thin graduated wooden discs on the left of three pegs, two empty pegs beside it, a tiny figure at its foot carrying the top disc, warm light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "At minimum, about how many moves does a 20-disc Tower of Hanoi take?",
+    "options": [
+      "More than a million",
+      "About 40",
+      "About 400"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label and the takeaway was abstract. Both now give the striking number that follows from the rule already in the body: double and add one, so 20 discs need 1,048,575 moves. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 315,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2080,
+    "searches": 0,
+    "usd": 0.046
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sci-helium-on-sun",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Helium was found on the Sun before it was found on Earth",
+    "body": "During a solar eclipse in 1868, astronomers saw a yellow line in the Sun's spectrum that matched no known element. The new element was named after helios, the Greek word for the Sun. It was not isolated on Earth until 1895.",
+    "takeaway": "Light carries a fingerprint of whatever produced it. That is how we know what distant stars are made of.",
+    "source": "Royal Society of Chemistry",
+    "visual": "a Victorian astronomer at a brass telescope during an eclipse, a band of rainbow light with one bright yellow line beside him"
+  },
+  "after": {
+    "title": "Helium was found on the Sun before it was found on Earth",
+    "body": "During a solar eclipse in 1868, astronomers saw a yellow line in the Sun's spectrum that matched no known element. The new element was named after helios, the Greek word for the Sun. It was not isolated on Earth until 1895.",
+    "takeaway": "Light carries a fingerprint of whatever produced it. That is how we know what distant stars are made of.",
+    "source": "Royal Society of Chemistry",
+    "visual": "a brass telescope aimed at a darkened, eclipsed Sun ringed by a glowing corona, its light fanning through a glass prism into a rainbow band with one bright yellow line, light coming from the upper left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Where was helium first detected?",
+    "options": [
+      "In the light from the Sun",
+      "In a natural gas well",
+      "In the air at sea level"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title, body, takeaway and source alone because the card already leads with a concrete surprise, backs it with dates and the name's origin, and the takeaway adds a real use. I only rewrote the visual so it centres on the mysterious yellow line rather than on the astronomer.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 332,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1343,
+    "searches": 0,
+    "usd": 0.0313
+  }
+}

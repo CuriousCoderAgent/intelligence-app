@@ -1,0 +1,41 @@
+{
+  "id": "eng-three-gorges-dam",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A dam holds enough water to slow the Earth's spin",
+    "body": "China's Three Gorges Dam is the world's largest power station, with a capacity of 22,500 megawatts. Its reservoir holds about 39 cubic kilometres of water. A NASA scientist calculated that raising that mass lengthens the day by 0.06 millionths of a second.",
+    "takeaway": "The effect is far too small to notice, but it shows the scale. Building the dam also displaced about 1.3 million people.",
+    "source": "NASA Jet Propulsion Laboratory; China Three Gorges Corporation",
+    "visual": "an immense concrete dam spanning a misty river gorge with white water pouring from its spillways"
+  },
+  "after": {
+    "title": "China's Three Gorges Dam holds enough water to lengthen Earth's day",
+    "body": "China's Three Gorges Dam is the world's largest power station, with a capacity of 22,500 megawatts. Its reservoir holds about 39 cubic kilometres of water. A NASA scientist calculated that raising that mass lengthens the day by 0.06 millionths of a second.",
+    "takeaway": "Moving mass away from Earth's axis slows its spin, just as a spinning skater slows down by stretching out her arms.",
+    "source": "NASA Jet Propulsion Laboratory; China Three Gorges Corporation",
+    "visual": "a vast concrete dam holding back a deep green reservoir in a river gorge, set on the curve of a slowly turning Earth seen from space, with sunlight coming from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "According to a NASA scientist's calculation, what does the Three Gorges Dam's reservoir do to Earth?",
+    "options": [
+      "Lengthens the day by a tiny fraction of a second",
+      "Shortens the day by about one second",
+      "Tilts Earth's axis by several degrees"
+    ],
+    "answer": 0
+  },
+  "changes": "I made the title name the dam and its concrete effect, a longer day. I replaced the filler takeaway and the unrelated displacement fact with the physics that explains the surprise. Body and source are unchanged, since searches confirmed their figures.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 367,
+    "cacheWrite": 5286,
+    "cacheRead": 34504,
+    "output": 2656,
+    "searches": 2,
+    "usd": 0.1148
+  }
+}

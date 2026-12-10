@@ -1,0 +1,60 @@
+{
+  "id": "geo-mid-ocean-ridge-length",
+  "topic": "geo",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "The longest mountain chain lies mostly beneath the sea",
+    "body": "The mid-ocean ridge system extends for nearly 65,000 km across Earth's oceans. More than 90% lies underwater, where it traces the boundaries at which tectonic plates pull apart.",
+    "takeaway": "Maps of dry land miss a mountain system that links several ocean basins.",
+    "source": "NOAA Ocean Exploration, What Is a Mid-Ocean Ridge?",
+    "visual": "a long chain of jagged peaks rising from a dark ocean floor"
+  },
+  "after": {
+    "title": "Earth's longest mountain range is more than 90 per cent underwater",
+    "body": "The mid-ocean ridge, a nearly continuous range of underwater volcanoes, stretches nearly 65,000 km around the globe like the seams on a baseball. More than 90 per cent of it lies in the deep ocean, along the boundaries where tectonic plates pull apart.",
+    "takeaway": "The ridge is where new ocean floor is made: as the plates spread apart, fresh seabed forms along its length.",
+    "source": "NOAA Ocean Exploration, What Is a Mid-Ocean Ridge?",
+    "visual": "a cutaway of the deep ocean with a long volcanic ridge running across the dark sea floor, a glowing red seam along its crest, faint blue light filtering down from the distant surface"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly how much of the mid-ocean ridge, Earth's longest mountain range, lies underwater?",
+    "options": [
+      "More than 90 per cent",
+      "About half",
+      "About a quarter"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now gives the exact share underwater. The body says what the ridge is made of and adds NOAA's baseball-seam comparison. The weak takeaway is replaced with a verified second fact: the ridge is where new ocean floor forms.",
+  "evidence": [
+    {
+      "claim": "The mid-ocean ridge is a nearly continuous range of underwater volcanoes that wraps around the globe like the seams on a baseball.",
+      "source": "NOAA Ocean Exploration",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/mid-ocean-ridge/",
+      "quote": "a continuous range of underwater volcanoes that wraps around the globe like seams on a baseball"
+    },
+    {
+      "claim": "New ocean floor is made along the ridge as the plates spread apart.",
+      "source": "NOAA Ocean Exploration",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/mid-ocean-ridge/",
+      "quote": "divergent plate boundaries, where new ocean floor is created as the Earth's tectonic plates spread apart"
+    },
+    {
+      "claim": "It is Earth's longest mountain range and more than 90 per cent of it is underwater.",
+      "source": "NOAA Ocean Exploration",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/mid-ocean-ridge/",
+      "quote": "the most extensive chain of mountains on Earth... more than 90 percent of the mountain range lying underwater"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 322,
+    "cacheWrite": 2602,
+    "cacheRead": 24677,
+    "output": 2789,
+    "searches": 2,
+    "usd": 0.0999
+  }
+}

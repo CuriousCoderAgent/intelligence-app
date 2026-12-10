@@ -1,0 +1,72 @@
+{
+  "id": "econ-earned-income-tax-credit-entry",
+  "topic": "econ",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "A US tax credit expansion drew more single mothers into work",
+    "body": "A study of the 1986 US tax reform compared single women with and without children. After the reform expanded the Earned Income Tax Credit, participation in paid work rose among single mothers relative to the comparison group.",
+    "takeaway": "A policy can affect the decision to start working differently from the number of hours people already work.",
+    "source": "Eissa and Liebman, Quarterly Journal of Economics (1996)",
+    "visual": "a plain payslip turned face down beside a time clock"
+  },
+  "after": {
+    "title": "A US tax credit for earners drew more single mothers into paid work",
+    "body": "The Earned Income Tax Credit gives low-income Americans a tax credit only if they earn. After the 1986 reform enlarged it, single women with children raised their work participation by up to 2.8 percentage points between 1984-86 and 1988-90, relative to single women without children.",
+    "takeaway": "Mothers already in work did not change their hours. Later studies agree: the credit mainly shifts whether people work, not how long.",
+    "source": "Eissa and Liebman, Quarterly Journal of Economics (1996)",
+    "visual": "a single mother stepping through an open office door from a dim hallway into warm morning light, a small child's drawing pinned beside the door"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "After the 1986 US tax credit expansion, what changed for single mothers already in work?",
+    "options": [
+      "Their hours did not change",
+      "They worked many more hours",
+      "They mostly left their jobs"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the study's headline figure (up to 2.8 percentage points, 1984-86 versus 1988-90) and a short explanation of what the credit is. Replaced the abstract takeaway with the paper's finding of no change in hours for mothers already working, which later research also supports.",
+  "evidence": [
+    {
+      "claim": "Single women with children raised their work participation by up to 2.8 percentage points between 1984-86 and 1988-90, relative to single women without children",
+      "source": "Eissa and Liebman, Quarterly Journal of Economics (1996), abstract via Google Scholar",
+      "url": "https://scholar.google.com/scholar_lookup?hl=en&volume=111&publication_year=1996&pages=605-37&author=+Eissa%2C+Nadaauthor%3D+Jeffrey+B.+Liebman+.&title=Labor+supply+response+to+the+earned+income+tax+credit",
+      "quote": "single women with children increased their relative labor force participation by up to 2.8 percentage points"
+    },
+    {
+      "claim": "The comparison group was single women without children",
+      "source": "Eissa and Liebman, NBER Working Paper 5158 (SSRN abstract)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=225222",
+      "quote": "predicted to have had no effect on another group, single women without children"
+    },
+    {
+      "claim": "Mothers already in work did not change their hours",
+      "source": "Eissa and Liebman, NBER Working Paper 5158 (SSRN abstract)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=225222",
+      "quote": "We find no effect of the EITC expansion on the hours of work of single women with children who were already in the labor force"
+    },
+    {
+      "claim": "Later studies agree the credit mainly shifts whether people work, not how long",
+      "source": "Nada Eissa and Hilary Hoynes, Behavioral Responses to Taxes: Lessons from the EITC and Labor Supply, NBER",
+      "url": "https://ideas.repec.org/h/nbr/nberch/0063.html",
+      "quote": "labor supply responses are concentrated along the extensive (entry) margin, rather than the intensive (hours worked) margin"
+    },
+    {
+      "claim": "The credit goes only to people who earn",
+      "source": "Nada Eissa and Hilary Hoynes, Behavioral Responses to Taxes: Lessons from the EITC and Labor Supply, NBER",
+      "url": "https://ideas.repec.org/h/nbr/nberch/0063.html",
+      "quote": "explicit goal to use the tax system to encourage and support those who choose to work"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 316,
+    "cacheWrite": 5378,
+    "cacheRead": 45727,
+    "output": 3823,
+    "searches": 2,
+    "usd": 0.1429
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "geo-wadden-intertidal-flats",
+  "topic": "geo",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "The Wadden Sea exposes vast mudflats at low tide",
+    "body": "The Wadden Sea World Heritage property covers about 11,400 square kilometres along the coasts of Denmark, Germany and the Netherlands. Much of the landscape alternates between shallow water and exposed sand or mud as the tide moves.",
+    "takeaway": "For migrating shorebirds, the receding tide opens a feeding ground that disappears twice a day in many places.",
+    "source": "UNESCO World Heritage Centre, Wadden Sea",
+    "visual": "shallow channels winding across broad tidal flats beneath wheeling shorebirds"
+  },
+  "after": {
+    "title": "The Wadden Sea is the world's largest unbroken stretch of tidal flats",
+    "body": "The Wadden Sea, along the coasts of Denmark, Germany and the Netherlands, is the largest unbroken system of intertidal sand and mud flats in the world. Its World Heritage property covers about 11,400 square kilometres, much of it shallow water at high tide and open sand or mud at low tide.",
+    "takeaway": "An average of 10 to 12 million migrating birds pass through each year to feed on the exposed flats, with up to 6.1 million present at once.",
+    "source": "UNESCO World Heritage Centre, Wadden Sea",
+    "visual": "A vast, glistening mudflat at low tide with silver channels winding to a distant sea, a dense flock of thousands of shorebirds feeding across it, low sun from the left casting long shadows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What world record does the Wadden Sea hold?",
+    "options": [
+      "Largest unbroken system of tidal sand and mud flats",
+      "Highest tidal range on Earth",
+      "Largest coral reef in Europe"
+    ],
+    "answer": 0
+  },
+  "changes": "The title only described the place, so it now leads with UNESCO's world record: the largest unbroken system of tidal sand and mud flats. The general line about birds is replaced with UNESCO's figures of 10 to 12 million birds a year and up to 6.1 million at once. The area figure, the countries and the source are unchanged.",
+  "evidence": [
+    {
+      "claim": "The Wadden Sea is the largest unbroken system of intertidal sand and mud flats in the world.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1314/",
+      "quote": "The Wadden Sea is the largest unbroken system of intertidal sand and mud flats in the world."
+    },
+    {
+      "claim": "An average of 10 to 12 million migrating birds pass through each year, with up to 6.1 million present at once.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1314/",
+      "quote": "Up to 6.1 million birds can be present at the same time, and an average of 10-12 million each year pass through the property."
+    },
+    {
+      "claim": "The birds are migrating.",
+      "source": "UNEP/AEWA",
+      "url": "https://www.unep-aewa.org/news/wadden-sea-day-celebrating-one-better-functioning-flyway-networks-world",
+      "quote": "on average 10 to 12 million birds use the Wadden Sea each year on migration"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 352,
+    "cacheWrite": 3989,
+    "cacheRead": 55543,
+    "output": 2983,
+    "searches": 2,
+    "usd": 0.1232
+  }
+}

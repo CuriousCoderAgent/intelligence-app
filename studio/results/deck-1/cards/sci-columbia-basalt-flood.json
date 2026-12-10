@@ -1,0 +1,66 @@
+{
+  "id": "sci-columbia-basalt-flood",
+  "topic": "sci",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Most Columbia River basalt erupted over 2.5 million years",
+    "body": "The Columbia River Basalt Group records a series of lava flows in what is now the northwestern United States. Most accumulated between about 17 and 14.5 million years ago, laying one broad sheet of lava over another.",
+    "takeaway": "A stack of rock layers can distinguish a long series of eruptions from one enormous event.",
+    "source": "US Geological Survey, Columbia River Basalt Group",
+    "visual": "a canyon wall exposing a thick stack of dark basalt layers"
+  },
+  "after": {
+    "title": "Lava from eruptions in Idaho once flowed all the way to the Pacific",
+    "body": "The Columbia River Basalt Group is about 300 lava flows that poured from fissures in the northwestern United States, most between about 17 and 14.5 million years ago. Some of the largest crossed the Cascade volcanic arc to the Pacific; one, the Pomona flow, travelled about 600 km from Idaho.",
+    "takeaway": "Together the flows hold an estimated 210,000 cubic kilometres of basalt, spread over more than 210,000 square kilometres.",
+    "source": "US Geological Survey, Columbia River Basalt Group studies; Oregon State University, Volcano World",
+    "visual": "a glowing ribbon of lava running down a wide valley and meeting ocean waves on a forested coast, steam rising where they touch, lit from the lava itself under a dusk sky"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How far did the largest Columbia River basalt lava flows travel?",
+    "options": [
+      "All the way to the Pacific Ocean",
+      "About 5 km from their vents",
+      "Across the Rocky Mountains to the Great Plains"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a date range and the takeaway was abstract. I kept the central fact (a series of flows, mostly 17 to 14.5 million years ago) and built the card around the checked fact that some flows reached the Pacific, one of them about 600 km from Idaho. The takeaway now gives the USGS volume and area.",
+  "evidence": [
+    {
+      "claim": "Some of the largest flows crossed the Cascade volcanic arc to the Pacific",
+      "source": "US Geological Survey, Oregon Water Science Center",
+      "url": "https://www.usgs.gov/centers/or-water/science/columbia-river-basalt-stratigraphy-pacific-northwest",
+      "quote": "Some of the more voluminous flows followed the ancestral Columbia River across the Cascade arc, Puget-Willamette trough, and the Coast Range to the Pacific Ocean."
+    },
+    {
+      "claim": "The Pomona flow travelled about 600 km from Idaho to the Pacific",
+      "source": "Oregon State University, Volcano World",
+      "url": "https://volcano.oregonstate.edu/volcano",
+      "quote": "The Pomona flow traveled from west-central Idaho to the Pacific (600 km)"
+    },
+    {
+      "claim": "The group is about 300 lava flows",
+      "source": "The Columbia River Basalt Group: From the gorge to the sea (Geological Society of America field guide)",
+      "url": "https://www.researchgate.net/publication/290845765_The_Columbia_River_Basalt_Group-From_the_gorge_to_the_sea",
+      "quote": "About 300 individual lava flows have been identified on the Columbia Plateau"
+    },
+    {
+      "claim": "An estimated 210,000 cubic kilometres of basalt over more than 210,000 square kilometres",
+      "source": "US Geological Survey, Scientific Investigations Report 2017-5022-N",
+      "url": "https://pubs.usgs.gov/sir/2017/5022/n/sir20175022n.pdf",
+      "quote": "covers an area of more than 210,000 km2 with an estimated volume of 210,000 km3"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 324,
+    "cacheWrite": 7497,
+    "cacheRead": 57075,
+    "output": 4155,
+    "searches": 1,
+    "usd": 0.1547
+  }
+}

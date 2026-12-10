@@ -1,0 +1,78 @@
+{
+  "id": "tech-jacquard-loom-cards",
+  "topic": "tech",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Punched paper cards once controlled woven patterns",
+    "body": "A Jacquard loom uses a chain of punched cards to control which threads rise for each pass across the loom. A hole or solid spot changes which threads the mechanism lifts.",
+    "takeaway": "Changing the set of cards lets the same machine weave a different pattern.",
+    "source": "Computer History Museum, Jacquard Loom and Punched Cards",
+    "visual": "a chain of punched loom cards curling above taut threads"
+  },
+  "after": {
+    "title": "One woven silk portrait of Jacquard needed about 24,000 punched cards",
+    "body": "In Lyon in 1801, Joseph Marie Jacquard demonstrated a loom steered by a chain of punched cards: the holes decided which lengthwise warp threads rose for each pass of the shuttle, so unskilled workers could weave complex silk patterns. An 1839 portrait of Jacquard woven this way took about 24,000 cards.",
+    "takeaway": "Charles Babbage owned a copy of that portrait and planned to feed punched cards into his Analytical Engine, a design for a programmable computer.",
+    "source": "Computer History Museum; Science History Institute; Britannica, Jacquard loom",
+    "visual": "a silk portrait of a seated man emerging on a wooden loom, a towering chain of punched cards looping down beside it, warm light from a workshop window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many punched cards did the 1839 woven silk portrait of Jacquard need?",
+    "options": [
+      "About 24,000",
+      "About 240",
+      "About 2 million"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only explained how the cards work. I kept that mechanism and added verified details: the 1801 demonstration in Lyon, the 1839 silk portrait that took about 24,000 cards, and Babbage's use of punched cards for his Analytical Engine. The title now leads with the 24,000 cards.",
+  "evidence": [
+    {
+      "claim": "In Lyon in 1801, Jacquard demonstrated a loom that let unskilled workers weave complex silk patterns",
+      "source": "Computer History Museum",
+      "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+      "quote": "demonstrated in 1801 a loom that enabled unskilled workers to weave complex patterns in silk"
+    },
+    {
+      "claim": "Holes in the cards decided which warp threads rose for each pass of the shuttle",
+      "source": "Computer History Museum",
+      "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+      "quote": "cards punched with holes that determine which cords of the fabric warp should be raised for each pass of the shuttle"
+    },
+    {
+      "claim": "An 1839 silk portrait of Jacquard took about 24,000 punched cards",
+      "source": "Science History Institute",
+      "url": "https://sciencehistory.pastperfectonline.com/Webobject/4AE91F8E-7256-42C5-94F5-462146177500",
+      "quote": "produced on a Jacquard loom using over 24,000 punched cards"
+    },
+    {
+      "claim": "The portrait dates from 1839",
+      "source": "Computer History Museum",
+      "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+      "quote": "Silk Jacquard portrait woven with 24,000 punched cards (1839)"
+    },
+    {
+      "claim": "Charles Babbage owned a copy of the portrait",
+      "source": "Science History Institute",
+      "url": "https://sciencehistory.pastperfectonline.com/Webobject/4AE91F8E-7256-42C5-94F5-462146177500",
+      "quote": "Another copy of this portrait was owned by the polymath and early computer engineer Charles Babbage"
+    },
+    {
+      "claim": "Babbage planned to use punched cards in his Analytical Engine, a design for a computer",
+      "source": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/technology/Jacquard-loom",
+      "quote": "adopted by the English inventor Charles Babbage as an input-output medium for his proposed Analytical Engine"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 301,
+    "cacheWrite": 10329,
+    "cacheRead": 65577,
+    "output": 4338,
+    "searches": 3,
+    "usd": 0.1958
+  }
+}

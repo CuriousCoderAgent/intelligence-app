@@ -1,0 +1,41 @@
+{
+  "id": "sci-seafloor-magnetic-stripes",
+  "topic": "sci",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "The seafloor records flips in Earth's magnetic field",
+    "body": "The last full reversal of Earth's magnetic field was about 780,000 years ago. As lava cools at mid-ocean ridges, magnetic minerals preserve the field's direction, leaving stripes of opposite polarity in older and newer rock.",
+    "takeaway": "The matching stripes on either side of a ridge helped establish that the seafloor spreads.",
+    "source": "US Geological Survey, This Dynamic Earth and Magnetic Reversals FAQ",
+    "visual": "a cutaway of a mid-ocean ridge with mirrored bands in the rock"
+  },
+  "after": {
+    "title": "Earth's magnetic north and south have swapped, and the seafloor recorded it",
+    "body": "The last full reversal of Earth's magnetic field was about 780,000 years ago. As lava cools at mid-ocean ridges, magnetic minerals preserve the field's direction, leaving stripes of opposite polarity in older and newer rock.",
+    "takeaway": "The matching stripes on either side of a ridge helped establish that the seafloor spreads.",
+    "source": "US Geological Survey, This Dynamic Earth and Magnetic Reversals FAQ",
+    "visual": "a cross-section of ocean floor split by a glowing red ridge at the centre, rock on both sides in mirrored dark and pale bands, a small compass needle in each band pointing the opposite way, lit from the magma below"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how long ago did Earth's magnetic field last fully reverse?",
+    "options": [
+      "About 780,000 years ago",
+      "About 7,800 years ago",
+      "About 78 million years ago"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title so it states the surprise (north and south have swapped) instead of naming a topic. I also made the visual brief show compass needles pointing opposite ways in each band. The body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1757,
+    "searches": 0,
+    "usd": 0.0396
+  }
+}

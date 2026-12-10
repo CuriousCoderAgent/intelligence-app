@@ -1,0 +1,72 @@
+{
+  "id": "sci-pumice-raft",
+  "topic": "sci",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A volcanic eruption can send a raft of rock across the sea",
+    "body": "In 1979 a pumice raft was the first sign of an eruption near Metis Shoal in Tonga. Pumice contains many gas pockets, so pieces of the rock can float and gather in a broad layer on the ocean.",
+    "takeaway": "Floating fragments can reveal an underwater eruption before its source is visible.",
+    "source": "US Geological Survey, Volcano Watch: Metis Shoal, Tonga",
+    "visual": "a field of light pumice fragments drifting together on dark ocean water"
+  },
+  "after": {
+    "title": "Floating stone was the first sign of a hidden Tongan volcano in 1979",
+    "body": "In May 1979 rafts of pumice, volcanic rock so full of gas bubbles that it floats, were seen between Tonga and Fiji. They probably came from Metis Shoal, an undersea volcano whose eruption was not seen until June. Some rafts measured about 25 by 45 km.",
+    "takeaway": "The eruption built a small island that waves washed away after several months, while its pumice drifted on to the Solomon Islands.",
+    "source": "Smithsonian Global Volcanism Program; Oregon State University, Volcano World",
+    "visual": "a small boat alone in a vast sheet of pale floating stones that stretches to the horizon, dark sea showing only in thin cracks, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What was the first sign of the 1979 Metis Shoal eruption in Tonga?",
+    "options": [
+      "Rafts of floating pumice",
+      "A tsunami on Tonga's coast",
+      "Ash falling on Fiji"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the surprise: floating rock was spotted before the eruption itself was seen. The body adds verified dates and raft size, the takeaway adds the short-lived island and the drift to the Solomon Islands, and the source line now names where these facts come from (the original USGS citation was not confirmed).",
+  "evidence": [
+    {
+      "claim": "Pumice rafts were seen between Tonga and Fiji in May 1979, probably from Metis Shoal, and the eruption was seen in June.",
+      "source": "Smithsonian Institution, Global Volcanism Program",
+      "url": "https://volcano.si.edu/volcano.cfm?vn=243070",
+      "quote": "Large dacitic pumice rafts were first seen on 10 May 1979 between Tonga and Fiji, probably from Metis Shoal, seen in strong eruption (1.5 km cloud) during 19-20 June."
+    },
+    {
+      "claim": "Some rafts measured about 25 by 45 km.",
+      "source": "Oregon State University, Volcano World",
+      "url": "https://volcano.oregonstate.edu/submarine",
+      "quote": "sending rafts of pumice as large as 15x30 miles (25x45 km) floating to the northwest"
+    },
+    {
+      "claim": "The eruption built a small island that waves washed away after several months.",
+      "source": "Oregon State University, Volcano World",
+      "url": "https://volcano.oregonstate.edu/submarine",
+      "quote": "producing a small island that lasted several months before being washed away"
+    },
+    {
+      "claim": "The pumice drifted on to the Solomon Islands.",
+      "source": "Smithsonian Institution, Global Volcanism Program",
+      "url": "https://volcano.si.edu/volcano.cfm?vn=243070",
+      "quote": "locations and dates of pumice arrivals from Metis Shoal eruption, October-November 1979"
+    },
+    {
+      "claim": "Metis Shoal is an undersea volcano.",
+      "source": "Peer-reviewed paper on the 2019-2020 eruption of Late'iki (Metis Shoal), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9076857/",
+      "quote": "Late'iki is a shallow to emergent submarine volcano (summit currently < 10 m below sea level)"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 7514,
+    "cacheRead": 47843,
+    "output": 3887,
+    "searches": 2,
+    "usd": 0.1558
+  }
+}

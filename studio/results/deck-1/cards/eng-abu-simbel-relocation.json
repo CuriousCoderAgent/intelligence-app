@@ -1,0 +1,60 @@
+{
+  "id": "eng-abu-simbel-relocation",
+  "topic": "eng",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "Egypt moved the temples of Abu Simbel out of the Nile's reach",
+    "body": "A new dam threatened to submerge Egypt's Abu Simbel temples. An international project backed by UNESCO moved them to higher ground, where the reconstructed site opened on 22 September 1968.",
+    "takeaway": "Saving a monument can mean recreating the cliff that once held it as well as moving the stonework.",
+    "source": "UNESCO World Heritage Centre, Working Together: Abu Simbel",
+    "visual": "a colossal seated stone figure at Abu Simbel framed by a sandstone cliff"
+  },
+  "after": {
+    "title": "Abu Simbel's temples were sawn into blocks and rebuilt 65 metres higher",
+    "body": "A new dam's reservoir threatened to drown Egypt's Abu Simbel temples. From 1964 a UNESCO-backed team cut them into blocks of 20 to 30 tonnes and rebuilt them about 200 metres inland and 65 metres higher. The site reopened on 22 September 1968.",
+    "takeaway": "The temples now sit inside an artificial hill built over concrete domes, shaped to mimic the cliff they were carved from.",
+    "source": "UNESCO World Heritage Centre; Atlas Copco project history; Interesting Engineering",
+    "visual": "A colossal seated pharaoh's stone head, cut free along a clean straight seam, hanging from crane cables above a sandstone cliff, blue water rising below, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How much higher were the Abu Simbel temples rebuilt to escape the dam's reservoir?",
+    "options": [
+      "About 65 metres",
+      "About 6 metres",
+      "About 650 metres"
+    ],
+    "answer": 0
+  },
+  "changes": "The title only named a category and the body had no specifics, so I added the block weights and how far the temples moved (65 metres up, about 200 metres inland), and made the cliff takeaway concrete. I ran out of searches before I could open UNESCO's own page, so please check the new numbers against it.",
+  "evidence": [
+    {
+      "claim": "Rebuilt about 200 metres inland and 65 metres higher",
+      "source": "Atlas Copco, Landmark projects: Abu Simbel",
+      "url": "https://www.atlascopco.com/en-eg/history-in-egypt/landmark-projects-abu-simbel",
+      "quote": "The new site was about 200 meters further inland and 65 meters higher up."
+    },
+    {
+      "claim": "From 1964 the temples were cut into blocks of 20 to 30 tonnes",
+      "source": "Atlas Copco, Landmark projects: Abu Simbel",
+      "url": "https://www.atlascopco.com/en-eg/history-in-egypt/landmark-projects-abu-simbel",
+      "quote": "cut into blocks, each weighing between 20 and 30 tons"
+    },
+    {
+      "claim": "The temples sit inside an artificial hill built over concrete domes, shaped to mimic the original cliff",
+      "source": "Interesting Engineering",
+      "url": "https://interestingengineering.com/culture/265000-ton-temple-stone-by-stone",
+      "quote": "reassemble them inside an artificial mountain that would mimic the original cliff"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 10365,
+    "cacheRead": 66165,
+    "output": 4614,
+    "searches": 2,
+    "usd": 0.1919
+  }
+}

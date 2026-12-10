@@ -1,0 +1,60 @@
+{
+  "id": "tech-minitel-telephone-directory",
+  "topic": "tech",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "France offered an electronic phone directory before the Web",
+    "body": "France Telecom's Minitel service began trials in 1981. Subscribers used small terminals over telephone lines to search the directory and reach other services. Some services were charged through the phone bill.",
+    "takeaway": "A familiar telephone network could support public digital services before most homes had internet access.",
+    "source": "Computer History Museum, Minitel and Teletext: Long-Running Successes",
+    "visual": "a small Minitel terminal with an unmarked screen beside a telephone"
+  },
+  "after": {
+    "title": "France lent out free terminals to search the phone book online before the Web",
+    "body": "France Telecom's Minitel service began trials in 1981. Subscribers used small terminals, leased at first for free, over telephone lines to search the directory and reach other services, some charged through the phone bill. The network ran until June 2012.",
+    "takeaway": "In 1999, years after the Web spread, Minitel still counted 9 million terminals and 25 million users in France.",
+    "source": "Computer History Museum; Scientific American, 2011",
+    "visual": "a boxy beige Minitel terminal with a glowing blank screen on a kitchen table, a corded telephone beside it, a fat paper phone book pushed aside, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did French subscribers first get their Minitel terminals?",
+    "options": [
+      "Leased to them for free",
+      "Bought from electronics shops",
+      "Borrowed from public libraries"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title to lead with the surprise: free terminals for an online phone book in the early 1980s. The body now adds that terminals were at first leased free and that the network ran until 2012. The takeaway adds how many people still used it in 1999. All new facts are from Scientific American.",
+  "evidence": [
+    {
+      "claim": "Minitel terminals were leased at first for free",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/degrees-of-freedom/httpblogsscientificamericancomdegrees-of-freedom20110721france-telecom-to-shut-down-a-beloved-precursor-of-the-web/",
+      "quote": "small, custom terminals that were leased to the users, initially for free"
+    },
+    {
+      "claim": "The network ran until June 2012",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/degrees-of-freedom/httpblogsscientificamericancomdegrees-of-freedom20110721france-telecom-to-shut-down-a-beloved-precursor-of-the-web/",
+      "quote": "the service will shut down at the end of June 2012"
+    },
+    {
+      "claim": "In 1999, years after the Web spread, Minitel counted 9 million terminals and 25 million users",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/degrees-of-freedom/httpblogsscientificamericancomdegrees-of-freedom20110721france-telecom-to-shut-down-a-beloved-precursor-of-the-web/",
+      "quote": "in 1999, a full half decade after the widespread introduction of Internet service, counted 9 million terminals and 25 million users"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 307,
+    "cacheWrite": 1885,
+    "cacheRead": 24095,
+    "output": 2256,
+    "searches": 1,
+    "usd": 0.0754
+  }
+}

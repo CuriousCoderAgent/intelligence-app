@@ -1,0 +1,84 @@
+{
+  "id": "eng-sado-two-mining-methods",
+  "topic": "eng",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Sado Island preserves different ways to mine gold without machinery",
+    "body": "On Japan's Sado Island, miners worked loose deposits at Nishimikawa and solid veins in rock in the Aikawa-Tsurushi area. The two landscapes preserve traces of different techniques used before mechanised extraction.",
+    "takeaway": "The form in which ore occurs changes the tools and the layout of the works needed to reach it.",
+    "source": "UNESCO World Heritage Centre, Sado Island Gold Mines (2024)",
+    "visual": "a narrow old mine entrance in wooded volcanic rock on Sado Island"
+  },
+  "after": {
+    "title": "Sado's miners washed gold out with stored water and split a mountain by hand",
+    "body": "On Japan's Sado Island, Edo-period miners worked without machines in two ways. At Nishimikawa, where gold lay in sediment, they released water from artificial reservoirs to wash it out. At Aikawa, they followed a solid vein down from a peak until it split into a V-shaped cleft about 30 metres wide and 74 metres deep.",
+    "takeaway": "In the early 1600s Japan produced about a fifth of the world's gold, and almost half of that came from Sado.",
+    "source": "UNESCO World Heritage Centre (2024); Agency for Cultural Affairs, Japan; Visit Sado",
+    "visual": "A green mountain cut down the middle by a deep V-shaped cleft, a tiny miner with a pick at its floor, a stream of water rushing from a pond on the neighbouring slope, morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did miners at Sado's Aikawa mine leave their mark on the landscape?",
+    "options": [
+      "They split a mountaintop into a deep V-shaped cleft",
+      "They drained a large lake to reach gold on its bed",
+      "They built a stone harbour to ship ore to the mainland"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only named the two mining areas, so I added what was actually done at each: washing gold out of sediment with water from reservoirs, and digging a vein until a mountaintop split open. The title now leads with these, and the takeaway adds Sado's share of world gold output.",
+  "evidence": [
+    {
+      "claim": "Edo-period miners on Sado worked without machines",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1698/",
+      "quote": "illustrative of different unmechanised mining methods implemented during the Edo period (1603-1868)"
+    },
+    {
+      "claim": "Sado's gold was mined by hand",
+      "source": "Government of Japan, Kizuna",
+      "url": "https://www.japan.go.jp/kizuna/2022/06/sado_island_gold_mines.html",
+      "quote": "large quantities of the purest gold in the world were produced entirely by hand"
+    },
+    {
+      "claim": "At Nishimikawa gold lay in sediment and miners used water from artificial reservoirs to extract it",
+      "source": "Government of Japan, Kizuna",
+      "url": "https://www.japan.go.jp/kizuna/2022/06/sado_island_gold_mines.html",
+      "quote": "In Nishimikawa, miners used water flowing from artificial reservoirs to extract the placer gold"
+    },
+    {
+      "claim": "The Nishimikawa method washed gold out with stored water",
+      "source": "Agency for Cultural Affairs, Japan",
+      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/suisenchu/pdf/94010501_01.pdf",
+      "quote": "the \"Onagashi\" method was used to extract gold by washing it away with a flow of artificially stored water"
+    },
+    {
+      "claim": "Miners followed a vein down from a peak until it split into a V-shaped cleft in the Edo period",
+      "source": "Visit Sado",
+      "url": "https://www.visitsado.com/en/spot/detail0098/",
+      "quote": "As the digging went deeper and deeper to extract more gold ore, the mountaintop was split into a V-shape."
+    },
+    {
+      "claim": "The cleft is about 30 metres wide and 74 metres deep",
+      "source": "Visit Sado",
+      "url": "https://www.visitsado.com/en/spot/detail0098/",
+      "quote": "The crack on the summit reaches approximately thirty metres in width and seventy-four metres in depth."
+    },
+    {
+      "claim": "In the early 1600s Japan produced about a fifth of the world's gold, almost half of it from Sado",
+      "source": "Agency for Cultural Affairs, Japan",
+      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/suisenchu/pdf/94010501_01.pdf",
+      "quote": "In the first half of the 17th century, Japan produced about 20% of the world's gold, almost half of which was produced on Sado Island"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 347,
+    "cacheWrite": 10967,
+    "cacheRead": 51369,
+    "output": 4226,
+    "searches": 3,
+    "usd": 0.1913
+  }
+}

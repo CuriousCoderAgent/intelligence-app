@@ -1,0 +1,41 @@
+{
+  "id": "hist-berlin-wall-press-conference",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Berlin Wall opened because of a muddled press conference",
+    "body": "On 9 November 1989 the East German spokesman Günter Schabowski read out new travel rules he had barely seen. Asked when they took effect, he said immediately. They were meant to begin the next day, with paperwork. Thousands went to the checkpoints, and a guard opened the gate.",
+    "takeaway": "Great changes can turn on small accidents, once the pressure behind them is large enough.",
+    "source": "Federal Agency for Civic Education, Germany; Mary Elise Sarotte, The Collapse (2014)",
+    "visual": "a crowd pressing against a floodlit border checkpoint at night, a barrier pole lifting as guards stand aside"
+  },
+  "after": {
+    "title": "The Berlin Wall opened because of a muddled press conference",
+    "body": "On 9 November 1989 the East German spokesman Günter Schabowski read out new travel rules he had barely seen. Asked when they took effect, he said immediately. They were meant to begin the next day, with paperwork. Thousands went to the checkpoints, and a guard opened the gate.",
+    "takeaway": "The regime had planned a controlled start, with paperwork, the next day. One word moved it to that night and left the timing to the crowd.",
+    "source": "Federal Agency for Civic Education, Germany; Mary Elise Sarotte, The Collapse (2014)",
+    "visual": "a dense crowd pressing towards a border checkpoint at night, a striped barrier pole in the centre lifting as guards step aside, white floodlights shining down from tall masts overhead"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "When Schabowski was asked when the new travel rules took effect, what did he say?",
+    "options": [
+      "Immediately",
+      "The next day",
+      "In a month"
+    ],
+    "answer": 0
+  },
+  "changes": "Only the takeaway was rewritten, because it had become an abstract lesson. It now spells out what the body implies: a planned orderly start the next day turned into a crowd-led opening that night. The visual got clearer lighting and a central subject. Title, body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 370,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1997,
+    "searches": 0,
+    "usd": 0.0445
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "gk-ebru-water-marbling",
+  "topic": "gk",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "In Turkish ebru, a pattern is painted on water first",
+    "body": "An ebru artist drops or brushes pigment onto a prepared bath. The colours float and can be shaped on the surface. The artist then lowers a sheet of paper onto the design to take an impression.",
+    "takeaway": "The liquid surface acts as a temporary printing plate that is rebuilt for every sheet.",
+    "source": "UNESCO Intangible Cultural Heritage, Ebru (2014)",
+    "visual": "swirled pigment floating in a shallow tray with paper poised above it"
+  },
+  "after": {
+    "title": "In Turkish ebru, the painting is made on water, then lifted onto paper",
+    "body": "An ebru artist sprinkles earth pigments onto water thickened with gum tragacanth, a plant gum. Each colour is mixed with ox gall, which lets it float and spread instead of sinking, so the colours can be shaped on the surface. A sheet of paper laid on top lifts the design off.",
+    "takeaway": "No design can be repeated exactly, so every sheet is unique, though one vat of thickened water can yield about 600 of them.",
+    "source": "UNESCO Intangible Cultural Heritage, Ebru (2014); Istanbul Tarihi, Ebru in Istanbul",
+    "visual": "a sheet of paper being peeled up from a shallow tray of water, its underside carrying swirled colour while the water below lies almost bare, soft light from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Turkish ebru, where is the pattern made before it reaches the paper?",
+    "options": [
+      "On the surface of thickened water",
+      "On a carved wooden block",
+      "On a heated metal plate"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only described the steps. It now names the two materials that make the technique work (gum tragacanth and ox gall), and the takeaway adds that no design can be repeated while one bath yields about 600 sheets. The title now states the full surprise, and the source line adds Istanbul Tarihi. I could not open UNESCO's own page because the search limit was reached, so the UNESCO details come from sources that quote it.",
+  "evidence": [
+    {
+      "claim": "The bath is water thickened with gum tragacanth",
+      "source": "Wikipedia, List of Intangible Cultural Heritage elements in Turkey (summarising UNESCO element 00644)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Turkey",
+      "quote": "specially prepared dyes on water, concentrated with tragacanth, onto paper"
+    },
+    {
+      "claim": "Gum tragacanth is a plant gum",
+      "source": "Turkish Cultural Foundation, Ebru: The Art of Marbling",
+      "url": "https://turkishculturalfoundation.org/education/files/Ebru_The_Art_of_Marbling.pdf",
+      "quote": "a organic glue formed in the the stem of some plants grown in Turkey, Iran, Afghanistan"
+    },
+    {
+      "claim": "Earth pigments are mixed with ox gall so they float instead of sinking",
+      "source": "Turkish Cultural Foundation, Ebru: The Art of Marbling",
+      "url": "https://turkishculturalfoundation.org/education/files/Ebru_The_Art_of_Marbling.pdf",
+      "quote": "natural dyes from the earth that do not fade in light and are not soluble in water. In order to float these dyes on the surface of the water gall is added"
+    },
+    {
+      "claim": "Ox gall lets the colours spread",
+      "source": "Istanbul Tarihi, Ebru in Istanbul",
+      "url": "https://istanbultarihi.ist/631-ebru-in-istanbul",
+      "quote": "allowing the pigments to spread a certain distance; a sufficient amount of ox gall is added to each pigment"
+    },
+    {
+      "claim": "No design can be repeated exactly, so every sheet is unique",
+      "source": "Istanbul Tarihi, Ebru in Istanbul",
+      "url": "https://istanbultarihi.ist/631-ebru-in-istanbul",
+      "quote": "It is not possible to reproduce an exact copy of a previous ebru design"
+    },
+    {
+      "claim": "One vat of thickened water can yield about 600 sheets",
+      "source": "Istanbul Tarihi, Ebru in Istanbul",
+      "url": "https://istanbultarihi.ist/631-ebru-in-istanbul",
+      "quote": "One ebru vat filled with gum tragacanth water can produce approximately 600 ebru papers"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 9844,
+    "cacheRead": 65127,
+    "output": 4339,
+    "searches": 2,
+    "usd": 0.1834
+  }
+}

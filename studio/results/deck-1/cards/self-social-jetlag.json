@@ -1,0 +1,66 @@
+{
+  "id": "self-social-jetlag",
+  "topic": "self",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "A change of schedule can create jet lag without travel",
+    "body": "In 2006 Marc Wittmann and colleagues used sleep surveys to compare people's sleep timing on work days and free days. They called the difference in the middle of a person's sleep periods social jet lag.",
+    "takeaway": "You can measure the change by comparing the midpoint of sleep on two kinds of day.",
+    "source": "Wittmann et al., Chronobiology International (2006)",
+    "visual": "two bedside clocks sitting on opposite sides of a window blind"
+  },
+  "after": {
+    "title": "A third of people in a big sleep survey had two hours of jet lag without flying",
+    "body": "In 2006 Marc Wittmann and colleagues named social jet lag: the gap between the midpoint of a person's sleep on work days and on free days. In 2012 the same Munich group reported that in their large survey database, 69 per cent had at least one hour of it and a third had two hours or more.",
+    "takeaway": "The 2006 study also found smoking was more common among people with more social jet lag, a correlation rather than proof of cause.",
+    "source": "Wittmann et al., Chronobiology International (2006); Roenneberg et al., Current Biology (2012)",
+    "visual": "A single bed split down the middle: the left half in dark blue pre-dawn light with a ringing blank-faced alarm clock, the right half in warm late-morning sun with the sleeper still curled up"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2012 survey, about what share of people had two hours or more of social jet lag?",
+    "options": [
+      "About a third",
+      "Nine in ten",
+      "One in a hundred"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only defined the term, so I added the 2012 finding on how common it is (two in three had an hour or more, a third had two hours or more) and moved the definition into the body. The title now states that finding, keeping the 'in a big survey' qualifier. The takeaway adds the 2006 smoking correlation, labelled as a correlation.",
+  "evidence": [
+    {
+      "claim": "In 2012 the group reported that in their survey database 69 per cent had at least one hour of social jet lag and a third had two hours or more",
+      "source": "Roenneberg, Allebrandt, Merrow and Vetter, Current Biology 22 (2012)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0960982212003259",
+      "quote": "One-third of the population represented in our database suffers from 2 hr or more of social jetlag, and 69% report at least 1 hr"
+    },
+    {
+      "claim": "The 2006 authors worked at a Munich university",
+      "source": "MEDLINE record for Wittmann et al. 2006",
+      "url": "https://neuro.unboundmedicine.com/medline/citation/16687322/Social_jetlag:_misalignment_of_biological_and_social_time_",
+      "quote": "Generation Research Program, Human Science Center, Ludwig-Maximilian University Munich, Germany."
+    },
+    {
+      "claim": "The 2012 paper was by the same group (Roenneberg co-authored both, at LMU Munich)",
+      "source": "ResearchGate record for Roenneberg et al. 2012",
+      "url": "https://www.researchgate.net/publication/224947690_Social_Jetlag_and_Obesity",
+      "quote": "Till Roenneberg at Ludwig-Maximilians-Universität in Munich"
+    },
+    {
+      "claim": "The 2006 study found smoking was more common among people with more social jet lag",
+      "source": "Wittmann et al., Chronobiology International 23 (2006)",
+      "url": "https://www.academia.edu/32463402/Social_Jetlag_Misalignment_of_Biological_and_Social_Time",
+      "quote": "positive correlations between smoking and social jetlag are even higher than those between smoking and chronotype"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 310,
+    "cacheWrite": 11984,
+    "cacheRead": 62139,
+    "output": 3701,
+    "searches": 3,
+    "usd": 0.19
+  }
+}

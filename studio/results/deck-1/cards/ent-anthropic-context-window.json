@@ -1,0 +1,41 @@
+{
+  "id": "ent-anthropic-context-window",
+  "topic": "ent",
+  "pack": "anthropic.json",
+  "before": {
+    "title": "A context window is how much text a model can take in at one time",
+    "body": "The context window is everything a model can see for one request: the instructions, any documents supplied and the conversation so far. Anthropic's current Claude models accept 1 million tokens, about 555,000 words. Text outside the window does not exist for the model unless a system fetches it back in.",
+    "takeaway": "When a CTO asks whether Claude can read their whole codebase, the precise answer starts with the context window and what fills it.",
+    "source": "Anthropic, Claude Platform documentation, Models overview, December 2026",
+    "visual": "a long paper scroll passing beneath a bright rectangular frame of light on a dark reading table"
+  },
+  "after": {
+    "title": "Current Claude models can take in about 555,000 words in a single request",
+    "body": "The context window is everything a model can see for one request: the instructions, any documents supplied and the conversation so far. Anthropic's current Claude models accept 1 million tokens, about 555,000 words. Text outside the window does not exist for the model unless a system fetches it back in.",
+    "takeaway": "The window is counted in tokens, not words, and instructions and chat history share it, so a large codebase competes with everything else for space.",
+    "source": "Anthropic, Claude Platform documentation, Models overview, December 2026",
+    "visual": "a towering stack of paper pages slotted inside a glowing rectangular frame on a dark desk, a few loose pages drifting outside the frame into shadow, light from within the frame"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how many words can current Claude models take in for one request?",
+    "options": [
+      "About 555,000",
+      "About 5,000",
+      "About 55 million"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a definition, so the new title states the striking number already in the body. The new takeaway gives a practical consequence from the body instead of repeating it, and the new visual shows text inside the window versus text lost outside it. Body and source unchanged; their figures match Anthropic's documentation as other sites report it.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 362,
+    "cacheWrite": 16532,
+    "cacheRead": 57270,
+    "output": 3116,
+    "searches": 3,
+    "usd": 0.1993
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gk-korean-kimjang-sharing",
+  "topic": "gk",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Korea has a season for making and sharing kimchi",
+    "body": "Kimjang takes place in late autumn in South Korea. Families and neighbours work together to prepare and share large batches of kimchi, the seasoned fermented vegetables eaten through the winter.",
+    "takeaway": "Sharing the work helps households prepare a winter supply and passes the techniques to new makers.",
+    "source": "UNESCO Intangible Cultural Heritage, Kimjang (2013)",
+    "visual": "a close view of hands seasoning napa cabbage over a large earthenware bowl"
+  },
+  "after": {
+    "title": "In a 2012 survey, 9 in 10 South Koreans made kimchi or joined a kimjang",
+    "body": "Kimjang is the late-autumn gathering where families and neighbours make and share huge batches of kimchi, the seasoned fermented vegetables eaten through winter. A 2012 government survey found about 90 per cent of Koreans make kimchi themselves or take part.",
+    "takeaway": "Traditionally the finished kimchi was packed into vats stored underground, where it fermented slowly through the cold months.",
+    "source": "UNESCO Intangible Cultural Heritage (2013); Korean Cultural Heritage Administration survey (2012)",
+    "visual": "a ring of neighbours' hands around a mound of salted napa cabbages, earthenware jars half-buried in the frosty soil behind them, low golden autumn sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In a 2012 survey, about what share of Koreans made kimchi themselves or took part in kimjang?",
+    "options": [
+      "About 90 per cent",
+      "About 30 per cent",
+      "About 10 per cent"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the label-style title with the surprising scale of the custom, a verified 2012 survey figure, and added the traditional practice of storing kimchi vats underground as the takeaway. Subject and UNESCO source kept.",
+  "evidence": [
+    {
+      "claim": "A 2012 government survey found about 90 per cent of Koreans make kimchi themselves or take part in kimjang.",
+      "source": "Ministry of Foreign Affairs, Republic of Korea, press release",
+      "url": "https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=313150",
+      "quote": "According to a survey conducted by the Cultural Heritage Administration in February 2012, some 90% of Koreans make Kimchi themselves or participate in Kimjang."
+    },
+    {
+      "claim": "Traditionally the finished kimchi was packed into vats stored underground to ferment.",
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/26636",
+      "quote": "preparing large vats of spiced and fermented cabbage ... before the start of winter and storing the kimchi vats underground for fermentation."
+    },
+    {
+      "claim": "Kimjang was inscribed by UNESCO in 2013 as a tradition of making and sharing kimchi before winter.",
+      "source": "Ministry of Foreign Affairs, Republic of Korea, press release",
+      "url": "https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=313150",
+      "quote": "It symbolizes the spirit of sharing and the communal culture of Koreans in preparing for winter"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 2596,
+    "cacheRead": 44474,
+    "output": 3051,
+    "searches": 3,
+    "usd": 0.1231
+  }
+}

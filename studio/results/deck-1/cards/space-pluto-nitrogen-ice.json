@@ -1,0 +1,84 @@
+{
+  "id": "space-pluto-nitrogen-ice",
+  "topic": "space",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Part of Pluto's bright heart is a plain of nitrogen ice",
+    "body": "New Horizons imaged Pluto's heart-shaped region in 2015. Its western lobe, known as Sputnik Planitia, is a broad basin largely covered in frozen nitrogen.",
+    "takeaway": "The substance that makes up most of Earth's air can form a landscape on a far colder world.",
+    "source": "NASA Science, Frozen: Ice on Earth and Well Beyond",
+    "visual": "a broad pale ice plain with polygonal patches surrounded by dark hills on Pluto"
+  },
+  "after": {
+    "title": "Pluto's heart holds a plain of nitrogen ice that slowly turns itself over",
+    "body": "New Horizons imaged Pluto's heart in 2015. Its western lobe, Sputnik Planitia, is a basin over 1,000 km wide filled with ice, mostly frozen nitrogen, several kilometres deep. Warmed from below, the ice slowly churns in cells 16 to 48 km across.",
+    "takeaway": "New Horizons found no impact craters on it, so its surface is thought to be under 10 million years old in a 4.6-billion-year-old solar system.",
+    "source": "NASA Science, New Horizons team; Trilling, PLOS ONE, 2016; ice sheet study, arXiv, 2021",
+    "visual": "a vast pale ice plain split into rounded polygonal cells with faint swirls rising in each centre, dark jagged hills on the rim, weak distant sunlight from a low black sky"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What is the nitrogen ice in Pluto's Sputnik Planitia doing?",
+    "options": [
+      "Slowly churning and renewing its surface",
+      "Lying still and covered in old craters",
+      "Boiling away into a thick atmosphere"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only said the plain is nitrogen ice, so I added the verified details that make it remarkable: its size and depth, the slowly churning convection cells, and the lack of craters, which points to a young surface. The title and takeaway now lead with these, and the source line names the studies.",
+  "evidence": [
+    {
+      "claim": "Sputnik Planitia is a basin over 1,000 km wide filled with ice several kilometres deep",
+      "source": "New Constraints on Pluto's Sputnik Planitia Ice Sheet from a Coupled Reorientation-Climate Model (arXiv 2109.11479)",
+      "url": "https://arxiv.org/pdf/2109.11479",
+      "quote": "a 1000 km-wide, several km-thick ice sheet made of nitrogen, methane, and carbon monoxide ices"
+    },
+    {
+      "claim": "The ice is mostly frozen nitrogen",
+      "source": "New Constraints on Pluto's Sputnik Planitia Ice Sheet (arXiv 2109.11479)",
+      "url": "https://arxiv.org/pdf/2109.11479",
+      "quote": "suggests that N2 is the dominant species at depth"
+    },
+    {
+      "claim": "Basin size of over 1,000 km (supporting figure)",
+      "source": "Wikipedia, Sputnik Planitia",
+      "url": "https://en.wikipedia.org/wiki/Sputnik_Planitia",
+      "quote": "About 1,400 by 1,200 km (870 by 750 mi) in size"
+    },
+    {
+      "claim": "The ice slowly churns in convection cells 16 to 48 km across",
+      "source": "NASA Science, Pluto's Heart: A Cosmic 'Lava Lamp'",
+      "url": "https://science.nasa.gov/svs/plutos-heart-a-cosmic-lava-lamp-2/",
+      "quote": "churning, convective \"cells\" 10 to 30 miles (16 to 48 kilometers) across"
+    },
+    {
+      "claim": "The ice is warmed from below",
+      "source": "Wikipedia, Sputnik Planitia",
+      "url": "https://en.wikipedia.org/wiki/Sputnik_Planitia",
+      "quote": "ice warmed by heat from the interior welling up in the center of cells"
+    },
+    {
+      "claim": "No impact craters were found and the surface is thought to be under 10 million years old, against a 4.6-billion-year-old solar system",
+      "source": "Trilling, PLOS ONE, 2016 (arXiv 1601.02833); ABC News",
+      "url": "https://arxiv.org/pdf/1601.02833",
+      "quote": "Data from the New Horizons mission to Pluto show no craters on Sputnik Planum down to the detection limit"
+    },
+    {
+      "claim": "Age comparison with the solar system",
+      "source": "ABC News, quoting David Trilling",
+      "url": "https://www.abc.net.au/news/science/2016-01-21/pluto-sputnik-planum-young-surface-new-horizons-ice/7097574",
+      "quote": "which is very young, compared to the 4.6-billion-year age of the solar system"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 13398,
+    "cacheRead": 53872,
+    "output": 4329,
+    "searches": 3,
+    "usd": 0.2065
+  }
+}

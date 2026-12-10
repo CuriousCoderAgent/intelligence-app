@@ -1,0 +1,41 @@
+{
+  "id": "soc-older-adults-children-projection",
+  "topic": "soc",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "The UN projects more older adults than children by 2080",
+    "body": "The United Nations' 2024 population projections put the number of people aged 65 or over at about 2.2 billion by the late 2070s. By around 2080 that group is projected to outnumber children under 18 worldwide.",
+    "takeaway": "Population change is about the balance of age groups as well as the total number of people.",
+    "source": "United Nations, World Population Prospects 2024",
+    "visual": "an older adult and a child walking across a wide neighbourhood square"
+  },
+  "after": {
+    "title": "The UN expects over-65s to outnumber children worldwide by the late 2070s",
+    "body": "The United Nations' 2024 population projections put the number of people aged 65 or over at about 2.2 billion by the late 2070s. By around 2080 that group is projected to outnumber children under 18 worldwide.",
+    "takeaway": "A child born in 2025 would be in their fifties when the world is projected to have more over-65s than under-18s.",
+    "source": "United Nations, World Population Prospects 2024",
+    "visual": "a playground seesaw in a sunny park, its low end weighed down by a row of grey-haired older people while a few small children sit on the raised high end, warm afternoon sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "UN projections say which group will outnumber children under 18 worldwide by the late 2070s?",
+    "options": [
+      "People aged 65 and over",
+      "People aged 18 to 30",
+      "Infants under one year old"
+    ],
+    "answer": 0
+  },
+  "changes": "Body and source are unchanged because they are accurate. The title now names the two groups and the timing, the abstract takeaway is replaced with a timescale readers can picture (simple arithmetic from the body), and the visual shows the balance tipping.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 300,
+    "cacheWrite": 2183,
+    "cacheRead": 25027,
+    "output": 2432,
+    "searches": 1,
+    "usd": 0.0808
+  }
+}

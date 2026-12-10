@@ -1,0 +1,41 @@
+{
+  "id": "geo-caspian-sea",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The world's largest lake is called a sea",
+    "body": "The Caspian Sea covers about 371,000 square km, larger than Germany, and has no outlet to the ocean. Whether it is legally a lake or a sea mattered for decades, because the answer decides how five countries share the oil and gas beneath it.",
+    "takeaway": "In 2018 the five countries agreed to give it a special legal status that is neither.",
+    "source": "Convention on the Legal Status of the Caspian Sea (2018)",
+    "visual": "a vast inland sea seen from orbit ringed by desert and mountains, with tiny oil platforms dotted near one shore"
+  },
+  "after": {
+    "title": "The world's largest lake is called a sea",
+    "body": "The Caspian Sea covers about 371,000 square km, larger than Germany, and has no outlet to the ocean. Whether it is legally a lake or a sea mattered for decades, because the answer decides how five countries share the oil and gas beneath it.",
+    "takeaway": "In 2018 the five countries agreed to give it a special legal status that is neither.",
+    "source": "Convention on the Legal Status of the Caspian Sea (2018)",
+    "visual": "a vast landlocked sea seen from orbit, wholly enclosed by tan desert and dark mountains with no channel to any ocean, tiny oil platforms near one shore, sunlight falling from the west"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Which body of water is the world's largest lake, even though it is called a sea?",
+    "options": [
+      "The Caspian Sea",
+      "Lake Superior",
+      "The Dead Sea"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card unchanged because it is already strong: the title is clear, the body is specific and the takeaway adds the 2018 outcome. I only made the visual show that the sea is completely enclosed by land, which is the card's surprise.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1532,
+    "searches": 0,
+    "usd": 0.0351
+  }
+}

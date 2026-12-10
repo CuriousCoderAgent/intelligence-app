@@ -1,0 +1,66 @@
+{
+  "id": "gk-turkish-coffee-foam",
+  "topic": "gk",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Traditional Turkish coffee is brewed slowly to build foam",
+    "body": "The beans are ground very finely and heated slowly with cold water in a small pot. Sugar may go in before brewing. The coffee is served unfiltered, leaving the fine grounds in the cup.",
+    "takeaway": "Reading shapes left by the grounds is part of the social tradition around the drink.",
+    "source": "UNESCO Intangible Cultural Heritage, Turkish Coffee Culture and Tradition (2013)",
+    "visual": "a small copper coffee pot beside a cup crowned with foam"
+  },
+  "after": {
+    "title": "Turkish coffee is ground finer than espresso and served unfiltered",
+    "body": "The beans are ground to a powder even finer than for Italian espresso, says Osman Serim of the Turkish Coffee Culture and Research Association. They are heated slowly with cold water, and sugar if wanted, in a small pot to build foam, then served in small cups with a glass of water, the grounds settling in the cup.",
+    "takeaway": "The grounds left in the cup have a second life: reading their shapes is part of the social tradition around the drink.",
+    "source": "UNESCO Intangible Cultural Heritage list (2013); UNESCO Courier, Turkish coffee feature",
+    "visual": "a long-handled copper pot over a low blue flame, thick foam swelling to its brim, a small cup and a glass of water beside it, warm light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How finely are the beans for Turkish coffee ground, compared with espresso?",
+    "options": [
+      "Even finer than for espresso",
+      "Coarser than for espresso",
+      "Exactly the same as espresso"
+    ],
+    "answer": 0
+  },
+  "changes": "The title only described the method, so I added a verified comparison from UNESCO's own article: the beans are ground even finer than for espresso. I also added the glass of water served with the cup. The central fact about slow brewing for foam, served unfiltered, is unchanged, and the takeaway now links the fortune reading to the leftover grounds.",
+  "evidence": [
+    {
+      "claim": "The beans are ground to a powder even finer than for Italian espresso, says Osman Serim of the Turkish Coffee Culture and Research Association.",
+      "source": "UNESCO, Turkish coffee, not just a drink but a culture",
+      "url": "https://www.unesco.org/en/articles/turkish-coffee-not-just-drink-culture",
+      "quote": "In Turkish coffee, the beans are ground even thinner than in Italian espresso, Serim says."
+    },
+    {
+      "claim": "Osman Serim is a board member of the Turkish Coffee Culture and Research Association.",
+      "source": "UNESCO, Turkish coffee, not just a drink but a culture",
+      "url": "https://www.unesco.org/en/articles/turkish-coffee-not-just-drink-culture",
+      "quote": "according to Osman Serim, board member of the Turkish Coffee Culture and Research Association."
+    },
+    {
+      "claim": "Heated slowly with cold water and sugar in a small pot to build foam.",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645",
+      "quote": "cold water and sugar are added to a coffee pot and brewed slowly on a stove to produce the desired foam"
+    },
+    {
+      "claim": "Served in small cups with a glass of water.",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645",
+      "quote": "The beverage is served in small cups, accompanied by a glass of water"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 11839,
+    "cacheRead": 70664,
+    "output": 4218,
+    "searches": 2,
+    "usd": 0.1932
+  }
+}

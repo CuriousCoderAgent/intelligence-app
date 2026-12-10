@@ -1,0 +1,51 @@
+{
+  "id": "soc-explanatory-depth",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "You understand a zip less well than you think",
+    "body": "Researchers asked people to rate how well they understood everyday things such as zips, flush toilets and helicopters. Then they asked for a step-by-step explanation. Ratings dropped sharply afterwards. They called it the illusion of explanatory depth.",
+    "takeaway": "Familiarity feels like understanding. Before arguing a strong position, try explaining exactly how the thing works.",
+    "source": "Rozenblit & Keil, Cognitive Science (2002)",
+    "visual": "a giant zip half open, revealing behind its teeth a bewildering maze of tiny gears and levers"
+  },
+  "after": {
+    "title": "You understand a zip less well than you think",
+    "body": "Researchers asked people to rate how well they understood everyday things such as zips, flush toilets and helicopters. Then they asked for a step-by-step explanation. Ratings dropped sharply afterwards. They called it the illusion of explanatory depth.",
+    "takeaway": "The illusion is specific to how things work. People judge their grasp of facts, procedures and story plots far more accurately.",
+    "source": "Rozenblit & Keil, Cognitive Science (2002)",
+    "visual": "A large jacket zip held up under a warm desk lamp shining from the left, above a sheet of paper that holds only a faint, unfinished sketch trailing off into a loose scribble"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "changes": "I kept the title, body and source. I replaced the takeaway because it repeated the body, gave advice, and relied on a political-moderation finding (Fernbach et al. 2013) that failed three preregistered replications. The new takeaway is a second finding from the same paper. I also redrew the visual, since a zip does not contain gears.",
+  "evidence": [
+    {
+      "claim": "The illusion is specific to how things work; people judge their grasp of facts, procedures and story plots far more accurately.",
+      "source": "Rozenblit & Keil, Cognitive Science 26 (2002), abstract, Wiley Online Library",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1207/s15516709cog2605_1",
+      "quote": "The illusion is far stronger for explanatory knowledge than many other kinds of knowledge, such as that for facts, procedures or narratives."
+    },
+    {
+      "claim": "People rate their knowledge of a story plot accurately.",
+      "source": "Yale Alumni Magazine, September/October 2003, quoting Frank Keil",
+      "url": "https://archives.yalealumnimagazine.com/issues/03_09/details.html",
+      "quote": "If we rate our knowledge of, say, the plot of a novel as a 5, that turns out to be an accurate assessment."
+    }
+  ],
+  "drawing": {
+    "characters": 6269,
+    "shapes": 60,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 9651,
+    "cacheWrite": 10781,
+    "cacheRead": 27244,
+    "output": 16909,
+    "searches": 3,
+    "usd": 0.4716
+  }
+}

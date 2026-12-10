@@ -1,0 +1,69 @@
+{
+  "id": "sci-candela-eye-sensitivity",
+  "topic": "sci",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "The candela measures light in a way that accounts for human vision",
+    "body": "The candela measures brightness in a particular direction. Its international definition uses light at 540 terahertz, in the green part of the spectrum where the eye is highly sensitive in bright conditions.",
+    "takeaway": "Two lights with the same physical power can seem to have different brightness if their colours differ.",
+    "source": "US National Institute of Standards and Technology, Candela",
+    "visual": "a narrow green beam and a dimmer red beam emerging from a dark optical bench"
+  },
+  "after": {
+    "title": "The candela is the only SI base unit tied to human eyesight",
+    "body": "The candela measures how bright a light is in one direction. Of the seven base units of the International System of Units, the foundation of the metric system, it is the only one tied to human perception. Its definition rests on green light at 540 terahertz, where the eye is highly sensitive in bright conditions.",
+    "takeaway": "Its name is Latin for candle, and a one-candela light still looks about as bright as an ordinary wax candle.",
+    "source": "US National Institute of Standards and Technology, Candela; BIPM, SI base unit: candela",
+    "visual": "a large stylised human eye looking down on a lit wax candle and a small green lamp glowing with matching brightness on a dark table, light rising from the two flames"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "The old card just defined the unit. I rebuilt the title and body around the verified fact that the candela is the only one of the seven SI base units tied to human perception. The takeaway is now the candle link (name and brightness) and no longer repeats the body, and the visual shows an eye judging a candle against a green lamp.",
+  "evidence": [
+    {
+      "claim": "Of the seven SI base units, the candela is the only one tied to human perception",
+      "source": "US National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/si-redefinition/candela",
+      "quote": "the oddity of the SI, the sole unit that remains tied to human perception"
+    },
+    {
+      "claim": "The candela is one of seven SI base units and the only one related to human physiology",
+      "source": "Saha et al., MAPAN (Springer), Evolution of SI Base Unit Candela",
+      "url": "https://link.springer.com/article/10.1007/s12647-020-00413-1",
+      "quote": "It is the only base unit to be related to the human physiology"
+    },
+    {
+      "claim": "Its definition rests on green light at 540 terahertz",
+      "source": "BIPM",
+      "url": "https://www.bipm.org/en/si-base-units/candela",
+      "quote": "luminous efficacy of monochromatic radiation of frequency 540 x 10^12 Hz"
+    },
+    {
+      "claim": "A one-candela light still looks about as bright as an ordinary wax candle",
+      "source": "US National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/si-redefinition/candela",
+      "quote": "will still appear to the human eye to be as bright as a wax candle of yesteryear"
+    },
+    {
+      "claim": "The name candela is Latin for candle",
+      "source": "Wikipedia, Candela",
+      "url": "https://en.wikipedia.org/wiki/Candela",
+      "quote": "Latin for candle"
+    }
+  ],
+  "drawing": {
+    "characters": 6978,
+    "shapes": 49,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 581,
+    "cacheWrite": 9862,
+    "cacheRead": 54894,
+    "output": 10597,
+    "searches": 4,
+    "usd": 0.3255
+  }
+}

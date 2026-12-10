@@ -1,0 +1,60 @@
+{
+  "id": "soc-dunning-kruger",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The least skilled overestimate themselves the most",
+    "body": "In 1999 students took tests of logic, grammar and humour and then guessed how they had done. Those in the bottom quarter scored around the 12th percentile but estimated that they were at the 62nd. Top scorers slightly underestimated themselves.",
+    "takeaway": "Judging your own skill takes the same knowledge as having it. Seek outside feedback most where you are newest.",
+    "source": "Kruger & Dunning, Journal of Personality and Social Psychology (1999)",
+    "visual": "a small figure standing proudly on a low hill, seeing in a mirror a reflection of themselves on a towering mountain peak"
+  },
+  "after": {
+    "title": "In a 1999 study, the worst scorers guessed they had beaten most of the class",
+    "body": "In 1999 Cornell students took tests of logic, grammar and humour, then guessed how they ranked. The bottom quarter had on average outscored only 12 per cent of their peers, yet guessed they had beaten 62 per cent. The top quarter slightly underestimated themselves.",
+    "takeaway": "Critics have shown that random noise plus a general habit of rating oneself above average can draw much the same graph.",
+    "source": "Kruger and Dunning, J. Personality and Social Psychology (1999); Gignac and Zajenkowski (2020)",
+    "visual": "a small figure on a low hill holding up a hand mirror that shows them standing on a towering mountain peak, soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 1999 study, where did the lowest scorers guess they ranked?",
+    "options": [
+      "Above most of their peers",
+      "Near the very bottom",
+      "Exactly where they really were"
+    ],
+    "answer": 0
+  },
+  "changes": "I added the statistical criticism, because the effect is disputed and the old card presented it as settled. I also removed the self-help advice from the takeaway. The title now names the study and its striking result, and the body explains what a percentile means.",
+  "evidence": [
+    {
+      "claim": "The students were at Cornell",
+      "source": "Kruger and Dunning, Journal of Personality and Social Psychology 1999",
+      "url": "http://intrpr.info/library/dunning-kruger-recognize-incompetence.pdf",
+      "quote": "Justin Kruger and David Dunning  Cornell University"
+    },
+    {
+      "claim": "Random noise can reproduce the Dunning-Kruger graph",
+      "source": "McGill Office for Science and Society, on Nuhfer et al., Numeracy (2016, 2017)",
+      "url": "https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real",
+      "quote": "argued that the Dunning-Kruger effect could be replicated by using random data"
+    },
+    {
+      "claim": "The rating-oneself-above-average habit and regression to the mean can produce the pattern",
+      "source": "Gignac and Zajenkowski (2020), via ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0160289620300271",
+      "quote": "the apparent phenomenon is likely a statistical artefact, i.e., the better-than-average effect and regression toward the mean"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 356,
+    "cacheWrite": 8745,
+    "cacheRead": 34393,
+    "output": 3916,
+    "searches": 3,
+    "usd": 0.1672
+  }
+}

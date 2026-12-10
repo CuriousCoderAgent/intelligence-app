@@ -1,0 +1,84 @@
+{
+  "id": "tech-transatlantic-cable-voices",
+  "topic": "tech",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "The first transatlantic phone cable carried 36 calls at once",
+    "body": "The TAT-1 cable system entered service in 1956 with 36 telephone circuits across the Atlantic. A submerged cable could support conversations that did not rely on shortwave radio between continents.",
+    "takeaway": "A route with a few dozen circuits changed what a long-distance conversation could sound like.",
+    "source": "Bell System Technical Journal, Transatlantic Telephone Cable System (1958)",
+    "visual": "a thick undersea cable curving from a cable ship into dark water"
+  },
+  "after": {
+    "title": "The first phone cable under the Atlantic had just 36 voice circuits",
+    "body": "TAT-1 opened on 25 September 1956, running from Scotland to Newfoundland with 36 telephone circuits. Since 1927, transatlantic calls had gone by costly radio links that storms could disrupt. In its first 24 hours the cable carried 588 calls from London to the US and 119 to Canada.",
+    "takeaway": "Each undersea amplifier ran on vacuum tubes, and not one of them failed in 22 years of service, from 1956 until 1978.",
+    "source": "IEEE History Center, TAT-1 Milestone (2006); British Telephones history; Bell System Technical Journal (1958)",
+    "visual": "a thick undersea cable on a dark seabed, a glowing amplifier capsule swelling along it with three tiny warm tubes visible inside, faint light filtering down from the surface"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many telephone circuits did TAT-1, the first transatlantic phone cable, have when it opened in 1956?",
+    "options": [
+      "36",
+      "360",
+      "3,600"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now says 36 voice circuits instead of 36 calls at once, because one circuit could carry telegraph traffic instead. The body adds the radio service the cable replaced and its first-day call numbers. The takeaway adds that its vacuum tubes ran for 22 years without a failure.",
+  "evidence": [
+    {
+      "claim": "TAT-1 opened on 25 September 1956",
+      "source": "Wikipedia, Transatlantic communications cable",
+      "url": "https://en.wikipedia.org/wiki/Transatlantic_communications_cable",
+      "quote": "It was inaugurated on September 25, 1956, initially carrying 36 telephone channels."
+    },
+    {
+      "claim": "running from Scotland to Newfoundland",
+      "source": "Radiomuseum, 175HQ tube forum",
+      "url": "https://www.radiomuseum.org/forum/175hq_175hq.html",
+      "quote": "the two TAT-1 cables which ran from Newfoundland to Scotland"
+    },
+    {
+      "claim": "Since 1927, transatlantic calls had gone by radio",
+      "source": "Wikipedia, Transatlantic communications cable",
+      "url": "https://en.wikipedia.org/wiki/Transatlantic_communications_cable",
+      "quote": "Starting in 1927, transatlantic telephone service was radio-based."
+    },
+    {
+      "claim": "the radio links were costly",
+      "source": "IEEE Engineering and Technology History Wiki, TAT-1 Milestone",
+      "url": "https://ethw.org/Milestones:The_First_Submarine_Transatlantic_Telephone_Cable_System_(TAT-1),_1956",
+      "quote": "voice was carried across the Atlantic on unreliable and expensive radio channels"
+    },
+    {
+      "claim": "the radio links could be disrupted by storms (the cable's circuits were not)",
+      "source": "Atlantic-Cable.com, 1956 TAT-1",
+      "url": "https://atlantic-cable.com/Cables/1956TAT-1/",
+      "quote": "add 36 dependable talking circuits, unaffected by magnetic storms, across the Atlantic"
+    },
+    {
+      "claim": "In its first 24 hours the cable carried 588 calls from London to the US and 119 to Canada",
+      "source": "British Telephones (Andy Emmerson), TAT-1 history",
+      "url": "https://britishtelephones.com/andyemmerson/tel_hist_tat1.html",
+      "quote": "In the first 24 hours of public service there were 588 London-US calls and 119 from London to Canada"
+    },
+    {
+      "claim": "Each undersea amplifier ran on vacuum tubes, none of which failed in 22 years, 1956 to 1978",
+      "source": "IEEE Engineering and Technology History Wiki, TAT-1 Milestone",
+      "url": "https://ethw.org/Milestones:The_First_Submarine_Transatlantic_Telephone_Cable_System_(TAT-1),_1956",
+      "quote": "The vacuum tubes of the original TAT-1 never failed in twenty-two years of continuous service from 1956 to 1978."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 10754,
+    "cacheRead": 65852,
+    "output": 4535,
+    "searches": 2,
+    "usd": 0.1921
+  }
+}

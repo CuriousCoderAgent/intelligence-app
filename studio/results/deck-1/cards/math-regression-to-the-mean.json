@@ -1,0 +1,41 @@
+{
+  "id": "math-regression-to-the-mean",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "An exceptional result is usually followed by a more ordinary one",
+    "body": "Francis Galton noticed in 1886 that very tall parents tend to have children shorter than themselves, and very short parents taller ones. Any outcome that mixes skill with luck behaves this way: after an extreme, the next result tends to drift back towards the average.",
+    "takeaway": "It is why praise seems to backfire and scolding seems to work. Performance was returning to normal either way.",
+    "source": "Francis Galton, Journal of the Anthropological Institute (1886)",
+    "visual": "an archer whose first arrow has struck the exact centre of a target, with later arrows scattered around the middle rings"
+  },
+  "after": {
+    "title": "An exceptional result is usually followed by a more ordinary one",
+    "body": "Francis Galton noticed in 1886 that very tall parents tend to have children shorter than themselves, and very short parents taller ones. Any outcome that mixes skill with luck behaves this way: after an extreme, the next result tends to drift back towards the average.",
+    "takeaway": "It is why praise seems to backfire and scolding seems to work. Performance was returning to normal either way.",
+    "source": "Francis Galton, Journal of the Anthropological Institute (1886)",
+    "visual": "an archer whose first arrow has struck the exact centre of a target, with later arrows scattered around the middle rings"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What did Francis Galton notice about the children of very tall parents?",
+    "options": [
+      "They tended to be shorter than their parents",
+      "They tended to be even taller than their parents",
+      "They were usually exactly as tall as their parents"
+    ],
+    "answer": 0
+  },
+  "changes": "Left unchanged. The title states the idea concretely, the body is accurate with a clear example and date, and the takeaway about praise and scolding adds a twist; the visual already shows the surprise.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 348,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1684,
+    "searches": 0,
+    "usd": 0.0382
+  }
+}

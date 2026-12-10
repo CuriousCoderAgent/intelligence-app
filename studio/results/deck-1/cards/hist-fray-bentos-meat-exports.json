@@ -1,0 +1,66 @@
+{
+  "id": "hist-fray-bentos-meat-exports",
+  "topic": "hist",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Uruguay's Fray Bentos exported preserved meat to Europe",
+    "body": "At Fray Bentos, a factory founded in 1859 processed cattle from Uruguay's prairies. Meat extract and corned beef went to European buyers from 1865, and frozen meat was exported from 1924.",
+    "takeaway": "Changing how food was preserved widened the choice of goods a distant factory could sell.",
+    "source": "UNESCO World Heritage Centre, Fray Bentos Industrial Landscape (2015)",
+    "visual": "a brick riverside factory with old loading equipment on its quay"
+  },
+  "after": {
+    "title": "A Uruguayan factory cooked 32 kilograms of beef down to 1 kilogram of extract",
+    "body": "At Fray Bentos on the Uruguay River, a factory founded in 1859 processed cattle from nearby prairies, within a decade over 2,000 a day. Slow cooking and steeping in water turned 32 kilograms of beef into 1 kilogram of meat extract, shipped to Europe from 1865. Corned beef followed, and frozen meat from 1924.",
+    "takeaway": "Concentrated this far, beef from across an ocean sold in Europe at a price the new middle class could afford.",
+    "source": "UNESCO World Heritage Centre (2015); Metode science magazine",
+    "visual": "A towering heap of raw beef cuts beside one small dark glass jar of meat extract on a brick factory floor, lit by a tall window facing the river"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many kilograms of beef went into 1 kilogram of Fray Bentos meat extract?",
+    "options": [
+      "32",
+      "3",
+      "320"
+    ],
+    "answer": 0
+  },
+  "changes": "Rebuilt the card around the 32-to-1 reduction behind the meat extract, which was already the card's central product, and added the daily cattle count and the affordability consequence from Metode. I removed the 1865 date for corned beef because Metode dates its launch to 1873.",
+  "evidence": [
+    {
+      "claim": "Slow cooking and steeping in water turned 32 kilograms of beef into 1 kilogram of meat extract",
+      "source": "Metode (Revista Metode), The world's largest kitchen",
+      "url": "https://metode.org/issues/article-revistes/the-worlds-largest-kitchen.html",
+      "quote": "underwent a slow cooking process and was later steeped in cold and hot water to reduce 32 kilograms of raw material into just one kilogram of extract"
+    },
+    {
+      "claim": "within a decade over 2,000 cattle a day",
+      "source": "Metode (Revista Metode), The world's largest kitchen",
+      "url": "https://metode.org/issues/article-revistes/the-worlds-largest-kitchen.html",
+      "quote": "Less than a decade after that, the Fray Bentos facilities grew to accommodate hundreds of workers who sacrificed over 2,000 heads of cattle a day."
+    },
+    {
+      "claim": "Sold in Europe at a price the new middle class could afford",
+      "source": "Metode (Revista Metode), The world's largest kitchen",
+      "url": "https://metode.org/issues/article-revistes/the-worlds-largest-kitchen.html",
+      "quote": "affordable price, low enough for the emerging European middle class"
+    },
+    {
+      "claim": "Corned beef followed the extract",
+      "source": "Metode (Revista Metode), The world's largest kitchen",
+      "url": "https://metode.org/issues/article-revistes/the-worlds-largest-kitchen.html",
+      "quote": "First, in 1873, they launched Corned Beef Fray Bentos, brined canned beef cooked with vinegar."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 10657,
+    "cacheRead": 67328,
+    "output": 4177,
+    "searches": 3,
+    "usd": 0.1951
+  }
+}

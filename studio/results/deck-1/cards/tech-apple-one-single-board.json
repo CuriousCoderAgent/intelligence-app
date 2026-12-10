@@ -1,0 +1,60 @@
+{
+  "id": "tech-apple-one-single-board",
+  "topic": "tech",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "The original Apple computer was sold as a board",
+    "body": "The Apple-1 debuted in 1976. For 666.66 US dollars, buyers received a populated circuit board with 4 KB of working memory. They supplied parts such as the keyboard and display themselves.",
+    "takeaway": "A working computer and a complete appliance were still different products for many early buyers.",
+    "source": "Computer History Museum, Apple-1 Exhibits",
+    "visual": "an exposed vintage computer board on a hobbyist's workbench"
+  },
+  "after": {
+    "title": "Apple's first computer came without a keyboard or screen",
+    "body": "The Apple-1 debuted in 1976. For 666.66 US dollars, buyers received a populated circuit board with 4 KB of working memory. They supplied parts such as the keyboard and display themselves. Only about 200 were made.",
+    "takeaway": "That rarity made it a collector's prize: in 2014 one sold at a Bonhams auction in New York for 905,000 US dollars.",
+    "source": "Computer History Museum, Apple-1 Exhibits; Bonhams, 2014; CNBC, 2019",
+    "visual": "a bare green circuit board lying alone on a wooden workbench, an empty outlined space beside it where a keyboard and screen should be, warm lamp light falling from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did an Apple-1 buyer get for 666.66 US dollars in 1976?",
+    "options": [
+      "A circuit board, without keyboard or display",
+      "A complete computer in a plastic case",
+      "A bag of loose parts to solder together"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states what's surprising: the computer had no keyboard or screen. The takeaway no longer makes an abstract point and instead gives the 2014 auction result. I added one checked line to the body (about 200 were made) to set that up.",
+  "evidence": [
+    {
+      "claim": "Only about 200 were made.",
+      "source": "CNBC, 2019; Apple-1 Registry",
+      "url": "https://www.cnbc.com/2019/05/28/wozniak-built-apple-1-computer-sold-for-almost-500000-at-christies.html",
+      "quote": "Wozniak hand-built all 200 of the Apple-1 computers the company made"
+    },
+    {
+      "claim": "In 2014 one sold at a Bonhams auction in New York",
+      "source": "CNBC, 2020",
+      "url": "https://www.cnbc.com/make-it/2020/01/23/vintage-apple-computers-worth-nearly-900000-you-might-have-one-in-your-basement.html",
+      "quote": "In 2014, Bonhams put a rare Apple-1 computer up for auction in New York."
+    },
+    {
+      "claim": "It sold for 905,000 US dollars",
+      "source": "Bonhams press release",
+      "url": "https://www.bonhams.com/press_release/17720/",
+      "quote": "climaxed with the $905,000-sale of the Apple-1 computer, almost double its high estimate"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 301,
+    "cacheWrite": 7979,
+    "cacheRead": 25059,
+    "output": 4255,
+    "searches": 3,
+    "usd": 0.1662
+  }
+}

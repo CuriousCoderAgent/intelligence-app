@@ -1,0 +1,72 @@
+{
+  "id": "econ-raj-railways-price-gaps",
+  "topic": "econ",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "India's early railways narrowed price gaps between regions",
+    "body": "Dave Donaldson used data from colonial India to study what happened as railway lines opened. His analysis found that trading became cheaper and prices for the same goods in different regions grew closer.",
+    "takeaway": "The effects of a railway can show up in a market stall as well as in passenger numbers.",
+    "source": "Dave Donaldson, American Economic Review (2018)",
+    "visual": "a freight train beside sacks of produce at a colonial-era Indian station"
+  },
+  "after": {
+    "title": "Colonial India's salt prices show how railways shrank trade costs",
+    "body": "Several types of salt sold across colonial India were each made in only one region, so the price gap between source and market measured the cost of moving it. Tracking six salt types from 1861 to 1930, Dave Donaldson found those gaps narrowed as railway lines opened.",
+    "takeaway": "In the same study, a district's real farm income per acre rose by over 16 percent on average once it joined the railway network.",
+    "source": "Dave Donaldson, Railroads of the Raj, American Economic Review (2018)",
+    "visual": "A steam train crossing a dry plain between two identical white salt mounds, one at a salt works and one at a distant market stall, under a low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which good's prices did Dave Donaldson use to measure trade costs in colonial India?",
+    "options": [
+      "Salt",
+      "Tea",
+      "Raw cotton"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now explains how the study measured trade costs: some salt types each came from one region, and the price gap showed the cost of moving them. This makes the finding about narrowing price gaps concrete. The takeaway now gives the paper's separate result on farm income instead of an abstraction.",
+  "evidence": [
+    {
+      "claim": "Several types of salt sold across colonial India were each made in only one region",
+      "source": "Wikipedia, Dave Donaldson (economist)",
+      "url": "https://en.wikipedia.org/wiki/Dave_Donaldson_(economist)",
+      "quote": "particular varieties of salt which are only produced in one region, but sold throughout India"
+    },
+    {
+      "claim": "Price gaps for a good made in one region measure the cost of moving it",
+      "source": "Donaldson, LSE working paper version of Railroads of the Raj",
+      "url": "https://eprints.lse.ac.uk/38368/1/ARCWP41-Donaldson.pdf",
+      "quote": "If a homogeneous commodity can only be made in one region, then the difference in retail prices"
+    },
+    {
+      "claim": "Six salt types tracked from 1861 to 1930",
+      "source": "Donaldson, American Economic Review 2018 (MIT Open Access)",
+      "url": "https://dspace.mit.edu/bitstream/handle/1721.1/128506/aer.20101199.pdf;sequence=2",
+      "quote": "I use data on retail prices of six types of salt, observed annually from 1861–1930"
+    },
+    {
+      "claim": "Salt price gaps narrowed as railway lines opened",
+      "source": "Donaldson, American Economic Review 2018",
+      "url": "https://dave-donaldson.com/wp-content/uploads/2018/03/Donaldson_RRRaj_AER.pdf",
+      "quote": "have a large effect on reducing salt price gaps over space"
+    },
+    {
+      "claim": "Real farm income per acre rose by over 16 percent on average once a district joined the railway network",
+      "source": "Donaldson, American Economic Review 2018",
+      "url": "https://dave-donaldson.com/wp-content/uploads/2018/03/Donaldson_RRRaj_AER.pdf",
+      "quote": "the arrival of the railroad network is associated with a rise in income of over 16 percent"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 11657,
+    "cacheRead": 90406,
+    "output": 4335,
+    "searches": 3,
+    "usd": 0.2124
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "soc-ilo-youth-neet-2023",
+  "topic": "soc",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "About one in five young people were out of work and education in 2023",
+    "body": "The International Labour Organization estimated that 20.4% of people worldwide aged 15 to 24 were outside employment, education and training in 2023. The figure includes young people who were not actively seeking work.",
+    "takeaway": "Counting unemployment alone leaves out people who have stopped looking or never started.",
+    "source": "International Labour Organization, Global Employment Trends for Youth 2024",
+    "visual": "a young person waiting outside an empty classroom after hours"
+  },
+  "after": {
+    "title": "One in five young people worldwide were neither working nor studying in 2023",
+    "body": "The International Labour Organization estimated that 20.4 per cent of people aged 15 to 24 were not in employment, education or training in 2023. Only 6 per cent of young people counted as unemployed, because the jobless figure leaves out anyone not looking for work.",
+    "takeaway": "Two in three of them are women: the rate was 28.1 per cent for young women and 13.1 per cent for young men.",
+    "source": "International Labour Organization, Global Employment Trends for Youth 2024",
+    "visual": "young people streaming through a sunlit gateway towards a school and a workshop, one young woman left sitting alone on the steps in the shade, low morning sun from behind the gate"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In 2023, about what share of the world's young people were not in work, education or training?",
+    "options": [
+      "About one in five",
+      "About one in twenty",
+      "About half"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the 20.4 per cent figure and the source. The body now sets it against the ILO's 6 per cent unemployed figure, which shows the gap the old takeaway only described. The takeaway now gives the report's gender split, which is new information rather than a repeat of the body.",
+  "evidence": [
+    {
+      "claim": "Only 6 per cent of young people counted as unemployed in 2023, against 20.4 per cent not in employment, education or training",
+      "source": "International Labour Organization, Global Employment Trends for Youth 2024",
+      "url": "https://www.ilo.org/sites/default/files/2024-11/GET_2024_EN_web4.pdf",
+      "quote": "Only 6 per cent of the world's youth population were unemployed in 2023, but a much larger share – 20.4 per cent – were not in employment"
+    },
+    {
+      "claim": "Two in three young people not in employment, education or training are women",
+      "source": "International Labour Organization, Global Employment Trends for Youth 2024",
+      "url": "https://www.ilo.org/sites/default/files/2024-11/GET_2024_EN_web4.pdf",
+      "quote": "Not only are two out of every three youth in NEET status women"
+    },
+    {
+      "claim": "The rate was 28.1 per cent for young women and 13.1 per cent for young men in 2023",
+      "source": "UN News, reporting the ILO, August 2024",
+      "url": "https://news.un.org/en/story/2024/08/1153056",
+      "quote": "the global youth NEET rate for young women was more than double that of young men - at 28.1 per cent and 13.1 per cent"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 8256,
+    "cacheRead": 48857,
+    "output": 3927,
+    "searches": 2,
+    "usd": 0.1606
+  }
+}

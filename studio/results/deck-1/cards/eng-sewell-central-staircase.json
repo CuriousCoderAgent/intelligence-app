@@ -1,0 +1,66 @@
+{
+  "id": "eng-sewell-central-staircase",
+  "topic": "eng",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "A Chilean mining town used a staircase as its main route",
+    "body": "Built in 1905 on an Andean slope about 2,000 metres above sea level, Sewell occupied ground too steep for wheeled traffic. A long staircase ran up from the railway station, with public squares along it.",
+    "takeaway": "A staircase can organise a neighbourhood just as a main road does on flatter ground.",
+    "source": "UNESCO World Heritage Centre, Sewell Mining Town (2006)",
+    "visual": "a long staircase climbing between bright wooden houses in the Andes"
+  },
+  "after": {
+    "title": "Up to 15,000 people lived in a Chilean town whose main street was a staircase",
+    "body": "Sewell was built in 1905 about 2,000 metres up the Andes to house workers at El Teniente, the world's largest underground copper mine. The slope was too steep for wheeled vehicles, so the town grew around a large central staircase rising from the railway station, with public squares along it.",
+    "takeaway": "The town was largely abandoned in the 1970s, and its empty stairs and houses became a UNESCO World Heritage Site in 2006.",
+    "source": "UNESCO World Heritage Centre, Sewell Mining Town (2006)",
+    "visual": "a steep wooden staircase climbing the middle of a snowy Andean slope, brightly painted houses stacked on both sides, a small train at its foot, low sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What served as the main route through the Chilean mining town of Sewell?",
+    "options": [
+      "A large central staircase",
+      "A funicular railway",
+      "A switchback road for lorries"
+    ],
+    "answer": 0
+  },
+  "changes": "Added verified UNESCO facts (peak population of 15,000, the El Teniente mine, abandonment in the 1970s) so the title can state how big the stair-built town was. Replaced the abstract takeaway with what happened to the town afterwards.",
+  "evidence": [
+    {
+      "claim": "Sewell was built to house workers at El Teniente, the world's largest underground copper mine",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1214/",
+      "quote": "built by the Braden Copper company in 1905 to house workers at what was to become the world's largest underground copper mine, El Teniente"
+    },
+    {
+      "claim": "Up to 15,000 people lived there",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1214/",
+      "quote": "At its peak Sewell numbered 15,000 inhabitants"
+    },
+    {
+      "claim": "The town was largely abandoned in the 1970s",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1214/",
+      "quote": "but was largely abandoned in the 1970s"
+    },
+    {
+      "claim": "The town grew around a large central staircase rising from the railway station on terrain too steep for wheeled vehicles",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/news/267",
+      "quote": "built on a terrain too steep for wheeled vehicles around a large central staircase rising from the railway station"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 7512,
+    "cacheRead": 49282,
+    "output": 3340,
+    "searches": 2,
+    "usd": 0.1454
+  }
+}

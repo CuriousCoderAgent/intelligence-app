@@ -1,0 +1,60 @@
+{
+  "id": "geo-himachal-meltwater-catchments",
+  "topic": "geo",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "A protected area in Himachal holds the headwaters of several rivers",
+    "body": "The Great Himalayan National Park Conservation Area covers about 905 square kilometres. It includes upper mountain catchments where glaciers and snow feed several rivers used by communities downstream.",
+    "takeaway": "Land that looks remote can still be part of the water supply for people well outside the park.",
+    "source": "UNESCO World Heritage Centre, Great Himalayan National Park (2014)",
+    "visual": "narrow meltwater streams joining beneath snow-covered Himalayan peaks"
+  },
+  "after": {
+    "title": "Snow melting in one Himachal park helps feed the Indus",
+    "body": "The Great Himalayan National Park Conservation Area covers about 905 square kilometres, with peaks above 6,000 metres. Its glaciers and snow feed the Jiwa Nal, Sainj, Tirthan and Parvati rivers, all headwaters of the Beas and, further downstream, the Indus.",
+    "takeaway": "UNESCO describes the water catchments inside the park as vital to millions of people living downstream.",
+    "source": "UNESCO World Heritage Centre, Great Himalayan National Park Conservation Area (2014)",
+    "visual": "four thin meltwater streams running from a glacier beneath snowy Himalayan peaks, merging into one broad river that winds off towards distant plains, morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Meltwater from Himachal's Great Himalayan National Park feeds the Beas and then which larger river?",
+    "options": [
+      "The Indus",
+      "The Ganges",
+      "The Brahmaputra"
+    ],
+    "answer": 0
+  },
+  "changes": "The old card said only that the park feeds 'several rivers'. Using UNESCO's text, it now names the four rivers, adds the peak height and follows the water to the Beas and then the Indus. The title now states that link, and the takeaway gives UNESCO's 'millions of downstream users' instead of a general remark.",
+  "evidence": [
+    {
+      "claim": "Its glaciers and snow feed the Jiwa Nal, Sainj, Tirthan and Parvati rivers, all headwaters of the Beas and, further downstream, the Indus.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1406/",
+      "quote": "all headwater tributaries to the River Beas and subsequently, the Indus River"
+    },
+    {
+      "claim": "Peaks above 6,000 metres",
+      "source": "World Heritage Committee decision 2014, via InforMEA",
+      "url": "https://www.informea.org/en/decision/great-himalayan-national-park-conservation-area-india",
+      "quote": "high alpine peaks of over 6,000m a.s.l to riverine forest at altitudes below 2,000m a.s.l"
+    },
+    {
+      "claim": "UNESCO describes the water catchments inside the park as vital to millions of people living downstream.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1406/",
+      "quote": "the catchments of water supplies that are vital to millions of downstream users"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 13974,
+    "cacheRead": 54712,
+    "output": 3169,
+    "searches": 2,
+    "usd": 0.1765
+  }
+}

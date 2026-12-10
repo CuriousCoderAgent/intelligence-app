@@ -1,0 +1,72 @@
+{
+  "id": "eng-suez-canal",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "One stuck ship held up a tenth of world trade for six days",
+    "body": "The Suez Canal runs 193 km between the Mediterranean and the Red Sea at sea level, with no locks. In March 2021 the 400-metre container ship Ever Given ran aground and wedged itself across it. More than 400 ships queued, delaying goods worth an estimated 9 billion dollars a day.",
+    "takeaway": "Global trade depends on a handful of narrow passages. A single failure in one of them is felt everywhere.",
+    "source": "Suez Canal Authority; Lloyd's List (2021)",
+    "visual": "a colossal container ship jammed diagonally across a narrow desert canal, a tiny excavator digging at its bow"
+  },
+  "after": {
+    "title": "One stuck ship held up a tenth of world trade for six days",
+    "body": "The Suez Canal runs 193 km between the Mediterranean and the Red Sea with no locks, and carries about 12 percent of world trade. In March 2021 the 400-metre container ship Ever Given wedged itself across it. More than 400 ships queued, holding up goods worth an estimated 9.6 billion dollars a day.",
+    "takeaway": "It came free on 29 March, after dredgers dug out about 30,000 cubic metres of sand and an extra-high full-moon tide raised the water.",
+    "source": "Suez Canal Authority; Lloyd's List; New Zealand Ministry of Foreign Affairs and Trade; Boskalis (2021)",
+    "visual": "a colossal container ship jammed diagonally across a narrow desert canal, a tiny excavator digging at its bow, a full moon low over the water lighting the scene from behind"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "For how long did the stranded Ever Given block the Suez Canal in 2021?",
+    "options": [
+      "Six days",
+      "Six hours",
+      "Six weeks"
+    ],
+    "answer": 0
+  },
+  "changes": "The title's 'tenth of world trade' wasn't backed up anywhere on the card, so I added the verified 12 percent figure to the body and changed the daily value to Lloyd's List's 9.6 billion dollars. I replaced the general takeaway with how the ship was freed: about 30,000 cubic metres of sand dredged out and a full-moon tide.",
+  "evidence": [
+    {
+      "claim": "The Suez Canal carries about 12 percent of world trade",
+      "source": "New Zealand Ministry of Foreign Affairs and Trade, market report, 18 April 2021",
+      "url": "https://www.mfat.govt.nz/en/trade/mfat-market-reports/the-importance-of-the-suez-canal-to-global-trade-18-april-2021",
+      "quote": "Approximately 12% of global trade passes through the Suez canal"
+    },
+    {
+      "claim": "The blockage held up goods worth an estimated 9.6 billion dollars a day",
+      "source": "CGTN, reporting Lloyd's List figures, 26 March 2021",
+      "url": "https://news.cgtn.com/news/2021-03-26/Suez-Canal-Owner-of-cargo-ship-blocking-waterway-apologizes-YW9guhOSc0/index.html",
+      "quote": "the blockage reportedly is holding up $9.6 billion of goods a day"
+    },
+    {
+      "claim": "Dredgers dug out about 30,000 cubic metres of sand to free the ship",
+      "source": "Boskalis / Smit Salvage statement, via gCaptain",
+      "url": "https://gcaptain.com/ever-given-salvage-successful-boskalis-smit-statement/",
+      "quote": "approximately 30,000 cubic meters of sand was dredged to help free the vessel"
+    },
+    {
+      "claim": "An extra-high full-moon tide raised the water as the ship was freed",
+      "source": "New Zealand Herald, 30 March 2021",
+      "url": "https://www.pressreader.com/new-zealand/the-new-zealand-herald/20210330/281736977242572",
+      "quote": "when the full moon brought spring tide, raising the canal's water level"
+    },
+    {
+      "claim": "The ship came free on 29 March",
+      "source": "Topsector Logistiek, Ever Given accident case study",
+      "url": "https://topsectorlogistiek.nl/wp-content/uploads/2024/05/TSL52.61.005-01-Case-Study-Ever-Given-Accident-report.pdf",
+      "quote": "After moving 30.000 cubic meters of sand the Ever Given refloated on the 29th"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 372,
+    "cacheWrite": 8874,
+    "cacheRead": 39422,
+    "output": 5285,
+    "searches": 3,
+    "usd": 0.1973
+  }
+}

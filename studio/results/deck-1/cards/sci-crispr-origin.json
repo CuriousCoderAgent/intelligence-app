@@ -1,0 +1,60 @@
+{
+  "id": "sci-crispr-origin",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Gene editing was borrowed from bacteria",
+    "body": "Bacteria store fragments of the viruses that have attacked them and use them to recognise and cut the same virus if it returns. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed that this system, CRISPR, could be aimed at any chosen stretch of DNA.",
+    "takeaway": "They won the 2020 Nobel Prize in Chemistry. The first CRISPR treatment, for sickle cell disease, was approved in 2023.",
+    "source": "Jinek et al., Science (2012); Nobel Prize Organisation",
+    "visual": "a glowing strand of DNA being cut precisely by a small molecular tool, bacteria faintly visible in the background"
+  },
+  "after": {
+    "title": "CRISPR gene editing began as a bacterium's memory of past viruses",
+    "body": "Bacteria store fragments of the viruses that have attacked them and use them to recognise and cut the same virus if it returns. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed that this system, CRISPR, could be aimed at almost any chosen stretch of DNA.",
+    "takeaway": "They won the 2020 Nobel Prize in Chemistry. The first CRISPR treatment, for sickle cell disease, was approved in the UK in November 2023.",
+    "source": "Jinek et al., Science (2012); Nobel Prize Organisation; UK MHRA (2023)",
+    "visual": "a rod-shaped bacterium in the centre holding a string of captured virus fragments like beads, one fragment steering small molecular scissors onto a DNA helix, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where did the CRISPR gene-editing system originally come from?",
+    "options": [
+      "Bacteria defending themselves against viruses",
+      "Human white blood cells fighting infection",
+      "Plant roots resisting fungi"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title suggested all gene editing came from bacteria, but earlier methods existed, so the new title names CRISPR and the virus-memory hook. I changed 'any' to 'almost any' in the body because Cas9 needs a short PAM sequence next to its target, added the UK and November 2023 to the approval, and redrew the visual to show the bacterial memory.",
+  "evidence": [
+    {
+      "claim": "CRISPR can be aimed at almost (not literally) any stretch of DNA, because Cas9 needs a PAM sequence at the target",
+      "source": "Hu et al., Nature (2018)",
+      "url": "https://www.nature.com/articles/nature26155",
+      "quote": "For the most commonly used Cas9 from Streptococcus pyogenes (SpCas9), the required PAM sequence is NGG."
+    },
+    {
+      "claim": "The PAM requirement limits which sites can be targeted",
+      "source": "bioRxiv preprint, High-throughput screens of PAM-flexible Cas9 variants (2020)",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.01.22.916064v1.full",
+      "quote": "strict requirement of an NGG protospacer-adjacent motif (PAM) at the target site, which reduces the number of accessible genomic loci"
+    },
+    {
+      "claim": "The first CRISPR treatment, for sickle cell disease, was approved in the UK in November 2023",
+      "source": "Editorial, PMC (National Library of Medicine)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10913280/",
+      "quote": "On 16 November 2023, the UK Medicines and Healthcare Products Regulatory Agency (MHRA) was the first to approve the CRISPR-Cas9 gene editing therapy, Casgevy"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 381,
+    "cacheWrite": 6203,
+    "cacheRead": 47667,
+    "output": 4179,
+    "searches": 2,
+    "usd": 0.1552
+  }
+}

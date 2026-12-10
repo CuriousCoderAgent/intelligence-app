@@ -1,0 +1,54 @@
+{
+  "id": "geo-phong-nha-karst-age",
+  "topic": "geo",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A giant limestone landscape in Vietnam and Laos began 400 million years ago",
+    "body": "Phong Nha-Ke Bang and Hin Nam No straddle the Vietnam-Laos border. Their limestone formations began developing around 400 million years ago, and explorers have documented more than 220 km of caves and underground waterways.",
+    "takeaway": "Some of the most extensive river routes in a region can be hidden beneath its surface.",
+    "source": "UNESCO World Heritage Centre, Phong Nha-Ke Bang and Hin Nam No",
+    "visual": "an underground river flowing from a vast limestone cave mouth"
+  },
+  "after": {
+    "title": "Asia's oldest large karst landscape began forming 400 million years ago",
+    "body": "Phong Nha-Ke Bang and Hin Nam No straddle the Vietnam-Laos border. Their karst, limestone that water has dissolved into caves, cliffs and sinkholes, began forming about 400 million years ago, making it Asia's oldest large-scale karst system. Explorers have documented more than 220 km of caves and underground rivers.",
+    "takeaway": "It holds Son Doong, the world's largest documented cave passage, and Xe Bang Fai, the largest active river cave passage.",
+    "source": "UNESCO World Heritage Centre, Phong Nha-Ke Bang and Hin Nam No",
+    "visual": "a tiny lone caver with a headlamp at the bottom of a colossal limestone tunnel, a dark river running through it, a shaft of daylight falling from a hole in the ceiling far above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "The karst landscape on the Vietnam-Laos border is the oldest of its kind in Asia. About when did it begin forming?",
+    "options": [
+      "About 400 million years ago",
+      "About 4 million years ago",
+      "About 40,000 years ago"
+    ],
+    "answer": 0
+  },
+  "changes": "Added UNESCO's statement that this is Asia's oldest large-scale karst system and made it the title; explained 'karst' in passing. Replaced the abstract takeaway with the site's two UNESCO-cited world records, one in each country. The date, the 220 km figure and the source are unchanged.",
+  "evidence": [
+    {
+      "claim": "Asia's oldest large-scale karst system",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/951/",
+      "quote": "making it the oldest large-scale karst system in Asia"
+    },
+    {
+      "claim": "Son Doong is the world's largest documented cave passage, and Xe Bang Fai is the largest active river cave passage",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/951/",
+      "quote": "world's largest documented cave passage in terms of diameter and continuity and, largest active river cave passage"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 350,
+    "cacheWrite": 7694,
+    "cacheRead": 48704,
+    "output": 3356,
+    "searches": 3,
+    "usd": 0.1565
+  }
+}

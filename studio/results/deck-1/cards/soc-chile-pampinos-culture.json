@@ -1,0 +1,66 @@
+{
+  "id": "soc-chile-pampinos-culture",
+  "topic": "soc",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Mining brought workers from three countries into Chile's desert towns",
+    "body": "At the Humberstone and Santa Laura saltpetre works, workers from Chile, Peru and Bolivia lived in company settlements. Beginning in the late 19th century, they developed a common culture known as pampino.",
+    "takeaway": "A shared workplace and a remote setting can bring people with different origins into the same community.",
+    "source": "UNESCO World Heritage Centre, Humberstone and Santa Laura Saltpeter Works (2005)",
+    "visual": "small workers' homes lining a dusty street in the Atacama"
+  },
+  "after": {
+    "title": "Desert saltpetre workers from three countries helped shape Chile's labour laws",
+    "body": "From 1880, thousands of workers from Chile, Peru and Bolivia lived in company towns such as Humberstone and Santa Laura, in one of the driest deserts on Earth. They forged a shared pampino culture with its own language, and their unions pushed a pioneering social agenda that reached labour laws across Chile and beyond.",
+    "takeaway": "The saltpetre they processed became sodium nitrate fertiliser, transforming farmland in the Americas and Europe.",
+    "source": "UNESCO World Heritage Centre, Humberstone and Santa Laura Saltpeter Works (2005)",
+    "visual": "a crowd of miners from different lands standing shoulder to shoulder in a bare desert company-town square, rusting saltpetre works behind them, low hard sunlight from the side"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to the card, what did the saltpetre workers' unions influence?",
+    "options": [
+      "Labour laws in Chile and beyond",
+      "The border between Chile and Peru",
+      "Chile's national anthem"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title and takeaway were a label and an abstraction. I added what UNESCO says made pampino culture matter: its own language and unions that influenced labour law in Chile and beyond. I also added the fertiliser the workers produced. Every new fact comes from UNESCO's record for this site, so the source line is unchanged.",
+  "evidence": [
+    {
+      "claim": "Their unions pushed a pioneering social agenda that reached labour laws across Chile and beyond.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1178/",
+      "quote": "The pioneering social agenda of the saltpeter workers' unions had far-reaching effects on labour laws throughout Chile and further afield."
+    },
+    {
+      "claim": "From 1880, thousands of workers lived there, in one of the driest deserts on Earth.",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/archives/multimedia/document-775",
+      "quote": "Situated in the remote Pampas, one of the driest deserts on Earth, thousands of pampinos lived and worked in this hostile environment for over 60 years, from 1880"
+    },
+    {
+      "claim": "A shared pampino culture with its own language.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1178/",
+      "quote": "forged a distinctive communal Pampinos culture, manifest in their own rich language, creativity, and solidarity"
+    },
+    {
+      "claim": "The saltpetre became sodium nitrate fertiliser, transforming farmland in the Americas and Europe.",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/archives/multimedia/document-775",
+      "quote": "producing the fertilizer sodium nitrate that was to transform agricultural lands in North and South America, and in Europe"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 9690,
+    "cacheRead": 52157,
+    "output": 3464,
+    "searches": 2,
+    "usd": 0.1599
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "econ-two-percent-inflation-target",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The 2% inflation target began in New Zealand, almost by chance",
+    "body": "In 1990 New Zealand became the first country to give its central bank a public inflation target, of 0 to 2%. Officials later admitted that the figure owed much to an offhand remark by a minister on television. Dozens of central banks now aim for about 2%.",
+    "takeaway": "The number mattered less than announcing one. A public target shapes what people expect prices to do.",
+    "source": "Reserve Bank of New Zealand",
+    "visual": "a central bank building with a single small target hanging above its entrance, an arrow resting just inside the ring"
+  },
+  "after": {
+    "title": "The 2% inflation target began with an offhand remark on New Zealand TV",
+    "body": "In 1990 New Zealand became the first country to give its central bank a public inflation target, of 0 to 2%. Officials later admitted that the figure owed much to an offhand remark by a minister on television. Dozens of central banks now aim for about 2%.",
+    "takeaway": "A figure first floated casually in a TV interview now steers monetary policy in dozens of countries.",
+    "source": "Reserve Bank of New Zealand",
+    "visual": "a boxy late-1980s television glowing in a dim living room, a small archery target on its screen, pale blue light spilling from the screen across an empty armchair"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which country first gave its central bank a public inflation target, in 1990?",
+    "options": [
+      "New Zealand",
+      "Switzerland",
+      "Japan"
+    ],
+    "answer": 0
+  },
+  "changes": "Body and source are accurate (checked against the Reserve Bank of New Zealand's own speeches) and are unchanged. The title now states the surprise (an offhand TV remark) instead of 'almost by chance', the takeaway swaps an abstract opinion for the scale of the remark's consequence, and the visual shows the TV moment rather than a bank building.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 4304,
+    "cacheRead": 24905,
+    "output": 2942,
+    "searches": 2,
+    "usd": 0.1117
+  }
+}

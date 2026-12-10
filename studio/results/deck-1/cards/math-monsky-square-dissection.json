@@ -1,0 +1,41 @@
+{
+  "id": "math-monsky-square-dissection",
+  "topic": "math",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A square cannot be cut into an odd number of equal-area triangles",
+    "body": "In 1970 Paul Monsky proved that a square cannot be partitioned into an odd number of triangles all having the same area. An even number works, such as the two pieces made by cutting along a diagonal.",
+    "takeaway": "Equal pieces can be impossible even when there is no restriction on how irregular each piece looks.",
+    "source": "Wolfram MathWorld, Monsky's Theorem",
+    "visual": "a square of dark card cut into matching triangular pieces"
+  },
+  "after": {
+    "title": "A square cannot be cut into an odd number of equal-area triangles",
+    "body": "In 1970 Paul Monsky proved that a square cannot be partitioned into an odd number of triangles all having the same area. An even number works, such as the two pieces made by cutting along a diagonal.",
+    "takeaway": "Every even number is easy: cut the square into equal strips, then cut each strip along its diagonal.",
+    "source": "Wolfram MathWorld, Monsky's Theorem",
+    "visual": "A square of dark card on a pale table, neatly cut into four equal triangles that fit together, with one extra triangle lying apart beside it with no place to fit, lit from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Monsky proved a square cannot be cut into equal-area triangles when their number is what?",
+    "options": [
+      "Any odd number",
+      "Any even number",
+      "Any number above ten"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the abstract takeaway with how any even number of equal triangles can be made, which follows directly from the geometry and sets off the odd case. Made the visual show a piece that does not fit. Title, body and source unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 307,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2230,
+    "searches": 0,
+    "usd": 0.0489
+  }
+}

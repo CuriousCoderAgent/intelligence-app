@@ -1,0 +1,72 @@
+{
+  "id": "sci-coral-tiny-skeletons",
+  "topic": "sci",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "A stony reef can be built by animals a few millimetres wide",
+    "body": "NOAA puts the typical width of many stony coral polyps at about 1 to 3 millimetres. The polyps secrete calcium carbonate skeletons, which accumulate into the hard structure of the reef.",
+    "takeaway": "A reef's size comes from small contributions repeated across many generations.",
+    "source": "NOAA Ocean Service, What Is a Coral Reef Made Of?",
+    "visual": "a close view of tiny coral polyps spread over a limestone reef"
+  },
+  "after": {
+    "title": "The world's largest living structure was built by animals a few millimetres wide",
+    "body": "Most stony coral polyps are 1 to 3 millimetres across. The limestone skeletons they secrete have built the Great Barrier Reef off north-east Australia: 348,000 square kilometres, over 2,300 kilometres long, and large enough to be seen from space.",
+    "takeaway": "It goes slowly: NOAA says massive corals grow about 0.5 to 2 centimetres a year, each colony rising on the limestone left by earlier ones.",
+    "source": "NOAA Ocean Service; Australian Government DCCEEW; UNESCO World Heritage",
+    "visual": "a single tiny coral polyp in sharp close-up at the centre, behind it the vast turquoise outline of a reef stretching to the horizon, sunlight slanting down from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly how wide is a typical stony coral polyp, the animal that builds reefs?",
+    "options": [
+      "1 to 3 millimetres",
+      "1 to 3 centimetres",
+      "10 to 30 centimetres"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the central fact (stony coral polyps are 1 to 3 mm wide and their skeletons build reefs) and added the Great Barrier Reef as a concrete sense of scale. I also replaced the abstract takeaway with NOAA's slow growth rate. The source line now names the three bodies behind the facts.",
+  "evidence": [
+    {
+      "claim": "Most stony coral polyps are 1 to 3 millimetres across",
+      "source": "NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/coralmadeof.html",
+      "quote": "Most stony corals have very small polyps, averaging one to three millimeters (0.04 to 0.12 inches) in diameter"
+    },
+    {
+      "claim": "The Great Barrier Reef covers 348,000 square kilometres and can be seen from space",
+      "source": "Australian Government DCCEEW",
+      "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/great-barrier-reef",
+      "quote": "At 348,000 square kilometres, the Great Barrier Reef is the world's largest coral reef ecosystem ... It is so large it can be seen from space."
+    },
+    {
+      "claim": "The world's largest living structure; over 2,300 kilometres long",
+      "source": "UNESCO World Heritage (Google Arts and Culture)",
+      "url": "https://artsandculture.google.com/story/great-barrier-reef-australia-unesco/jgURSfVd2DvPoQ?hl=en",
+      "quote": "The Great Barrier Reef is the largest living structure on Earth ... over 2,300km long"
+    },
+    {
+      "claim": "The reef was built by coral polyps",
+      "source": "Wikipedia, Great Barrier Reef",
+      "url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+      "quote": "composed of and built by billions of tiny organisms, known as coral polyps"
+    },
+    {
+      "claim": "Massive corals grow about 0.5 to 2 centimetres a year, each colony rising on limestone left by earlier ones",
+      "source": "NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/coralmadeof.html",
+      "quote": "massive corals tend to grow slowly, increasing in size from 0.5 to two centimeters (0.2 to 0.8 inches) per year ... grow on top of the limestone remains of"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 319,
+    "cacheWrite": 7906,
+    "cacheRead": 48640,
+    "output": 3872,
+    "searches": 3,
+    "usd": 0.1677
+  }
+}

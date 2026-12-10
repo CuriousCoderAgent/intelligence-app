@@ -1,0 +1,66 @@
+{
+  "id": "hist-merv-oasis-millennia",
+  "topic": "hist",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "An oasis on the Silk Road preserves 4,000 years of history",
+    "body": "The ruins of ancient Merv in Turkmenistan cover a large oasis. People settled there across some four millennia, leaving monuments from successive periods rather than one single city plan.",
+    "takeaway": "A dependable source of water can keep drawing settlements back to the same area even as cities rise and fall.",
+    "source": "UNESCO World Heritage Centre, Ancient Merv (1999)",
+    "visual": "earthen ruins on the edge of a green oasis surrounded by desert"
+  },
+  "after": {
+    "title": "At Merv, each new city was built beside the old one, not on top of it",
+    "body": "People lived in the Merv oasis in Turkmenistan for some four millennia. Where many ancient cities in the region were rebuilt in layers on one spot, each new walled city here was founded nearby, leaving five side by side, from the 6th century BC to the 18th century AD.",
+    "takeaway": "Nobody knows for certain why the city kept moving, but it left the oldest walls unburied and far easier for archaeologists to study.",
+    "source": "Archnet, Merv; UNESCO World Heritage Centre, Ancient Merv (1999)",
+    "visual": "Aerial view of five earthen walled enclosures lying side by side across a green oasis in the desert, the oldest round one at the far end, low morning sun from the left casting long shadows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How were the successive cities of ancient Merv arranged?",
+    "options": [
+      "Side by side, each new city founded nearby",
+      "Stacked in layers on the same spot",
+      "In separate oases hundreds of kilometres apart"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only hinted at 'successive periods'. I rebuilt it around what makes Merv unusual: five walled cities built side by side instead of stacked in layers. The new takeaway says why that matters to archaeologists. I kept the four-millennia span and the UNESCO credit.",
+  "evidence": [
+    {
+      "claim": "Merv's ruins are five walled cities dating from the 6th century BC to the 18th century AD",
+      "source": "Archnet (Aga Khan Documentation Center, MIT), Merv",
+      "url": "https://www.archnet.org/authorities/3831",
+      "quote": "The ruins of Merv are comprised of five walled cities dating from the sixth-century BC to the eighteenth-century"
+    },
+    {
+      "claim": "Unlike cities in the region rebuilt in layers on one spot, each new city at Merv was founded nearby",
+      "source": "Archnet (Aga Khan Documentation Center, MIT), Merv",
+      "url": "https://www.archnet.org/authorities/3831",
+      "quote": "instead of rebuilding upon the same site in successive layers, each city was abandoned for a new site nearby"
+    },
+    {
+      "claim": "Nobody knows for certain why the city kept moving",
+      "source": "Archaeological paper on Merv citing Herrmann, hosted by CORE",
+      "url": "https://files01.core.ac.uk/download/pdf/158279473.pdf",
+      "quote": "Why this movement of settlement occurred is uncertain"
+    },
+    {
+      "claim": "The side-by-side layout left the oldest remains far easier for archaeologists to study than a usual layered mound",
+      "source": "Archaeological paper on Merv citing Herrmann, hosted by CORE",
+      "url": "https://files01.core.ac.uk/download/pdf/158279473.pdf",
+      "quote": "create a stratigraphic record that is considerably more accessible than the more usual tell site"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 324,
+    "cacheWrite": 10845,
+    "cacheRead": 68285,
+    "output": 3660,
+    "searches": 3,
+    "usd": 0.186
+  }
+}

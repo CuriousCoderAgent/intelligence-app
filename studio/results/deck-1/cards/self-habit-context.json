@@ -1,0 +1,60 @@
+{
+  "id": "self-habit-context",
+  "topic": "self",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "A familiar place can cue an action without much thought",
+    "body": "In two diary studies published in 2002, people recorded what they were doing and thinking at intervals. During actions repeated in the same setting, their thoughts were more often about something other than the action.",
+    "takeaway": "Put a new routine beside a stable cue, such as a particular place or an activity you already do.",
+    "source": "Wood, Quinn and Kashy, Journal of Personality and Social Psychology (2002)",
+    "visual": "a worn pair of walking shoes beside a familiar doorway"
+  },
+  "after": {
+    "title": "In one study, about 43 per cent of actions were near-daily, same-place repeats",
+    "body": "In two diary studies published in 2002, people noted each hour what they were doing and thinking. In one of them, about 43 per cent of actions were done almost daily, usually in the same place. During such repeats, their thoughts were more often about something other than the action.",
+    "takeaway": "The diaries also showed people feeling less stress during these habitual actions than during non-habitual ones.",
+    "source": "Wood, Quinn and Kashy, J. Personality and Social Psychology (2002); Wood and Runger, Annual Review (2016)",
+    "visual": "a hand reaching for the same mug on a kitchen shelf at dawn, a thought bubble above holding a distant beach scene, soft light from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2002 diary study, about what share of actions were near-daily repeats in the same place?",
+    "options": [
+      "About 43 per cent",
+      "About 10 per cent",
+      "About 90 per cent"
+    ],
+    "answer": 0
+  },
+  "changes": "I added the study's well-known finding: about 43 per cent of logged actions were near-daily repeats in the same place. The title says it came from one study, because the other study found 35 per cent. I replaced the advice-style takeaway with the study's finding that habitual actions came with less stress.",
+  "evidence": [
+    {
+      "claim": "People noted each hour what they were doing and thinking; about 43 per cent of actions were done almost daily, usually in the same place",
+      "source": "Wood and Runger, Annual Review of Psychology (2016), hosted by USC",
+      "url": "https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/wood.runger.2016.pdf",
+      "quote": "about 43% of actions were performed almost daily and usually in the same context"
+    },
+    {
+      "claim": "The 43 per cent figure came from one of the two studies (the other found 35 per cent)",
+      "source": "Scandinavia Standard",
+      "url": "https://www.scandinaviastandard.com/t-diary-studies-40-percent-everyday-behaviour-habits-willpower/",
+      "quote": "habits accounted for 35 per cent of behaviours in the first study and 43 per cent in the second"
+    },
+    {
+      "claim": "People felt less stress during habitual actions than during non-habitual ones",
+      "source": "Semantic Scholar abstract of Wood, Quinn and Kashy (2002)",
+      "url": "https://www.semanticscholar.org/paper/Habits-in-everyday-life:-thought,-emotion,-and-Wood-Quinn/dac6ddda7bc9e733d5bf4df12dd1d4d6c6251faa",
+      "quote": "lesser feelings of stress associated with habitual than nonhabitual behavior"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 313,
+    "cacheWrite": 9204,
+    "cacheRead": 71021,
+    "output": 4195,
+    "searches": 2,
+    "usd": 0.1796
+  }
+}

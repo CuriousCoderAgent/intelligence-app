@@ -1,0 +1,66 @@
+{
+  "id": "gk-couscous-shared-tradition",
+  "topic": "gk",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Four countries jointly nominated the tradition of making couscous",
+    "body": "Algeria, Mauritania, Morocco and Tunisia jointly submitted couscous traditions to UNESCO. The 2020 listing covers skills such as rolling semolina into grains and steaming them to cook.",
+    "takeaway": "A food can be shared across borders while households keep their own ways of serving it.",
+    "source": "UNESCO Intangible Cultural Heritage, Couscous Production and Consumption (2020)",
+    "visual": "hands rolling semolina into grains over a wide shallow platter"
+  },
+  "after": {
+    "title": "Four North African countries share one UNESCO listing for couscous",
+    "body": "Couscous grains are handmade: ground cereal becomes semolina that is rolled by hand into tiny pellets, then steamed. In 2020 Algeria, Mauritania, Morocco and Tunisia jointly placed this know-how, with its special tools, on UNESCO's heritage list.",
+    "takeaway": "UNESCO called the joint bid an example of international cooperation. The skill is still passed on mostly by watching and copying.",
+    "source": "UNESCO Intangible Cultural Heritage, Couscous Production and Consumption (2020)",
+    "visual": "two pairs of hands reaching from opposite sides of one wide shallow platter, rolling semolina into tiny grains, a steaming clay couscous pot behind, warm light from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many countries jointly placed couscous know-how on UNESCO's heritage list in 2020?",
+    "options": [
+      "Four",
+      "One",
+      "Ten"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title only named the topic and the takeaway was abstract. Using UNESCO's own page, I rebuilt the body around how couscous is made by hand, kept the four countries and the 2020 listing, and gave the takeaway two new facts: UNESCO called the bid cooperation, and the skill is learned by watching.",
+  "evidence": [
+    {
+      "claim": "Ground cereal becomes semolina that is rolled by hand into tiny pellets, then steamed",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602",
+      "quote": "the seeds are ground to obtain a semolina that is rolled by hand, steamed and then cooked"
+    },
+    {
+      "claim": "The listing covers its special tools",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602",
+      "quote": "These practices are associated with a set of exclusive tools, instruments and utensils."
+    },
+    {
+      "claim": "UNESCO called the joint bid an example of international cooperation",
+      "source": "UNESCO official account on X, December 2020",
+      "url": "https://x.com/UNESCO/status/1339241462593150981",
+      "quote": "An example of international cooperation!"
+    },
+    {
+      "claim": "The skill is still passed on mostly by watching and copying",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602",
+      "quote": "transmitted informally through observation and imitation"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 331,
+    "cacheWrite": 5273,
+    "cacheRead": 35873,
+    "output": 3748,
+    "searches": 2,
+    "usd": 0.137
+  }
+}

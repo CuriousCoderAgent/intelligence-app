@@ -1,0 +1,72 @@
+{
+  "id": "ent-airwallex-payment-acceptance",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Airwallex charges US merchants 2.8% plus 30 cents to accept a card online",
+    "body": "Payment acceptance means taking money from customers, for example at an online checkout. Airwallex's US list price in December 2026 is 2.8% plus $0.30 for a domestic card and 4.3% plus $0.30 for an international one. It also supports more than 160 local payment methods used in particular countries.",
+    "takeaway": "Checkout is Stripe's home ground. Airwallex's argument is that money taken in a currency can be kept and spent in it unconverted.",
+    "source": "Airwallex US pricing page, December 2026",
+    "visual": "a shop till drawer open to show neat compartments of coins from several countries, lit by a window"
+  },
+  "after": {
+    "title": "A US shop using Airwallex can be paid in pounds and keep them as pounds",
+    "body": "Airwallex's US list price to take a card online is 2.8% plus 30 cents for a US card and 4.3% plus 30 cents for a foreign one. A US merchant can price in British pounds, receive pounds and send pounds onward, with no conversion to dollars at settlement, the step where a payment reaches the seller.",
+    "takeaway": "A shop with UK suppliers avoids converting pounds to dollars and back. By Airwallex's own comparison, Stripe charges 2.9% plus 30 cents.",
+    "source": "Airwallex US payments page and blog, 2026; Aspire review of Airwallex",
+    "visual": "a British pound coin dropping from a shopper's hand into its own separate tray in an American shop till, beside a tray of dollar coins, morning light from a shop window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What can a US shop using Airwallex do with a payment made in British pounds?",
+    "options": [
+      "Keep it as pounds and send pounds onward",
+      "Receive it only after conversion to dollars",
+      "Accept it only from a US-issued card"
+    ],
+    "answer": 0
+  },
+  "changes": "Made the title about the more surprising thing, keeping a customer's currency without converting it, and kept the fee in the body. Dropped the definition and the unverified December 2026 date. Added Airwallex's own figure for Stripe's price to the takeaway, labelled as Airwallex's. It is still a modest card.",
+  "evidence": [
+    {
+      "claim": "Airwallex US list price is 2.8% plus 30 cents for a domestic card and 4.3% plus 30 cents for a foreign card",
+      "source": "Aspire, Airwallex review",
+      "url": "https://aspireapp.com/en-us/blog/airwallex-business-account-review",
+      "quote": "domestic card processing is priced at 2.8% + USD $0.30, foreign cards at 4.3% + USD $0.30"
+    },
+    {
+      "claim": "Airwallex's own published comparison confirms the domestic and international rates",
+      "source": "Airwallex blog, top online payment methods 2026",
+      "url": "https://www.airwallex.com/en-us/blog/top-online-payment-methods",
+      "quote": "Domestic card payments 2.80% + US$0.30 / International card payments 4.30% + US$0.30"
+    },
+    {
+      "claim": "A US merchant can price in pounds, receive pounds and send pounds, with no forced conversion",
+      "source": "Airwallex US payments page",
+      "url": "https://www.airwallex.com/en-us/payments",
+      "quote": "if you are an US-based merchant with customers in the UK, you can price in GBP, receive GBP, and"
+    },
+    {
+      "claim": "This avoids converting to the home currency and back to pay foreign suppliers",
+      "source": "Airwallex UK payments page",
+      "url": "https://www.airwallex.com/en-uk/payments",
+      "quote": "you don't have to convert the USD to GBP and back to USD, saving you fees on FX"
+    },
+    {
+      "claim": "By Airwallex's own comparison, Stripe's standard domestic card rate is 2.9% plus 30 cents",
+      "source": "Airwallex blog, top online payment methods 2026",
+      "url": "https://www.airwallex.com/en-us/blog/top-online-payment-methods",
+      "quote": "Domestic card | 2.80% + US$0.30 | 2.9% + US$0.30"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 388,
+    "cacheWrite": 5647,
+    "cacheRead": 55848,
+    "output": 3939,
+    "searches": 2,
+    "usd": 0.1509
+  }
+}

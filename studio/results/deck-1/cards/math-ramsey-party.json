@@ -1,0 +1,48 @@
+{
+  "id": "math-ramsey-party",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Among any six people, three all know each other or three are all strangers",
+    "body": "It is guaranteed. However the acquaintances fall, a group of six always contains either three mutual friends or three mutual strangers. With only five people it can be avoided. How many people guarantee five mutual friends or five mutual strangers is still unknown: somewhere from 43 to 46.",
+    "takeaway": "Complete disorder is impossible. In any large enough structure, some pattern must appear.",
+    "source": "Frank Ramsey, Proceedings of the London Mathematical Society (1930)",
+    "visual": "six figures standing in a circle joined by lines in two colours, with one triangle of a single colour glowing"
+  },
+  "after": {
+    "title": "Among any six people, three all know each other or three are all strangers",
+    "body": "It is guaranteed. However the acquaintances fall, a group of six always contains either three mutual friends or three mutual strangers. With only five people it can be avoided. How many people guarantee five mutual friends or five mutual strangers is still unknown: somewhere from 43 to 46.",
+    "takeaway": "Paul Erdos joked that if aliens demanded the five-person answer, we should pool every computer to find it. If they asked for six, we should attack.",
+    "source": "Frank Ramsey, Proceedings of the London Mathematical Society (1930)",
+    "visual": "six figures standing in a circle, every pair joined by a red or blue line, one all-red triangle glowing brightly among the tangle, soft light from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What is the smallest group that always holds three mutual friends or three mutual strangers?",
+    "options": [
+      "Six people",
+      "Five people",
+      "Nine people"
+    ],
+    "answer": 0
+  },
+  "changes": "Title and body left alone; I checked the 43 to 46 range and it is correct (Exoo 1989, Angeltveit and McKay 2024). I replaced the abstract takeaway with Erdos's alien joke, which shows how hard these numbers are; the source line credits only Ramsey, so consider adding the 1989 and 2024 papers that set the range.",
+  "evidence": [
+    {
+      "claim": "Paul Erdos joked that if aliens demanded the five-person answer, we should pool every computer to find it. If they asked for six, we should attack.",
+      "source": "Physics Forums Insights, quoting Joel Spencer's account of Erdos",
+      "url": "https://www.physicsforums.com/insights/friends-strangers-7825-computers/",
+      "quote": "But suppose, instead, that they ask for R(6,6). In that case, he believes, we should attempt to destroy the aliens."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 352,
+    "cacheWrite": 4663,
+    "cacheRead": 25330,
+    "output": 3246,
+    "searches": 2,
+    "usd": 0.1198
+  }
+}

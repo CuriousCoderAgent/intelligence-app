@@ -1,0 +1,41 @@
+{
+  "id": "math-billiard-corner-bounces",
+  "topic": "math",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "A rectangle's side lengths can predict a billiard ball's bounces",
+    "body": "On a 3 by 5 table with ideal elastic cushions, shoot from a corner at 45 degrees. The ball hits six walls before reaching another corner. For whole-number sides with no common factor, the count is their sum minus two.",
+    "takeaway": "Reflecting the table after each bounce turns the zigzag into a straight line across copies of the rectangle.",
+    "source": "Wolfram MathWorld, Billiards",
+    "visual": "a billiard ball on a simple rectangular table with faint reflected tables around it"
+  },
+  "after": {
+    "title": "A 45-degree corner shot on a 3 by 5 billiard table bounces exactly six times",
+    "body": "On a 3 by 5 table with ideal elastic cushions, shoot from a corner at 45 degrees. The ball hits six walls before reaching another corner. For whole-number sides with no common factor, the count is their sum minus two.",
+    "takeaway": "Reflect the table at each bounce and the zigzag becomes one straight line through copies of the rectangle, which is where the count comes from.",
+    "source": "Wolfram MathWorld, Billiards",
+    "visual": "a single straight dotted ball path running diagonally across a grid of mirrored pale green rectangular tables, the one real table drawn bolder in the lower left corner, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "On a 3 by 5 table, how many walls does a 45-degree corner shot hit before reaching a corner?",
+    "options": [
+      "Six",
+      "Eight",
+      "Fifteen"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label, so I replaced it with the specific result: six bounces on a 3 by 5 table, which I checked. I reworded the takeaway so the unfolding trick explains the count, and I made the visual show the zigzag as a straight line. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1811,
+    "searches": 0,
+    "usd": 0.0407
+  }
+}

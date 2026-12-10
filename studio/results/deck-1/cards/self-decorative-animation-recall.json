@@ -1,0 +1,72 @@
+{
+  "id": "self-decorative-animation-recall",
+  "topic": "self",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Decorative animations hurt recall in one learning experiment",
+    "body": "In a study published in 2020, students viewed lessons with or without decorative animations or still pictures. Participants presented with the decorative animations recalled less of the instructional content.",
+    "takeaway": "When making slides, let any movement point to the thing you want people to notice.",
+    "source": "Decorative Animations Impair Recall, Advances in Physiology Education (2020)",
+    "visual": "a person watching a simple presentation with a small distracting moving shape at the edge"
+  },
+  "after": {
+    "title": "In one study, animated slide pictures cut recall compared with still ones",
+    "body": "Researchers showed first-year university students PowerPoint slides paired with either a still picture or one of PowerPoint's built-in decorative animations. In two experiments, on human physiology and enzyme kinetics (how fast enzymes work), students recalled less of the content shown next to an animation.",
+    "takeaway": "The animations were also harder to remember than the still pictures, and students said remembering them took more mental effort.",
+    "source": "Pink and Newton, Advances in Physiology Education (2020)",
+    "visual": "a lecture slide glowing on a screen in a dim hall, a plain diagram in the centre beside a bouncing cartoon shape trailing motion lines, a student's silhouette in the foreground lit by the projector beam"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2020 study, how did decorative animations on slides affect what students recalled?",
+    "options": [
+      "They reduced it compared with still pictures",
+      "They improved it compared with still pictures",
+      "They made no difference"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the body from the paper's abstract to make clear the comparison was animation versus still picture, across two topics, using PowerPoint's own built-in animations. Swapped the slide-making advice for the study's second finding: the animations themselves were harder to remember and took more mental effort.",
+  "evidence": [
+    {
+      "claim": "Students recalled less of the content shown next to a decorative animation than next to a still picture, in two experiments on human physiology and enzyme kinetics.",
+      "source": "PubMed abstract, Pink and Newton, Adv Physiol Educ 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32628527",
+      "quote": "students were less able to recall content presented in the presence of a decorative but relevant animation compared with a still image. This effect was found with two different topics (human physiology and enzyme kinetics)."
+    },
+    {
+      "claim": "The animations were PowerPoint's built-in decorative animations.",
+      "source": "PubMed abstract, Pink and Newton, Adv Physiol Educ 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32628527",
+      "quote": "Presentation packages, such as Microsoft PowerPoint, have built-in decorative animated \"GIFs\" that are designed to make presentations more visually appealing."
+    },
+    {
+      "claim": "The participants were first-year university students.",
+      "source": "Edu-Snippets, Science of Learning newsletter (Sachdeva and Hewitt)",
+      "url": "https://scienceoflearning.substack.com/p/edu-snippets-1de",
+      "quote": "two separate experiments with first-year undergraduate STEM students on different topics (human physiology and enzyme kinetics)"
+    },
+    {
+      "claim": "The animations were harder to remember than still pictures, and students reported more mental effort remembering them.",
+      "source": "Advances in Physiology Education, Vol 44 No 3 contents page (American Physiological Society)",
+      "url": "https://journals.physiology.org/toc/advances/44/3",
+      "quote": "Compared with still images, students also found it harder to remember animations themselves, and the self-reported mental workload required to remember them was higher."
+    },
+    {
+      "claim": "Authors were Pink and Newton.",
+      "source": "Advances in Physiology Education, Vol 44 No 3 contents page",
+      "url": "https://journals.physiology.org/toc/advances/44/3",
+      "quote": "Decorative animations impair recall and are a source of extraneous cognitive load - Annabel Pink and Philip M. Newton"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 6618,
+    "cacheRead": 44672,
+    "output": 3722,
+    "searches": 2,
+    "usd": 0.1466
+  }
+}

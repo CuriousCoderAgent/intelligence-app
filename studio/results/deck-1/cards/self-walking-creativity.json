@@ -1,0 +1,41 @@
+{
+  "id": "self-walking-creativity",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Walking raises creative output by about 60%",
+    "body": "In Stanford experiments, people thought of more original uses for everyday objects while walking than while sitting, about 60% more on average. It worked on a treadmill facing a blank wall too, and the boost lingered for a while after they sat down.",
+    "takeaway": "Take a problem that needs ideas for a walk. For problems with one right answer, sitting was just as good.",
+    "source": "Oppezzo & Schwartz, Journal of Experimental Psychology: LMC (2014)",
+    "visual": "a person walking along a tree-lined path with a trail of small glowing shapes rising from their footsteps"
+  },
+  "after": {
+    "title": "Stanford volunteers had about 60 per cent more ideas while walking",
+    "body": "In Stanford experiments, people thought of more original uses for everyday objects while walking than while sitting, about 60% more on average. It worked on a treadmill facing a blank wall too, and the boost lingered for a while after they sat down.",
+    "takeaway": "The lift was for generating ideas. On puzzles with one right answer, walking did no better than sitting.",
+    "source": "Oppezzo & Schwartz, Journal of Experimental Psychology: LMC (2014)",
+    "visual": "a person walking on a treadmill facing a plain blank wall, a burst of small bright everyday objects such as a brick, a paperclip and a cup floating up around their head, soft light falling from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the Stanford experiments, how many more original ideas did people have while walking than while sitting?",
+    "options": [
+      "About 60 per cent more",
+      "About 6 per cent more",
+      "About three times as many"
+    ],
+    "answer": 0
+  },
+  "changes": "Body and source left as they were. The title now says this was a Stanford experiment result rather than a general law, and names what was measured. The takeaway drops the instruction and keeps the useful limit: walking helped with coming up with ideas, not with single-answer puzzles. The visual now shows the blank-wall treadmill, which is the card's real surprise. Web search was unavailable, so no new facts were added.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 1714,
+    "cacheRead": 24901,
+    "output": 2855,
+    "searches": 2,
+    "usd": 0.097
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "math-e-compound-interest",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The number e was discovered through a question about interest",
+    "body": "In 1683 Jacob Bernoulli asked what happens to money earning 100% a year if interest is added more and more often. Yearly it doubles. Monthly it grows 2.61 times. Compounded every instant it reaches a limit of 2.71828 times, the number now called e.",
+    "takeaway": "The same number describes radioactive decay, population growth and the cooling of a cup of tea.",
+    "source": "Jacob Bernoulli (1683); Eli Maor, e: The Story of a Number (1994)",
+    "visual": "a stack of gold coins growing along a smooth upward curve that levels toward a glowing line"
+  },
+  "after": {
+    "title": "Money at 100% a year, compounded every instant, grows only 2.718 times",
+    "body": "In 1683 Jacob Bernoulli asked what happens to money earning 100% a year if interest is added more and more often. Yearly it doubles. Monthly it grows 2.61 times. Compounded every instant it reaches a limit of 2.71828 times, the number now called e.",
+    "takeaway": "The same number describes radioactive decay, population growth and the cooling of a cup of tea.",
+    "source": "Jacob Bernoulli (1683); Eli Maor, e: The Story of a Number (1994)",
+    "visual": "a stack of gold coins climbing a smooth curve that flattens just beneath a glowing horizontal ceiling, lit warmly from the upper left against a deep blue background"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Money earns 100% a year, compounded every instant. How many times bigger is it after a year?",
+    "options": [
+      "About 2.718 times",
+      "It grows without limit",
+      "Exactly 2 times"
+    ],
+    "answer": 0
+  },
+  "changes": "The title only named a category, so I rewrote it around the card's real surprise: compounding without end still stops at about 2.718 times. The body, takeaway and source are unchanged, and the visual brief now has a light source and a clearer ceiling.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 348,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1720,
+    "searches": 0,
+    "usd": 0.0389
+  }
+}

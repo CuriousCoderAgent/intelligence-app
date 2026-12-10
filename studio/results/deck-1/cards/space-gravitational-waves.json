@@ -1,0 +1,41 @@
+{
+  "id": "space-gravitational-waves",
+  "topic": "space",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "In 2015 we felt two black holes collide",
+    "body": "The LIGO detectors in the United States measured a ripple in space itself, made when two black holes merged 1.3 billion light-years away. As it passed, the ripple changed the length of LIGO's 4 km arms by far less than the width of a proton.",
+    "takeaway": "Einstein predicted these waves in 1916 and doubted they could ever be detected. It took a century.",
+    "source": "LIGO Scientific Collaboration, Physical Review Letters (2016)",
+    "visual": "two black spheres spiralling together and sending rings of ripples outward across a grid of space"
+  },
+  "after": {
+    "title": "Distant black holes stretched a 4 km arm by less than a proton's width",
+    "body": "The LIGO detectors in the United States measured a ripple in space itself, made when two black holes merged 1.3 billion light-years away. As it passed, the ripple changed the length of LIGO's 4 km arms by far less than the width of a proton.",
+    "takeaway": "Einstein predicted these waves in 1916 and doubted they could ever be detected. It took a century.",
+    "source": "LIGO Scientific Collaboration, Physical Review Letters (2016)",
+    "visual": "two black spheres spiralling together in the upper corner, rings of ripples spreading across a dark grid of space towards a tiny L-shaped detector on a small Earth below, lit by a pale glow from the merger"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "When LIGO caught two black holes merging, how much did its 4 km arms change length?",
+    "options": [
+      "Less than the width of a proton",
+      "About a millimetre",
+      "About the width of a human hair"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title around the card's most surprising fact, the change smaller than a proton, and replaced the loose word 'felt'. The new picture brief contrasts the huge distant collision with the tiny detector. The body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2533,
+    "searches": 0,
+    "usd": 0.0551
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "tech-solar-cost",
+  "topic": "tech",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Solar electricity became 89% cheaper in ten years",
+    "body": "Between 2009 and 2019 the price of electricity from new large solar farms fell from 359 dollars per megawatt-hour to 40. Every time the world's installed capacity doubled, the price of solar modules dropped by about 20%.",
+    "takeaway": "In much of the world new solar is now cheaper than new coal. Few forecasts made in 2009 saw that coming.",
+    "source": "Lazard, Levelized Cost of Energy Analysis; Our World in Data (2020)",
+    "visual": "rows of solar panels stretching across a sunlit plain toward the horizon, a steeply falling slope of hills behind"
+  },
+  "after": {
+    "title": "Power from new solar farms got 89% cheaper in a decade",
+    "body": "Between 2009 and 2019 the price of electricity from new large solar farms fell from 359 dollars per megawatt-hour to 40. Every time the world's installed capacity doubled, the price of solar modules dropped by about 20%.",
+    "takeaway": "In much of the world new solar is now cheaper than new coal. Few forecasts made in 2009 saw that coming.",
+    "source": "Lazard, Levelized Cost of Energy Analysis; Our World in Data (2020)",
+    "visual": "a row of gold coin stacks shrinking steeply from tall to tiny in front of a sunlit field of solar panels, the last stack only a few coins high, sun high overhead"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Between 2009 and 2019, by about how much did the price of power from new solar farms fall?",
+    "options": [
+      "About 89 per cent",
+      "About 25 per cent",
+      "About 50 per cent"
+    ],
+    "answer": 0
+  },
+  "changes": "I changed the title from 'Solar electricity' to 'Power from new solar farms' so it matches the body and doesn't suggest household bills fell 89%. I also redrew the visual to show the price drop, not just panels. Body, takeaway and source are unchanged. The search limit ran out, so I couldn't check the takeaway's claim about 2009 forecasts; consider cutting it if your source doesn't support it.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 356,
+    "cacheWrite": 1904,
+    "cacheRead": 24991,
+    "output": 2903,
+    "searches": 2,
+    "usd": 0.099
+  }
+}

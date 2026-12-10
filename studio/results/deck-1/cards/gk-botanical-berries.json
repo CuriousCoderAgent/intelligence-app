@@ -1,0 +1,41 @@
+{
+  "id": "gk-botanical-berries",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A banana is a berry and a strawberry is not",
+    "body": "To a botanist a berry is a fleshy fruit that grows from a single flower's ovary and carries its seeds inside. Bananas, grapes, tomatoes, aubergines and chillies all qualify. A strawberry grows from the swollen base of the flower, and its true fruits are the tiny pips on the outside.",
+    "takeaway": "Everyday names and scientific categories were made for different purposes. Neither is wrong.",
+    "source": "Royal Botanic Gardens, Kew",
+    "visual": "a banana, a tomato and a bunch of grapes grouped together on a dark table with a single strawberry set apart"
+  },
+  "after": {
+    "title": "A banana is a berry and a strawberry is not",
+    "body": "To a botanist a berry is a fleshy fruit that grows from a single flower's ovary and carries its seeds inside. Bananas, grapes, tomatoes, aubergines and chillies all qualify. A strawberry grows from the swollen base of the flower, and its true fruits are the tiny pips on the outside.",
+    "takeaway": "So one strawberry is really a cluster of many tiny fruits, carried on a swollen piece of the flower.",
+    "source": "Royal Botanic Gardens, Kew",
+    "visual": "a single large strawberry in the centre, its tiny pips glowing like separate little fruits, with a banana, a tomato and a bunch of grapes grouped behind it, warm light from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which of these counts as a berry to a botanist?",
+    "options": [
+      "Banana",
+      "Strawberry",
+      "Neither banana nor strawberry"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the title, body and source. The old takeaway was abstract, so I replaced it with a twist that follows from the body: one strawberry is many fruits. I also changed the visual so it shows the pips as the real fruits.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 352,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1481,
+    "searches": 0,
+    "usd": 0.0341
+  }
+}

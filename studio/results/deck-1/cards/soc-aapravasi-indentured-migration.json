@@ -1,0 +1,60 @@
+{
+  "id": "soc-aapravasi-indentured-migration",
+  "topic": "soc",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Nearly half a million Indian workers passed through one Mauritius site",
+    "body": "From 1834 to 1920, almost half a million indentured labourers arrived at Aapravasi Ghat in Port Louis. Some worked in Mauritius's sugar plantations and others were sent on to destinations including Reunion and the Caribbean.",
+    "takeaway": "A single immigration depot can help explain why communities with Indian roots formed across distant islands.",
+    "source": "UNESCO World Heritage Centre, Aapravasi Ghat (2006)",
+    "visual": "worn stone steps rising from the waterfront at an old immigration depot"
+  },
+  "after": {
+    "title": "Almost half a million indentured workers landed at one Mauritius depot",
+    "body": "From 1834 to 1920, almost half a million indentured labourers, mostly from India, arrived at Aapravasi Ghat in Port Louis. Britain chose Mauritius as the first site of its 'great experiment': contract workers in place of enslaved people. Some stayed on the sugar estates; others went on to Reunion and the Caribbean.",
+    "takeaway": "Descendants of these labourers now make up more than 70 percent of the people of Mauritius.",
+    "source": "UNESCO World Heritage Centre, Aapravasi Ghat (2006); Encyclopaedia Britannica",
+    "visual": "worn stone steps rising from a harbour to an old stone depot gateway, a crowd of small travellers with bundles climbing them, morning sun from the sea behind"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many indentured labourers arrived at Aapravasi Ghat in Mauritius between 1834 and 1920?",
+    "options": [
+      "Almost half a million",
+      "About 5,000",
+      "About 50 million"
+    ],
+    "answer": 0
+  },
+  "changes": "I fixed the title, which said every worker was Indian when most were. The body now explains that Mauritius was the first site of Britain's experiment in replacing slavery with contract labour, and the abstract takeaway is replaced by a verified fact: more than 70 percent of Mauritians today descend from these labourers.",
+  "evidence": [
+    {
+      "claim": "Britain chose Mauritius as the first site of its 'great experiment': contract workers in place of enslaved people.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1227/",
+      "quote": "the British Government selected the island of Mauritius to be the first site for what it called 'the great experiment'"
+    },
+    {
+      "claim": "The labourers came mostly from India (the depot also received workers from Eastern Africa, Madagascar, China and Southeast Asia).",
+      "source": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Aapravasi-Ghat",
+      "quote": "almost half a million indentured laborers pass through, having arrived mostly from India"
+    },
+    {
+      "claim": "Descendants of these labourers now make up more than 70 percent of the people of Mauritius.",
+      "source": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Aapravasi-Ghat",
+      "quote": "their descendants make up more than 70 percent of the modern Mauritian population"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 352,
+    "cacheWrite": 6654,
+    "cacheRead": 60179,
+    "output": 3620,
+    "searches": 2,
+    "usd": 0.1511
+  }
+}

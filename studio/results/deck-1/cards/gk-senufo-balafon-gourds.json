@@ -1,0 +1,72 @@
+{
+  "id": "gk-senufo-balafon-gourds",
+  "topic": "gk",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A Senufo balafon amplifies its notes with gourds",
+    "body": "The Senufo balafon from parts of West Africa is a tuned wooden percussion instrument. Calabash gourds of different sizes hang beneath its keys and resonate when a player strikes the wood.",
+    "takeaway": "The material under an instrument can shape a note as much as the piece the musician hits.",
+    "source": "UNESCO Intangible Cultural Heritage, Senufo Balafon, Decision 6.COM 13.29 (2011)",
+    "visual": "a wooden balafon seen close up with hanging gourd resonators"
+  },
+  "after": {
+    "title": "The Senufo balafon's gourds are patched with spider egg-sac threads",
+    "body": "The Senufo balafon of Mali and Burkina Faso, known locally as the ncegele, has 11 to 21 wooden keys over calabash gourds sized to match them. Each gourd is pierced with a hole, and the hole is covered with filaments from spiders' egg sacs to enhance the sound.",
+    "takeaway": "Its tuning is unusual too: the octave is divided into five equal intervals.",
+    "source": "UNESCO Intangible Cultural Heritage, Senufo Balafon, Decision 6.COM 13.29 (2011)",
+    "visual": "a single calabash gourd hanging beneath a wooden balafon key, a small hole in its side covered by a pale silky patch of spider thread, warm light from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What covers the holes in the gourds of the Senufo balafon?",
+    "options": [
+      "Filaments from spiders' egg sacs",
+      "Thin goatskin leather",
+      "Beeswax"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only said gourds amplify the keys, which most readers already know. I rebuilt it around the detail in the UNESCO decision the card already cited: the gourd holes are covered with spider egg-sac filaments. I also added the local name, the number of keys and the five-step tuning, all from the same document.",
+  "evidence": [
+    {
+      "claim": "Known locally as the ncegele, from Mali and Burkina Faso",
+      "source": "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity 2011",
+      "url": "https://ich.unesco.org/doc/src/17331-EN.pdf",
+      "quote": "The balafon of the Senufo communities of Mali and Burkina Faso is a pentatonic xylophone, known locally as the ncegele."
+    },
+    {
+      "claim": "It has 11 to 21 wooden keys",
+      "source": "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity 2011",
+      "url": "https://ich.unesco.org/doc/src/17331-EN.pdf",
+      "quote": "It is composed of eleven to twenty-one keys of varying lengths, made of wood"
+    },
+    {
+      "claim": "Calabash gourds sized to match the keys",
+      "source": "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity 2011",
+      "url": "https://ich.unesco.org/doc/src/17331-EN.pdf",
+      "quote": "calabash gourd resonators of varying sizes, arranged beneath the frame proportionally to the keys"
+    },
+    {
+      "claim": "Each gourd is pierced and the hole covered with spider egg-sac filaments to enhance the sound",
+      "source": "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity 2011",
+      "url": "https://ich.unesco.org/doc/src/17331-EN.pdf",
+      "quote": "The gourds are perforated and the holes are covered with spider's egg-sac filaments to enhance the sound."
+    },
+    {
+      "claim": "The octave is divided into five equal intervals",
+      "source": "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity 2011",
+      "url": "https://ich.unesco.org/doc/src/17331-EN.pdf",
+      "quote": "The tuning of the balafon is based on a division of the octave into five equal intervals"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 7496,
+    "cacheRead": 57767,
+    "output": 3712,
+    "searches": 1,
+    "usd": 0.1462
+  }
+}

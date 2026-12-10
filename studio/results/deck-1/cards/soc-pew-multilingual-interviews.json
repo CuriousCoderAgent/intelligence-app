@@ -1,0 +1,72 @@
+{
+  "id": "soc-pew-multilingual-interviews",
+  "topic": "soc",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A single survey in India used 17 interview languages",
+    "body": "For a report published in 2021, Pew Research Center conducted nearly 30,000 face-to-face interviews with adults in India. The questionnaires were delivered in 17 languages across the study.",
+    "takeaway": "Multiple interview languages let a survey reach people who would be left out if it relied on just one.",
+    "source": "Pew Research Center, Religion in India: Tolerance and Segregation (2021)",
+    "visual": "an interviewer and a participant talking at a shaded table"
+  },
+  "after": {
+    "title": "Pew's largest survey outside the US needed 17 languages to cover India",
+    "body": "For its 2021 report on religion in India, Pew Research Center held 29,999 face-to-face interviews in 17 languages, between November 2019 and March 2020. Field teams visited about 3,000 villages and urban blocks in 26 states and three union territories. The project took more than three years.",
+    "takeaway": "Even 17 is a small share: India's 2011 census counted 121 languages that each have at least 10,000 speakers.",
+    "source": "Pew Research Center, Religion in India (2021) and survey Q&A; Census of India 2011",
+    "visual": "A single interviewer at a village doorstep in warm morning light, clipboard in hand, with many empty speech bubbles in different colours fanning out behind her like a peacock's tail"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In how many languages were the interviews for Pew's 2021 survey of religion in India held?",
+    "options": [
+      "17",
+      "3",
+      "121"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title around a verified fact: this was Pew's largest single-country survey outside the US. The body now adds the dates, the fieldwork scale and the three-year timeline. The abstract takeaway is replaced with a census figure on how many languages India has, sourced from the census.",
+  "evidence": [
+    {
+      "claim": "29,999 face-to-face interviews in 17 languages across 26 states and three union territories",
+      "source": "Pew Research Center",
+      "url": "https://www.pewresearch.org/short-reads/2021/06/29/key-findings-about-religion-in-india/",
+      "quote": "completed 29,999 face-to-face interviews, in 17 languages, with adults ages 18 and older living in 26 Indian states and three union territories"
+    },
+    {
+      "claim": "Interviews ran between November 2019 and March 2020",
+      "source": "Pew Research Center, Appendix A: Methodology",
+      "url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+      "quote": "Between Nov. 17, 2019, and March 23, 2020, Pew Research Center completed 29,999 face-to-face interviews"
+    },
+    {
+      "claim": "Pew's largest survey outside the US; the project took more than three years",
+      "source": "Pew Research Center, Decoded Q&A",
+      "url": "https://www.pewresearch.org/decoded/2021/07/01/qa-how-pew-research-center-surveyed-nearly-30000-people-in-india/",
+      "quote": "the largest single-country survey it has ever fielded outside of the United States. The study took more than three years to complete."
+    },
+    {
+      "claim": "Field teams visited about 3,000 villages and urban blocks",
+      "source": "Pew Research Center, Decoded Q&A",
+      "url": "https://www.pewresearch.org/decoded/2021/07/01/qa-how-pew-research-center-surveyed-nearly-30000-people-in-india/",
+      "quote": "Field teams traveled to the roughly 3,000 selected villages and CEBs across 26 states and three union territories"
+    },
+    {
+      "claim": "India's 2011 census counted 121 languages that each have at least 10,000 speakers",
+      "source": "Census of India 2011, Language report (C-16)",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf",
+      "quote": "Family-wise grouping of the 121 Scheduled and Non-Scheduled Languages -2011"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 12993,
+    "cacheRead": 73314,
+    "output": 4324,
+    "searches": 3,
+    "usd": 0.212
+  }
+}

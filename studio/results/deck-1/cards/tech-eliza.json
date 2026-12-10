@@ -1,0 +1,60 @@
+{
+  "id": "tech-eliza",
+  "topic": "tech",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "People confided in a chatbot in 1966",
+    "body": "Joseph Weizenbaum at MIT wrote ELIZA, a program that imitated a therapist by turning a user's statements back into questions. It understood nothing. Yet his own secretary, who knew how it worked, asked him to leave the room so she could talk to it privately.",
+    "takeaway": "People readily credit machines with understanding. Weizenbaum spent the rest of his career warning about that.",
+    "source": "Joseph Weizenbaum, Communications of the ACM (1966)",
+    "visual": "a woman typing intently at a 1960s teletype machine in an office, the room empty behind her"
+  },
+  "after": {
+    "title": "In 1966 a secretary asked her boss to leave so she could talk to a chatbot",
+    "body": "Joseph Weizenbaum at MIT wrote ELIZA, a program that imitated a therapist by turning a user's statements back into questions. It understood nothing. Yet his secretary, who had watched him work on it for months, asked him to leave the room after a few exchanges so she could talk to it privately.",
+    "takeaway": "Crediting machines with understanding is now called the ELIZA effect. Weizenbaum spent the rest of his career warning about it.",
+    "source": "Joseph Weizenbaum, Communications of the ACM (1966) and Computer Power and Human Reason (1976)",
+    "visual": "a woman leaning towards a 1960s teletype machine in a small office, a man's silhouette stepping out through the open doorway behind her, daylight from a side window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Weizenbaum's secretary ask him to do after a few exchanges with ELIZA?",
+    "options": [
+      "Leave the room so she could talk to it privately",
+      "Switch the program off because it frightened her",
+      "Teach it to answer her questions properly"
+    ],
+    "answer": 0
+  },
+  "changes": "The secretary story comes from Weizenbaum's 1976 book, not the 1966 paper, so the source line now names both. The body now says she had watched him work on it for months, which is what he wrote. The title now leads with the secretary asking him to leave, and the takeaway names the ELIZA effect.",
+  "evidence": [
+    {
+      "claim": "The secretary had watched him work on the program for months and asked him to leave after a few exchanges; the story is told in his 1976 book Computer Power and Human Reason",
+      "source": "Eliza Archaeology project, quoting Weizenbaum",
+      "url": "https://sites.google.com/view/elizaarchaeology/blog/3-weizenbaums-secretary",
+      "quote": "Once my secretary, who had watched me work on the program for many months and therefore surely knew it to be merely a computer program, started conversing with it. After only a few interchanges with it, she asked me to leave the room"
+    },
+    {
+      "claim": "The habit of crediting machines with understanding is called the ELIZA effect",
+      "source": "Yahoo Tech",
+      "url": "https://tech.yahoo.com/computing/articles/inventor-chatbot-tried-warn-us-100000248.html",
+      "quote": "That willingness to attribute human characteristics to a pile of code even spawned a term: the ELIZA effect."
+    },
+    {
+      "claim": "Weizenbaum spent the rest of his career warning about it, including in his 1976 book",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/why-the-computer-scientist-behind-the-worlds-first-chatbot-dedicated-his-life-to-publicizing-the-threat-posed-by-ai-180987971/",
+      "quote": "In 1976, Weizenbaum published a book titled Computer Power and Human Reason: From Judgment to Calculation."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 4723,
+    "cacheRead": 34461,
+    "output": 3402,
+    "searches": 2,
+    "usd": 0.1268
+  }
+}

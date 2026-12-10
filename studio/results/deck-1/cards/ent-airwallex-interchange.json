@@ -1,0 +1,66 @@
+{
+  "id": "ent-airwallex-interchange",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Each card payment earns the card's issuer a fee called interchange",
+    "body": "When a card is used, the merchant's bank pays a small percentage, the interchange fee, to the company that issued the card. Issuers often hand part of it back as rewards. Airwallex issues multi-currency company cards and advertises cash rebates of up to 2% on spending in US dollars.",
+    "takeaway": "Corporate cards are not a free extra: interchange makes them a revenue line, which is why every fintech wants to issue them.",
+    "source": "Airwallex US pricing page, December 2026; US Federal Reserve, Regulation II on interchange fees",
+    "visual": "a plain metal payment card resting on a marble shop counter beside a small dish of coins"
+  },
+  "after": {
+    "title": "Card cashback comes out of a fee the shop's bank pays the card issuer",
+    "body": "When a card is used, the merchant's bank pays a small fee, called interchange, to the company that issued the card, and issuers often hand part of it back as rewards. Airwallex's company cards are Visa business debit cards, yet it advertises 2% cashback on local US dollar spending.",
+    "takeaway": "US rules cap debit card interchange at large banks, but card issuers with under 10 billion dollars in assets are exempt from the cap.",
+    "source": "Airwallex US, 2026; US Federal Reserve, Regulation II questions and answers",
+    "visual": "a business card held to a payment terminal on a shop counter, a thin stream of small coins flowing from the shop's till back into the card, soft light from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "On a card payment, who pays the interchange fee, and to whom?",
+    "options": [
+      "The merchant's bank, to the card issuer",
+      "The shopper, to the shop",
+      "The card issuer, to the merchant's bank"
+    ],
+    "answer": 0
+  },
+  "changes": "New title built from what the body already says. I added that Airwallex's cards are debit cards, corrected the cashback wording to Airwallex's own phrasing, and replaced an unverifiable takeaway with the Federal Reserve's exemption for small issuers.",
+  "evidence": [
+    {
+      "claim": "Interchange is paid on the merchant's side to the company that issued the card",
+      "source": "Board of Governors of the Federal Reserve System, Regulation II FAQs",
+      "url": "https://www.federalreserve.gov/paymentsystems/regii-faqs.htm",
+      "quote": "a fee paid by a merchant or acquirer for the purpose of compensating an issuer for its involvement in an electronic debit transaction"
+    },
+    {
+      "claim": "Card issuers with under 10 billion dollars in assets are exempt from the US debit interchange cap",
+      "source": "Board of Governors of the Federal Reserve System, Regulation II FAQs",
+      "url": "https://www.federalreserve.gov/paymentsystems/regii-faqs.htm",
+      "quote": "exempts from the interchange fee standards issuers that hold the account being debited and have consolidated assets of less than $10 billion"
+    },
+    {
+      "claim": "Airwallex's company cards are Visa business debit cards",
+      "source": "Airwallex (US blog, 2026)",
+      "url": "https://www.airwallex.com/en-us/blog/payhawk-vs-airwallex-expense-management",
+      "quote": "Card offerings | Global Visa Business Debit"
+    },
+    {
+      "claim": "Airwallex advertises 2% cashback on local US dollar spending",
+      "source": "Airwallex (US blog, 2026)",
+      "url": "https://www.airwallex.com/en-us/blog/payhawk-vs-airwallex-expense-management",
+      "quote": "Airwallex Corporate Cards also earn 2% cashback on local US dollar spend"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 380,
+    "cacheWrite": 3806,
+    "cacheRead": 35778,
+    "output": 4439,
+    "searches": 3,
+    "usd": 0.1536
+  }
+}

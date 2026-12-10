@@ -1,0 +1,41 @@
+{
+  "id": "eng-channel-tunnel-meeting",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Two tunnels dug from opposite shores met 36 cm apart",
+    "body": "British and French crews bored towards each other under the English Channel for three years, guided by lasers and gyroscopes. When the service tunnels met in December 1990, about 40 metres below the seabed, they were off by 358 mm sideways and 58 mm in height.",
+    "takeaway": "The 50 km tunnel has 38 km under the sea, still the longest undersea stretch of any tunnel.",
+    "source": "Institution of Civil Engineers; Getlink",
+    "visual": "two tunnel boring crews in hard hats shaking hands through a freshly broken opening in a chalk tunnel wall"
+  },
+  "after": {
+    "title": "Two tunnels dug from opposite shores met 36 cm apart",
+    "body": "British and French crews bored towards each other under the English Channel for three years, guided by lasers and gyroscopes. When the service tunnels met in December 1990, about 40 metres below the seabed, they were off by 358 mm sideways and 58 mm in height.",
+    "takeaway": "The 50 km tunnel has 38 km under the sea, still the longest undersea stretch of any tunnel.",
+    "source": "Institution of Civil Engineers; Getlink",
+    "visual": "two round tunnel ends in grey chalk rock meeting almost perfectly in line, one thin red laser beam running straight through both, lit by work lamps glowing from either side"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "When the British and French service tunnels met under the Channel, how far out of line were they sideways?",
+    "options": [
+      "About 36 cm",
+      "About 3.6 metres",
+      "About 36 metres"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the text unchanged because the card is already strong, and its figures match published accounts of the 1990 breakthrough. I only changed the picture brief, so the image shows the near-perfect line-up instead of a handshake.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 358,
+    "cacheWrite": 2106,
+    "cacheRead": 24817,
+    "output": 1943,
+    "searches": 2,
+    "usd": 0.0807
+  }
+}

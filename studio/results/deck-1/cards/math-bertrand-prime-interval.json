@@ -1,0 +1,41 @@
+{
+  "id": "math-bertrand-prime-interval",
+  "topic": "math",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Between an integer above one and its double lies a prime",
+    "body": "For any whole number greater than one, there is a prime strictly between it and twice its value. For 100, the prime 101 is one example. Pafnuty Chebyshev first proved the general statement.",
+    "takeaway": "Primes can have gaps, but those gaps are bounded when measured relative to where you start.",
+    "source": "Wolfram MathWorld, Bertrand's Postulate",
+    "visual": "a row of evenly spaced counters with one contrasting counter inside a marked interval"
+  },
+  "after": {
+    "title": "Every whole number above 1 has a prime between it and its double",
+    "body": "For any whole number greater than one, there is a prime strictly between it and twice its value. For 100, the prime 101 is one example. Pafnuty Chebyshev first proved the general statement.",
+    "takeaway": "So after any prime, the next one always comes before its double: after 101, another prime is certain before 202.",
+    "source": "Wolfram MathWorld, Bertrand's Postulate",
+    "visual": "A long path of evenly spaced grey stepping stones receding into the distance, an arch spanning from one stone to a stone twice as far along, one glowing gold stone beneath the arch, light falling from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "According to the card, where is a prime always guaranteed to lie?",
+    "options": [
+      "Between a number above 1 and its double",
+      "Between a number and the next number",
+      "Between a number and its square"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title in plain words so the 'always' stands out. The new takeaway is a concrete consequence that follows from the body: the next prime after any prime comes before its double. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 306,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1962,
+    "searches": 0,
+    "usd": 0.0436
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "self-reading-words-aloud",
+  "topic": "self",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Reading selected words aloud made them easier to recognise",
+    "body": "In eight experiments published in 2010, people read some words aloud and others silently. On later recognition tests, the words they had said aloud were more likely to stand out.",
+    "takeaway": "Say a few key terms aloud during a quiet review to give them a distinctive cue.",
+    "source": "MacLeod et al., Journal of Experimental Psychology: Learning, Memory, and Cognition (2010)",
+    "visual": "a person reading softly beside an open notebook at a desk"
+  },
+  "after": {
+    "title": "Saying words aloud helps memory most when other words stay silent",
+    "body": "In eight experiments published in 2010, people read some words aloud and others silently. On later recognition tests, they picked out the spoken words more reliably. The benefit appeared only when spoken and silent words were mixed in the same list.",
+    "takeaway": "Speaking seems to make a word distinctive, which needs contrast. Later studies found all-aloud lists give a smaller, less reliable gain.",
+    "source": "MacLeod et al., Journal of Experimental Psychology: Learning, Memory, and Cognition (2010), and later studies",
+    "visual": "A desk with a row of blank grey cards under a lamp from the left, one card in the middle glowing warm yellow as a speech bubble rises from it"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2010 experiments, when did reading words aloud help people recognise them later?",
+    "options": [
+      "When aloud and silent words were mixed in one list",
+      "When every word in the list was read aloud",
+      "Only when the words were whispered"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the study's most surprising finding: the benefit appeared only when spoken and silent words were mixed in one list. The title now leads with this. The takeaway now gives the reason (contrast) and the weaker later results instead of study advice, which the card should not give.",
+  "evidence": [
+    {
+      "claim": "The benefit appeared only when spoken and silent words were mixed in the same list.",
+      "source": "Forrin, MacLeod and Ozubko, Memory and Cognition (2012), summarising MacLeod et al. (2010)",
+      "url": "https://link.springer.com/article/10.3758/s13421-012-0210-8",
+      "quote": "MacLeod and colleagues (2010) found that the production effect was limited to within-subjects, mixed-list designs, in which both spoken and silent study items occurred."
+    },
+    {
+      "claim": "Speaking seems to make a word distinctive, which needs contrast.",
+      "source": "MacLeod et al. (2010), as summarised on the ResearchGate page for the paper",
+      "url": "https://www.researchgate.net/publication/44569246_The_Production_Effect_Delineation_of_a_Phenomenon",
+      "quote": "a word studied aloud acquires a distinctive encoding record"
+    },
+    {
+      "claim": "Later studies found all-aloud lists give a smaller, less reliable gain.",
+      "source": "Familiarity, but not Recollection, Supports the Between-Subject Production Effect in Recognition Memory (2016), PubMed Central",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4886847/",
+      "quote": "why it is less reliable than the within-subject production effect in recognition memory"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 5998,
+    "cacheRead": 48672,
+    "output": 3969,
+    "searches": 2,
+    "usd": 0.1501
+  }
+}

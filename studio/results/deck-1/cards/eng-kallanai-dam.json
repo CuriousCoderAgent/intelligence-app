@@ -1,0 +1,41 @@
+{
+  "id": "eng-kallanai-dam",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A dam built about 2,000 years ago still waters Tamil Nadu's fields",
+    "body": "The Kallanai, or Grand Anicut, on the Kaveri river is credited to the Chola king Karikala. Made of unhewn stone, it is 329 metres long and 20 metres wide. It diverts the river's flow into the delta for irrigation, and it has been in use ever since, with later additions.",
+    "takeaway": "It is one of the oldest water-control structures in the world that is still working.",
+    "source": "Tamil Nadu Water Resources Department; Central Water Commission of India",
+    "visual": "a long low ancient stone dam across a wide river in South India, green rice fields spreading beyond it"
+  },
+  "after": {
+    "title": "A dam built about 2,000 years ago still waters Tamil Nadu's fields",
+    "body": "The Kallanai, or Grand Anicut, on the Kaveri river is credited to the Chola king Karikala. Made of unhewn stone, it is 329 metres long and 20 metres wide. It diverts the river's flow into the delta for irrigation, and it has been in use ever since, with later additions.",
+    "takeaway": "It is one of the oldest water-control structures in the world that is still working.",
+    "source": "Tamil Nadu Water Resources Department; Central Water Commission of India",
+    "visual": "a long, low weir of rough, moss-darkened boulders across a broad river, water spilling through it into a canal that runs to bright green rice paddies, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Roughly how old is the Kallanai, the stone dam on the Kaveri that still irrigates fields?",
+    "options": [
+      "About 2,000 years",
+      "About 200 years",
+      "About 600 years"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged: the title is concrete and surprising, the body has the specifics, and the takeaway adds a careful world comparison. Rewrote the picture brief to show an old stone dam still feeding green fields, not just a dam and fields. A fact that the dam was a model for Arthur Cotton's 19th-century dam could improve the takeaway, but I only found it in secondary sources, so I left it out.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 366,
+    "cacheWrite": 6179,
+    "cacheRead": 47437,
+    "output": 2911,
+    "searches": 2,
+    "usd": 0.1296
+  }
+}

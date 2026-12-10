@@ -1,0 +1,66 @@
+{
+  "id": "geo-pantanal-protected-share",
+  "topic": "geo",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A vast protected wetland is a small fraction of Brazil's Pantanal",
+    "body": "The Pantanal Conservation Area covers around 1,878 square kilometres, spread across four protected areas in western Brazil. UNESCO puts that at roughly 1.3% of the Brazilian Pantanal.",
+    "takeaway": "The boundary on a protected-area map gives only a glimpse of the scale of the whole wetland.",
+    "source": "UNESCO World Heritage Centre, Pantanal Conservation Area (2000)",
+    "visual": "an aerial view of a shallow floodplain patterned with curving lakes"
+  },
+  "after": {
+    "title": "Only 1.3% of Brazil's Pantanal lies inside its World Heritage site",
+    "body": "The Pantanal Conservation Area, a World Heritage site in western Brazil, joins four protected areas covering about 1,878 square kilometres. UNESCO puts that at roughly 1.3% of the Brazilian Pantanal, part of the world's largest tropical wetland.",
+    "takeaway": "Most of the rest is private land: estimates put more than 90% of the Pantanal in private hands, mostly cattle ranches.",
+    "source": "UNESCO World Heritage Centre (2000); Guinness World Records; Pew (2026); Mongabay (2022)",
+    "visual": "a small bright green fenced patch of marsh in one corner of a vast sunlit floodplain of curving lakes, cattle grazing across the open land beyond, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly what share of Brazil's Pantanal lies inside its World Heritage site?",
+    "options": [
+      "About 1.3%",
+      "About 25%",
+      "About 60%"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the label-style title with the striking 1.3% figure. I added that the Pantanal is the world's largest tropical wetland, and replaced the abstract takeaway with a checked second fact: most of the Pantanal is private ranchland, which explains why so little of it is protected.",
+  "evidence": [
+    {
+      "claim": "The Pantanal is the world's largest tropical wetland",
+      "source": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/largest-swamp",
+      "quote": "Largest tropical wetland ... Who: The Pantanal"
+    },
+    {
+      "claim": "More than 90% of the Pantanal is in private hands, mostly cattle ranches",
+      "source": "Pew (Trust magazine, winter 2026)",
+      "url": "https://www.pew.org/en/trust/archive/winter-2026/in-the-wilds-of-south-america-conservation-comes-from-unlikely-sources",
+      "quote": "Some 90% of the Pantanal is privately owned cattle ranches"
+    },
+    {
+      "claim": "More than 90% of the Pantanal is in private hands, mostly cattle ranches",
+      "source": "Mongabay (2022)",
+      "url": "https://news.mongabay.com/2022/12/brazils-pantanal-is-at-risk-of-collapse-scientists-say/amp/",
+      "quote": "About 93% of the land in the Pantanal is privately owned, with about 3,000 cattle ranches"
+    },
+    {
+      "claim": "The site is a World Heritage site covering 1.3% of the Brazilian Pantanal (confirms original figure)",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/archives/multimedia/document-738",
+      "quote": "site represents 1.3% of Brazil's Pantanal region"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 6252,
+    "cacheRead": 43993,
+    "output": 3861,
+    "searches": 3,
+    "usd": 0.1574
+  }
+}

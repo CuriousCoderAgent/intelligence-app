@@ -1,0 +1,41 @@
+{
+  "id": "space-great-red-spot",
+  "topic": "space",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A storm on Jupiter has raged for at least 190 years",
+    "body": "The Great Red Spot is a high-pressure storm wider than Earth, with winds of more than 400 km/h. Astronomers have recorded it since 1831. It is shrinking: in the 1800s it could have held three Earths side by side, and now barely one.",
+    "takeaway": "Jupiter has no solid surface to slow a storm down, which is why one can last for centuries.",
+    "source": "NASA Juno mission; NASA Goddard Space Flight Center",
+    "visual": "an enormous swirling red-orange oval storm among cream and brown cloud bands, a tiny Earth floating beside it for scale"
+  },
+  "after": {
+    "title": "A storm on Jupiter has raged for at least 190 years",
+    "body": "The Great Red Spot is a high-pressure storm wider than Earth, with winds of more than 400 km/h. Astronomers have recorded it since 1831. It is shrinking: in the 1800s it could have held three Earths side by side, and now barely one.",
+    "takeaway": "Jupiter has no solid surface to slow a storm down, which is why one can last for centuries.",
+    "source": "NASA Juno mission; NASA Goddard Space Flight Center",
+    "visual": "an enormous swirling red-orange oval storm among cream and brown cloud bands, a faint pale outline of a much larger oval around it marking its former size, a tiny blue Earth beside it for scale, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Since what year have astronomers recorded Jupiter's Great Red Spot?",
+    "options": [
+      "1831",
+      "1665",
+      "1969"
+    ],
+    "answer": 0
+  },
+  "changes": "The card was already strong and its key facts check out against NASA and a 2024 study, so the text is unchanged. I only changed the visual brief so it shows the storm's shrinking, which is the card's surprise.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 352,
+    "cacheWrite": 5184,
+    "cacheRead": 24807,
+    "output": 2340,
+    "searches": 2,
+    "usd": 0.1041
+  }
+}

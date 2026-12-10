@@ -1,0 +1,78 @@
+{
+  "id": "pol-maori-electorates",
+  "topic": "pol",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "New Zealand created four Maori electorates in 1867",
+    "body": "New Zealand's 1867 law created four parliamentary electorates for Maori representation. Later rules allowed their number to change based on the census and how many voters of Maori descent chose the Maori electoral roll.",
+    "takeaway": "Representation can use overlapping maps for voters enrolled in different ways.",
+    "source": "New Zealand Electoral Commission, Maori Electoral Option Media Kit (2023)",
+    "visual": "a map of New Zealand in shallow relief beside a plain ballot box"
+  },
+  "after": {
+    "title": "All Maori men could vote in New Zealand 12 years before all European men",
+    "body": "New Zealand's Maori Representation Act 1867 created four seats for Maori and gave the vote to every Maori man aged 21 and over. All European men won the same right 12 years later. The seats were meant to last five years and became permanent in 1876.",
+    "takeaway": "Four seats was a modest share: by population Maori then warranted 14 to 16, against 72 European members. It stayed at four until 1996.",
+    "source": "Te Ara Encyclopedia of New Zealand; NZHistory, Maori and the vote; Britannica",
+    "visual": "A Maori man in a feathered cloak dropping a paper into a wooden ballot box, European men in top hats waiting behind a closed gate, light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How much earlier than all European men did all Maori men in New Zealand get the vote?",
+    "options": [
+      "12 years earlier",
+      "50 years earlier",
+      "In the same year"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label and the takeaway an abstraction, so I rebuilt the card around the 1867 Act's most surprising effect: votes for all Maori men 12 years before all European men. I added that the four seats were meant to be temporary and were small for the population. The four seats from 1867 remain the central fact.",
+  "evidence": [
+    {
+      "claim": "The 1867 Act gave the vote to every Maori man aged 21 and over",
+      "source": "NZHistory, Ministry for Culture and Heritage",
+      "url": "https://nzhistory.govt.nz/first-three-maori-mps-elected-to-parliament",
+      "quote": "The act gave the vote to all Maori males aged 21 and over."
+    },
+    {
+      "claim": "All European men won the same right 12 years later",
+      "source": "Te Ara Encyclopedia of New Zealand",
+      "url": "https://teara.govt.nz/en/nga-mangai-maori-representation",
+      "quote": "All Maori males aged 21 and over were given the vote - 12 years before all Pakeha men."
+    },
+    {
+      "claim": "The seats were meant to last five years",
+      "source": "NZHistory, Ministry for Culture and Heritage",
+      "url": "https://nzhistory.govt.nz/page/setting-maori-seats",
+      "quote": "The arrangement was supposed to be temporary, lasting only five years."
+    },
+    {
+      "claim": "The seats became permanent in 1876",
+      "source": "NZHistory, Ministry for Culture and Heritage",
+      "url": "https://nzhistory.govt.nz/page/setting-maori-seats",
+      "quote": "in 1876 the Maori seats were established on a permanent basis"
+    },
+    {
+      "claim": "By population Maori then warranted 14 to 16 members, against 72 European members",
+      "source": "NZHistory, Ministry for Culture and Heritage",
+      "url": "https://nzhistory.govt.nz/page/setting-maori-seats",
+      "quote": "on a per capita basis at that time, Maori deserved 14 to 16 members (Europeans then had 72)"
+    },
+    {
+      "claim": "The number stayed at four until 1996",
+      "source": "Te Ara Encyclopedia of New Zealand",
+      "url": "https://teara.govt.nz/en/nga-mangai-maori-representation",
+      "quote": "The number of Maori seats was fixed at four until 1996."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 6169,
+    "cacheRead": 68707,
+    "output": 4288,
+    "searches": 1,
+    "usd": 0.1554
+  }
+}

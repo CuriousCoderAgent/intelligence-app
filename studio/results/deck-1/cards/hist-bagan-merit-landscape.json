@@ -1,0 +1,66 @@
+{
+  "id": "hist-bagan-merit-landscape",
+  "topic": "hist",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Bagan's monuments record centuries of Buddhist giving",
+    "body": "Bagan in central Myanmar reached its height as the capital of a regional empire in the 11th to 13th centuries CE. Building and donating religious monuments was a way to earn merit, or spiritual benefit.",
+    "takeaway": "An act of giving repeated over generations can change the shape of an entire city.",
+    "source": "UNESCO World Heritage Centre, Bagan (2019)",
+    "visual": "temple spires rising from the mist across the Bagan plain"
+  },
+  "after": {
+    "title": "More than 3,500 Buddhist monuments built to earn merit still stand at Bagan",
+    "body": "Bagan in central Myanmar was the capital of a regional empire from the 11th to 13th centuries CE. Donors paid for stupas, temples and monasteries to earn merit, or spiritual benefit. Assessors advising UNESCO counted 3,595 of these monuments still standing on the site.",
+    "takeaway": "Every king of Bagan built at least one huge temple or stupa, in a building boom that lasted some 250 years.",
+    "source": "ICOMOS evaluation for UNESCO (2019); UNESCO World Heritage Centre, Bagan (2019)",
+    "visual": "A wide dry plain crowded with hundreds of small brick stupas of different sizes, one huge royal temple in the centre, low morning sun from the left casting long shadows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many Buddhist monuments still stand at Bagan, according to assessors advising UNESCO?",
+    "options": [
+      "About 3,600",
+      "About 360",
+      "About 36,000"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the label-style title and the abstract takeaway. I also rebuilt the body around the 3,595 surviving monuments counted by ICOMOS for UNESCO, and used the takeaway for the fact that every king added at least one great temple. I left out the popular claim of 10,000 temples built because good sources disagree on it.",
+  "evidence": [
+    {
+      "claim": "Assessors advising UNESCO counted 3,595 monuments still standing on the site.",
+      "source": "ICOMOS evaluation of Bagan, UNESCO World Heritage Centre document (2019)",
+      "url": "https://whc.unesco.org/document/176160",
+      "quote": "Au total, 3 595 monuments subsistent au sein du site de Bagan."
+    },
+    {
+      "claim": "Bagan's monuments were stupas, temples and monasteries, paid for by donors to earn merit.",
+      "source": "Manchester Metropolitan University, Imperial Kingdoms in South-East Asia (academic paper)",
+      "url": "https://e-space.mmu.ac.uk/629398/8/Imperial%20Kingdoms%20in%20SEA%20(Wien-Hildesheim).pdf",
+      "quote": "These buildings were works of merit, created to help their donors out of the cycle of rebirths"
+    },
+    {
+      "claim": "Every king of Bagan built at least one huge temple or stupa.",
+      "source": "Manchester Metropolitan University, Imperial Kingdoms in South-East Asia (academic paper)",
+      "url": "https://e-space.mmu.ac.uk/629398/8/Imperial%20Kingdoms%20in%20SEA%20(Wien-Hildesheim).pdf",
+      "quote": "each king of Bagan built at least one huge temple or stupa"
+    },
+    {
+      "claim": "The building boom lasted some 250 years.",
+      "source": "Manchester Metropolitan University, Imperial Kingdoms in South-East Asia (academic paper)",
+      "url": "https://e-space.mmu.ac.uk/629398/8/Imperial%20Kingdoms%20in%20SEA%20(Wien-Hildesheim).pdf",
+      "quote": "were built in and around the city walls of Bagan in a period of some 250 years"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 10636,
+    "cacheRead": 77612,
+    "output": 4815,
+    "searches": 3,
+    "usd": 0.2118
+  }
+}

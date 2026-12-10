@@ -1,0 +1,72 @@
+{
+  "id": "hist-nasca-ground-lines",
+  "topic": "hist",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Peru's Nasca figures were scratched into the ground",
+    "body": "Between about 500 BCE and 500 CE, people marked large figures and geometric lines on Peru's dry coastal plain. The area containing the figures covers about 450 square kilometres.",
+    "takeaway": "Seen from far above, separate stretches of cleared ground resolve into animals and other shapes.",
+    "source": "UNESCO World Heritage Centre, Lines and Geoglyphs of Nasca and Palpa",
+    "visual": "an overhead view of a bird-shaped geoglyph traced on the Peruvian desert"
+  },
+  "after": {
+    "title": "An AI-assisted survey nearly doubled the known Nasca desert figures in 2024",
+    "body": "Between about 500 BCE and 500 CE, people scratched figures and lines into about 450 square kilometres of Peru's dry coastal plain. Nearly a century of searching found 430 figures. In 2024 a team led by Masato Sakai reported 303 more, flagged by AI in aerial photos and confirmed on foot within six months.",
+    "takeaway": "The new finds are smaller figures, mostly people, severed heads and domesticated animals; the giant famous ones mostly show wild animals.",
+    "source": "UNESCO World Heritage Centre; Sakai et al., PNAS, 2024",
+    "visual": "an overhead view of a pale desert plain at low morning sun from the left, a giant faint hummingbird outline in the distance and a small newly revealed humanoid figure in the foreground under a soft beam of light"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many new Nasca figures did the 2024 AI-assisted survey confirm?",
+    "options": [
+      "303",
+      "30",
+      "3,000"
+    ],
+    "answer": 0
+  },
+  "changes": "The title and takeaway only said how the figures were made and what they look like from above, so I rebuilt the card around the 2024 PNAS study in which an AI-assisted survey nearly doubled the number of known figures. The original dates and area are kept, and the wording makes clear that researchers confirmed every figure in the field.",
+  "evidence": [
+    {
+      "claim": "Nearly a century of searching found 430 figures.",
+      "source": "Sakai et al., Proceedings of the National Academy of Sciences, 2024",
+      "url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2407652121",
+      "quote": "It took nearly a century to discover a total of 430 figurative Nazca geoglyphs"
+    },
+    {
+      "claim": "In 2024 a team led by Masato Sakai reported 303 more, flagged by AI in aerial photos and confirmed on foot within six months.",
+      "source": "Sakai et al., Proceedings of the National Academy of Sciences, 2024",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2407652121",
+      "quote": "leading to the discovery of 303 new figurative geoglyphs within only 6 mo of field survey, nearly doubling the number of known figurative geoglyphs."
+    },
+    {
+      "claim": "The survey used AI on aerial photographs, with Masato Sakai as lead author.",
+      "source": "Sakai et al., PNAS 2024 (author copy, DLR repository)",
+      "url": "https://elib.dlr.de/206765/1/sakai-et-al-2024-ai-accelerated-nazca-survey-nearly-doubles-the-number-of-known-figurative-geoglyphs-and-sheds-light-on.pdf",
+      "quote": "Prior aerial photographs (10 cm per pixel) of the entire Nazca Pampa"
+    },
+    {
+      "claim": "The new finds are smaller figures, unlike the giant ones.",
+      "source": "Sakai et al., PNAS 2024 (author copy, DLR repository)",
+      "url": "https://elib.dlr.de/206765/1/sakai-et-al-2024-ai-accelerated-nazca-survey-nearly-doubles-the-number-of-known-figurative-geoglyphs-and-sheds-light-on.pdf",
+      "quote": "effective in detecting the smaller relief-type geoglyphs, which unlike the giant line-type geoglyphs are"
+    },
+    {
+      "claim": "They mostly show people, severed heads and domesticated animals; the giant ones mostly show wild animals.",
+      "source": "Sakai et al., PNAS 2024 (author copy, DLR repository)",
+      "url": "https://elib.dlr.de/206765/1/sakai-et-al-2024-ai-accelerated-nazca-survey-nearly-doubles-the-number-of-known-figurative-geoglyphs-and-sheds-light-on.pdf",
+      "quote": "Most relief-type geoglyphs depict Humanoids, Decapitated Heads, and Domesticated Animals, while most line-type geoglyphs depict Wild Animals."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 336,
+    "cacheWrite": 8299,
+    "cacheRead": 62674,
+    "output": 4463,
+    "searches": 2,
+    "usd": 0.1772
+  }
+}

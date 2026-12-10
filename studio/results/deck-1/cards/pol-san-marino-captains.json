@@ -1,0 +1,41 @@
+{
+  "id": "pol-san-marino-captains",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "One country has two heads of state, and replaces them every six months",
+    "body": "San Marino, a republic of about 34,000 people surrounded by Italy, is led by two Captains Regent who hold office together for six months. The custom dates from 1243. Each can veto the other, and neither may serve again for three years.",
+    "takeaway": "Short terms and shared office are an old defence against any one person gathering too much power.",
+    "source": "Republic of San Marino, Great and General Council",
+    "visual": "two figures in ceremonial black robes standing side by side on the battlements of a hilltop fortress at sunrise"
+  },
+  "after": {
+    "title": "San Marino has two heads of state, and replaces both every six months",
+    "body": "San Marino, a republic of about 34,000 people surrounded by Italy, is led by two Captains Regent who hold office together for six months. The custom dates from 1243. Each can veto the other, and neither may serve again for three years.",
+    "takeaway": "A pair who can block each other, then must step aside for three years, leaves no single person time or room to build up power.",
+    "source": "Republic of San Marino, Great and General Council",
+    "visual": "two figures in black ceremonial robes placing a gold chain collar on an incoming pair, on the battlements of a hilltop fortress, morning sun low from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How long do San Marino's two Captains Regent hold office?",
+    "options": [
+      "Six months",
+      "Three years",
+      "For life"
+    ],
+    "answer": 0
+  },
+  "changes": "The body and source are accurate and unchanged. The title now names San Marino, because 'one country' hid the subject and could suggest San Marino is the only country with two heads of state (Andorra also has two). The general takeaway now states the effect of the veto and the three-year wait, and the visual shows the hand-over of office rather than just the topic.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 3857,
+    "cacheRead": 24848,
+    "output": 2735,
+    "searches": 2,
+    "usd": 0.1052
+  }
+}

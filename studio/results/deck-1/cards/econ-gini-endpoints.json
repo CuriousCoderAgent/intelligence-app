@@ -1,0 +1,66 @@
+{
+  "id": "econ-gini-endpoints",
+  "topic": "econ",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "The Gini index measures distribution rather than total income",
+    "body": "On the World Bank's scale, a Gini index of zero means everyone has the same income or consumption. At 100, one person has it all. Real estimates lie between those endpoints.",
+    "takeaway": "Two economies can have the same average income and very different Gini values.",
+    "source": "World Bank, World Development Indicators, Gini Index",
+    "visual": "unequal stacks of plain coins on a dark table"
+  },
+  "after": {
+    "title": "Real countries span only 23 to 63 on the 0 to 100 Gini inequality scale",
+    "body": "The Gini index scores inequality from zero, where everyone has the same income or consumption, to 100, where one person has it all. In World Bank figures from 2023, Slovakia was lowest at 23 and South Africa highest at 63; most countries fall between 25 and 60.",
+    "takeaway": "Treat all the world's people as one country and the Gini was 62 in 2019, nearly South Africa's level, though down from about 70 in 1990.",
+    "source": "World Bank, Atlas of Sustainable Development Goals 2023; World Development Indicators",
+    "visual": "A long empty horizontal track lit from above, its two far ends bare, with every small pile of coins crowded together in its middle stretch"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "On the World Bank's Gini scale, which country had the highest score, 63?",
+    "options": [
+      "South Africa",
+      "Slovakia",
+      "Norway"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only defined the scale. I kept that definition and added the World Bank's real lowest and highest country scores, which show how far real countries are from either end. The new takeaway gives the global Gini, which is nearly as high as the most unequal country's but has fallen since 1990.",
+  "evidence": [
+    {
+      "claim": "Slovakia was lowest at 23 and South Africa highest at 63 in World Bank figures from 2023",
+      "source": "World Bank, Atlas of Sustainable Development Goals 2023",
+      "url": "https://datatopics.worldbank.org/sdgatlas/goal-10-reduced-inequalities/?lang=en",
+      "quote": "The lowest Gini currently observed is 23 in Slovakia, while the highest is 63 in South Africa."
+    },
+    {
+      "claim": "Most countries fall between 25 and 60",
+      "source": "World Bank, Atlas of Sustainable Development Goals 2023",
+      "url": "https://datatopics.worldbank.org/sdgatlas/goal-10-reduced-inequalities/?lang=en",
+      "quote": "Countries' income Ginis typically lie within a range of 25 to 60."
+    },
+    {
+      "claim": "Treating all the world's people as one country, the Gini was 62 in 2019, down from about 70 in 1990",
+      "source": "World Bank Data Blog, Progress and setbacks in reducing income inequalities",
+      "url": "https://blogs.worldbank.org/en/opendata/progress-and-setbacks-reducing-income-inequalities",
+      "quote": "the global Gini has fallen since 1990, from about 70 in 1990 to 62 in 2019"
+    },
+    {
+      "claim": "The global Gini pools all people of the world together",
+      "source": "World Bank, Atlas of Sustainable Development Goals 2023",
+      "url": "https://datatopics.worldbank.org/sdgatlas/goal-10-reduced-inequalities/?lang=en",
+      "quote": "The global Gini pools all people of the world together, adjusts their incomes for differences in purchasing power"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 284,
+    "cacheWrite": 9298,
+    "cacheRead": 49318,
+    "output": 3615,
+    "searches": 3,
+    "usd": 0.1697
+  }
+}

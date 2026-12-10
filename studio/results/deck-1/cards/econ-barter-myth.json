@@ -1,0 +1,41 @@
+{
+  "id": "econ-barter-myth",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "There is no evidence that barter came before money",
+    "body": "Textbooks often say people first swapped goods directly and invented money to make it easier. Anthropologists have looked for such a society and not found one. In communities without money, people mostly relied on gifts, sharing and remembered debts.",
+    "takeaway": "Credit seems to be older than coins. Barter mainly appears where people who are used to money have run out of it.",
+    "source": "Caroline Humphrey, Man (1985); David Graeber, Debt: The First 5,000 Years (2011)",
+    "visual": "villagers sharing baskets of grain and fish around a fire while an elder keeps a tally with notches on a stick"
+  },
+  "after": {
+    "title": "Anthropologists have never found the barter economy that textbooks describe",
+    "body": "Textbooks often say people first swapped goods directly and invented money to make it easier. Anthropologists have looked for such a society and not found one. In communities without money, people mostly relied on gifts, sharing and remembered debts.",
+    "takeaway": "Credit seems to be older than coins. Barter mainly appears where people who are used to money have run out of it.",
+    "source": "Caroline Humphrey, Man (1985); David Graeber, Debt: The First 5,000 Years (2011)",
+    "visual": "a villager handing a basket of fish to a neighbour who gives nothing back, while an elder beside them cuts a notch into a wooden tally stick, lit by firelight from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "According to anthropologists, what did communities without money mostly rely on?",
+    "options": [
+      "Gifts, sharing and remembered debts",
+      "Direct swaps of goods for goods",
+      "Shells and beads used as coins"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title from a negative 'no evidence' statement into a concrete one taken from the body: researchers went looking for the textbook barter economy and never found it. Body, takeaway and source are unchanged. The visual now shows a one-way gift recorded as a debt, not a general sharing scene.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1647,
+    "searches": 0,
+    "usd": 0.0374
+  }
+}

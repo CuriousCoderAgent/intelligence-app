@@ -1,0 +1,60 @@
+{
+  "id": "pol-federal-countries",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Only about 25 countries are federal, but they hold 40% of humanity",
+    "body": "In a federation, power is divided by the constitution between a national government and states or provinces, and neither can abolish the other. Roughly 25 of the world's 193 countries work this way. They include India, the United States, Brazil, Nigeria and Germany.",
+    "takeaway": "Large and diverse countries tend to choose federalism because it lets regions differ without breaking away.",
+    "source": "Forum of Federations",
+    "visual": "a mosaic map made of many differently patterned tiles fitting together inside one frame"
+  },
+  "after": {
+    "title": "Only about 25 countries are federal, but they hold about 40 per cent of humanity",
+    "body": "In a federation, power is divided by the constitution between a national government and states or provinces, and neither can abolish the other. Roughly 25 of the world's 193 countries work this way, and together they hold about 40 per cent of humanity. They include India, the United States, Brazil, Nigeria and Germany.",
+    "takeaway": "The count is only approximate because of borderline cases: experts class Spain and South Africa as federal, yet neither calls itself federal.",
+    "source": "Forum of Federations, Countries page and library",
+    "visual": "a globe lit from the upper left, with a few large regions built from interlocking patterned tiles and crowded with tiny figures, while the rest of the globe stays plain and sparse"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly what share of the world's population lives in federal countries?",
+    "options": [
+      "About 40 per cent",
+      "About 10 per cent",
+      "About 75 per cent"
+    ],
+    "answer": 0
+  },
+  "changes": "The title's 40 per cent figure was missing from the body, so I added it after checking it against the Forum of Federations. I replaced the takeaway, which restated the definition and made a causal claim I could not source, with a verified point about borderline cases (Spain, South Africa).",
+  "evidence": [
+    {
+      "claim": "Roughly 25 federal countries together hold about 40 per cent of humanity",
+      "source": "Forum of Federations, Countries page",
+      "url": "https://www.forumfed.org/countries/",
+      "quote": "There are roughly 25 federal countries in the world today, which together represent 40 per cent of the world's population."
+    },
+    {
+      "claim": "Roughly 25 federal countries together hold about 40 per cent of humanity",
+      "source": "Kincaid and Chattopadhyay, The Forum of Federations Handbook of Federal Countries 2020 (Springer)",
+      "url": "https://www.springerprofessional.de/en/the-forum-of-federations-handbook-of-federal-countries-2020/18518022",
+      "quote": "About 40% of the world's people live in arguably federal countries."
+    },
+    {
+      "claim": "The count is only approximate because of borderline cases: experts class Spain and South Africa as federal, yet neither calls itself federal",
+      "source": "Forum of Federations, Federal options and other means of accommodating diversity",
+      "url": "https://www.forumfed.org/document/federal-options-and-other-means-of-accommodating-diversity/",
+      "quote": "We say \"about\" 25 because there are a number of borderline cases. Experts classify South Africa and Spain as federal"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 324,
+    "cacheWrite": 8513,
+    "cacheRead": 48334,
+    "output": 3342,
+    "searches": 2,
+    "usd": 0.15
+  }
+}

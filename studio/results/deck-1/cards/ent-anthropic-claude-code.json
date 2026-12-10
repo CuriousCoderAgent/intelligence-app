@@ -1,0 +1,72 @@
+{
+  "id": "ent-anthropic-claude-code",
+  "topic": "ent",
+  "pack": "anthropic.json",
+  "before": {
+    "title": "Claude Code is an AI agent that edits and runs software for developers",
+    "body": "An agent is a model that acts in a loop: it reads files, runs commands, checks the result and tries again until the job is done. Claude Code is Anthropic's agent for programmers. It works in the terminal, in code editors such as VS Code, on the web and in Slack, within permissions the user sets.",
+    "takeaway": "Heads of engineering are a common first buyer for AI agents, because developer hours saved are easy to count.",
+    "source": "Anthropic, Claude Code product page, December 2026",
+    "visual": "a dark terminal screen glowing on a desk at night with lines of light flowing across it and a keyboard untouched below"
+  },
+  "after": {
+    "title": "Claude Code began when an AI was asked what song was playing",
+    "body": "Anthropic's coding agent started in September 2024 as a side project by engineer Boris Cherny. He linked a Claude model to his Mac's command line and asked what music he was listening to. Without being told to write code, it wrote a few lines of AppleScript, a Mac scripting language, to check his music player.",
+    "takeaway": "That instinct to write a small program to answer a question became the core of Claude Code, an agent that edits and runs software for developers.",
+    "source": "Boris Cherny on X; Wikipedia, Boris Cherny; Open magazine, 2026",
+    "visual": "a laptop on a desk at night, a stream of glowing code curling out of its screen and wrapping around a small music note floating above, light coming from the screen"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Claude Code's creator first ask his prototype to find out?",
+    "options": [
+      "What music he was listening to",
+      "What the weather was outside",
+      "Why his code would not compile"
+    ],
+    "answer": 0
+  },
+  "changes": "The original card was a product description with a takeaway that had no source, so I rebuilt it around the verified origin story: Claude wrote code unprompted to name the song its creator was playing. I removed the December 2026 product-page citation and the claim about buyers because I could not verify them. Note that I am an Anthropic model, so I kept to sourced facts and left out any praise of the product.",
+  "evidence": [
+    {
+      "claim": "Claude Code started in September 2024 as a side project by Boris Cherny",
+      "source": "Boris Cherny on X",
+      "url": "https://x.com/bcherny/status/2004887829252317325",
+      "quote": "When I created Claude Code as a side project back in September 2024"
+    },
+    {
+      "claim": "He linked a Claude model to his computer and asked what music he was listening to, and it wrote code without being told to",
+      "source": "Wikipedia, Boris Cherny",
+      "url": "https://en.wikipedia.org/wiki/Boris_Cherny",
+      "quote": "the initial goal was to identify what music he was listening to. To his surprise, the model wrote code to answer his question, without being told to write code"
+    },
+    {
+      "claim": "The code was a few lines of AppleScript, a language that lets Mac applications talk to one another, used on his Mac",
+      "source": "Open magazine",
+      "url": "https://openthemagazine.com/business/anthropic-the-15-trillion-company-that-let-chatgpt-go-first",
+      "quote": "Engineer Boris Cherny asked a prototype what was playing on his Mac. Claude wrote a few lines in AppleScript to find out."
+    },
+    {
+      "claim": "The experiment was on the command line (terminal)",
+      "source": "Open magazine",
+      "url": "https://openthemagazine.com/business/anthropic-the-15-trillion-company-that-let-chatgpt-go-first",
+      "quote": "One of his early experiments put Claude in the terminal, the plain text window where programmers type commands."
+    },
+    {
+      "claim": "This success led to the agent that became Claude Code",
+      "source": "Wikipedia, Boris Cherny",
+      "url": "https://en.wikipedia.org/wiki/Boris_Cherny",
+      "quote": "this success inspired development of the agent harness for coding that became Claude Code"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 378,
+    "cacheWrite": 8627,
+    "cacheRead": 83681,
+    "output": 4242,
+    "searches": 2,
+    "usd": 0.183
+  }
+}

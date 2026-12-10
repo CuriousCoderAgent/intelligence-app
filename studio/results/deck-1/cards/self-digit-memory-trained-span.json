@@ -1,0 +1,41 @@
+{
+  "id": "self-digit-memory-trained-span",
+  "topic": "self",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "One participant trained from remembering seven digits to 79",
+    "body": "In a study published in 1980, one participant practised repeating sequences of digits for more than 230 hours. He increased his span from seven digits to 79 by organising the digits into meaningful groups.",
+    "takeaway": "The gain came from a way of organising information, so it need not transfer to unrelated things you try to remember.",
+    "source": "Ericsson, Chase and Faloon, Science (1980)",
+    "visual": "a line of small wooden beads separated into clusters on a desk"
+  },
+  "after": {
+    "title": "With 230 hours of practice, one man went from recalling 7 digits to 79",
+    "body": "In a study published in 1980, one participant practised repeating sequences of digits for more than 230 hours. He increased his span from seven digits to 79 by organising the digits into meaningful groups.",
+    "takeaway": "The gain came from a way of grouping digits, so it need not carry over to remembering words, faces or anything else.",
+    "source": "Ericsson, Chase and Faloon, Science (1980)",
+    "visual": "a short loose string of wooden beads beside a far longer string of beads tied into small knotted clusters, lying on a desk lit by a window at the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "After more than 230 hours of practice, how many digits could the participant repeat back?",
+    "options": [
+      "79",
+      "12",
+      "9"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title to lead with the practice time and the jump from 7 to 79, and made the takeaway more concrete. Both use only what the body already says. Body and source are unchanged. A web search to verify the runner detail failed, so no new facts were added.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 1467,
+    "cacheRead": 24662,
+    "output": 2270,
+    "searches": 2,
+    "usd": 0.0838
+  }
+}

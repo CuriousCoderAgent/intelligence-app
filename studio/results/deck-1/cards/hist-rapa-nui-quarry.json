@@ -1,0 +1,72 @@
+{
+  "id": "hist-rapa-nui-quarry",
+  "topic": "hist",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "Rapa Nui's quarry still holds unfinished statues",
+    "body": "Rapa Nui has an estimated 900 monumental stone figures called moai. Many were carved from a soft volcanic rock at Rano Raraku, where some unfinished figures can still be seen at different stages of carving.",
+    "takeaway": "The unfinished figures preserve steps in the carving process that a completed statue can no longer show.",
+    "source": "UNESCO World Heritage Centre, Rapa Nui National Park",
+    "visual": "an unfinished stone figure carved into the flank of the Rano Raraku quarry"
+  },
+  "after": {
+    "title": "The largest moai ever begun never left the rock it was cut from",
+    "body": "Rapa Nui has an estimated 900 stone figures called moai, and about 95 per cent were carved from soft volcanic rock at Rano Raraku. Nearly 400 remain at that quarry. The biggest, still joined to the bedrock, is about 21 metres long, almost twice the height of any moai ever completed.",
+    "takeaway": "The tallest moai ever stood upright, called Paro, is almost 10 metres high, about half the length of the giant left in the rock.",
+    "source": "UNESCO World Heritage Centre; Rano Raraku and Moai entries, Wikipedia and New World Encyclopedia",
+    "visual": "a giant unfinished stone figure lying on its back, still joined to the volcanic rock face of a grassy crater slope, a small standing moai beside it for scale, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how long is the largest moai ever begun, still lying in the Rano Raraku quarry?",
+    "options": [
+      "About 21 metres",
+      "About 5 metres",
+      "About 60 metres"
+    ],
+    "answer": 0
+  },
+  "changes": "The original said only that some unfinished figures remain at the quarry. I added verified facts: about 95 per cent of moai came from Rano Raraku, nearly 400 are still there, and the largest ever begun, about 21 metres long, never left the bedrock. The new takeaway compares it with Paro, the tallest moai ever raised. I left out the giant's weight because the sources give 145 to 165 tonnes or 270 tonnes.",
+  "evidence": [
+    {
+      "claim": "About 95 per cent of moai were carved from rock at Rano Raraku",
+      "source": "Wikipedia, Rano Raraku",
+      "url": "https://en.wikipedia.org/wiki/Rano_Raraku",
+      "quote": "supplied the stone from which about 95% of the island's known monolithic sculptures (moai) were carved"
+    },
+    {
+      "claim": "Nearly 400 moai remain at the quarry",
+      "source": "New World Encyclopedia, Moai",
+      "url": "https://www.newworldencyclopedia.org/entry/Moai",
+      "quote": "a larger proportion were found still in the Rano Raraku quarry (397 moai)"
+    },
+    {
+      "claim": "The biggest is about 21 metres long, almost twice the height of any moai ever completed",
+      "source": "Wikipedia, Rano Raraku",
+      "url": "https://en.wikipedia.org/wiki/Rano_Raraku",
+      "quote": "at 21.6 m (71 feet) in height, almost twice that of any moai ever completed"
+    },
+    {
+      "claim": "The biggest is still joined to the bedrock (the largest ever begun)",
+      "source": "Wikipedia, Moai",
+      "url": "https://en.wikipedia.org/wiki/Moai",
+      "quote": "One unfinished sculpture, if completed, would be approximately 21 m (69 ft) tall"
+    },
+    {
+      "claim": "The tallest moai ever stood upright, Paro, is almost 10 metres high",
+      "source": "Wikipedia, Moai",
+      "url": "https://en.wikipedia.org/wiki/Moai",
+      "quote": "The tallest moai erected, called Paro, was almost 10 metres (33 ft) high"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 9019,
+    "cacheRead": 49803,
+    "output": 4021,
+    "searches": 3,
+    "usd": 0.1768
+  }
+}

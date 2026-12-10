@@ -1,0 +1,54 @@
+{
+  "id": "geo-tubbataha-reef-wall",
+  "topic": "geo",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "The Philippines' Tubbataha reef has a 100-metre wall",
+    "body": "Tubbataha Reefs Natural Park in the Philippines includes two atolls, shallow lagoons and coral islands. One of its prominent features is a reef wall that drops nearly vertically for about 100 metres.",
+    "takeaway": "A reef can change from a shallow platform to deep water in a very short horizontal distance.",
+    "source": "UNESCO World Heritage Centre, Tubbataha Reefs Natural Park",
+    "visual": "a steep coral reef wall dropping into an expanse of dark sea"
+  },
+  "after": {
+    "title": "A Philippine reef drops almost straight down for about 100 metres",
+    "body": "Tubbataha Reefs Natural Park sits in the middle of the Sulu Sea in the Philippines and includes two atolls, shallow lagoons and coral islands. Its reef wall drops nearly vertically for about 100 metres, roughly the height of a 30-storey building.",
+    "takeaway": "The park's reefs support 360 coral species, almost 90 per cent of all the coral species found in the Philippines.",
+    "source": "UNESCO World Heritage Centre, Tubbataha Reefs Natural Park",
+    "visual": "a lone diver hovering beside a sheer coral wall that plunges from sunlit shallows into deep blue darkness, light falling from the surface above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how far does the reef wall at Tubbataha in the Philippines drop, almost straight down?",
+    "options": [
+      "About 100 metres",
+      "About 10 metres",
+      "About 1,000 metres"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the wall's drop instead of labelling it. The body places the reef in the middle of the Sulu Sea and compares the drop to a 30-storey building. The abstract takeaway is replaced with UNESCO's figure that the reefs hold 360 coral species, almost 90 per cent of the Philippines' total. The 100-metre wall is still the central fact.",
+  "evidence": [
+    {
+      "claim": "Tubbataha Reefs Natural Park sits in the middle of the Sulu Sea",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/653/",
+      "quote": "lies in a unique position in the middle of the Sulu Sea"
+    },
+    {
+      "claim": "The park's reefs support 360 coral species, almost 90 per cent of all the coral species found in the Philippines",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/653/",
+      "quote": "The reefs of the property support 360 species of corals, almost 90% of all coral species in the Philippines."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 340,
+    "cacheWrite": 4908,
+    "cacheRead": 55958,
+    "output": 3246,
+    "searches": 1,
+    "usd": 0.1232
+  }
+}

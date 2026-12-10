@@ -1,0 +1,41 @@
+{
+  "id": "sci-gallium",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "There is a metal that melts in your hand",
+    "body": "Gallium is solid at room temperature and melts at 29.8 degrees Celsius, below body temperature. It does not boil until well over 2,000 degrees, one of the widest liquid ranges of any element.",
+    "takeaway": "It is in the LED lights and fast phone chargers around you, in the form of gallium nitride.",
+    "source": "Royal Society of Chemistry",
+    "visual": "a shiny silver block of metal melting into a mirror-like puddle in the palm of an open hand"
+  },
+  "after": {
+    "title": "There is a metal that melts in your hand",
+    "body": "Gallium is solid at room temperature and melts at 29.8 degrees Celsius, below body temperature. It does not boil until well over 2,000 degrees, one of the widest liquid ranges of any element.",
+    "takeaway": "It is in the LED lights and fast phone chargers around you, in the form of gallium nitride.",
+    "source": "Royal Society of Chemistry",
+    "visual": "an open palm in the centre holding a small silver metal cube whose lower half is slumping into a mirror-bright puddle, plain dark background, soft light from the upper left glinting off the metal"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Why can a piece of gallium melt in your hand?",
+    "options": [
+      "It melts below body temperature",
+      "It reacts with sweat on the skin",
+      "It is a liquid coated in a thin shell"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the card alone because the title is a concrete surprise, the body gives the exact number and the body-temperature comparison, and the takeaway adds a real new fact about everyday use. I only made the visual brief clearer: the cube is shown halfway melted and the light now has a direction.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 300,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1273,
+    "searches": 0,
+    "usd": 0.0298
+  }
+}

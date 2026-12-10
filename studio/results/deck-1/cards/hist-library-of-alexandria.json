@@ -1,0 +1,41 @@
+{
+  "id": "hist-library-of-alexandria",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Library of Alexandria was not lost in a single fire",
+    "body": "A fire during Julius Caesar's siege in 48 BCE damaged some of its scrolls, but the library carried on for centuries. It faded through lost funding, the expulsion of its scholars in 145 BCE and wars that wrecked the city. By about 270 CE it was gone.",
+    "takeaway": "Knowledge is more often lost through slow neglect than sudden disaster.",
+    "source": "Roger Bagnall, Proceedings of the American Philosophical Society (2002)",
+    "visual": "a grand columned hall of scroll shelves with dust and cobwebs gathering, a few scholars leaving through a distant doorway"
+  },
+  "after": {
+    "title": "The Library of Alexandria outlived Caesar's fire by about three centuries",
+    "body": "A fire during Julius Caesar's siege in 48 BCE damaged some of its scrolls, but the library carried on for centuries. It faded through lost funding, the expulsion of its scholars in 145 BCE and wars that wrecked the city. By about 270 CE it was gone.",
+    "takeaway": "Its decline had begun about a century before the famous fire, when its scholars were driven out in 145 BCE.",
+    "source": "Roger Bagnall, Proceedings of the American Philosophical Society (2002)",
+    "visual": "a vast columned hall of scroll shelves, one corner lightly scorched and the rest intact but half empty and dusty, warm light slanting in from high windows on the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What happened to the Library of Alexandria after the fire during Caesar's siege in 48 BCE?",
+    "options": [
+      "It carried on for about three more centuries",
+      "It burned to the ground that night",
+      "It was moved to Rome by Caesar"
+    ],
+    "answer": 0
+  },
+  "changes": "Changed the title from a myth-busting negative to the concrete fact in the body: the library lasted about three centuries after the fire. Replaced the abstract takeaway with the body's overlooked twist that the decline began a century before the fire. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 361,
+    "cacheWrite": 3131,
+    "cacheRead": 25056,
+    "output": 2346,
+    "searches": 2,
+    "usd": 0.094
+  }
+}

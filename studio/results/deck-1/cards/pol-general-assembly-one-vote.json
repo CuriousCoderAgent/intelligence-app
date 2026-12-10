@@ -1,0 +1,54 @@
+{
+  "id": "pol-general-assembly-one-vote",
+  "topic": "pol",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "In the UN General Assembly, every country gets one vote",
+    "body": "Article 18 of the UN Charter gives each member state one vote in the General Assembly, irrespective of population. The charter sets a two-thirds majority of members present and voting for important questions, including votes on the budget.",
+    "takeaway": "Counting states equally answers a different question from counting each of their residents equally.",
+    "source": "United Nations Charter, Article 18 (1945)",
+    "visual": "an arc of equally spaced empty desks in a large assembly hall"
+  },
+  "after": {
+    "title": "Tuvalu and India each get exactly one vote in the UN General Assembly",
+    "body": "Article 18 of the UN Charter gives each member state one vote in the General Assembly, irrespective of population. Tuvalu, home to about 9,400 people, casts the same single vote as India, home to about 1.48 billion, more than 150,000 times as many.",
+    "takeaway": "Important questions, including the UN budget, need two-thirds of members present and voting, so states with few people between them can block them.",
+    "source": "United Nations Charter, Article 18 (1945); UN population data via Worldometer (2026)",
+    "visual": "two identical delegate desks side by side in a vast assembly hall, one backed by a crowd stretching to the horizon, the other by a small cluster of islanders, light falling from a high window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the UN General Assembly, how does India's vote compare with Tuvalu's?",
+    "options": [
+      "Each casts exactly one vote",
+      "India casts one vote per 10 million people",
+      "India's vote counts twice as much"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the label-like title and abstract takeaway with the vivid consequence of Article 18: Tuvalu and India each get one vote despite a population gap of more than 150,000 times. The two-thirds rule for important questions moved to the takeaway as a real consequence.",
+  "evidence": [
+    {
+      "claim": "Tuvalu is home to about 9,400 people",
+      "source": "Worldometer, based on latest United Nations data",
+      "url": "https://www.worldometers.info/world-population/tuvalu-population/",
+      "quote": "Tuvalu 2026 population is estimated at 9,362 people at mid-year."
+    },
+    {
+      "claim": "India is home to about 1.48 billion people, more than 150,000 times Tuvalu's population",
+      "source": "Worldometer, based on latest United Nations data",
+      "url": "https://www.worldometers.info/world-population/india-population/",
+      "quote": "India 2026 population is estimated at 1,476,625,576 people at mid-year"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 2545,
+    "cacheRead": 43791,
+    "output": 2668,
+    "searches": 2,
+    "usd": 0.1048
+  }
+}

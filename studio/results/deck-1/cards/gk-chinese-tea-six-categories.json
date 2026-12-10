@@ -1,0 +1,54 @@
+{
+  "id": "gk-chinese-tea-six-categories",
+  "topic": "gk",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Chinese tea makers distinguish six broad categories of tea",
+    "body": "UNESCO's 2022 listing for China's traditional tea processing names green, white, yellow, oolong, black and dark teas. Local practices for processing leaves create distinct categories as well as many individual varieties.",
+    "takeaway": "The variety comes partly from what people do after the leaf is picked.",
+    "source": "UNESCO Intangible Cultural Heritage, Traditional Tea Processing in China (2022)",
+    "visual": "small piles of differently prepared tea leaves in a row on a dark wooden table"
+  },
+  "after": {
+    "title": "China's tea makers turn out more than 2,000 different teas",
+    "body": "UNESCO's 2022 listing for China's traditional tea processing names six categories: green, yellow, dark, white, oolong and black. Add reprocessed teas such as flower-scented ones, and China has more than 2,000 tea products, each with its own colour, aroma, flavour and shape.",
+    "takeaway": "UNESCO counts the pastry makers who bake the snacks served with tea among the keepers of this heritage.",
+    "source": "UNESCO Intangible Cultural Heritage, Traditional Tea Processing in China (2022)",
+    "visual": "A long curving row of dozens of small white porcelain cups on a dark wooden table, each holding tea of a slightly different shade from pale green to deep black-brown, lit by soft window light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to UNESCO, roughly how many tea products does China make?",
+    "options": [
+      "More than 2,000",
+      "About 60",
+      "Exactly six"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a category label, so I rebuilt the card around UNESCO's figure of more than 2,000 Chinese tea products and replaced the takeaway, which repeated the body, with a new fact from the same page about pastry makers. The same-plant fact was left out because only tea retailers backed it.",
+  "evidence": [
+    {
+      "claim": "Counting reprocessed teas such as flower-scented ones, China has more than 2,000 tea products, each with its own colour, aroma, flavour and shape.",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884",
+      "quote": "When added to reprocessed teas, such as flower-scented teas, the result is over 2,000 tea products"
+    },
+    {
+      "claim": "UNESCO counts the pastry makers who bake the snacks served with tea among the keepers of this heritage.",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884",
+      "quote": "the bearers include tea producers, farmers and artists, as well as those who make the pastries that are typically served with tea"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 5765,
+    "cacheRead": 59388,
+    "output": 3156,
+    "searches": 2,
+    "usd": 0.1371
+  }
+}

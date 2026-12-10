@@ -1,0 +1,60 @@
+{
+  "id": "tech-osborne-portable-weight",
+  "topic": "tech",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "An early portable computer weighed about 11 kg",
+    "body": "The Osborne 1 went on sale in 1981. At about 11 kg, it packed a 13 cm display, two floppy drives and a keyboard into a case people could take from one desk to another.",
+    "takeaway": "Portable once meant you could carry the whole setup, even if you needed a table to use it.",
+    "source": "Computer History Museum, Timeline of Computer History (1981)",
+    "visual": "an open suitcase-style early computer with a small blank display"
+  },
+  "after": {
+    "title": "The first mass-produced portable computer weighed about 11 kg and had no battery",
+    "body": "The Osborne 1 went on sale in 1981. At about 11 kg, it packed a 13 cm display, two floppy drives and a keyboard into a case people could take from one desk to another. With no battery, it worked only when plugged into a wall socket.",
+    "takeaway": "It was still sold as mobile: adverts claimed it was the only computer that would fit under an aeroplane seat.",
+    "source": "Computer History Museum, Timeline (1981); Centre for Computing History; Science Museum Group",
+    "visual": "a bulky suitcase-shaped computer open on a desk, keyboard folded down, its power cord stretched taut to a wall socket, warm light from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did the Osborne 1, an early portable computer, not have?",
+    "options": [
+      "A battery",
+      "A keyboard",
+      "A display"
+    ],
+    "answer": 0
+  },
+  "changes": "The title went from a label to the card's real surprise: the first mass-produced portable computer weighed 11 kg and had no battery. The original body is kept word for word with one sentence added about mains power. The takeaway now gives a new fact, the under-the-seat advert, instead of repeating the body.",
+  "evidence": [
+    {
+      "claim": "The Osborne 1 was the first mass-produced portable computer, weighing about 11 kg",
+      "source": "Computer History Museum, Timeline of Computer History 1981",
+      "url": "https://www.computerhistory.org/timeline/1981/",
+      "quote": "Weighing 24 pounds and costing $1,795, the Osborne 1 is the first mass-produced portable computer"
+    },
+    {
+      "claim": "It had no battery and worked only when plugged into a wall socket",
+      "source": "Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/1356/Osborne-1/",
+      "quote": "However, it did not include a battery and required plugging in to a mains socket."
+    },
+    {
+      "claim": "Adverts claimed it was the only computer that would fit under an aeroplane seat",
+      "source": "Science Museum Group Collection",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8094436/osborne-1-portable-computer",
+      "quote": "was advertised as the only computer that would fit under the seat on an aeroplane"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 305,
+    "cacheWrite": 7679,
+    "cacheRead": 48892,
+    "output": 3444,
+    "searches": 2,
+    "usd": 0.1481
+  }
+}

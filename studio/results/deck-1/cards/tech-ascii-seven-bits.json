@@ -1,0 +1,60 @@
+{
+  "id": "tech-ascii-seven-bits",
+  "topic": "tech",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Standard ASCII fits its entire alphabet into seven bits",
+    "body": "Developed in the 1960s, ASCII assigns a different pattern of seven bits to each of 128 entries. The entries include English letters, digits, punctuation and control signals such as a line break.",
+    "takeaway": "Sharing a table like this let machines from different makers agree on the meaning of the same bits.",
+    "source": "Computer History Museum, Internet History of the 1960s",
+    "visual": "a vintage computer terminal connected to an early printer"
+  },
+  "after": {
+    "title": "ASCII's Delete code began as a way to blot out mistakes on paper tape",
+    "body": "ASCII, first published in 1963, gives each of its 128 characters its own pattern of seven bits. The last, code 127, called Delete, is all seven bits set to 1. On punched paper tape a 1 was a hole, so a mistyped character could be covered by punching out all its holes.",
+    "takeaway": "Tape readers were made to ignore that all-holes pattern, so the botched character was skipped as if it had never been typed.",
+    "source": "IEEE History Center, ASCII Milestone; Wikipedia, Delete character",
+    "visual": "a strip of cream punched paper tape across a dark desk, one row with all seven holes punched among sparser rows, a small hand punch beside it, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did the ASCII Delete code erase a mistyped character on paper tape?",
+    "options": [
+      "By punching out all seven holes",
+      "By taping over the holes",
+      "By cutting that row out of the tape"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title and body only described the table. I rebuilt the card around Delete (code 127, all seven bits set to 1), which was made to erase mistakes on paper tape. It keeps the seven-bit, 128-character fact but gives readers something to picture and repeat.",
+  "evidence": [
+    {
+      "claim": "ASCII was first published in 1963 and is a seven-bit code for 128 characters",
+      "source": "IEEE Engineering and Technology History Wiki",
+      "url": "https://ethw.org/Milestones:American_Standard_Code_for_Information_Interchange_ASCII,_1963",
+      "quote": "The American Standards Association X3.2 subcommittee published the first edition of the ASCII standard in 1963"
+    },
+    {
+      "claim": "Delete is the last ASCII character, code 127, and was created to erase wrong characters on paper tape",
+      "source": "Wikipedia, Delete character",
+      "url": "https://en.wikipedia.org/wiki/Delete_character",
+      "quote": "created so that incorrect characters on paper tape could be erased"
+    },
+    {
+      "claim": "Delete is all seven bits set to 1; a mistyped character was covered by punching out all its holes, and readers skipped it",
+      "source": "Wikipedia, Delete character",
+      "url": "https://en.wikipedia.org/wiki/Delete_character",
+      "quote": "punching out all seven bits caused this position to be ignored or deleted"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 306,
+    "cacheWrite": 8208,
+    "cacheRead": 34344,
+    "output": 3448,
+    "searches": 3,
+    "usd": 0.155
+  }
+}

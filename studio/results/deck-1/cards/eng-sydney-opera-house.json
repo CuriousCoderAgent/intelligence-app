@@ -1,0 +1,41 @@
+{
+  "id": "eng-sydney-opera-house",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Sydney Opera House took ten years longer and cost 14 times more than planned",
+    "body": "The Danish architect Jørn Utzon won the design competition in 1957 with sketches of soaring shells that nobody yet knew how to build. The estimate was 7 million Australian dollars and four years. It opened in 1973 at a cost of 102 million, paid for largely by a state lottery.",
+    "takeaway": "Utzon resigned in 1966 and never saw the finished building. It is now a World Heritage Site.",
+    "source": "Sydney Opera House Trust; UNESCO World Heritage Centre",
+    "visual": "white sail-like concrete shells under construction on a harbour headland, cranes and scaffolding around them"
+  },
+  "after": {
+    "title": "The Sydney Opera House took ten years longer and cost over 14 times its budget",
+    "body": "The Danish architect Jørn Utzon won the design competition in 1957 with sketches of soaring shells that nobody yet knew how to build. The estimate was 7 million Australian dollars and four years. It opened in 1973 at a cost of 102 million, paid for largely by a state lottery.",
+    "takeaway": "Utzon resigned in 1966 and never saw the finished building. It is now a World Heritage Site.",
+    "source": "Sydney Opera House Trust; UNESCO World Heritage Centre",
+    "visual": "half-built white concrete shells on a harbour headland, ribs exposed like an unfinished skeleton, tall cranes leaning over them, late afternoon sun from the left casting long shadows across the water"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "The Sydney Opera House was estimated at 7 million Australian dollars. What did it finally cost?",
+    "options": [
+      "102 million Australian dollars",
+      "14 million Australian dollars",
+      "1 billion Australian dollars"
+    ],
+    "answer": 0
+  },
+  "changes": "I made the title precise. 102 million is about 14.6 times the 7 million estimate, so 'over 14 times its budget' is literally true, while '14 times more' could be read as 15 times. The body, takeaway and source are unchanged, and the visual now shows the unfinished shells under cranes so it reflects the overrun.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 373,
+    "cacheWrite": 3430,
+    "cacheRead": 35357,
+    "output": 2702,
+    "searches": 2,
+    "usd": 0.1068
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ent-airwallex-vs-wise",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Wise grew up serving individuals; Airwallex grew up serving businesses",
+    "body": "Wise reported 18.9 million active customers and $243.5 billion of cross-border volume for its year to March 2026, most of those customers being people sending money abroad. Airwallex counts more than 676,000 businesses, reached directly or through platforms, and sells them cards, checkout and software beyond transfers.",
+    "takeaway": "Wise pitches simple, low-cost transfers. Airwallex pitches breadth: more of the finance team's work in one place.",
+    "source": "Wise Group plc, FY2026 results, June 2026; Airwallex newsroom, June 2026",
+    "visual": "a single bicycle courier and a loaded delivery lorry waiting side by side at the same crossroads"
+  },
+  "after": {
+    "title": "Airwallex handles about as much money as Wise with a 28th of the customers",
+    "body": "Wise moved $243.5 billion across borders in its year to March 2026 for 18.9 million active customers, mostly people sending money abroad. Airwallex serves more than 676,000 businesses, directly or through platforms, and in March 2026 its transactions, a broader measure, ran at an annualised $287 billion.",
+    "takeaway": "Airwallex earns by selling each business several things: over 90 per cent of its revenue comes from customers using more than one product.",
+    "source": "Wise Group plc, FY2026 results, June 2026; Airwallex newsroom, June 2026",
+    "visual": "a single bicycle courier carrying one small parcel beside a loaded delivery lorry at the same crossroads, morning light from the left, both throwing shadows of equal length"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did Airwallex's customer count compare with Wise's?",
+    "options": [
+      "About a 28th as many",
+      "About the same",
+      "About 28 times as many"
+    ],
+    "answer": 0
+  },
+  "changes": "The title only named a category, so I built the card around the surprise: Airwallex's annualised volume is about the same as Wise's with one twenty-eighth of the customers. The body says the two measures differ, and the takeaway now gives Airwallex's revenue from customers using several products instead of describing each sales pitch.",
+  "evidence": [
+    {
+      "claim": "Airwallex's transactions ran at an annualised $287 billion in March 2026",
+      "source": "Airwallex newsroom, Series H funding announcement",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
+      "quote": "In March 2026, Airwallex reached $1.3 billion in annualized revenue, up 74% year-over-year, and $287 billion in annualized transaction volume"
+    },
+    {
+      "claim": "Over 90 per cent of Airwallex's revenue comes from customers using more than one product",
+      "source": "Airwallex newsroom, Series H funding announcement",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
+      "quote": "More than 90% of Airwallex's revenue now comes from customers using more than one Airwallex product"
+    },
+    {
+      "claim": "Airwallex serves more than 676,000 businesses, directly or through platforms (basis of the 28th ratio)",
+      "source": "Airwallex newsroom, Series H funding announcement",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
+      "quote": "We serve more than 676,000 businesses worldwide, either directly or through our platform customers."
+    },
+    {
+      "claim": "Wise had 18.9 million active customers and $243.5 billion cross-border volume in FY2026 (basis of the 28th ratio)",
+      "source": "Wise Group plc, Full Year 2026 Financial Results",
+      "url": "https://owners.wise.com/news-releases/news-release-details/wise-group-plc-reports-full-year-2026-financial-results",
+      "quote": "Active customers (million) 18.9 ... Cross-border volume ($ billion) 243.5"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 401,
+    "cacheWrite": 6091,
+    "cacheRead": 50377,
+    "output": 4176,
+    "searches": 2,
+    "usd": 0.1557
+  }
+}

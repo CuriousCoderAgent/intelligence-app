@@ -1,0 +1,66 @@
+{
+  "id": "hist-eniac-programming-team",
+  "topic": "hist",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Six women programmed the original ENIAC",
+    "body": "ENIAC was unveiled in 1946. Six women, among them Jean Jennings Bartik, worked out how to turn calculations into setups of switches and cables on the electronic computer.",
+    "takeaway": "A machine that could be set up for different tasks created a new kind of work for its operators.",
+    "source": "Computer History Museum, ENIAC Programmers and Jean Jennings Bartik Oral History",
+    "visual": "an early computer room with hands connecting a cable between tall panels"
+  },
+  "after": {
+    "title": "The six women who programmed ENIAC were not introduced at its unveiling",
+    "body": "ENIAC, an early electronic computer, was unveiled in 1946. Six women, among them Jean Jennings Bartik, worked out how to turn calculations into setups of switches and cables, with only schematics to go on. On demonstration day it ran their ballistics trajectory program in seconds.",
+    "takeaway": "Press and public watched their program run, yet the women were never introduced, and their story was largely lost after the war.",
+    "source": "ENIAC Programmers Project; Computer History Museum, Jean Jennings Bartik Oral History",
+    "visual": "tall glowing computer panels in a room lit by press flashbulbs, cameras aimed at the machine, while two women holding patch cables stand in the shadow behind it"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What happened to ENIAC's six women programmers when the machine was unveiled in 1946?",
+    "options": [
+      "They were not introduced",
+      "They gave the press demonstration",
+      "They received army medals"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label, so it now states the surprise: the programmers were not introduced when ENIAC was unveiled. The body adds verified details (they had only schematics to work from, and the ballistics program ran in seconds), and the takeaway now says they went unrecognised instead of making a vague point.",
+  "evidence": [
+    {
+      "claim": "The women were not introduced when ENIAC was unveiled to the press and public in 1946.",
+      "source": "ENIAC Programmers Project",
+      "url": "https://eniacprogrammers.org/documentary-info/",
+      "quote": "when the ENIAC was unveiled to the press and the public in 1946, the women were never introduced; they were invisible"
+    },
+    {
+      "claim": "On demonstration day ENIAC ran their ballistics trajectory program in seconds.",
+      "source": "ENIAC Programmers Project",
+      "url": "https://eniacprogrammers.org/documentary-info/",
+      "quote": "By the Demonstration Day arrived in 1946, the ENIAC ran their ballistics trajectory program... in seconds"
+    },
+    {
+      "claim": "They worked with only schematics to go on.",
+      "source": "Mental Floss",
+      "url": "https://www.mentalfloss.com/technology/computers/meet-refrigerator-ladies-who-programmed-eniac",
+      "quote": "had no precedent and only schematics to work with"
+    },
+    {
+      "claim": "Their story was largely lost after the war.",
+      "source": "ENIAC Programmers Project",
+      "url": "https://eniacprogrammers.org/documentary-info/",
+      "quote": "This is a story lost since WWII"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 2999,
+    "cacheRead": 33979,
+    "output": 3076,
+    "searches": 1,
+    "usd": 0.1013
+  }
+}

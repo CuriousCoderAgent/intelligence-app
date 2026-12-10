@@ -1,0 +1,41 @@
+{
+  "id": "gk-orange-carrots",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Carrots were purple before they were orange",
+    "body": "Carrots were first farmed in Central Asia about a thousand years ago, and they were purple or yellow. Orange carrots became common only in the 1500s and 1600s, bred by Dutch growers. The story that they were created to honour William of Orange has no solid evidence behind it.",
+    "takeaway": "Much of what looks natural in a vegetable market is the result of centuries of deliberate breeding.",
+    "source": "Stolarczyk & Janick, Chronica Horticulturae (2011)",
+    "visual": "a bunch of carrots in deep purple, pale yellow, white and orange lying on a rough wooden market table"
+  },
+  "after": {
+    "title": "Carrots were purple before they were orange",
+    "body": "Carrots were first farmed in Central Asia about a thousand years ago, and they were purple or yellow. Orange carrots became common only in the 1500s and 1600s, bred by Dutch growers. The story that they were created to honour William of Orange has no solid evidence behind it.",
+    "takeaway": "Much of what looks natural in a vegetable market is the result of centuries of deliberate breeding.",
+    "source": "Stolarczyk & Janick, Chronica Horticulturae (2011)",
+    "visual": "a row of deep purple and pale yellow carrots freshly pulled from dark soil, with a single bright orange carrot at the far end, lit by low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What colour were carrots when they were first farmed in Central Asia?",
+    "options": [
+      "Purple or yellow",
+      "Bright orange",
+      "Green or blue"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card as it was: the title states a concrete surprise, the body has the specifics and qualifiers, and the source checks out. Only the picture brief changed. It now shows one orange carrot at the end of a row of purple and yellow ones, so the image shows the surprise and not just the topic.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 354,
+    "cacheWrite": 4295,
+    "cacheRead": 25061,
+    "output": 2455,
+    "searches": 2,
+    "usd": 0.102
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "geo-ilulissat-ice-outlet",
+  "topic": "geo",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Greenland's Ilulissat Icefjord is an outlet for the ice sheet",
+    "body": "The Ilulissat Icefjord on western Greenland's coast is the sea outlet of the Sermeq Kujalleq glacier. It is one of the places where ice flowing from the interior reaches the ocean and breaks into icebergs.",
+    "takeaway": "An iceberg off the coast can carry ice that formed far inland.",
+    "source": "UNESCO World Heritage Centre, Ilulissat Icefjord (2004)",
+    "visual": "towering icebergs packed into a narrow Greenland fjord"
+  },
+  "after": {
+    "title": "One Greenland glacier sheds about a tenth of the island's icebergs",
+    "body": "Ilulissat Icefjord in western Greenland is the sea mouth of the Sermeq Kujalleq glacier, which UNESCO puts among the fastest in the world, at about 40 metres a day. It calves over 35 cubic kilometres of ice a year, more than any glacier outside Antarctica.",
+    "takeaway": "Its pace follows the ocean: NASA reported in 2019 that cooler seawater had sharply slowed the glacier.",
+    "source": "UNESCO World Heritage Centre, Ilulissat Icefjord; NASA JPL (2019)",
+    "visual": "A wall of glacier ice cracking into a narrow fjord crammed with icebergs, one huge berg breaking free in the centre, low Arctic sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About what share of Greenland's iceberg ice comes from the Sermeq Kujalleq glacier?",
+    "options": [
+      "About a tenth",
+      "About half",
+      "About a hundredth"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only defined the fjord as an outlet. I rebuilt it around UNESCO's figures for speed and iceberg output, put the 10% share in the title, and added NASA's 2019 finding about the slowdown as the takeaway. The speed is credited to UNESCO because it changes over time.",
+  "evidence": [
+    {
+      "claim": "Sermeq Kujalleq is among the fastest glaciers in the world, at about 40 metres a day",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1149/",
+      "quote": "Sermeq Kujalleq is also one of the fastest moving (40 m per day) and most active glaciers in the world."
+    },
+    {
+      "claim": "It calves over 35 cubic kilometres of ice a year, about a tenth of Greenland's iceberg ice, more than any glacier outside Antarctica",
+      "source": "IUCN World Heritage Outlook, citing the UNESCO site description",
+      "url": "https://worldheritageoutlook.iucn.org/node/1134/pdf/en?year=2014",
+      "quote": "It annually calves over 35 km3 of ice, i.e. 10% of the production of all Greenland calf ice and more than any other glacier outside Antarctica."
+    },
+    {
+      "claim": "NASA reported in 2019 that cooler seawater had sharply slowed the glacier",
+      "source": "NASA Jet Propulsion Laboratory, 25 March 2019",
+      "url": "https://www.jpl.nasa.gov/news/cold-water-currently-slowing-fastest-greenland-glacier/",
+      "quote": "Jakobshavn Glacier slowed dramatically when a nearby ocean current cooled"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 345,
+    "cacheWrite": 7932,
+    "cacheRead": 62233,
+    "output": 3395,
+    "searches": 3,
+    "usd": 0.1638
+  }
+}

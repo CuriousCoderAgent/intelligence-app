@@ -1,0 +1,66 @@
+{
+  "id": "eng-forth-cantilever-span",
+  "topic": "eng",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "The Forth Bridge crosses two gaps of about 521 metres",
+    "body": "Scotland's Forth Bridge opened in 1890. In its cantilever design, large steel arms project from the supports and hold shorter spans between them. Each of the two main spans is about 521 metres long.",
+    "takeaway": "Extending the structure from supports avoids putting a pier in the middle of each long crossing.",
+    "source": "American Society of Civil Engineers, Firth of Forth Railway Bridge",
+    "visual": "red steel cantilever arms stretching out above dark water"
+  },
+  "after": {
+    "title": "The Forth Bridge held the world's longest bridge spans for 29 years",
+    "body": "Scotland's Forth Bridge opened in 1890. In its cantilever design, large steel arms project from the supports and hold shorter spans between them. Each of its two main spans is about 521 metres, the longest in the world until Canada's Quebec Bridge, with a single span of about 549 metres, was completed in 1919.",
+    "takeaway": "More than 130 years after opening, it still has the second-longest cantilever span in the world.",
+    "source": "Wikipedia, Forth Bridge and Cantilever bridge entries; American Society of Civil Engineers",
+    "visual": "Red steel cantilever bridge with three huge diamond-shaped towers spanning a wide firth, a tiny steam train crossing high above dark water, low evening sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which bridge took the Forth Bridge's record for the longest span in 1919?",
+    "options": [
+      "The Quebec Bridge in Canada",
+      "The Brooklyn Bridge in New York",
+      "The Golden Gate Bridge in San Francisco"
+    ],
+    "answer": 0
+  },
+  "changes": "I added that the two 521-metre spans were the longest in the world from 1890 until the Quebec Bridge was completed in 1919, and that the bridge still has the second-longest cantilever span. The title now leads with that record. The search tool was limited, so these facts rest on Wikipedia only. Please check them against Network Rail or UNESCO before publishing.",
+  "evidence": [
+    {
+      "claim": "The Forth Bridge's main spans were the longest in the world until the Quebec Bridge was completed in 1919",
+      "source": "Wikipedia, Forth Bridge",
+      "url": "https://en.wikipedia.org/wiki/Firth_of_Forth_bridge",
+      "quote": "the longest single cantilever bridge span in the world, until 1919 when the Quebec Bridge in Canada was completed"
+    },
+    {
+      "claim": "It held the record for 29 years",
+      "source": "Wikipedia, Cantilever bridge",
+      "url": "https://en.wikipedia.org/wiki/Suspended_span",
+      "quote": "held the record for longest span in the world for twenty-nine years until it was surpassed by the Quebec Bridge"
+    },
+    {
+      "claim": "The Quebec Bridge has a single span of about 549 metres",
+      "source": "Wikipedia, Forth Bridge",
+      "url": "https://en.wikipedia.org/wiki/Firth_of_Forth_bridge",
+      "quote": "the single 1,801 ft (549 m) span Quebec Bridge in Canada was completed"
+    },
+    {
+      "claim": "It still has the second-longest cantilever span in the world",
+      "source": "Wikipedia, Forth Bridge",
+      "url": "https://en.wikipedia.org/wiki/Firth_of_Forth_bridge",
+      "quote": "It continues to be the world's second-longest single cantilever span, with two spans of 1,709 feet (521 m)."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 319,
+    "cacheWrite": 2548,
+    "cacheRead": 24406,
+    "output": 3186,
+    "searches": 1,
+    "usd": 0.0975
+  }
+}

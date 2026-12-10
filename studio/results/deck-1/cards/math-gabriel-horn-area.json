@@ -1,0 +1,41 @@
+{
+  "id": "math-gabriel-horn-area",
+  "topic": "math",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "A mathematical horn has finite volume and infinite area",
+    "body": "Gabriel's horn comes from spinning the curve given by one divided by x around its horizontal axis, starting at x equal to one. Its volume is pi cubic units even though its outer surface has infinite area.",
+    "takeaway": "Knowing how much a shape holds does not tell you how much surface it has.",
+    "source": "Wolfram MathWorld, Gabriel's Horn",
+    "visual": "a wide horn that tapers into a very fine tip receding into darkness"
+  },
+  "after": {
+    "title": "Gabriel's horn holds pi cubic units yet has infinite surface area",
+    "body": "Gabriel's horn comes from spinning the curve given by one divided by x around its horizontal axis, starting at x equal to one. Its volume is pi cubic units even though its outer surface has infinite area.",
+    "takeaway": "A finite amount of paint could fill it, yet no finite amount could coat its outside in a layer of even thickness.",
+    "source": "Wolfram MathWorld, Gabriel's Horn",
+    "visual": "a trumpet-shaped horn lying on its side, its wide mouth brimming with bright blue paint, its narrowing tail stretching on forever into darkness, lit softly from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What is strange about Gabriel's horn?",
+    "options": [
+      "Finite volume but infinite surface area",
+      "Infinite volume but finite surface area",
+      "Zero volume but finite surface area"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the body and source alone. I changed the abstract takeaway to the painter's paradox, which follows from the body, and put the exact pi figure in the title. The visual now shows a horn full of paint whose surface never ends, rather than just a horn.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 303,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1965,
+    "searches": 0,
+    "usd": 0.0436
+  }
+}

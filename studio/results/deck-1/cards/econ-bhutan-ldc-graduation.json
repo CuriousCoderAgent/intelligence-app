@@ -1,0 +1,72 @@
+{
+  "id": "econ-bhutan-ldc-graduation",
+  "topic": "econ",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Bhutan left the UN's least developed category in 2023",
+    "body": "The UN created its least developed country category in 1971 to identify economies needing special support. Bhutan was among the original members and formally graduated on 13 December 2023.",
+    "takeaway": "Graduation is a change in eligibility for certain international measures as well as a development milestone.",
+    "source": "United Nations LDC Portal, Bhutan Graduation Status (2023)",
+    "visual": "a small Bhutanese town spread along a Himalayan river valley"
+  },
+  "after": {
+    "title": "Bhutan was only the seventh country to leave the UN's least developed list",
+    "body": "The UN began its list of least developed countries in 1971 with 25 nations judged to need special support, Bhutan among them. To leave, a country must pass two of three tests, on income, human assets and economic vulnerability, at two reviews in a row. Bhutan left on 13 December 2023, 52 years on.",
+    "takeaway": "Bhutan qualified on income and human assets but, in 2025, still sat just outside the UN's bar for economic vulnerability.",
+    "source": "UN DESA and UNCTAD (2023); UN Committee for Development Policy monitoring report (2025)",
+    "visual": "a lone traveller crossing a long Himalayan footbridge hung with prayer flags, stepping from a shaded valley onto a sunlit far bank, morning light from behind the peaks"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "When Bhutan left the UN's least developed countries list in 2023, how many countries had ever left it?",
+    "options": [
+      "Seven, counting Bhutan",
+      "Twenty-five",
+      "Bhutan was the first"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the rarest fact (only the seventh country ever to graduate), and the body explains the two-of-three-tests rule and the 52-year wait. The vague takeaway is replaced with a verified twist: Bhutan still narrowly misses the economic vulnerability test.",
+  "evidence": [
+    {
+      "claim": "Bhutan was the seventh country to leave the least developed list, on 13 December 2023",
+      "source": "UN DESA, Committee for Development Policy",
+      "url": "https://policy.desa.un.org/themes/cdp-news-and-events/news/bhutan-graduates-from-ldc-status?language_content_entity=en",
+      "quote": "On 13 December 2023, Bhutan became the seventh country to graduate from the least developed country (LDC) category."
+    },
+    {
+      "claim": "The list began in 1971 with 25 countries",
+      "source": "UNCTAD, Least Developed Countries Report 2025",
+      "url": "https://unctad.org/publication/least-developed-countries-report-2025",
+      "quote": "The list of LDCs has expanded from an initial 25 countries in 1971"
+    },
+    {
+      "claim": "To leave, a country must pass two of three tests (income, human assets, economic vulnerability) at two reviews in a row",
+      "source": "UNCTAD, Least Developed Countries Report 2025",
+      "url": "https://unctad.org/publication/least-developed-countries-report-2025",
+      "quote": "must meet the established graduation thresholds of at least two of the three criteria for two consecutive triennial reviews"
+    },
+    {
+      "claim": "Bhutan qualified on income and human assets",
+      "source": "UN ESCAP paper on Bhutan's graduation, via UN LDC Portal",
+      "url": "https://www.un.org/ldcportal/sites/www.un.org.ldcportal/files/general/escap-bhutan-graduation_potential-implications-and-policy-imperatives.pdf",
+      "quote": "Bhutan first met the per capita income and human asset index criteria in 2015 triennial review."
+    },
+    {
+      "claim": "In 2025 Bhutan still sat just outside the bar for economic vulnerability",
+      "source": "UN Committee for Development Policy, 2025 Monitoring Report: Bhutan",
+      "url": "https://www.un.org/development/desa/dpad/wp-content/uploads/sites/45/CDP-PL-2025-BTN.pdf",
+      "quote": "EVI in 2025 is 32.03, marginally above the threshold of 32"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 12187,
+    "cacheRead": 60803,
+    "output": 5158,
+    "searches": 3,
+    "usd": 0.2197
+  }
+}

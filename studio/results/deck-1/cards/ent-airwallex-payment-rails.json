@@ -1,0 +1,41 @@
+{
+  "id": "ent-airwallex-payment-rails",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Paying through a country's local network avoids the costlier SWIFT route",
+    "body": "Payment rails are the networks that carry money between banks. SWIFT connects banks worldwide, but a payment can pass through intermediary banks that add fees and delay. Airwallex says it can pay out over local rails in more than 120 countries, and lists SWIFT transfers at $15 to $25 each.",
+    "takeaway": "Speed and certainty often matter more to a finance team than price. Ask how long supplier payments take to land today.",
+    "source": "Airwallex US pricing page, December 2026",
+    "visual": "a railway junction seen from above, with one direct track and one long looping track reaching the same station"
+  },
+  "after": {
+    "title": "Money sent abroad by SWIFT can stop at middleman banks that add fees",
+    "body": "Payment rails are the networks that carry money between banks. SWIFT connects banks worldwide, but a payment can pass through intermediary banks that add fees and delay. Airwallex says it can pay out over local rails in more than 120 countries, and lists SWIFT transfers at $15 to $25 each.",
+    "takeaway": "A flat fee costs most on small payments: on a $100 invoice, a $25 transfer fee is a quarter of the amount sent.",
+    "source": "Airwallex US pricing page, December 2026",
+    "visual": "two coins leaving the same small bank building, one on a short straight track to a second bank, the other on a long looping track past three toll booths, lit from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "According to the card, why can a SWIFT payment cost more and take longer?",
+    "options": [
+      "It can pass through intermediary banks that add fees",
+      "Each country's central bank must approve it",
+      "It is sent abroad as a paper cheque"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title to state the body's concrete surprise (middleman banks adding fees). Replaced the takeaway, which gave financial advice and made an unsupported claim, with simple arithmetic based on the body's own fee figure. Body and source are unchanged; please check the 'December 2026' date in the source line.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 364,
+    "cacheWrite": 1878,
+    "cacheRead": 33819,
+    "output": 3124,
+    "searches": 3,
+    "usd": 0.1169
+  }
+}

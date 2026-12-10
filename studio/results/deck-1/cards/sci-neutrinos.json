@@ -1,0 +1,41 @@
+{
+  "id": "sci-neutrinos",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "About 100 trillion neutrinos pass through you every second",
+    "body": "Neutrinos are particles with almost no mass and no electric charge, made in huge numbers by the Sun. They hardly ever interact with matter. Nearly all of them pass straight through your body, and through the whole Earth, as if nothing were there.",
+    "takeaway": "To catch a few, physicists build detectors deep underground, such as a tank of 50,000 tonnes of water in Japan.",
+    "source": "Fermi National Accelerator Laboratory; Super-Kamiokande Collaboration",
+    "visual": "a vast underground chamber lined with thousands of golden light sensors reflected in still water, a small boat with two technicians"
+  },
+  "after": {
+    "title": "About 100 trillion neutrinos pass through you every second",
+    "body": "Neutrinos are particles with almost no mass and no electric charge, made in huge numbers by the Sun. They hardly ever interact with matter. Nearly all of them pass straight through your body, and through the whole Earth, as if nothing were there.",
+    "takeaway": "To catch a few, physicists build detectors deep underground, such as a tank of 50,000 tonnes of water in Japan.",
+    "source": "Fermi National Accelerator Laboratory; Super-Kamiokande Collaboration",
+    "visual": "a lone person standing on a grassy hill at sunrise, countless fine golden streaks from the low Sun passing straight through their body and on into the ground unbroken, light from behind"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What happens to nearly all the neutrinos from the Sun that reach your body?",
+    "options": [
+      "They pass straight through you",
+      "They are absorbed by your skin",
+      "They bounce off the atmosphere"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the title, body, takeaway and source unchanged because the card is already concrete, accurate and complete. I rewrote only the visual so the picture shows the title's surprise, particles passing straight through a person, instead of the detector.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 359,
+    "cacheWrite": 1451,
+    "cacheRead": 24666,
+    "output": 1723,
+    "searches": 2,
+    "usd": 0.073
+  }
+}

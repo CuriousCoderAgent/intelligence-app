@@ -1,0 +1,78 @@
+{
+  "id": "pol-first-direct-european-election",
+  "topic": "pol",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Nine countries directly elected a shared parliament in 1979",
+    "body": "In June 1979, voters in the nine European Community member states elected 410 members to the European Parliament. It was the first time those seats had been filled by direct election.",
+    "takeaway": "A legislature that works across borders can give voters a direct role in choosing its members.",
+    "source": "European Parliament Historical Archives, Shaping Europe",
+    "visual": "an empty ballot box in front of a row of polling booths"
+  },
+  "after": {
+    "title": "The first international parliament chosen directly by voters was elected in 1979",
+    "body": "In June 1979, about 180 million citizens of the nine European Community countries were called to elect 410 members of the European Parliament. Until then, each national parliament had appointed its own members. Turnout was around 63 per cent.",
+    "takeaway": "The new members chose Simone Veil, a Holocaust survivor, as the first president of the directly elected Parliament.",
+    "source": "European Parliament Research Service, European Parliament History, 2019",
+    "visual": "Nine differently coloured ballot boxes in a semicircle, streams of paper ballots flowing from each into a single domed parliament chamber at the centre, morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Before 1979, how were members of the European Parliament chosen?",
+    "options": [
+      "Appointed by national parliaments",
+      "Elected directly by citizens",
+      "Drawn by lot from among citizens"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the label-style title and the abstract takeaway. I added verified facts from the Parliament's research service: this was the first international parliament elected directly by voters, members were previously appointed by national parliaments, about 180 million people could vote, turnout was around 63 per cent, and Simone Veil became the first president of the elected Parliament. The original facts (nine countries, June 1979, 410 seats) are kept.",
+  "evidence": [
+    {
+      "claim": "The 1979 vote made it the first international parliament chosen directly by voters",
+      "source": "European Parliamentary Research Service",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2019/637957/EPRS_ATA(2019)637957_EN.pdf",
+      "quote": "With the introduction of European elections in 1979, the European Parliament is the world's first international"
+    },
+    {
+      "claim": "The 1979 vote was the first international election in history",
+      "source": "Wikipedia, 1979 European Parliament election",
+      "url": "https://en.wikipedia.org/wiki/1979_European_Parliament_election",
+      "quote": "and also the first international election in history"
+    },
+    {
+      "claim": "About 180 million citizens were called to vote in June 1979",
+      "source": "European Parliamentary Research Service",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2019/637957/EPRS_ATA(2019)637957_EN.pdf",
+      "quote": "180 million European citizens were called to vote for Members of the Parliament in June 1979"
+    },
+    {
+      "claim": "Until then, each national parliament had appointed its own members",
+      "source": "European Parliament Think Tank",
+      "url": "https://epthinktank.eu/2019/06/06/european-elections-a-historical-perspective/",
+      "quote": "each of the EEC Member States' national parliaments appointed their representatives"
+    },
+    {
+      "claim": "Turnout was around 63 per cent",
+      "source": "European Parliamentary Research Service",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2019/637957/EPRS_ATA(2019)637957_EN.pdf",
+      "quote": "The turnout in the first European election was around 63 %."
+    },
+    {
+      "claim": "The new members chose Simone Veil, a Holocaust survivor, as the first president of the directly elected Parliament",
+      "source": "European Parliament",
+      "url": "https://www.europarl.europa.eu/topics/en/article/20240516STO21528/european-elections-highlights-from-the-past",
+      "quote": "French Holocaust survivor Simone Veil was elected President of the European Parliament after the first European elections in 1979."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 290,
+    "cacheWrite": 5187,
+    "cacheRead": 47616,
+    "output": 3406,
+    "searches": 2,
+    "usd": 0.1343
+  }
+}

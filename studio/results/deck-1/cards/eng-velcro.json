@@ -1,0 +1,41 @@
+{
+  "id": "eng-velcro",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Velcro was copied from seeds stuck in a dog's fur",
+    "body": "After a walk in the Alps in 1941, the Swiss engineer George de Mestral looked at the burrs clinging to his dog under a microscope. Each spine ended in a tiny hook that caught on loops of hair. He spent years reproducing it in nylon and patented it in 1955.",
+    "takeaway": "The name joins the French words velours, velvet, and crochet, hook.",
+    "source": "Velcro Companies; Swiss Federal Institute of Intellectual Property",
+    "visual": "a spiky round seed burr caught in a dog's fur, shown large enough to see the tiny hooks at the tip of each spine"
+  },
+  "after": {
+    "title": "Velcro was copied from seeds stuck in a dog's fur",
+    "body": "After a walk in the Alps in 1941, the Swiss engineer George de Mestral looked at the burrs clinging to his dog under a microscope. Each spine ended in a tiny hook that caught on loops of hair. He spent years reproducing it in nylon and patented it in 1955.",
+    "takeaway": "The name joins the French words velours, velvet, and crochet, hook.",
+    "source": "Velcro Companies; Swiss Federal Institute of Intellectual Property",
+    "visual": "a close-up of one spiky round burr caught in a dog's curly fur, its hooked spine tips gripping loops of hair, lit from the upper left like a microscope lamp"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What gave George de Mestral the idea for Velcro?",
+    "options": [
+      "Burrs stuck in his dog's fur",
+      "The grip of a gecko's feet",
+      "Thorns on a rose stem"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text alone because it already has a concrete hook, specific details and a takeaway that adds a new fact about the name. I checked its facts against Velcro Companies' history and they hold. I only sharpened the visual so it shows hooks gripping loops, with a light source.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 358,
+    "cacheWrite": 2525,
+    "cacheRead": 24569,
+    "output": 1596,
+    "searches": 2,
+    "usd": 0.0758
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "geo-australia-wider-than-moon",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Australia is wider than the Moon",
+    "body": "Australia measures about 4,000 km from east to west. The Moon's diameter is 3,474 km. The Moon has far more surface, because it is a sphere, but if you could set it down on Australia it would not reach both coasts.",
+    "takeaway": "The Moon is smaller than it looks in photographs. Its entire surface is a little less than the area of Asia.",
+    "source": "Geoscience Australia; NASA",
+    "visual": "the full Moon resting gently on a red desert continent seen from high above, the coastline visible on both sides of it"
+  },
+  "after": {
+    "title": "Australia is wider than the Moon",
+    "body": "Australia measures about 4,000 km from east to west. The Moon's diameter is 3,474 km. The Moon has far more surface, because it is a sphere, but if you could set it down on Australia it would not reach both coasts.",
+    "takeaway": "Even so, the Moon is a small world: its entire surface is smaller than the continent of Asia.",
+    "source": "Geoscience Australia; NASA",
+    "visual": "a pale grey full Moon drawn to scale lying across the widest part of a red-ochre Australia seen from high above, a strip of desert and blue sea showing beyond it at each side, sunlight from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which is wider: Australia from east to west, or the Moon?",
+    "options": [
+      "Australia",
+      "The Moon",
+      "They are exactly the same width"
+    ],
+    "answer": 0
+  },
+  "changes": "I cut the vague claim that the Moon is smaller than it looks in photographs. The takeaway now keeps only the Asia comparison, which was already on the card and is true. Title, body and source are unchanged, and the visual now shows the Moon falling short of both coasts.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 4156,
+    "cacheRead": 35009,
+    "output": 2518,
+    "searches": 3,
+    "usd": 0.1165
+  }
+}

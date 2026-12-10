@@ -1,0 +1,66 @@
+{
+  "id": "geo-okavango-dry-season-flood",
+  "topic": "geo",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Botswana's Okavango Delta floods in the dry season",
+    "body": "The Okavango River spreads across an inland delta in Botswana instead of reaching the sea. Floodwater arrives during Botswana's dry season, partly because it has travelled downstream from rains farther north.",
+    "takeaway": "For local wildlife, the calendar of water can differ from the calendar of rain.",
+    "source": "UNESCO World Heritage Centre, Okavango Delta (2014)",
+    "visual": "a branching network of flooded channels spreading into the dry Kalahari"
+  },
+  "after": {
+    "title": "The Okavango Delta floods months after the rain, in Botswana's dry season",
+    "body": "The Okavango River ends in an inland delta in Botswana instead of the sea. Its water falls as summer rain on the highlands of Angola around January, then takes months to travel south, so the flood peaks between June and August, during Botswana's dry winter.",
+    "takeaway": "The water arrives when the land around is driest, drawing herds of elephants and grazing animals from a wide area.",
+    "source": "UNESCO World Heritage Centre (2014); IUCN World Heritage Outlook (2020); Wikipedia, Okavango River",
+    "visual": "a herd of elephants wading through a bright blue flooded channel lined with green reeds, surrounded by pale dry grassland under a cloudless sky, low winter sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "When does the Okavango Delta's flood usually peak?",
+    "options": [
+      "June to August, in Botswana's dry winter",
+      "January, during Botswana's heaviest rains",
+      "December, at the start of the local rains"
+    ],
+    "answer": 0
+  },
+  "changes": "Added where and when the rain falls and when the flood peaks, so the title's surprise has numbers behind it. Replaced the abstract takeaway with the wildlife effect. Left out distances and the Kalahari because the sources disagreed on distance or were weak.",
+  "evidence": [
+    {
+      "claim": "The Okavango's flood comes during the dry season, and its catchment is in Angola",
+      "source": "IUCN World Heritage Outlook, Okavango Delta 2020 Conservation Outlook Assessment",
+      "url": "https://worldheritageoutlook.iucn.org/node/1179/pdf?year=2020",
+      "quote": "annual flooding from the River Okavango occurs during the dry season"
+    },
+    {
+      "claim": "Its water falls as summer rain in Angola around January and takes months to travel south; the flood peaks between June and August, during Botswana's dry winter",
+      "source": "Wikipedia, Okavango River",
+      "url": "https://en.wikipedia.org/wiki/Okavango_River",
+      "quote": "the flood is at its biggest sometime between June and August, during Botswana's dry winter months"
+    },
+    {
+      "claim": "The rain falls on the highlands of Angola",
+      "source": "Natural World Heritage Sites, Okavango Delta",
+      "url": "https://www.naturalworldheritagesites.org/sites/okavango-delta-botswana",
+      "quote": "waters originate in the highlands of Angola, arriving in the delta at the height of southern Africa's dry season"
+    },
+    {
+      "claim": "The flood draws herds of elephants and grazing animals from a wide area",
+      "source": "Natural World Heritage Sites, Okavango Delta",
+      "url": "https://www.naturalworldheritagesites.org/sites/okavango-delta-botswana",
+      "quote": "attracts herds of elephants and grazing animals from a wide catchment area"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 16731,
+    "cacheRead": 42543,
+    "output": 4252,
+    "searches": 3,
+    "usd": 0.217
+  }
+}

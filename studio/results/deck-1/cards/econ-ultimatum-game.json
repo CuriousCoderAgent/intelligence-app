@@ -1,0 +1,78 @@
+{
+  "id": "econ-ultimatum-game",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "People will pay to punish an unfair offer",
+    "body": "One player is given money and proposes how to split it with a second. If the second refuses, both get nothing. Pure self-interest says accept any amount. In practice offers below about 20% are usually rejected, and most proposers offer 40 to 50%.",
+    "takeaway": "A sense of fairness shapes real bargaining. An offer that insults can lose the whole deal.",
+    "source": "Güth, Schmittberger & Schwarze, Journal of Economic Behavior & Organization (1982)",
+    "visual": "a pile of coins on a table divided into one large heap and one tiny heap, a hand pushing the whole table away"
+  },
+  "after": {
+    "title": "People will pay to punish an unfair offer",
+    "body": "In the ultimatum game, one player is given money and proposes how to split it with a second. If the second refuses, both get nothing. Pure self-interest says accept any amount, yet offers below about 20% are rejected about half the time, and most proposers offer 40 to 50%.",
+    "takeaway": "Fairness varies by culture: among the Machiguenga of Peru, offers averaged 26% and only 1 of 21 was refused.",
+    "source": "Güth, Schmittberger & Schwarze (1982); Camerer (2003); Henrich et al., American Economic Review (2001)",
+    "visual": "a pile of coins on a table split into one large heap and one tiny heap, a hand sweeping both heaps off the edge, lit from a lamp overhead"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the ultimatum game, how often are offers below about 20% rejected?",
+    "options": [
+      "About half the time",
+      "Almost never",
+      "Nearly always"
+    ],
+    "answer": 0
+  },
+  "changes": "Corrected 'usually rejected' to 'rejected about half the time', which is what the research reviews report, and named the game in the body. Replaced the takeaway, which repeated the body, with Henrich's finding from the Machiguenga of Peru, and added the sources for these figures to the source line.",
+  "evidence": [
+    {
+      "claim": "Offers below about 20% are rejected about half the time",
+      "source": "Debove, Baumard & André, Evolution and Human Behavior (2016), review article on ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1090513816000039",
+      "quote": "offers below 20% are rejected by responders about half of the time"
+    },
+    {
+      "claim": "Offers below about 20% are rejected about half the time (Camerer 2003)",
+      "source": "Behavioral Economics open textbook, Utah Education Network Pressbooks",
+      "url": "https://uen.pressbooks.pub/behavioraleconomics/chapter/some-classic-games-of-iterated-dominance/",
+      "quote": "Offers below 20% or so are rejected about half the time (Camerer, 2003)"
+    },
+    {
+      "claim": "Most proposers offer 40 to 50%",
+      "source": "Debove, Baumard & André, Evolution and Human Behavior (2016)",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1090513816000039",
+      "quote": "The modal offer in the UG is usually between 40% and 50%"
+    },
+    {
+      "claim": "Among the Machiguenga of Peru, offers averaged 26%",
+      "source": "Henrich et al., In Search of Homo Economicus, American Economic Review (2001), Table 1",
+      "url": "https://www.researchgate.net/publication/4980923_In_Search_of_Homo_Economicus_Behavioral_Experiments_in_15_Small-Scale_Societies",
+      "quote": "Machiguenga Peru 0.26 0.15/0.25 0.048 0.10"
+    },
+    {
+      "claim": "Only 1 of 21 Machiguenga offers was refused",
+      "source": "Henrich et al., Cooperation, Reciprocity and Punishment in Fifteen Small-scale Societies (2001)",
+      "url": "http://checchi.economia.unimi.it/corsi/Henrich%20et%20al%20AER%202001.pdf",
+      "quote": "Machiguenga responders rejected only one offer, despite the fact that over 75% of their offers were below 30%"
+    },
+    {
+      "claim": "Rejection of low offers in industrial societies is about half (supports 'about half the time')",
+      "source": "Henrich et al. (2001)",
+      "url": "http://checchi.economia.unimi.it/corsi/Henrich%20et%20al%20AER%202001.pdf",
+      "quote": "in industrial societies offers below 20 percent are rejected with probability .40 to .60"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 353,
+    "cacheWrite": 8668,
+    "cacheRead": 50136,
+    "output": 3867,
+    "searches": 3,
+    "usd": 0.1721
+  }
+}

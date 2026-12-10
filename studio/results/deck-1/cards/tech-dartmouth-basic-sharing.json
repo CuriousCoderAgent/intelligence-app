@@ -1,0 +1,72 @@
+{
+  "id": "tech-dartmouth-basic-sharing",
+  "topic": "tech",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "BASIC let beginners share a computer through terminals",
+    "body": "John Kemeny and Thomas Kurtz launched Dartmouth's time-sharing system in 1964. Students could type and run programs in BASIC at terminals, with the same central computer giving different users turns.",
+    "takeaway": "Quick feedback makes it easier to try an idea than submitting a batch job and waiting for the result.",
+    "source": "Computer History Museum, Dartmouth Professors Launch Timesharing System (1964)",
+    "visual": "several early typing terminals along one classroom wall"
+  },
+  "after": {
+    "title": "In 1964, Dartmouth students shared one computer yet each felt it was theirs",
+    "body": "In May 1964 John Kemeny and Thomas Kurtz launched Dartmouth's time-sharing system with BASIC, a language made for undergraduates. Students typed at Teletype terminals while one central computer gave each user short turns, so quickly that each felt like its only user.",
+    "takeaway": "Kemeny wrote that they foresaw millions of people writing their own programs. By 1965 Dartmouth had put terminals in local secondary schools.",
+    "source": "Computer History Museum; IEEE Computer Society; Dartmouth College DTSS history",
+    "visual": "one large cabinet computer in the centre of a dark room, thin lines running out to a ring of typing terminals, each student lit by a separate spotlight from above as if alone"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did one Dartmouth computer serve many students at once in 1964?",
+    "options": [
+      "It gave each user short, rapid turns",
+      "Each student got a separate small computer",
+      "Students left punched cards and waited overnight"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label and the takeaway was generic, so I rebuilt the body around a checked detail: the computer's turns were so fast that each student felt like its only user. I also added Kemeny's vision of millions of programmers and the 1965 move into schools. I left out the 4 a.m. first-program story because Dartmouth's own library calls it a legend.",
+  "evidence": [
+    {
+      "claim": "Students typed at Teletype terminals",
+      "source": "Computer History Museum, In Memoriam: Thomas E. Kurtz",
+      "url": "https://computerhistory.org/blog/in-memoriam-thomas-e-kurtz-1928-2024/",
+      "quote": "allowing BASIC to be accessed by students around campus using Teletype terminals"
+    },
+    {
+      "claim": "One central computer gave each user short turns, so quickly that each felt like its only user",
+      "source": "IEEE Computer Society, Computer Pioneers: John George Kemeny",
+      "url": "https://history.computer.org/pioneers/kemeny.html",
+      "quote": "each user enjoyed the illusion that he was the sole user"
+    },
+    {
+      "claim": "BASIC was a language made for undergraduates",
+      "source": "IEEE Computer Society, Computer Pioneers: John George Kemeny",
+      "url": "https://history.computer.org/pioneers/kemeny.html",
+      "quote": "to provide computing access to a broad spectrum of undergraduate students"
+    },
+    {
+      "claim": "Kemeny wrote that they foresaw millions of people writing their own programs",
+      "source": "IEEE Computer Society, Computer Pioneers: John George Kemeny",
+      "url": "https://history.computer.org/pioneers/kemeny.html",
+      "quote": "We at Dartmouth envisaged the possibility of millions of people writing their own computer programs"
+    },
+    {
+      "claim": "By 1965 Dartmouth had put terminals in local secondary schools",
+      "source": "Dartmouth College, DTSS history",
+      "url": "https://dtss.dartmouth.edu/history.php",
+      "quote": "In 1965, Dartmouth placed off-campus terminals in secondary schools in the area."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 7716,
+    "cacheRead": 49163,
+    "output": 3455,
+    "searches": 2,
+    "usd": 0.1486
+  }
+}

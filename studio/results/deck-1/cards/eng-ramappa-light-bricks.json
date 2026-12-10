@@ -1,0 +1,66 @@
+{
+  "id": "eng-ramappa-light-bricks",
+  "topic": "eng",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Telangana's Ramappa Temple used light bricks to ease its roof load",
+    "body": "Work on the Ramappa Temple at Palampet began in 1213 CE. Builders made the stepped tower above the temple from lightweight porous bricks while using carved stone elsewhere in the building.",
+    "takeaway": "A lighter material high in a building reduces the load that its columns and walls must carry.",
+    "source": "UNESCO World Heritage Centre, Kakatiya Rudreshwara Temple (2021)",
+    "visual": "the stepped brick tower of Ramappa Temple rising above dark stone pillars"
+  },
+  "after": {
+    "title": "The tower of Telangana's Ramappa Temple is built of bricks that float",
+    "body": "Work on the Ramappa Temple at Palampet began in 1213 CE. Its stepped tower is made of porous, so-called floating bricks. Prof Pandu Ranga Rao of the Kakatiya Heritage Trust puts their density at 0.85 to 0.9 grams per cubic centimetre, below water's 1; an ordinary brick is about 2.2.",
+    "takeaway": "Volume for volume they weigh under half as much as ordinary bricks, which UNESCO says lightened the load on the temple's roof structures.",
+    "source": "UNESCO World Heritage Centre (2021); Prof Pandu Ranga Rao, quoted in ThePrint (2021)",
+    "visual": "A single pale brick bobbing on the surface of still blue water, with the dark stepped tower of a stone temple reflected behind it, lit by low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What is unusual about the bricks in the Ramappa Temple's tower?",
+    "options": [
+      "They are light enough to float on water",
+      "They are fired from volcanic glass",
+      "They are twice as heavy as normal bricks"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the floating bricks UNESCO names, and the body adds Prof Rao's density figures (0.85 to 0.9 against 1 for water and 2.2 for ordinary brick), credited to him. The takeaway now gives the weight saving instead of a general rule, and the visual shows a brick floating.",
+  "evidence": [
+    {
+      "claim": "The stepped tower is made of porous, so-called floating bricks, which lightened the load on the roof structures.",
+      "source": "UNESCO World Heritage Centre, nomination document 1570bis",
+      "url": "https://whc.unesco.org/document/222523",
+      "quote": "made of lightweight porous bricks, socalled 'floating bricks', which reduced the weight of the roof structures"
+    },
+    {
+      "claim": "Prof Pandu Ranga Rao of the Kakatiya Heritage Trust puts the bricks' density at 0.85 to 0.9 g per cubic centimetre, below water's 1.",
+      "source": "ThePrint",
+      "url": "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524/",
+      "quote": "The density of the bricks is between 0.85 to 0.9 grams per cubic centimetre, whereas the density of water is 1 g/cc."
+    },
+    {
+      "claim": "An ordinary brick has a density of about 2.2, so volume for volume these weigh under half as much (0.9 divided by 2.2 is about 0.41).",
+      "source": "ThePrint",
+      "url": "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524/",
+      "quote": "Any usual brick has a density around 2.2 g/cc, he added."
+    },
+    {
+      "claim": "Rao is with the Kakatiya Heritage Trust.",
+      "source": "ThePrint",
+      "url": "https://theprint.in/india/floating-bricks-sandbox-tech-engineering-skill-behind-13th-c-telangana-temples-unesco-tag/706524/",
+      "quote": "According to Prof Pandu Ranga Rao of the Kakatiya Heritage Trust"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 7034,
+    "cacheRead": 47322,
+    "output": 3642,
+    "searches": 2,
+    "usd": 0.1483
+  }
+}

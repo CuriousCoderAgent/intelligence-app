@@ -1,0 +1,41 @@
+{
+  "id": "math-cyclic-one-seventh",
+  "topic": "math",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Multiplying 142857 can rotate its digits",
+    "body": "The decimal for one seventh repeats 142857. Multiply that six-digit block by any whole number from 1 to 6 and the digits stay in the same circular order. For example, twice 142857 is 285714.",
+    "takeaway": "A repeating decimal can carry a pattern you can see only after treating its ends as joined.",
+    "source": "Wolfram MathWorld, Cyclic Number",
+    "visual": "six beads of different shades strung around a ring on a dark surface"
+  },
+  "after": {
+    "title": "Multiply 142857 by 2 to 6 and the same six digits return, just rotated",
+    "body": "The decimal for one seventh repeats 142857. Multiply that six-digit block by any whole number from 1 to 6 and the digits stay in the same circular order. For example, twice 142857 is 285714.",
+    "takeaway": "So two sevenths, three sevenths and on up to six sevenths all repeat these same six digits, each starting from a different point.",
+    "source": "Wolfram MathWorld, Cyclic Number",
+    "visual": "Two identical rings of six differently shaded beads side by side on a dark surface, the second ring turned a third of the way round, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What happens to the digits of 142857 when you multiply it by 2, 3, 4, 5 or 6?",
+    "options": [
+      "The same digits come back in the same loop, rotated",
+      "The digits come back in reverse order",
+      "Every digit is doubled"
+    ],
+    "answer": 0
+  },
+  "changes": "Body and source left as they were. The title now says the rotation works for every multiplier from 2 to 6 instead of the vague 'can rotate'. The abstract takeaway was replaced with a consequence that follows from the body: every fraction from two to six sevenths repeats the same digits.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 303,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2102,
+    "searches": 0,
+    "usd": 0.0464
+  }
+}

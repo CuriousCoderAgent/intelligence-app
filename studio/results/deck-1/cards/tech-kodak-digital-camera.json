@@ -1,0 +1,66 @@
+{
+  "id": "tech-kodak-digital-camera",
+  "topic": "tech",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Kodak invented the digital camera and put it on a shelf",
+    "body": "In 1975 Kodak engineer Steven Sasson built a camera that stored pictures electronically. It weighed 3.6 kg, took 23 seconds to record one black-and-white image of 0.01 megapixels, and saved it to a cassette tape. Managers feared it would threaten film sales.",
+    "takeaway": "Kodak filed for bankruptcy in 2012. Protecting the product you have can cost you the next one.",
+    "source": "Eastman Kodak Company; Steven Sasson, US Patent 4,131,919",
+    "visual": "a bulky box-shaped prototype camera with a lens and a cassette tape slot on a 1970s workbench"
+  },
+  "after": {
+    "title": "Kodak built the first handheld digital camera, then kept it out of sight",
+    "body": "In 1975 Kodak engineer Steven Sasson built a camera that stored pictures electronically. It weighed 3.6 kg, took 23 seconds to record one black-and-white image of 0.01 megapixels, and saved it to a cassette tape. Managers feared it would threaten film sales, and Kodak first showed it in public in 2000.",
+    "takeaway": "Sasson recalled management's verdict: cute, but do not tell anyone about it. Kodak filed for bankruptcy in 2012.",
+    "source": "Eastman Kodak Company; Steven Sasson and Gareth Lloyd, US Patent 4,131,919; Sasson to the New York Times",
+    "visual": "a bulky toaster-sized prototype camera with a cassette tape deck, pushed to the back of a high storeroom shelf among dusty boxes, lit by one bare bulb from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Kodak's 1975 digital camera save its pictures on?",
+    "options": [
+      "A cassette tape",
+      "A memory card",
+      "A roll of film"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the verified fact that Kodak first showed the prototype in public in 2000, which backs up the 'shelved' claim, and changed the title to 'first handheld digital camera' because earlier cameras had already made digital images. Replaced the takeaway's simple lesson with management's own recorded reaction, and added co-inventor Gareth Lloyd to the source.",
+  "evidence": [
+    {
+      "claim": "Sasson's camera was the first handheld digital camera, though not the first camera to produce digital images",
+      "source": "Wikipedia, Steven Sasson",
+      "url": "https://en.wikipedia.org/wiki/Steven_Sasson",
+      "quote": "not the first camera that produced digital images, but it was the first hand-held digital camera that included non-volatile storage"
+    },
+    {
+      "claim": "Kodak first showed it in public in 2000",
+      "source": "Wikipedia, Steven Sasson",
+      "url": "https://en.wikipedia.org/wiki/Steven_Sasson",
+      "quote": "Sasson's prototype camera was first disclosed publicly in a May, 2000 presentation by Kodak"
+    },
+    {
+      "claim": "Patent co-inventors were Steven Sasson and Gareth Lloyd",
+      "source": "Wikipedia, Steven Sasson",
+      "url": "https://en.wikipedia.org/wiki/Steven_Sasson",
+      "quote": "the patent listed Sasson and Gareth Lloyd as co-inventors"
+    },
+    {
+      "claim": "Sasson recalled management's verdict: cute, but do not tell anyone about it",
+      "source": "World Economic Forum, citing Sasson to the New York Times",
+      "url": "https://www.weforum.org/stories/2016/06/leading-innovation-through-the-chicanes/",
+      "quote": "so management's reaction was, 'that's cute but don't tell anyone about it.'"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 378,
+    "cacheWrite": 10439,
+    "cacheRead": 40796,
+    "output": 5831,
+    "searches": 3,
+    "usd": 0.2166
+  }
+}

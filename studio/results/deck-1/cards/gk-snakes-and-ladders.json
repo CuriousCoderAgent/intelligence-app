@@ -1,0 +1,60 @@
+{
+  "id": "gk-snakes-and-ladders",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Snakes and ladders began as an Indian lesson in morality",
+    "body": "The game was played in India for centuries under names such as Moksha Patam and Gyan Chaupar. Ladders stood for virtues like generosity and faith, snakes for vices like anger and greed, and the final square for liberation. It reached England in the 1890s with the moral labels removed.",
+    "takeaway": "Old boards had more snakes than ladders, to teach that a good life is harder than a bad one.",
+    "source": "Victoria and Albert Museum; Andrew Topsfield, The Indian Game of Snakes and Ladders (1985)",
+    "visual": "an antique painted cloth game board with a grid of squares, long coiling snakes and slender ladders, cowrie shells beside it"
+  },
+  "after": {
+    "title": "Snakes and ladders began as an Indian lesson in morality",
+    "body": "The game was played in India for centuries under names such as Moksha Patam and Gyan Chaupar. Ladders stood for virtues like generosity and faith, snakes for vices like anger and greed, and the final square for liberation. In Britain from 1892, Victorians kept the morals but used their own, such as Thrift and Industry.",
+    "takeaway": "Old boards had more snakes than ladders, to teach that a good life is harder than a bad one.",
+    "source": "Victoria and Albert Museum; Andrew Topsfield, The Indian Game of Snakes and Ladders (1985); Hull Museums",
+    "visual": "an antique painted Indian cloth game board seen from above, crowded with many long coiling snakes and only a few slender golden ladders, a glowing lotus at the top square, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "On the original Indian boards of snakes and ladders, what did the ladders stand for?",
+    "options": [
+      "Virtues such as generosity and faith",
+      "Vices such as anger and greed",
+      "Trade routes between Indian cities"
+    ],
+    "answer": 0
+  },
+  "changes": "I corrected the body's claim that the game reached England with its moral labels removed: museum and reference sources say the Victorians kept the morals and swapped in their own virtues and vices from 1892. I also added Hull Museums to the source line and changed the visual to show more snakes than ladders.",
+  "evidence": [
+    {
+      "claim": "The game reached Britain in 1892 and the Victorians kept its moral lessons",
+      "source": "Hull Museums Collections, The Survival of Games: Hunt and Race Games",
+      "url": "http://museumcollections.hullcc.gov.uk/collections/subtheme.php?irn=783",
+      "quote": "When the game reached Britain in 1892, Snakes and Ladders moral aspects appealed to the Victorians."
+    },
+    {
+      "claim": "The Victorians replaced the Indian virtues and vices with their own, such as Thrift and Industry",
+      "source": "Hull Museums Collections, The Survival of Games: Hunt and Race Games",
+      "url": "http://museumcollections.hullcc.gov.uk/collections/subtheme.php?irn=783",
+      "quote": "Penitence, Thrift and Industry became virtuous behaviour, whereas Indolence, Indulgence and Disobedience became the vices."
+    },
+    {
+      "claim": "The Victorians replaced the Indian virtues and vices with their own, from 1892",
+      "source": "Wikipedia, Snakes and ladders",
+      "url": "https://en.wikipedia.org/wiki/Snakes_and_ladders",
+      "quote": "the Indian virtues and vices were replaced by English ones in hopes of better reflecting Victorian doctrines of morality"
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input": 4390,
+    "cacheWrite": 10676,
+    "cacheRead": 72533,
+    "output": 5365,
+    "searches": 3,
+    "usd": 0.2373
+  }
+}

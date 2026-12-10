@@ -1,0 +1,66 @@
+{
+  "id": "math-borromean-rings",
+  "topic": "math",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Three rings can be linked with no two linked on their own",
+    "body": "In a Borromean link, none of the three pairs of rings is linked. Yet all three together cannot be separated without breaking one. Remove any ring and the remaining two come apart.",
+    "takeaway": "Some properties belong to a whole arrangement and disappear when you look at its parts in pairs.",
+    "source": "Wolfram MathWorld, Borromean Rings",
+    "visual": "three flexible wire rings interlaced into a single small cluster"
+  },
+  "after": {
+    "title": "Three rings can be linked with no two linked on their own",
+    "body": "In a Borromean link, none of the three pairs of rings is linked. Yet all three together cannot be separated without breaking one. Remove any ring and the remaining two come apart.",
+    "takeaway": "The usual drawing cheats: in 1987 Freedman and Skora proved three perfect circles cannot form this link, though three ellipses can.",
+    "source": "Wolfram MathWorld, Borromean Rings",
+    "visual": "three oval rings in red, blue and gold woven into one tight cluster floating at the centre, a small pair of open scissors beside the gold ring, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In a Borromean link of three rings, what happens if you remove any one ring?",
+    "options": [
+      "The other two come apart",
+      "The other two stay linked",
+      "All three stay locked together"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the abstract takeaway with a verified second fact: these rings cannot be made from perfectly round circles, only from shapes such as ellipses. Title, body and source are unchanged. I filled in the evidence list because the takeaway adds a new fact.",
+  "evidence": [
+    {
+      "claim": "Freedman and Skora proved that three perfect circles cannot form the Borromean link",
+      "source": "arXiv paper on Borromean rings built from unknots",
+      "url": "https://arxiv.org/pdf/1406.3370",
+      "quote": "This fact that the Borromean Rings cannot be formed from three circles often comes as a surprise"
+    },
+    {
+      "claim": "The Freedman and Skora result dates from 1987",
+      "source": "arXiv, Efficient Detection of Borromean Linking in Ellipses (reference list)",
+      "url": "https://arxiv.org/html/2509.15104",
+      "quote": "Michael H. Freedman and Richard Skora. Strange actions of groups on spheres. J. Differential Geom., 25(1):75-98, 1987."
+    },
+    {
+      "claim": "No Brunnian link, including the Borromean rings, can be built from round circles",
+      "source": "arXiv, Efficient Detection of Borromean Linking in Ellipses",
+      "url": "https://arxiv.org/html/2509.15104",
+      "quote": "Freedman and Skora showed that no Brunnian link can be built out of round circles"
+    },
+    {
+      "claim": "Three ellipses can form the link",
+      "source": "Wolfram MathWorld, Borromean Rings",
+      "url": "https://mathworld.wolfram.com/BorromeanRings.html",
+      "quote": "they can be made from three congruent elliptical rings"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 299,
+    "cacheWrite": 6579,
+    "cacheRead": 48489,
+    "output": 3344,
+    "searches": 3,
+    "usd": 0.1504
+  }
+}

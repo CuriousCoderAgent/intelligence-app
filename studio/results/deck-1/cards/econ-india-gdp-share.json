@@ -1,0 +1,54 @@
+{
+  "id": "econ-india-gdp-share",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "India once produced about a quarter of the world's output",
+    "body": "The economic historian Angus Maddison estimated that in 1700 India accounted for roughly 24% of world GDP, about the same as all of western Europe. By 1950, after other regions had industrialised and India had spent two centuries under colonial rule, its share was about 4%.",
+    "takeaway": "These are estimates built from sparse records, but the scale of the shift is not in doubt.",
+    "source": "Angus Maddison, The World Economy: Historical Statistics (2003)",
+    "visual": "a bustling Mughal-era port with bales of textiles and spices being loaded onto ships at golden hour"
+  },
+  "after": {
+    "title": "In 1700 India's economy was about as big as all of western Europe's",
+    "body": "The economic historian Angus Maddison estimated that in 1700 India accounted for roughly 24% of world GDP, about the same as all of western Europe. By 1950, after other regions had industrialised and India had spent two centuries under colonial rule, its share was about 4%.",
+    "takeaway": "Income per person barely moved: Maddison puts it at 550 dollars in 1700 and 619 in 1950 (1990 prices). The rest of the world surged past.",
+    "source": "Angus Maddison, The World Economy: Historical Statistics (2003)",
+    "visual": "a large brass balance scale hanging level, one pan heaped with Indian cotton bales and spice sacks, the other with European wool bales and barrels, warm light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "By Maddison's estimate, what share of world output did India produce in 1700?",
+    "options": [
+      "About a quarter",
+      "About a twentieth",
+      "About half"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the body's strongest comparison, to all of western Europe. The takeaway now gives Maddison's per-person income figures, which show that India's share fell because others grew faster, not because Indian incomes shrank. Evidence for this is attached. The body and source are unchanged. One note: 'two centuries' of colonial rule is generous, since Bengal's 1757 to 1947 is about 190 years.",
+  "evidence": [
+    {
+      "claim": "Maddison puts Indian income per person at 550 dollars in 1700 and 619 in 1950 (1990 prices).",
+      "source": "Swaminathan S. Anklesaria Aiyar, Cato Institute, 'Modi's India Is Better in Economics than History'",
+      "url": "https://www.cato.org/blog/modis-india-better-economics-history",
+      "quote": "Maddison estimates it at $550 in 1700, towards the end of the Muslim period. This edged up to $619 by the time British rule ended."
+    },
+    {
+      "claim": "Maddison's per-person figures for India barely rose between 1700 and 1950, while India's share of world output fell from 24.4% to 4.2%.",
+      "source": "Medium, 'The Mughal Empire Had a GDP Larger Than All of Western Europe Combined', citing Angus Maddison",
+      "url": "https://medium.com/islamic-reunion-of-thoughts-irot/the-mughal-empire-had-a-gdp-larger-than-all-of-western-europe-combined-daff6f401853",
+      "quote": "Maddison estimates that India's per capita GDP increased slightly from $550 to $619."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 347,
+    "cacheWrite": 8025,
+    "cacheRead": 34311,
+    "output": 3586,
+    "searches": 2,
+    "usd": 0.147
+  }
+}

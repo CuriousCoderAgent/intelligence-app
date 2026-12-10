@@ -1,0 +1,72 @@
+{
+  "id": "soc-wisdom-of-crowds",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A crowd guessed the weight of an ox almost exactly",
+    "body": "At an English country fair in 1906, 787 people paid to guess the weight of an ox once slaughtered and dressed. The statistician Francis Galton collected the tickets. The middle guess was 1,207 pounds. The true weight was 1,198.",
+    "takeaway": "Many independent guesses can cancel each other's errors. It fails when people copy one another.",
+    "source": "Francis Galton, Nature (1907)",
+    "visual": "an Edwardian country fair with a crowd gathered around a large ox in a pen, people writing on slips of paper"
+  },
+  "after": {
+    "title": "787 fairgoers' average guess matched an ox's weight to within half a kilo",
+    "body": "At the 1906 West of England Fat Stock and Poultry Exhibition in Plymouth, visitors bought tickets to guess an ox's weight once slaughtered and dressed. The statistician Francis Galton analysed the 787 legible tickets. The average guess was 543.0 kg; the ox weighed 543.4 kg.",
+    "takeaway": "Galton led with the middle guess, about 4 kg too high. A 2014 check of his notes found a copying slip: the average had matched the ox exactly.",
+    "source": "Francis Galton, Nature (1907); Kenneth Wallis, re-analysis of Galton's papers (2014)",
+    "visual": "a lone ox standing on a large brass weighing scale at a country fair, a cloud of hundreds of paper tickets swirling around it, warm afternoon sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "At the 1906 Plymouth fair, how close was the average of 787 guesses to the ox's real weight?",
+    "options": [
+      "Within half a kilo",
+      "About 20 kg too high",
+      "About 50 kg too low"
+    ],
+    "answer": 0
+  },
+  "changes": "I converted the figures to metric, named the fair, corrected '787 people paid' to 787 legible tickets, and made the title about the average guess, which came closest. The new takeaway covers the 2014 finding that a transcription error hid an exact match. I dropped the claim that crowds fail when people copy each other because it is disputed.",
+  "evidence": [
+    {
+      "claim": "The fair was the 1906 West of England Fat Stock and Poultry Exhibition in Plymouth",
+      "source": "Royal Statistical Society, Significance (2011)",
+      "url": "https://rss.onlinelibrary.wiley.com/doi/full/10.1111/j.1740-9713.2011.00507.x",
+      "quote": "In 1906, when he was 85 years old, Francis Galton spent a happy day wandering through the West of England Fat Stock and Poultry Exhibition"
+    },
+    {
+      "claim": "Galton analysed 787 legible tickets",
+      "source": "Royal Statistical Society, Significance (2011)",
+      "url": "https://rss.onlinelibrary.wiley.com/doi/full/10.1111/j.1740-9713.2011.00507.x",
+      "quote": "added up the guesses in all 787 of the legible ones (13 could not be deciphered)"
+    },
+    {
+      "claim": "The average guess was 543.0 kg (1,197 lb) and the ox weighed 543.4 kg (1,198 lb) as published",
+      "source": "Royal Statistical Society, Significance (2011)",
+      "url": "https://rss.onlinelibrary.wiley.com/doi/full/10.1111/j.1740-9713.2011.00507.x",
+      "quote": "the mean of all their guesses was 1197 pounds"
+    },
+    {
+      "claim": "Galton's published middle guess was about 4 kg (9 lb) too high",
+      "source": "Kenneth Wallis, Revisiting Francis Galton's Forecasting Competition (2014)",
+      "url": "https://arxiv.org/html/1410.3989.pdf",
+      "quote": "the middlemost estimate is 1207 lb., and the weight of the dressed ox proved to be 1198 lb."
+    },
+    {
+      "claim": "A 2014 check of Galton's notes found the ox really weighed 1,197 lb, the same as the average guess",
+      "source": "Kenneth Wallis, Revisiting Francis Galton's Forecasting Competition (2014)",
+      "url": "https://arxiv.org/pdf/1410.3989",
+      "quote": "reported in a letter from the organiser of the competition as 10 cwt, 2 qt and 21 lbs, that is, 1197 pounds"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 340,
+    "cacheWrite": 9227,
+    "cacheRead": 40470,
+    "output": 4966,
+    "searches": 3,
+    "usd": 0.193
+  }
+}

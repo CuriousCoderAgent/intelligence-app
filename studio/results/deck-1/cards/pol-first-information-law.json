@@ -1,0 +1,41 @@
+{
+  "id": "pol-first-information-law",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The first freedom of information law was passed in 1766",
+    "body": "Sweden's Freedom of the Press Act gave citizens the right to read official documents, more than two centuries before most countries followed. India's Right to Information Act came in 2005 and requires a reply within 30 days. Citizens file millions of requests under it each year.",
+    "takeaway": "The principle is that government records belong to the public unless there is a stated reason to withhold them.",
+    "source": "Swedish Riksdag; Central Information Commission of India",
+    "visual": "a heavy archive door standing open with light falling onto shelves of old bound ledgers, a citizen reading one at a desk"
+  },
+  "after": {
+    "title": "The first freedom of information law was passed in 1766",
+    "body": "Sweden's Freedom of the Press Act gave citizens the right to read official documents, more than two centuries before most countries followed. India's Right to Information Act came in 2005 and requires a reply within 30 days. Citizens file millions of requests under it each year.",
+    "takeaway": "The principle is that government records belong to the public unless there is a stated reason to withhold them.",
+    "source": "Swedish Riksdag; Central Information Commission of India",
+    "visual": "an eighteenth-century clerk in a powdered wig handing an open ledger across a wooden counter to a townsman in a tricorn hat, shelves of bound records behind, warm candlelight from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "In which country was the first freedom of information law passed, in 1766?",
+    "options": [
+      "Sweden",
+      "Britain",
+      "France"
+    ],
+    "answer": 0
+  },
+  "changes": "I checked every claim and all of them hold: the Riksdag and Britannica both confirm 1766, and the 30-day rule and the millions of requests are confirmed too. The text stays as it was. Only the picture brief changed, so it shows the surprising age of the law instead of a generic modern archive.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 4179,
+    "cacheRead": 24715,
+    "output": 2540,
+    "searches": 3,
+    "usd": 0.1129
+  }
+}

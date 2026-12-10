@@ -1,0 +1,41 @@
+{
+  "id": "geo-magnetic-north",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The magnetic north pole is on the move",
+    "body": "A compass points to a spot that wanders. When it was first located in 1831 the magnetic north pole was in Arctic Canada. It has since travelled more than 2,000 km towards Siberia, at times at over 50 km a year, driven by liquid iron churning in Earth's outer core.",
+    "takeaway": "The model used by ships, aircraft and phone maps is updated every five years to keep up.",
+    "source": "NOAA National Centers for Environmental Information; British Geological Survey",
+    "visual": "an antique brass compass on Arctic sea ice, its needle swinging, with a faint aurora glowing above the horizon"
+  },
+  "after": {
+    "title": "The magnetic north pole has moved more than 2,000 km since 1831",
+    "body": "A compass points to a spot that wanders. When it was first located in 1831 the magnetic north pole was in Arctic Canada. It has since travelled more than 2,000 km towards Siberia, at times at over 50 km a year, driven by liquid iron churning in Earth's outer core.",
+    "takeaway": "The model used by ships, aircraft and phone maps is updated every five years to keep up.",
+    "source": "NOAA National Centers for Environmental Information; British Geological Survey",
+    "visual": "an antique brass compass on Arctic sea ice in the foreground, a dotted trail of small glowing markers curving from a rocky Canadian shore across the ice towards a distant horizon, lit by a green aurora above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Roughly how far has the magnetic north pole travelled since it was first located in 1831?",
+    "options": [
+      "More than 2,000 km",
+      "About 50 km",
+      "Less than 500 km"
+    ],
+    "answer": 0
+  },
+  "changes": "Put the body's own best fact, more than 2,000 km of movement since 1831, into the title instead of the general 'on the move', and rewrote the picture brief to show the pole's journey. Body, takeaway and source are unchanged; the search tool hit its usage limit, so the body's figures still need checking against NOAA and BGS.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 350,
+    "cacheWrite": 1693,
+    "cacheRead": 24753,
+    "output": 1980,
+    "searches": 2,
+    "usd": 0.0794
+  }
+}

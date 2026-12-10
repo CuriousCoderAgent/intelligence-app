@@ -1,0 +1,78 @@
+{
+  "id": "space-jupiter-gossamer-rings",
+  "topic": "space",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "Jupiter has faint outer rings made of dust",
+    "body": "NASA's Galileo spacecraft imaged Jupiter's faint outer gossamer rings. The material is so diffuse that the rings are much harder to see than Saturn's bright ring system.",
+    "takeaway": "Even a planet that looks ringless in a typical photograph may have a system of orbiting particles.",
+    "source": "NASA Science, NASA's Webb Telescope Will Study Jupiter and Its Rings",
+    "visual": "the dark edge of Jupiter with faint bands of dust catching light"
+  },
+  "after": {
+    "title": "Jupiter's faint outer rings are dust blasted off two small moons",
+    "body": "NASA's Galileo spacecraft imaged Jupiter's faint gossamer rings in 1996 and 1997. They proved to be dust kicked off the small moons Amalthea and Thebe by meteoroid strikes, sped up by Jupiter's gravity. Each moon's orbit marks the outer edge of its own ring.",
+    "takeaway": "Unlike Saturn's rings, they show no sign of ice, and similar faint rings probably circle small moons of the other giant planets.",
+    "source": "NASA JPL and Cornell University, Galileo results, 1998; Burns et al., Science, 1999",
+    "visual": "a small dark cratered moon in the centre, a puff of dust spraying from a fresh meteoroid impact and trailing into a thin glowing ring, Jupiter's curved edge behind, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where does the dust in Jupiter's faint gossamer rings come from?",
+    "options": [
+      "Small moons hit by meteoroids",
+      "Volcanic eruptions on the moon Io",
+      "Ice blown off Jupiter's cloud tops"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only said the faint rings exist. I rebuilt it around the verified finding that the dust is blasted off Amalthea and Thebe by meteoroids, with each moon's orbit marking its ring's edge. The takeaway now adds two new facts: the rings hold no ice, and other giant planets probably have similar rings.",
+  "evidence": [
+    {
+      "claim": "Galileo imaged the rings and small moons in 1996 and 1997",
+      "source": "Cornell Chronicle, 1998",
+      "url": "https://news.cornell.edu/stories/1998/09/jupiters-rings-formed-dust-its-satellites",
+      "quote": "Galileo took three dozen images of the rings and small moons during three orbits of Jupiter in 1996 and 1997."
+    },
+    {
+      "claim": "The gossamer rings are dust coming off the small moons Amalthea and Thebe",
+      "source": "Cornell Chronicle, 1998",
+      "url": "https://news.cornell.edu/stories/1998/09/jupiters-rings-formed-dust-its-satellites",
+      "quote": "For the first time we can see the gossamer-bound dust coming off Amalthea and Thebe"
+    },
+    {
+      "claim": "Dust is kicked off by meteoroid strikes sped up by Jupiter's gravity",
+      "source": "NASA JPL, 1998",
+      "url": "https://www.jpl.nasa.gov/news/galileo-finds-jupiters-rings-formed-by-dust-blasted-off-small-moons/",
+      "quote": "struck by interplanetary meteoroids ... at speeds greatly magnified by Jupiter's huge gravitational field"
+    },
+    {
+      "claim": "Each moon's orbit marks the outer edge of its own ring",
+      "source": "Icarus via ScienceDirect, citing Burns et al., Science 284 (1999)",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0019103507005891",
+      "quote": "The system actually consists of two overlapping rings, one bounded by Amalthea and the other by Thebe."
+    },
+    {
+      "claim": "Unlike Saturn's rings, Jupiter's rings show no sign of ice",
+      "source": "NASA JPL, 1998",
+      "url": "https://www.jpl.nasa.gov/news/galileo-finds-jupiters-rings-formed-by-dust-blasted-off-small-moons/",
+      "quote": "Unlike Saturn's rings, there are no signs of ice in Jupiter's rings."
+    },
+    {
+      "claim": "Similar faint rings probably circle small moons of the other giant planets",
+      "source": "NASA JPL, 1998",
+      "url": "https://www.jpl.nasa.gov/news/galileo-finds-jupiters-rings-formed-by-dust-blasted-off-small-moons/",
+      "quote": "similar faint rings probably are associated with many small moons of the Solar System's other giant planets"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 4915,
+    "cacheRead": 47071,
+    "output": 3929,
+    "searches": 2,
+    "usd": 0.1433
+  }
+}

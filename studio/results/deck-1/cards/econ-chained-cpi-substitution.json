@@ -1,0 +1,54 @@
+{
+  "id": "econ-chained-cpi-substitution",
+  "topic": "econ",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "An inflation index can account for shoppers switching products",
+    "body": "In the US chained Consumer Price Index, spending patterns help determine how much each group of goods contributes. If shoppers buy less of a product after it becomes dearer, this affects the basket used in the comparison.",
+    "takeaway": "A fixed basket answers what yesterday's choices would cost, while a changing basket can reflect new choices.",
+    "source": "US Bureau of Labor Statistics, Chained Consumer Price Index FAQ",
+    "visual": "two kinds of fruit in nearby market bins with different amounts remaining"
+  },
+  "after": {
+    "title": "Shoppers switching products makes US tax brackets rise more slowly",
+    "body": "The US chained Consumer Price Index lets spending patterns set how much each group of goods counts, so when shoppers buy less of something that got dearer, the basket shifts. The 2017 Tax Cuts and Jobs Act tied federal income tax brackets to this index, which gives smaller yearly increases than the ordinary CPI.",
+    "takeaway": "Smaller yearly bracket rises slowly trim the value of income tax cuts, so a choice of statistic quietly shapes what people pay.",
+    "source": "US Bureau of Labor Statistics, Chained CPI FAQ; Congressional Research Service on the 2017 tax law",
+    "visual": "a shopper's hand moving from a pile of pricey apples to cheaper pears, with a staircase of plain blocks behind them climbing only gently, lit from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Since the 2017 US tax law, federal income tax brackets are tied to which inflation measure?",
+    "options": [
+      "The chained Consumer Price Index",
+      "The ordinary Consumer Price Index",
+      "Average wage growth"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title only named a category, and the body explained the mechanism without a reason to care. I kept the substitution fact and added its real consequence: since 2017, US income tax brackets have been tied to this index and so rise more slowly, which the Congressional Research Service and the Tax Foundation confirm.",
+  "evidence": [
+    {
+      "claim": "The 2017 Tax Cuts and Jobs Act tied federal income tax brackets to the chained CPI, which gives smaller yearly increases than the ordinary CPI.",
+      "source": "Congressional Research Service, Economic Effects of the Tax Cuts and Jobs Act (R48485)",
+      "url": "https://www.congress.gov/crs-product/R48485",
+      "quote": "It indexed brackets and other features of the tax code to the chained consumer price index (CPI), which leads to smaller yearly bracket increases than the unchained CPI."
+    },
+    {
+      "claim": "Smaller yearly bracket rises slowly trim the value of income tax cuts.",
+      "source": "Tax Foundation, Full Details and Analysis: Tax Cuts and Jobs Act",
+      "url": "https://taxfoundation.org/research/all/federal/final-tax-cuts-and-jobs-act-details-analysis/",
+      "quote": "indexing bracket thresholds to chained CPI, which would reduce the benefit of the increased standard deduction and individual income tax cuts"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 332,
+    "cacheWrite": 4469,
+    "cacheRead": 44633,
+    "output": 4012,
+    "searches": 2,
+    "usd": 0.1418
+  }
+}

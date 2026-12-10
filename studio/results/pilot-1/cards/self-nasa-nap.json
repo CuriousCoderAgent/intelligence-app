@@ -1,0 +1,51 @@
+{
+  "id": "self-nasa-nap",
+  "topic": "self",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A 26-minute nap made pilots a third sharper",
+    "body": "NASA let long-haul pilots take a planned rest of 40 minutes in the cockpit while a colleague flew. They slept for 26 minutes on average. Compared with pilots who had no rest, their performance was 34% better and their alertness 54% higher.",
+    "takeaway": "A short nap can restore attention. Keeping it under half an hour avoids waking up groggy from deep sleep.",
+    "source": "Rosekind et al., NASA Technical Memorandum 108839 (1994)",
+    "visual": "a pilot resting with eyes closed in a dim cockpit above the clouds while a co-pilot watches the instruments"
+  },
+  "after": {
+    "title": "Pilots who napped about 26 minutes mid-flight did 34% better on reaction tests",
+    "body": "NASA let long-haul pilots take a planned rest of 40 minutes in the cockpit while a colleague flew. They slept for 26 minutes on average. Compared with pilots who had no rest, their performance was 34% better and their alertness 54% higher.",
+    "takeaway": "The nap was only part of NASA's routine: three minutes of preparation came before it and a 20-minute recovery period after it.",
+    "source": "Rosekind et al., NASA Technical Memorandum 108839 (1994)",
+    "visual": "a pilot asleep with head tilted back in a dim night-time cockpit, the co-pilot beside him wide awake and lit by a soft glow from an unlabelled instrument panel, dark ocean and stars beyond the windscreen"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "changes": "I rewrote the title because 'a third sharper' suggested pilots got better at flying, when the 34% was a reaction-test score. I replaced the takeaway, which repeated the body and gave untested health advice, with a verified detail about the nap routine, and set the picture at night with one pilot asleep. Body and source are unchanged, but one aviation write-up says the 34% and 54% figures come from Rosekind's 1995 Journal of Sleep Research summary, so it may be worth checking that paper and adding it to the source line.",
+  "evidence": [
+    {
+      "claim": "The 34% performance figure was measured on reaction tests",
+      "source": "JDA Solutions, 'FAA's different policy on Planned Cockpit Rest'",
+      "url": "https://jdasolutions.aero/blog/faas-different-policy-on-planned-cockpit-rest/",
+      "quote": "The 34 per cent refers to reaction-time and vigilance performance, tested with a psychomotor task."
+    },
+    {
+      "claim": "NASA's routine had three minutes of preparation before the nap and a 20-minute recovery period after it",
+      "source": "Flight Safety Foundation, 'Controlled Rest on the Flight Deck: A resource for operators'",
+      "url": "https://flightsafety.org/wp-content/uploads/2018/11/Controlled-Rest.pdf",
+      "quote": "three minutes of preparation, a 40-minute nap opportunity, and a 20-minute recovery period"
+    }
+  ],
+  "drawing": {
+    "characters": 7149,
+    "shapes": 84,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 9719,
+    "cacheWrite": 29711,
+    "cacheRead": 122393,
+    "output": 21551,
+    "searches": 3,
+    "usd": 0.6974
+  }
+}

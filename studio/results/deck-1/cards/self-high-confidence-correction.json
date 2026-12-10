@@ -1,0 +1,60 @@
+{
+  "id": "self-high-confidence-correction",
+  "topic": "self",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Being sure of a wrong answer can make it easier to correct",
+    "body": "In a 2001 experiment, people answered general knowledge questions and rated their confidence. After seeing the correct answers, they were more likely to fix errors they had made with high confidence than errors they had guessed at.",
+    "takeaway": "Write down how sure you are before checking an answer. A confident mistake is worth revisiting.",
+    "source": "Butterfield and Metcalfe, Journal of Experimental Psychology (2001)",
+    "visual": "a hand turning over a blank answer card during a study session"
+  },
+  "after": {
+    "title": "Wrong answers you were sure of are more likely to get fixed",
+    "body": "In a 2001 experiment, people answered general knowledge questions and rated their confidence. After seeing the correct answers, they were more likely to fix errors they had made with high confidence than errors they had guessed at. Psychologists call this the hypercorrection effect.",
+    "takeaway": "A 2011 study found the effect lasted a week, but if the correction was forgotten, confident errors were more likely than guesses to return.",
+    "source": "Butterfield and Metcalfe, J. Exp. Psychology (2001); Butler, Fazio and Marsh, Psychon. Bull. Rev. (2011)",
+    "visual": "a single answer card marked with a bold red cross, lit brightly by a desk lamp from above, beside a pile of faded grey guessed cards sitting in shadow"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which wrong answers were people more likely to fix after seeing the correct answer?",
+    "options": [
+      "Ones they had been highly confident in",
+      "Ones they had guessed at",
+      "Confident and guessed errors equally"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the finding directly. The body adds one sentence naming the effect. The takeaway replaces study advice with a verified 2011 result: the correction lasted a week, but confident errors came back more often once the correction was forgotten.",
+  "evidence": [
+    {
+      "claim": "Psychologists call this the hypercorrection effect.",
+      "source": "Eich, Stern and Metcalfe, Older adults fail to show a hypercorrection effect (Metcalfe lab, Columbia University)",
+      "url": "http://www.columbia.edu/cu/psychology/metcalfe/PDFs/Eich.Stern.Metcalfe.pdf",
+      "quote": "This finding is called the hypercorrection effect (Butterfield & Metcalfe, 2001)."
+    },
+    {
+      "claim": "A 2011 study found the effect lasted a week.",
+      "source": "Butler, Fazio and Marsh, Psychonomic Bulletin and Review, 12 October 2011 (via Semantic Scholar)",
+      "url": "https://www.semanticscholar.org/paper/The-hypercorrection-effect-persists-over-a-week,-Butler-Fazio/42af1e4fb8e552e79675e2c6a720b8d551b74300",
+      "quote": "The hypercorrection effect occurred on both the immediate and delayed final tests"
+    },
+    {
+      "claim": "If the correction was forgotten, confident errors were more likely than guesses to return.",
+      "source": "Butler, Fazio and Marsh, Psychonomic Bulletin and Review, 2011 (via Semantic Scholar)",
+      "url": "https://www.semanticscholar.org/paper/The-hypercorrection-effect-persists-over-a-week,-Butler-Fazio/42af1e4fb8e552e79675e2c6a720b8d551b74300",
+      "quote": "they are also more likely to be reproduced if the correct answer is forgotten"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 6623,
+    "cacheRead": 61138,
+    "output": 4435,
+    "searches": 2,
+    "usd": 0.1676
+  }
+}

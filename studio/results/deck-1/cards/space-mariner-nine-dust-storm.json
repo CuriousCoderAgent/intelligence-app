@@ -1,0 +1,72 @@
+{
+  "id": "space-mariner-nine-dust-storm",
+  "topic": "space",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "The first Mars orbiter arrived to a planet-wide dust storm",
+    "body": "NASA's Mariner 9 entered orbit around Mars in November 1971. A vast dust storm obscured much of the planet at first. The spacecraft could wait in orbit and then photograph the surface as the weather cleared.",
+    "takeaway": "An orbiter can revisit a place after conditions change, something a one-pass flyby cannot do.",
+    "source": "NASA Science, Mariner 9",
+    "visual": "the dusty disc of Mars with the tips of large volcanoes just visible"
+  },
+  "after": {
+    "title": "The first craft to orbit another planet found Mars hidden in dust",
+    "body": "NASA's Mariner 9 entered orbit around Mars in November 1971, the first spacecraft to orbit another planet. A planet-wide dust storm hid almost everything except the summits of Olympus Mons and three other giant volcanoes. The craft waited in orbit and mapped the surface once the dust cleared.",
+    "takeaway": "Two Soviet orbiters that arrived weeks later could not be reprogrammed, and spent much of their imaging on featureless dust.",
+    "source": "NASA Space Science Data Coordinated Archive, Mariner 9; Wikipedia, Mars 2; Inverse, 2021",
+    "visual": "The disc of Mars wrapped in smooth tan haze, four dark volcano summits poking through near the centre, a small spacecraft in orbit at the edge, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What showed through the dust when the first orbiter reached Mars?",
+    "options": [
+      "The summits of giant volcanoes",
+      "A large ocean",
+      "Clear plains and canyons"
+    ],
+    "answer": 0
+  },
+  "changes": "I added that Mariner 9 was the first spacecraft to orbit any planet other than Earth, and that only the volcano summits showed through the storm. The new takeaway contrasts it with the Soviet orbiters, which couldn't wait out the dust. The subject and central fact are the same.",
+  "evidence": [
+    {
+      "claim": "Mariner 9 was the first spacecraft to orbit another planet",
+      "source": "NASA Space Science Data Coordinated Archive (NSSDCA)",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-051A",
+      "quote": "making Mariner 9 the first spacecraft to orbit another planet"
+    },
+    {
+      "claim": "The dust storm hid almost everything except the summits of Olympus Mons and three other giant volcanoes",
+      "source": "NASA Space Science Data Coordinated Archive (NSSDCA)",
+      "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-051A",
+      "quote": "no surface details could be seen except the summits of Olympus Mons and the three Tharsis volcanoes"
+    },
+    {
+      "claim": "The polar cap was also identifiable, hence 'almost everything' rather than 'everything'",
+      "source": "NASA History Office, SP-4212 On Mars",
+      "url": "https://www.hq.nasa.gov/office/pao/History/SP-4212/ch9-4.html",
+      "quote": "volcanic craters in the summits of four mountains protruding through the pall of dust"
+    },
+    {
+      "claim": "Two Soviet orbiters arrived weeks later",
+      "source": "Inverse",
+      "url": "https://www.inverse.com/science/mariner-9-volcanoes-mars",
+      "quote": "Mars 2 entering Mars orbit on November 27 and Mars 3 entering orbit on December 2"
+    },
+    {
+      "claim": "The Soviet orbiters could not be reprogrammed and spent much of their imaging on featureless dust",
+      "source": "Wikipedia, Mars 2 (citing NASA NSSDCA)",
+      "url": "https://en.wikipedia.org/wiki/Mars_2",
+      "quote": "Unable to reprogram the mission computers... the orbiters used up a significant portion of their available data resources in snapping images of the featureless dust clouds"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 10563,
+    "cacheRead": 66581,
+    "output": 4443,
+    "searches": 2,
+    "usd": 0.1896
+  }
+}

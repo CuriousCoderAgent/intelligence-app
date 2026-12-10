@@ -1,0 +1,54 @@
+{
+  "id": "math-pigeonhole-hairs",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "At least two people in Delhi have exactly the same number of hairs",
+    "body": "A human head has at most around 150,000 hairs. Delhi has over 30 million people. There are far more people than possible hair counts, so many must share one. Mathematicians call this the pigeonhole principle: more pigeons than holes means some hole holds two.",
+    "takeaway": "You can prove something exists without being able to point to it. This simple idea underlies data compression.",
+    "source": "Peter Gustav Lejeune Dirichlet (1834)",
+    "visual": "a wall of small wooden pigeonholes with more pigeons than openings, two birds squeezed into one"
+  },
+  "after": {
+    "title": "At least two people in Delhi have exactly the same number of hairs",
+    "body": "A human head has at most around 150,000 hairs. Greater Delhi has about 30 million people, by a 2025 UN estimate. With far more people than possible hair counts, some count must be shared. This is the pigeonhole principle: more pigeons than holes means some hole holds two.",
+    "takeaway": "The hair puzzle is older than Dirichlet: Jean Leurechon posed it in a 1622 book. It proves a match exists without naming one.",
+    "source": "Jean Leurechon (1622); Dirichlet (1834); UN World Urbanization Prospects 2025",
+    "visual": "a wall of small wooden pigeonholes lit from the upper left, one bird in every slot except one, where two birds with identical feather tufts sit squeezed together"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why must two people in Delhi have the same number of hairs?",
+    "options": [
+      "There are far more people than possible hair counts",
+      "Hair counts are inherited within families",
+      "Everyone in Delhi has exactly 150,000 hairs"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now says 'Greater Delhi' with the UN 2025 estimate, because 'over 30 million' was not true of Delhi's own territory (about 22 million). I replaced the vague, unverified data-compression line with Leurechon's 1622 hair example and added him to the source. The 150,000-hair figure comes from the original card and still needs checking against a dermatology source.",
+  "evidence": [
+    {
+      "claim": "Greater Delhi has about 30 million people, by a 2025 UN estimate",
+      "source": "EBSCO Research Starters, citing UN World Urbanization Prospects 2025",
+      "url": "https://www.ebsco.com/research-starters/geography-and-cartography/new-delhi-india/",
+      "quote": "New Delhi's population was approximately 30 million in 2025"
+    },
+    {
+      "claim": "Jean Leurechon posed the hair puzzle in a 1622 book, before Dirichlet's 1834 treatment",
+      "source": "Wikipedia, Pigeonhole principle",
+      "url": "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+      "quote": "the pigeonhole principle appears as early as 1622 in a book by Jean Leurechon"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 353,
+    "cacheWrite": 11658,
+    "cacheRead": 83026,
+    "output": 5600,
+    "searches": 3,
+    "usd": 0.2349
+  }
+}

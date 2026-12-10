@@ -1,0 +1,72 @@
+{
+  "id": "math-collatz-conjecture",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A problem a child can understand has beaten every mathematician",
+    "body": "Pick any whole number. If it is even, halve it. If it is odd, triple it and add one. Repeat. Every number ever tried ends at 1, and computers have checked up to about 300 billion billion. Nobody has proved it must always happen. The question dates from 1937.",
+    "takeaway": "Paul Erdos said mathematics may not be ready for such problems. Simple rules can hide deep difficulty.",
+    "source": "Jeffrey Lagarias, The Ultimate Challenge: The 3x+1 Problem (2010)",
+    "visual": "a jagged path of stepping stones that leaps up and tumbles down many times before settling at a single low stone"
+  },
+  "after": {
+    "title": "Nobody can prove that this child's number game always ends at 1",
+    "body": "Pick any whole number. If it is even, halve it; if odd, triple it and add one. Repeat. Every number tested so far ends at 1, and computers have checked all of them up to about 2,400 billion billion. Nobody has proved it must always happen. Lothar Collatz posed it in 1937.",
+    "takeaway": "Start at 27 and the path climbs as high as 9,232 before falling to 1 after 111 steps. Paul Erdos said mathematics may not be ready for such problems.",
+    "source": "Jeffrey Lagarias, The Ultimate Challenge (2010); David Barina, computer check to 2 to the power 71 (2025)",
+    "visual": "a long jagged path of flat stepping stones that leaps up to one towering stone far above the rest, then tumbles down to a single low stone, lit from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What has nobody yet managed to do with the halve-or-triple-and-add-one rule?",
+    "options": [
+      "Prove every number ends at 1",
+      "Find any number that ends at 1",
+      "Run the rule on a computer"
+    ],
+    "answer": 0
+  },
+  "changes": "Updated the computer-checked limit from 2 to the power 68 (2020) to 2 to the power 71 (2025, Barina) and added him to the source. Made the title name the unsolved question, and replaced the abstract takeaway with the example of 27.",
+  "evidence": [
+    {
+      "claim": "Computers have checked every number up to about 2,400 billion billion (2 to the power 71), as of 2025",
+      "source": "David Barina, Improved verification limit for the convergence of the Collatz conjecture",
+      "url": "https://d-nb.info/1370796994/34",
+      "quote": "we introduce a new result that pushes the limit for which the conjecture is verified up to 2^71"
+    },
+    {
+      "claim": "The 2 to the power 71 limit dates from January 2025 and was reached by David Barina",
+      "source": "Heidelberg Laureate Forum Foundation blog, A Collatz Conundrum",
+      "url": "https://www.newsroom.hlf-foundation.org/blog/article/a-collatz-conundrum/",
+      "quote": "This value is up to date as of 15th January 2025, and was proven by David Barina."
+    },
+    {
+      "claim": "Lothar Collatz posed the problem in 1937",
+      "source": "Wikipedia, Collatz conjecture",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+      "quote": "Lothar Collatz, who introduced the idea in 1937"
+    },
+    {
+      "claim": "Starting at 27, the path climbs as high as 9,232 before falling to 1 after 111 steps",
+      "source": "Wikipedia, Collatz conjecture",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+      "quote": "The sequence for n = 27 ... takes 111 steps ... climbing as high as 9232 before descending to 1."
+    },
+    {
+      "claim": "Paul Erdos said mathematics may not be ready for such problems",
+      "source": "North Coast Journal, Collatz's Fiendish Conjecture",
+      "url": "https://www.northcoastjournal.com/life-outdoors/field-notes/collatzs-fiendish-conjecture/",
+      "quote": "Mathematics may not be ready for such problems. Paul Erdos, commenting on the Collatz conjecture"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 373,
+    "cacheWrite": 6395,
+    "cacheRead": 48057,
+    "output": 4360,
+    "searches": 3,
+    "usd": 0.1699
+  }
+}

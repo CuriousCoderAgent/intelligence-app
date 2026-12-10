@@ -1,0 +1,54 @@
+{
+  "id": "econ-market-for-lemons",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A paper rejected by three journals won a Nobel Prize",
+    "body": "In 1970 George Akerlof explained why used cars sell so cheaply. The seller knows whether the car is a dud, a lemon, and the buyer does not, so buyers offer only an average price. Owners of good cars then refuse to sell, and bad ones fill the market. Three journals rejected the paper.",
+    "takeaway": "When one side knows more, trade can collapse. Warranties, inspections and reviews exist to repair that.",
+    "source": "George Akerlof, Quarterly Journal of Economics (1970)",
+    "visual": "a used-car lot at dusk with rows of similar-looking cars, one shining and one quietly leaking oil"
+  },
+  "after": {
+    "title": "A 13-page paper rejected by three journals won its author a Nobel",
+    "body": "In 1970 George Akerlof explained why used cars sell so cheaply. The seller knows whether a car is a dud, a lemon, and the buyer does not, so buyers offer only an average price. Owners of good cars refuse to sell, and bad ones fill the market. Three journals rejected the paper. In 2001 it won him a Nobel Prize.",
+    "takeaway": "When one side knows more, trade can collapse. Warranties, inspections and reviews exist to repair that.",
+    "source": "George Akerlof, Quarterly Journal of Economics (1970); Akerlof, NobelPrize.org essay (2003)",
+    "visual": "a used-car lot at dusk under one street lamp, rows of identical-looking cars, one gleaming and one with a dark oil puddle spreading beneath it"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Akerlof's used-car market, what happens to owners of good cars?",
+    "options": [
+      "They refuse to sell, leaving mostly duds",
+      "They sell quickly at premium prices",
+      "They are forced to offer warranties by law"
+    ],
+    "answer": 0
+  },
+  "changes": "The title promised a Nobel that the body never mentioned, so I added the verified 2001 prize to the body and reworded the title so it is literally true (the prize went to Akerlof, for this 13-page paper). The takeaway was already good and is unchanged. The source now names Akerlof's Nobel essay and the visual is sharper.",
+  "evidence": [
+    {
+      "claim": "Akerlof won the Nobel Prize in 2001 for the 13-page lemons paper",
+      "source": "George A. Akerlof, 'Writing The Market for Lemons: A Personal and Interpretive Essay', NobelPrize.org (2003)",
+      "url": "https://www.nobelprize.org/page/5/?np-content-type=article",
+      "quote": "a 13-page paper for which I was awarded the Prize in Economics"
+    },
+    {
+      "claim": "Akerlof's prize year was 2001",
+      "source": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/page/5/?np-content-type=article",
+      "quote": "George A. Akerlof 2001 laureate in economic sciences"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 369,
+    "cacheWrite": 4775,
+    "cacheRead": 36312,
+    "output": 3018,
+    "searches": 2,
+    "usd": 0.1202
+  }
+}

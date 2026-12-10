@@ -1,0 +1,41 @@
+{
+  "id": "sci-immortal-jellyfish",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "One jellyfish can age backwards",
+    "body": "Turritopsis dohrnii is about 4.5 mm across. When it is injured, starved or old, the adult can turn back into its juvenile form, a polyp fixed to the seabed, and grow up again. In principle it can repeat this indefinitely.",
+    "takeaway": "It can still be eaten or killed by disease. Scientists study it to learn how mature cells can change their type.",
+    "source": "Piraino et al., Biological Bulletin (1996)",
+    "visual": "a tiny translucent bell-shaped jellyfish with a red centre drifting in dark water, a ghostly younger form beside it"
+  },
+  "after": {
+    "title": "One jellyfish can age backwards",
+    "body": "Turritopsis dohrnii is about 4.5 mm across. When it is injured, starved or old, the adult can turn back into its juvenile form, a polyp fixed to the seabed, and grow up again. In principle it can repeat this indefinitely.",
+    "takeaway": "It can still be eaten or killed by disease. Scientists study it to learn how mature cells can change their type.",
+    "source": "Piraino et al., Biological Bulletin (1996)",
+    "visual": "a tiny translucent bell-shaped jellyfish with a red centre drifting in dark water, below it a small branching polyp rooted to a rock, soft light falling from the surface above"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "When stressed or old, what can the adult Turritopsis dohrnii jellyfish turn back into?",
+    "options": [
+      "A polyp fixed to the seabed",
+      "A free-floating egg",
+      "A larger adult jellyfish"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text alone: the title is concrete, the body has the specifics and the right qualifier, and the takeaway adds a twist and a use. Only the visual changed, so it shows the adult jellyfish beside the seabed polyp it turns back into rather than a vague ghostly double.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1476,
+    "searches": 0,
+    "usd": 0.034
+  }
+}

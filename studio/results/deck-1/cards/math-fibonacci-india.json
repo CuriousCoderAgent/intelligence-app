@@ -1,0 +1,66 @@
+{
+  "id": "math-fibonacci-india",
+  "topic": "math",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Fibonacci numbers were described in India centuries before Fibonacci",
+    "body": "The sequence 1, 1, 2, 3, 5, 8, 13, in which each number is the sum of the two before it, appears in the work of Indian scholars such as Virahanka and Hemachandra, who used it to count rhythms in Sanskrit poetry. Fibonacci introduced it to Europe in 1202.",
+    "takeaway": "Sunflower heads and pine cones often show spirals in neighbouring numbers of the sequence, such as 34 and 55.",
+    "source": "Parmanand Singh, Historia Mathematica (1985)",
+    "visual": "a sunflower head in close view with its seeds forming two sets of interlocking spirals, beside a palm-leaf manuscript"
+  },
+  "after": {
+    "title": "Indian poetry used Fibonacci numbers at least 400 years before Fibonacci",
+    "body": "Sanskrit verse mixes short syllables of one beat with long ones of two. Counting the ways to fill a line, Virahanka, writing between 600 and 800 CE, found the sequence 1, 2, 3, 5, 8, 13, each number the sum of the two before. Gopala and Hemachandra restated it by about 1150; Fibonacci brought it to Europe in 1202.",
+    "takeaway": "The roots go deeper still: Pingala's treatise on Sanskrit metre, from as early as 200 BCE, held the counting rules the sequence grew from.",
+    "source": "Parmanand Singh, Historia Mathematica (1985)",
+    "visual": "a palm-leaf manuscript lying open under a brass oil lamp glowing from the left, its rows of short and long bars stacking into a widening staircase"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What were Indian scholars counting when they found the Fibonacci numbers?",
+    "options": [
+      "Rhythm patterns in Sanskrit verse",
+      "Rabbits breeding in a field",
+      "Seed spirals in sunflower heads"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the dates for Virahanka, Gopala and Hemachandra from Singh's paper so the 'centuries before' claim is backed up on the card, and explained how counting short and long syllables produces the sequence. Swapped the sunflower takeaway for Pingala's earlier groundwork so the card stays on one story.",
+  "evidence": [
+    {
+      "claim": "Virahanka wrote between 600 and 800 CE; Gopala before 1135 and Hemachandra about 1150",
+      "source": "Parmanand Singh, Historia Mathematica 12(3), 1985 (abstract via SciSpace)",
+      "url": "https://scispace.com/papers/the-so-called-fibonacci-numbers-in-ancient-and-medieval-5bdovc2sjd",
+      "quote": "given by Virahanka (between a.d. 600 and 800), Gopala (prior to a. d. 1135) and Hemacandra"
+    },
+    {
+      "claim": "Hemachandra wrote about 1150",
+      "source": "Wikipedia, Pingala",
+      "url": "https://en.wikipedia.org/wiki/Pingala",
+      "quote": "1150 CE), centuries prior to Fibonacci."
+    },
+    {
+      "claim": "Sanskrit verse mixes short syllables of one beat with long ones of two, and the problem was counting the patterns",
+      "source": "Wikipedia, Fibonacci sequence (citing Singh 1985)",
+      "url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+      "quote": "enumerating all patterns of long (L) syllables of 2 units duration, juxtaposed with short (S) syllables of 1 unit duration"
+    },
+    {
+      "claim": "Pingala's treatise on Sanskrit metre, from as early as 200 BCE, held the counting rules the sequence grew from",
+      "source": "Wikipedia, Fibonacci sequence",
+      "url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+      "quote": "as early as 200 BC in work by Pingala on enumerating possible patterns of Sanskrit poetry"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 392,
+    "cacheWrite": 7885,
+    "cacheRead": 48168,
+    "output": 5733,
+    "searches": 2,
+    "usd": 0.1949
+  }
+}
