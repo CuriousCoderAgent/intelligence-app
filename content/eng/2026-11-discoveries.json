@@ -13,7 +13,16 @@
     "body": "At Great Zimbabwe, a city built by ancestors of the Shona, the Great Enclosure has an outer wall about 10 metres high and up to 5 metres thick. Builders laid its granite blocks in courses without mortar to bind them.",
     "takeaway": "Nothing glues the blocks together: the wall stays up through the weight of its granite and how closely each course is fitted.",
     "source": "Smithsonian Institution, Great Enclosure archive and The Metropolitan Museum of Art, Great Zimbabwe",
-    "visual": "A towering curved wall of neatly stacked grey granite blocks with clean empty seams between them, a tiny figure at its base for scale, low morning sun from the left raking across the courses"
+    "visual": "A towering curved wall of neatly stacked grey granite blocks with clean empty seams between them, a tiny figure at its base for scale, low morning sun from the left raking across the courses",
+    "quiz": {
+      "question": "How was the outer wall of Great Zimbabwe's Great Enclosure built?",
+      "options": [
+        "Granite blocks laid without mortar",
+        "Fired bricks set in lime mortar",
+        "Rammed earth faced with stone"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "eng-lake-nyos-degassing",

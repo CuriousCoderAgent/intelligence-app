@@ -21,6 +21,15 @@
     "body": "UNESCO, which listed Mexico's mariachi as intangible cultural heritage in 2011, says its songs pass on local history in Spanish and in the Indigenous languages of western Mexico. The music is learned mainly by ear, usually from fathers to sons, at festive, religious and civic events.",
     "takeaway": "Traditional mariachi is played on stringed instruments; the trumpets most people picture belong to the modern ensemble.",
     "source": "UNESCO Intangible Cultural Heritage, Mariachi, string music, song and trumpet (2011)",
-    "visual": "an older man and a boy in charro dress playing a violin and a small guitar by ear in a sunlit Mexican courtyard, a trumpet resting unused on a bench, warm afternoon light from the left"
+    "visual": "an older man and a boy in charro dress playing a violin and a small guitar by ear in a sunlit Mexican courtyard, a trumpet resting unused on a bench, warm afternoon light from the left",
+    "quiz": {
+      "question": "According to UNESCO, in which languages do mariachi songs pass on local history?",
+      "options": [
+        "Spanish and Indigenous languages of western Mexico",
+        "Spanish only",
+        "Spanish and Portuguese"
+      ],
+      "answer": 0
+    }
   }
 ]

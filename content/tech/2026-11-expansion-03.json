@@ -13,7 +13,16 @@
     "body": "In August 1953 MIT's Whirlwind computer swapped its unreliable electrostatic storage tubes for magnetic core memory: 2,048 words held in tiny rings, each storing a bit by the direction of its magnetisation. Operating speed doubled, and memory maintenance fell from four hours a day to two hours a week.",
     "takeaway": "Reliable core memory helped computers spread into industry, and rings like these stayed the main form of computer memory into the 1970s.",
     "source": "MIT Lincoln Laboratory; Computer History Museum; Bit by Bit, Haverford College; Centre for Computing History",
-    "visual": "a glowing grid of tiny dark magnetic rings strung on crossing copper wires, a burnt-out glass storage tube lying discarded beside it, warm light from the upper left"
+    "visual": "a glowing grid of tiny dark magnetic rings strung on crossing copper wires, a burnt-out glass storage tube lying discarded beside it, warm light from the upper left",
+    "quiz": {
+      "question": "What happened to Whirlwind's operating speed when it switched to magnetic core memory in 1953?",
+      "options": [
+        "It doubled",
+        "It fell by half",
+        "It stayed the same"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-simula-software-objects",
@@ -21,7 +30,16 @@
     "body": "In the 1960s Kristen Nygaard and Ole-Johan Dahl created Simula to model systems in which individual things interact. It introduced classes, which bundle a thing's data with its actions. C++ designer Bjarne Stroustrup says C++ took classes and families of related classes from Simula, as Smalltalk did.",
     "takeaway": "In 2001 Dahl and Nygaard shared the ACM Turing Award for ideas fundamental to the emergence of object-oriented programming.",
     "source": "Computer History Museum; IEEE Computer Society; Bjarne Stroustrup, C++ FAQ",
-    "visual": "a single small wooden model ship at the centre of a 1960s computer room, with thin branching lines spreading from it to many modern screens around it, lit by a warm lamp from the left"
+    "visual": "a single small wooden model ship at the centre of a 1960s computer room, with thin branching lines spreading from it to many modern screens around it, lit by a warm lamp from the left",
+    "quiz": {
+      "question": "Which widely used language took its idea of classes from Simula?",
+      "options": [
+        "C++",
+        "COBOL",
+        "Fortran"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-ascii-seven-bits",

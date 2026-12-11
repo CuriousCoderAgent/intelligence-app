@@ -5,7 +5,16 @@
     "body": "New Zealand's Maori Representation Act 1867 created four seats for Maori and gave the vote to every Maori man aged 21 and over. All European men won the same right 12 years later. The seats were meant to last five years and became permanent in 1876.",
     "takeaway": "Four seats was a modest share: by population Maori then warranted 14 to 16, against 72 European members. It stayed at four until 1996.",
     "source": "Te Ara Encyclopedia of New Zealand; NZHistory, Maori and the vote; Britannica",
-    "visual": "A Maori man in a feathered cloak dropping a paper into a wooden ballot box, European men in top hats waiting behind a closed gate, light from the left"
+    "visual": "A Maori man in a feathered cloak dropping a paper into a wooden ballot box, European men in top hats waiting behind a closed gate, light from the left",
+    "quiz": {
+      "question": "How much earlier than all European men did all Maori men in New Zealand get the vote?",
+      "options": [
+        "12 years earlier",
+        "50 years earlier",
+        "In the same year"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-lords-money-bill-month",

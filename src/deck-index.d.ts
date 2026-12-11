@@ -1,6 +1,7 @@
 /** Generated at build time from content/ by scripts/lib/vite-deck.mjs. */
 declare module 'virtual:deck-index' {
-  export const packs: { topic: string; file: string; ids: string[] }[]
+  /** ids: every card in the pack. quiz: the ones that carry a quiz question. */
+  export const packs: { topic: string; file: string; ids: string[]; quiz: string[] }[]
 }
 
 interface ImportMetaEnv {

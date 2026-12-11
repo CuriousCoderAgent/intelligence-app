@@ -5,7 +5,16 @@
     "body": "A 2017 meta-analysis, a study that pools earlier experiments, combined 268 results from 81 articles on the mere exposure effect. Liking rose with repeated exposure, then levelled off and fell back: an inverted U, not a steady climb.",
     "takeaway": "The rise-then-fall curve appeared for every type of visual stimulus in the review, but not for sounds.",
     "source": "Montoya et al., Psychological Bulletin (2017)",
-    "visual": "A row of identical plain framed prints along a gallery wall, a warm glow brightening on each frame toward the middle of the row and fading again at the far end, soft light from a skylight above"
+    "visual": "A row of identical plain framed prints along a gallery wall, a warm glow brightening on each frame toward the middle of the row and fading again at the far end, soft light from a skylight above",
+    "quiz": {
+      "question": "According to a 2017 review, how does liking change as people see the same thing more and more times?",
+      "options": [
+        "It rises, then falls back: an inverted U",
+        "It keeps climbing with no limit",
+        "It drops from the second viewing on"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-decorative-animation-recall",
@@ -13,7 +22,16 @@
     "body": "Researchers showed first-year university students PowerPoint slides paired with either a still picture or one of PowerPoint's built-in decorative animations. In two experiments, on human physiology and enzyme kinetics (how fast enzymes work), students recalled less of the content shown next to an animation.",
     "takeaway": "The animations were also harder to remember than the still pictures, and students said remembering them took more mental effort.",
     "source": "Pink and Newton, Advances in Physiology Education (2020)",
-    "visual": "a lecture slide glowing on a screen in a dim hall, a plain diagram in the centre beside a bouncing cartoon shape trailing motion lines, a student's silhouette in the foreground lit by the projector beam"
+    "visual": "a lecture slide glowing on a screen in a dim hall, a plain diagram in the centre beside a bouncing cartoon shape trailing motion lines, a student's silhouette in the foreground lit by the projector beam",
+    "quiz": {
+      "question": "In the 2020 study, how did decorative animations on slides affect what students recalled?",
+      "options": [
+        "They reduced it compared with still pictures",
+        "They improved it compared with still pictures",
+        "They made no difference"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-social-jetlag",

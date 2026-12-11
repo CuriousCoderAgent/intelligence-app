@@ -5,7 +5,16 @@
     "body": "In June 2025 the World Bank lifted its extreme poverty line from 2.15 to 3 international dollars a day (dollars adjusted to buy the same goods in every country). Using newer price data, its count for 2022 rose by about 125 million, to 838 million people, or 10.5 percent of humanity.",
     "takeaway": "The rise came largely from a higher yardstick, not new hardship: the line follows the poverty lines the poorest countries set for themselves.",
     "source": "World Bank, June 2025 Update to Global Poverty Lines; Our World in Data; UNU-WIDER, 2025",
-    "visual": "a crowd of small figures beside a tall measuring post whose marker has just slid upward, leaving more of the crowd beneath it, soft morning light from the left"
+    "visual": "a crowd of small figures beside a tall measuring post whose marker has just slid upward, leaving more of the crowd beneath it, soft morning light from the left",
+    "quiz": {
+      "question": "When the World Bank raised its extreme poverty line in 2025, about how many more people did it count as extremely poor?",
+      "options": [
+        "About 125 million",
+        "About 12 million",
+        "About 1.2 billion"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-chained-cpi-substitution",
@@ -21,6 +30,15 @@
     "body": "A 1977 amendment to the Federal Reserve Act tells the US central bank to promote maximum employment, stable prices and moderate long-term interest rates. Only the first two are called the dual mandate: Fed officials treat the third as a by-product, as long-term rates stay moderate only in a stable economy.",
     "takeaway": "Congress wrote these goals after the 1970s, when the US suffered high unemployment and high inflation at the same time.",
     "source": "Federal Reserve, Governor Lisa Cook speech (2024); Federal Reserve History, Reform Act of 1977",
-    "visual": "A classical central bank facade with three tall columns, two lit brightly by morning sun from the left, the third standing half hidden in shadow"
+    "visual": "A classical central bank facade with three tall columns, two lit brightly by morning sun from the left, the third standing half hidden in shadow",
+    "quiz": {
+      "question": "How many goals does the 1977 law give the US Federal Reserve?",
+      "options": [
+        "Three",
+        "Two",
+        "One"
+      ],
+      "answer": 0
+    }
   }
 ]

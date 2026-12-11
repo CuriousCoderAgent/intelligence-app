@@ -5,7 +5,16 @@
     "body": "In eight experiments published in 2010, people read some words aloud and others silently. On later recognition tests, they picked out the spoken words more reliably. The benefit appeared only when spoken and silent words were mixed in the same list.",
     "takeaway": "Speaking seems to make a word distinctive, which needs contrast. Later studies found all-aloud lists give a smaller, less reliable gain.",
     "source": "MacLeod et al., Journal of Experimental Psychology: Learning, Memory, and Cognition (2010), and later studies",
-    "visual": "A desk with a row of blank grey cards under a lamp from the left, one card in the middle glowing warm yellow as a speech bubble rises from it"
+    "visual": "A desk with a row of blank grey cards under a lamp from the left, one card in the middle glowing warm yellow as a speech bubble rises from it",
+    "quiz": {
+      "question": "In the 2010 experiments, when did reading words aloud help people recognise them later?",
+      "options": [
+        "When aloud and silent words were mixed in one list",
+        "When every word in the list was read aloud",
+        "Only when the words were whispered"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-high-confidence-correction",

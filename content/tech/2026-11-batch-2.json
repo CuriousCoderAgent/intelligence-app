@@ -21,7 +21,16 @@
     "body": "The technology's formal name was IEEE 802.11b Direct Sequence. In 1999 the industry group hired the brand agency Interbrand, which proposed Wi-Fi as a catchy echo of hi-fi. The phrase wireless fidelity was added to adverts afterwards and has no technical meaning.",
     "takeaway": "Wireless fidelity is a backronym: a meaning made up to fit a name that already existed, then spread by advertising.",
     "source": "Wi-Fi Alliance; founding member Phil Belanger (2005)",
-    "visual": "a vintage hi-fi record player in the centre of a dark living room, with curved Wi-Fi arcs rising from its speaker in place of sound, lit warmly by a lamp on the left"
+    "visual": "a vintage hi-fi record player in the centre of a dark living room, with curved Wi-Fi arcs rising from its speaker in place of sound, lit warmly by a lamp on the left",
+    "quiz": {
+      "question": "Who came up with the name Wi-Fi?",
+      "options": [
+        "A brand agency",
+        "An engineering standards committee",
+        "A university radio laboratory"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-ada-lovelace",
@@ -29,7 +38,16 @@
     "body": "Ada Lovelace translated a paper on Charles Babbage's planned Analytical Engine and added notes three times its length. One set out, step by step, how the machine could calculate Bernoulli numbers. The engine was never built, so the program never ran.",
     "takeaway": "She also saw that such a machine could handle music and symbols as well as numbers, a century before computers existed.",
     "source": "Ada Lovelace, Notes on the Analytical Engine, Scientific Memoirs (1843)",
-    "visual": "a Victorian woman writing at a lamplit desk, warm light from the left, while behind her a large machine of gears and columns appears only as a faint unfinished outline drawn in pale lines"
+    "visual": "a Victorian woman writing at a lamplit desk, warm light from the left, while behind her a large machine of gears and columns appears only as a faint unfinished outline drawn in pale lines",
+    "quiz": {
+      "question": "Why did Ada Lovelace's 1843 program for calculating Bernoulli numbers never run?",
+      "options": [
+        "The machine it was written for was never built",
+        "The notes were lost before publication",
+        "Babbage refused to let it be tested"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-spam-origin",
@@ -37,7 +55,16 @@
     "body": "In a 1970 Monty Python sketch, a cafe's customers are drowned out by a chorus chanting Spam, the tinned pork. Early internet users borrowed the word for messages that swamp everything else. The first mass email advert went to about 400 ARPANET users in 1978.",
     "takeaway": "Roughly half of all email sent today is spam. Most of it is filtered out before you see it.",
     "source": "Internet Society; Computer History Museum",
-    "visual": "a red front-door letterbox overflowing with identical blue tins of pork instead of post, the tins piling up and burying one small handwritten envelope, warm light from the upper left"
+    "visual": "a red front-door letterbox overflowing with identical blue tins of pork instead of post, the tins piling up and burying one small handwritten envelope, warm light from the upper left",
+    "quiz": {
+      "question": "Junk email takes its name from a Monty Python sketch about what?",
+      "options": [
+        "Tinned pork",
+        "A broken printer",
+        "A noisy telegraph office"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-battery-cost",
@@ -45,7 +72,16 @@
     "body": "When Sony sold the first lithium-ion cells in 1991 they cost thousands of dollars for each kilowatt-hour of storage. By 2018 the price had fallen by about 97%, allowing for inflation. Three scientists behind the battery shared the 2019 Nobel Prize in Chemistry.",
     "takeaway": "That price collapse is what made smartphones, electric cars and grid storage practical.",
     "source": "Ziegler & Trancik, Energy & Environmental Science (2021)",
-    "visual": "two identical battery cells side by side, one beside a towering stack of gold coins, the other beside a small handful, soft light from the upper left"
+    "visual": "two identical battery cells side by side, one beside a towering stack of gold coins, the other beside a small handful, soft light from the upper left",
+    "quiz": {
+      "question": "Allowing for inflation, how much did the price of lithium-ion battery storage fall between 1991 and 2018?",
+      "options": [
+        "About 97%",
+        "About 50%",
+        "About 20%"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-first-mouse",
@@ -53,7 +89,16 @@
     "body": "Douglas Engelbart's team built it at the Stanford Research Institute in 1964: a wooden shell with two metal wheels and one button. He showed it in public in 1968, in a demonstration that also introduced hypertext links, video calls and shared document editing.",
     "takeaway": "The lab called it a mouse because the cable looked like a tail. Engelbart never earned royalties from it.",
     "source": "SRI International; Doug Engelbart Institute",
-    "visual": "a small hand-carved wooden box with visible wood grain, one red button on top and two metal wheels peeking underneath, its cord curling like a tail across a 1960s desk, lit by the glow of a round green screen"
+    "visual": "a small hand-carved wooden box with visible wood grain, one red button on top and two metal wheels peeking underneath, its cord curling like a tail across a 1960s desk, lit by the glow of a round green screen",
+    "quiz": {
+      "question": "What was the shell of the first computer mouse made of?",
+      "options": [
+        "Wood",
+        "Aluminium",
+        "Bakelite plastic"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-qr-code",
@@ -61,7 +106,16 @@
     "body": "Masahiro Hara designed it in 1994 at Denso Wave, a Toyota supplier, because barcodes held too little and scanned too slowly. The three corner squares let a scanner find it at any angle. Built-in error correction means a code can still be read with up to 30% of it damaged.",
     "takeaway": "Denso chose not to enforce its patent, which is why QR codes are free to use everywhere.",
     "source": "Denso Wave Incorporated",
-    "visual": "a single car gear on a factory conveyor in the centre, tagged with a square mosaic label with three corner squares, more parts receding behind, a red scanner beam falling on it from above"
+    "visual": "a single car gear on a factory conveyor in the centre, tagged with a square mosaic label with three corner squares, more parts receding behind, a red scanner beam falling on it from above",
+    "quiz": {
+      "question": "What was the QR code first invented to do?",
+      "options": [
+        "Track car parts",
+        "Sell train tickets",
+        "Label supermarket food"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-year-2038",
@@ -77,6 +131,15 @@
     "body": "Inside an EUV lithography machine, a laser strikes 50,000 droplets of molten tin every second. Each becomes a plasma that gives off light with a wavelength of 13.5 nanometres. Mirrors polished almost to the level of single atoms focus it onto silicon.",
     "takeaway": "Only one company, ASML in the Netherlands, makes these machines. Each costs well over 150 million dollars.",
     "source": "ASML Holding; Carl Zeiss SMT",
-    "visual": "a single falling droplet of molten tin bursting into a small white-hot plasma glow as a red laser beam strikes it, inside a dark vacuum chamber, with a large curved mirror behind it catching the light"
+    "visual": "a single falling droplet of molten tin bursting into a small white-hot plasma glow as a red laser beam strikes it, inside a dark vacuum chamber, with a large curved mirror behind it catching the light",
+    "quiz": {
+      "question": "In an EUV chipmaking machine, what does the laser hit to make the light?",
+      "options": [
+        "Droplets of molten tin",
+        "A block of pure silicon",
+        "A jet of neon gas"
+      ],
+      "answer": 0
+    }
   }
 ]

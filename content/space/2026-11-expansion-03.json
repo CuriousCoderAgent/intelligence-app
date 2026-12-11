@@ -5,7 +5,16 @@
     "body": "The 1995 discovery of 51 Pegasi b revealed a gas giant about half Jupiter's mass circling a Sun-like star every 4.2 days. It orbits much closer to its star than Mercury does to the Sun.",
     "takeaway": "Such star-hugging giants are now called hot Jupiters, and the find won its discoverers the 2019 Nobel Prize in Physics.",
     "source": "NASA Science, 51 Pegasi b and Nobel Winners Changed Our Understanding",
-    "visual": "A swollen orange gas giant almost touching a huge blazing yellow star, on a tight circular orbit path drawn around it, with a tiny rocky planet far off in the dark for scale, light pouring from the star."
+    "visual": "A swollen orange gas giant almost touching a huge blazing yellow star, on a tight circular orbit path drawn around it, with a tiny rocky planet far off in the dark for scale, light pouring from the star.",
+    "quiz": {
+      "question": "How long does 51 Pegasi b take to go once around its star?",
+      "options": [
+        "About 4 days",
+        "About 88 days",
+        "About 12 years"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-bennu-sample-mass",

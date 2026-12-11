@@ -5,7 +5,16 @@
     "body": "In 1952 Grace Hopper completed A-0. She put the routines she had collected over the years on tape; a programmer wrote a list of call numbers, and the computer found each routine and joined them into a program. It took two years for the idea to be accepted.",
     "takeaway": "Words came later: by the end of 1956 her FLOW-MATIC let UNIVAC computers understand twenty English-like statements, a foundation of COBOL.",
     "source": "Computer History Museum (1952); Centre for Computing History; IEEE Spectrum",
-    "visual": "a reel of magnetic tape at the centre, short strips of code peeling off it and clicking together into one long ribbon, lit from the side by the glow of a mainframe console"
+    "visual": "a reel of magnetic tape at the centre, short strips of code peeling off it and clicking together into one long ribbon, lit from the side by the glow of a mainframe console",
+    "quiz": {
+      "question": "What did a programmer write to tell Grace Hopper's A-0 which stored routines to use?",
+      "options": [
+        "A list of call numbers",
+        "Sentences in plain English",
+        "Hand-drawn flowcharts"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-datar-bowling-trackball",

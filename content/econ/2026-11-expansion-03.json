@@ -13,7 +13,16 @@
     "body": "Several types of salt sold across colonial India were each made in only one region, so the price gap between source and market measured the cost of moving it. Tracking six salt types from 1861 to 1930, Dave Donaldson found those gaps narrowed as railway lines opened.",
     "takeaway": "In the same study, a district's real farm income per acre rose by over 16 percent on average once it joined the railway network.",
     "source": "Dave Donaldson, Railroads of the Raj, American Economic Review (2018)",
-    "visual": "A steam train crossing a dry plain between two identical white salt mounds, one at a salt works and one at a distant market stall, under a low morning sun from the left"
+    "visual": "A steam train crossing a dry plain between two identical white salt mounds, one at a salt works and one at a distant market stall, under a low morning sun from the left",
+    "quiz": {
+      "question": "Which good's prices did Dave Donaldson use to measure trade costs in colonial India?",
+      "options": [
+        "Salt",
+        "Tea",
+        "Raw cotton"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-kenya-vendor-savings",
@@ -21,7 +30,16 @@
     "body": "In a trial published in 2013, economists offered rural Kenyan traders free bank accounts that paid no interest and charged large withdrawal fees. Market women used them anyway, and after 4 to 6 months were investing 38 to 56 percent more a day in their businesses than women without the offer.",
     "takeaway": "Male bicycle-taxi drivers offered the same accounts saved no more, so the gain was not universal.",
     "source": "Dupas and Robinson, American Economic Journal: Applied Economics (2013); J-PAL",
-    "visual": "a Kenyan market woman behind a stall of tomatoes, sliding a small bundle of coins across a village bank counter, morning light falling from a window on the left"
+    "visual": "a Kenyan market woman behind a stall of tomatoes, sliding a small bundle of coins across a village bank counter, morning light falling from a window on the left",
+    "quiz": {
+      "question": "In the Kenyan trial, what did the savings accounts offered to market women pay in interest?",
+      "options": [
+        "Nothing, and they charged withdrawal fees",
+        "A high rate to attract savers",
+        "A bonus for every deposit"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-qe-digital-reserves",
@@ -29,6 +47,15 @@
     "body": "In quantitative easing, a central bank creates money electronically, as 'central bank reserves', and uses it to buy bonds. The Bank of England bought £895 billion of bonds this way, £875 billion of them UK government bonds and £20 billion from companies.",
     "takeaway": "None of that money came from taxes or government borrowing. Buying bonds pushes their prices up and long-term interest rates down, to lift spending.",
     "source": "Bank of England, Quantitative easing explainer",
-    "visual": "a towering stack of bond certificates rising from a glowing computer screen in a dim central bank vault, light streaming from the screen onto the papers"
+    "visual": "a towering stack of bond certificates rising from a glowing computer screen in a dim central bank vault, light streaming from the screen onto the papers",
+    "quiz": {
+      "question": "Where did the money the Bank of England used for quantitative easing come from?",
+      "options": [
+        "It was created digitally as central bank reserves",
+        "It was raised through taxes",
+        "It was borrowed from other countries"
+      ],
+      "answer": 0
+    }
   }
 ]

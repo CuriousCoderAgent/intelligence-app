@@ -5,7 +5,16 @@
     "body": "In May 1964 John Kemeny and Thomas Kurtz launched Dartmouth's time-sharing system with BASIC, a language made for undergraduates. Students typed at Teletype terminals while one central computer gave each user short turns, so quickly that each felt like its only user.",
     "takeaway": "Kemeny wrote that they foresaw millions of people writing their own programs. By 1965 Dartmouth had put terminals in local secondary schools.",
     "source": "Computer History Museum; IEEE Computer Society; Dartmouth College DTSS history",
-    "visual": "one large cabinet computer in the centre of a dark room, thin lines running out to a ring of typing terminals, each student lit by a separate spotlight from above as if alone"
+    "visual": "one large cabinet computer in the centre of a dark room, thin lines running out to a ring of typing terminals, each student lit by a separate spotlight from above as if alone",
+    "quiz": {
+      "question": "How did one Dartmouth computer serve many students at once in 1964?",
+      "options": [
+        "It gave each user short, rapid turns",
+        "Each student got a separate small computer",
+        "Students left punched cards and waited overnight"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-apple-one-single-board",

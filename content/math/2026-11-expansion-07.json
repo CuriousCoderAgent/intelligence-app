@@ -13,6 +13,15 @@
     "body": "Bradley Efron's four dice have different sets of numbers on their faces. The first beats the second two-thirds of the time, and the same odds apply from the second to the third, the third to the fourth and the fourth back to the first.",
     "takeaway": "Whoever picks second can always choose a die that wins two-thirds of the time.",
     "source": "Wolfram MathWorld, Efron's Dice",
-    "visual": "Four dice in four colours set in a ring on green felt, each one tipping into the next clockwise so the last knocks the first, closing the loop, lit by a single lamp from above"
+    "visual": "Four dice in four colours set in a ring on green felt, each one tipping into the next clockwise so the last knocks the first, closing the loop, lit by a single lamp from above",
+    "quiz": {
+      "question": "How often does each of Efron's four dice beat the next one in the loop?",
+      "options": [
+        "Two-thirds of the time",
+        "Half of the time",
+        "Every single roll"
+      ],
+      "answer": 0
+    }
   }
 ]

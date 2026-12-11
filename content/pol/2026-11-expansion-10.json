@@ -13,6 +13,15 @@
     "body": "The original US Constitution gave state legislatures the choice of senators. When a legislature deadlocked, seats sat empty: Delaware had no senators at all from 1901 to 1903. The 17th Amendment, ratified in 1913, handed the choice to each state's voters.",
     "takeaway": "Deadlocks often came when one party held a state's lower house and another its senate, and they fuelled the push for direct election.",
     "source": "Center for the Study of Federalism, Encyclopedia of Federalism; Constitution Annotated, US Congress",
-    "visual": "an empty wooden desk and chair in a grand senate chamber, the neighbouring desks in shadow, pale light from a tall window falling on the vacant seat"
+    "visual": "an empty wooden desk and chair in a grand senate chamber, the neighbouring desks in shadow, pale light from a tall window falling on the vacant seat",
+    "quiz": {
+      "question": "Before the 17th Amendment of 1913, who chose US senators?",
+      "options": [
+        "State legislatures",
+        "Voters in each state",
+        "The President"
+      ],
+      "answer": 0
+    }
   }
 ]

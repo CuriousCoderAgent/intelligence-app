@@ -13,6 +13,15 @@
     "body": "Lamu, an island town in Kenya, is the oldest and best-preserved Swahili settlement in East Africa, built of coral stone and mangrove timber. Its roofs and floors are thick coral laid on mangrove poles, which span only about 3 metres, so the rooms are long and narrow.",
     "takeaway": "To make these narrow rooms feel wider, builders set niches into the walls.",
     "source": "UNESCO World Heritage Centre; Archnet, Vernacular Housing of Lamu; World History Encyclopedia",
-    "visual": "a cutaway of a long, narrow coral-stone room in Lamu, its thick pale ceiling resting on a row of dark mangrove poles laid wall to wall, sunlight entering from a courtyard doorway at one end"
+    "visual": "a cutaway of a long, narrow coral-stone room in Lamu, its thick pale ceiling resting on a row of dark mangrove poles laid wall to wall, sunlight entering from a courtyard doorway at one end",
+    "quiz": {
+      "question": "In Lamu's old houses, what limited how wide a room could be?",
+      "options": [
+        "How far a mangrove pole could span",
+        "The width of a carved wooden door",
+        "How high the coral walls could rise"
+      ],
+      "answer": 0
+    }
   }
 ]

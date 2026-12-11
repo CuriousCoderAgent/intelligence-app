@@ -20,6 +20,8 @@ export interface Category {
 export interface CardRef {
   id: string
   category: CategoryId
+  /** True when the card carries a quiz question. */
+  hasQuiz?: boolean
 }
 
 /** A card's full text. Loaded on demand, one pack at a time. */
@@ -32,4 +34,14 @@ export interface Fact extends CardRef {
   takeaway: string
   /** Where it comes from (name and year, no links). */
   source: string
+  /** One question on the card's central fact, asked a few cards later. */
+  quiz?: Quiz
+}
+
+export interface Quiz {
+  question: string
+  /** Three answers; the app shuffles them. */
+  options: string[]
+  /** Index into options of the right answer. */
+  answer: number
 }

@@ -5,7 +5,16 @@
     "body": "If a division in the UK House of Commons is tied, the Speaker casts the deciding vote. By convention the Speaker favours further debate where possible, or leaves the existing position in place when a final decision is required.",
     "takeaway": "A tie goes to whatever keeps the question open, so any final change still needs a real majority of members, not the Speaker.",
     "source": "UK Parliament, Erskine May, Principles on the Speaker's Casting Vote",
-    "visual": "A tall green Speaker's chair at the head of two facing rows of green benches, a perfectly level brass balance scale resting on its seat, soft light falling from high windows above"
+    "visual": "A tall green Speaker's chair at the head of two facing rows of green benches, a perfectly level brass balance scale resting on its seat, soft light falling from high windows above",
+    "quiz": {
+      "question": "When a UK Commons vote is tied, how does the Speaker usually cast the deciding vote?",
+      "options": [
+        "For further debate or the existing position",
+        "With the government of the day",
+        "With the Speaker's own former party"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-un-namibia-election",
@@ -13,6 +22,15 @@
     "body": "From 7 to 11 November 1989, with almost 8,000 UN personnel in the country, more than 97 per cent of Namibia's 701,483 registered voters cast ballots. They chose a 72-member Constituent Assembly to write the constitution; Namibia became independent in 1990.",
     "takeaway": "SWAPO won 57 per cent, short of the two-thirds needed to adopt a constitution alone, yet the assembly passed it unanimously within 80 days.",
     "source": "United Nations, UNTAG mission records; Constituent Assembly minutes, 1990",
-    "visual": "a long line of voters stretching across dry red earth to a small whitewashed polling hut flying a plain pale blue flag, low morning sun from the left casting long shadows"
+    "visual": "a long line of voters stretching across dry red earth to a small whitewashed polling hut flying a plain pale blue flag, low morning sun from the left casting long shadows",
+    "quiz": {
+      "question": "What share of Namibia's registered voters cast ballots in the UN-supervised 1989 election?",
+      "options": [
+        "About 97 per cent",
+        "About 57 per cent",
+        "About 72 per cent"
+      ],
+      "answer": 0
+    }
   }
 ]

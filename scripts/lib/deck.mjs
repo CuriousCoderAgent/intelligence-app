@@ -33,7 +33,7 @@ const normalise = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(
 /**
  * @returns {{
  *   topics: {id: string, name: string, ground: string, accent: string, palette: string, motif: string, private?: boolean}[],
- *   packs: {topic: string, file: string, ids: string[]}[],
+ *   packs: {topic: string, file: string, ids: string[], quiz: string[]}[],
  *   facts: {id: string, category: string, pack: string, title: string, body: string, takeaway: string, source: string, visual: string}[],
  *   retired: {id: string, reason: string, replacedBy?: string}[],
  *   problems: string[],
@@ -106,6 +106,7 @@ export function loadDeck() {
         problems.push(`${where}: has ${cards.length} cards (limit ${schema.maxItems} per file). Start a new pack file.`)
       }
       const ids = []
+      const quiz = []
       for (const [i, card] of cards.entries()) {
         const label = `${where} #${i + 1}${typeof card?.id === 'string' ? ` (${card.id})` : ''}`
         if (typeof card !== 'object' || card === null || Array.isArray(card)) {
@@ -136,6 +137,26 @@ export function loadDeck() {
           }
         }
         if (typeof card.source === 'string' && /https?:\/\/|www\./i.test(card.source)) fail('"source" must name the source, not link to it')
+        if (card.quiz !== undefined) {
+          const quiz = card.quiz
+          const rule = fields.quiz.properties
+          const options = Array.isArray(quiz?.options) ? quiz.options : []
+          if (typeof quiz !== 'object' || quiz === null || Array.isArray(quiz)) fail('"quiz" must be an object with a question, three options and an answer')
+          else {
+            for (const key of Object.keys(quiz)) if (!rule[key]) fail(`"quiz" has an unknown field "${key}"`)
+            const q = quiz.question
+            if (typeof q !== 'string' || q.length < rule.question.minLength || q.length > rule.question.maxLength) {
+              fail(`"quiz.question" must be ${rule.question.minLength} to ${rule.question.maxLength} characters`)
+            }
+            if (options.length !== 3 || new Set(options).size !== 3) fail('"quiz.options" must be three different answers')
+            for (const option of options) {
+              if (typeof option !== 'string' || !option.trim() || option.length > rule.options.items.maxLength) fail(`each quiz option must be 1 to ${rule.options.items.maxLength} characters`)
+            }
+            if (![0, 1, 2].includes(quiz.answer)) fail('"quiz.answer" must be 0, 1 or 2, the index of the right option')
+            const bad = [q, ...options].filter((text) => typeof text === 'string').join(' ').match(UNSUPPORTED_CHAR)
+            if (bad) fail(`"quiz" contains "${bad[0]}", which the app's fonts cannot show. Use plain Latin text and punctuation.`)
+          }
+        }
         if (typeof card.id === 'string') {
           if (!idPattern.test(card.id)) fail('"id" must be lowercase words joined by hyphens, like sci-banana-radiation')
           else if (!card.id.startsWith(`${dir}-`)) fail(`"id" must start with "${dir}-" because the card is in content/${dir}/`)
@@ -149,9 +170,10 @@ export function loadDeck() {
         }
         if (!ok || retiredIds.has(card.id)) continue
         ids.push(card.id)
+        if (card.quiz) quiz.push(card.id)
         facts.push({ ...card, category: dir, pack: file })
       }
-      packs.push({ topic: dir, file, ids })
+      packs.push({ topic: dir, file, ids, quiz })
     }
   }
 

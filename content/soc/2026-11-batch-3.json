@@ -13,7 +13,16 @@
     "body": "There are more than 7,000 living languages. Only 23 of them are the mother tongues of over half the world's people. At the other end, 1,431 languages have fewer than 1,000 first-language speakers, and 110 have fewer than 10.",
     "takeaway": "Several of the 23 are Indian, among them Hindi, Bengali, Marathi, Telugu and Tamil.",
     "source": "Ethnologue: Languages of the World (2024)",
-    "visual": "a vast crowd seen from directly above in soft morning light, filled by a few broad rivers of colour, with hundreds of tiny single-coloured specks scattered around the edges"
+    "visual": "a vast crowd seen from directly above in soft morning light, filled by a few broad rivers of colour, with hundreds of tiny single-coloured specks scattered around the edges",
+    "quiz": {
+      "question": "How many languages are the mother tongues of over half the world's people?",
+      "options": [
+        "23",
+        "230",
+        "2,300"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-literacy-rise",
@@ -45,7 +54,16 @@
     "body": "In 1964 a New York newspaper reported that 38 people watched Kitty Genovese being killed and did nothing. Later research found that few witnesses saw the attack clearly, at least one called the police, and a neighbour held her as she died.",
     "takeaway": "The newspaper acknowledged the flaws in 2016. The experiments the story inspired still hold up; the story itself does not.",
     "source": "Manning, Levine & Collins, American Psychologist (2007)",
-    "visual": "the foot of a dim 1960s apartment stairwell at night, a neighbour kneeling and cradling a fallen woman, warm light spilling from one open doorway above them, dark windows all around"
+    "visual": "the foot of a dim 1960s apartment stairwell at night, a neighbour kneeling and cradling a fallen woman, warm light spilling from one open doorway above them, dark windows all around",
+    "quiz": {
+      "question": "What did later research find about the 1964 story of 38 people watching Kitty Genovese's murder?",
+      "options": [
+        "It was exaggerated; a neighbour held her as she died",
+        "It was accurate; nobody called the police",
+        "Twice as many people watched the attack"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-india-median-age",
@@ -53,7 +71,16 @@
     "body": "India became the world's most populous country in 2023, and its median age is about 28. China's is about 40 and Japan's about 49. Around two thirds of Indians are under 35.",
     "takeaway": "A young population can power decades of growth, but only if there are enough schools, skills and jobs for it.",
     "source": "UN World Population Prospects (2024)",
-    "visual": "a packed Indian railway platform where nearly every figure is a teenager or young adult, one grey-haired man standing out in the middle, warm morning sun slanting in from the left"
+    "visual": "a packed Indian railway platform where nearly every figure is a teenager or young adult, one grey-haired man standing out in the middle, warm morning sun slanting in from the left",
+    "quiz": {
+      "question": "According to the card, what is India's median age, roughly?",
+      "options": [
+        "About 28",
+        "About 40",
+        "About 49"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-wisdom-of-crowds",
@@ -69,7 +96,16 @@
     "body": "A French engineer, Max Ringelmann, measured how hard men pulled on a rope. Alone, each pulled at full strength. In a team of eight, each pulled at about half of it. Later experiments with clapping and shouting found the same drop, and named it social loafing.",
     "takeaway": "Blindfolded people who only believed others were pulling with them also eased off, so the loss is not just clumsy teamwork.",
     "source": "Max Ringelmann (1913); Latané, Williams & Harkins, Journal of Personality and Social Psychology (1979)",
-    "visual": "eight men in a line gripping one long rope tied to a spring gauge on a wooden post, the lone front man straining hard while the seven behind lean back loosely, warm light from the left"
+    "visual": "eight men in a line gripping one long rope tied to a spring gauge on a wooden post, the lone front man straining hard while the seven behind lean back loosely, warm light from the left",
+    "quiz": {
+      "question": "In Ringelmann's rope test, how hard did each man in a team of eight pull compared with pulling alone?",
+      "options": [
+        "About half as hard",
+        "About twice as hard",
+        "Exactly as hard"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-minimal-groups",
@@ -77,6 +113,15 @@
     "body": "In 1971 schoolboys in Bristol were told they had been sorted by which of two painters they preferred. In fact the split was random. Asked to share out money, they gave more to their own group, and often chose to widen the gap over getting more in total.",
     "takeaway": "No shared history or real conflict was needed: a meaningless label alone was enough to start a rivalry.",
     "source": "Tajfel, Billig, Bundy & Flament, European Journal of Social Psychology (1971)",
-    "visual": "A coin spinning in mid-air above a school desk, two small groups of boys in contrasting colours on either side each guarding a pile of coins, light falling from a high classroom window"
+    "visual": "A coin spinning in mid-air above a school desk, two small groups of boys in contrasting colours on either side each guarding a pile of coins, light falling from a high classroom window",
+    "quiz": {
+      "question": "In the 1971 Bristol study, how were the schoolboys actually split into two groups?",
+      "options": [
+        "At random",
+        "By which painter they preferred",
+        "By their exam results"
+      ],
+      "answer": 0
+    }
   }
 ]

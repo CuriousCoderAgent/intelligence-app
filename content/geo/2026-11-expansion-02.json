@@ -5,6 +5,15 @@
     "body": "The mid-ocean ridge, a nearly continuous range of underwater volcanoes, stretches nearly 65,000 km around the globe like the seams on a baseball. More than 90 per cent of it lies in the deep ocean, along the boundaries where tectonic plates pull apart.",
     "takeaway": "The ridge is where new ocean floor is made: as the plates spread apart, fresh seabed forms along its length.",
     "source": "NOAA Ocean Exploration, What Is a Mid-Ocean Ridge?",
-    "visual": "a cutaway of the deep ocean with a long volcanic ridge running across the dark sea floor, a glowing red seam along its crest, faint blue light filtering down from the distant surface"
+    "visual": "a cutaway of the deep ocean with a long volcanic ridge running across the dark sea floor, a glowing red seam along its crest, faint blue light filtering down from the distant surface",
+    "quiz": {
+      "question": "Roughly how much of the mid-ocean ridge, Earth's longest mountain range, lies underwater?",
+      "options": [
+        "More than 90 per cent",
+        "About half",
+        "About a quarter"
+      ],
+      "answer": 0
+    }
   }
 ]

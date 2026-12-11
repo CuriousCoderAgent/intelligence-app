@@ -4,6 +4,7 @@ import type { FeedItem } from '../lib/feed.ts'
 import { preload, useFact } from '../lib/deck.ts'
 import { isVisible, onVisibility } from '../lib/native.ts'
 import { Card, groundStyle } from './Card.tsx'
+import { QuizCard } from './QuizCard.tsx'
 import { ChevronUpIcon, HeartIcon } from './Icons.tsx'
 
 /** How long a card must stay on screen before it counts as read. */
@@ -43,6 +44,8 @@ export function Feed(props: Props) {
   const scroller = useRef<HTMLDivElement>(null)
   const [active, setActive] = useState(0)
   const [dealt, setDealt] = useState(BATCH)
+  const [score, setScore] = useState({ asked: 0, right: 0 })
+  const onAnswer = useCallback((_card: CardRef, right: boolean) => setScore((s) => ({ asked: s.asked + 1, right: s.right + (right ? 1 : 0) })), [])
   const shown = items.slice(0, dealt)
 
   // Deal the next batch before the reader reaches the end of this one.
@@ -152,6 +155,15 @@ export function Feed(props: Props) {
                 </button>
               )}
             </article>
+          )
+        }
+        if (item.kind === 'quiz') {
+          return (
+            <section key={item.key} data-index={index} className="card card--quiz" style={groundStyle(item.card)}>
+              {Math.abs(index - active) <= RENDER_WINDOW && (
+                <QuizCard card={item.card} score={score} onAnswer={onAnswer} onNext={() => go(1)} />
+              )}
+            </section>
           )
         }
         return (

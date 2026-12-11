@@ -5,7 +5,16 @@
     "body": "A randomised trial gave official textbooks to rural Kenyan primary schools. Average test scores did not rise; only pupils who started near the top improved. The books were written in English, the third language for most pupils, and many could not read them.",
     "takeaway": "The researchers argued that Kenya's curriculum was geared to the academically strongest pupils, not the typical child.",
     "source": "Glewwe, Kremer and Moulin, American Economic Journal: Applied Economics (2009)",
-    "visual": "A crowded rural Kenyan classroom seen from the back, one pupil in the front row bent over an open textbook in a shaft of window light, the rows behind holding identical books closed, sun from the left."
+    "visual": "A crowded rural Kenyan classroom seen from the back, one pupil in the front row bent over an open textbook in a shaft of window light, the rows behind holding identical books closed, sun from the left.",
+    "quiz": {
+      "question": "In the Kenyan textbook trial, which pupils' test scores went up?",
+      "options": [
+        "Those who started with the highest scores",
+        "Those who started with the lowest scores",
+        "All pupils by about the same amount"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-pratham-remedial-learning",
@@ -13,7 +22,16 @@
     "body": "Pratham, an Indian charity, hired young local women for 500 to 750 rupees a month to teach basic reading and arithmetic to children in grades 2 to 4 who were falling behind in Mumbai and Vadodara. Children sent to these tutors made test gains the researchers called very large, at about 2.25 dollars per pupil a year.",
     "takeaway": "A year after the tutoring ended most of the gain had faded, though the weakest third of pupils still kept a small, measurable lead.",
     "source": "Banerjee, Cole, Duflo and Linden, Quarterly Journal of Economics (2007); J-PAL",
-    "visual": "a young tutor on a classroom floor mat with four children arranging counting stones, a small cloth purse holding a few coins beside her, warm morning light from a side window"
+    "visual": "a young tutor on a classroom floor mat with four children arranging counting stones, a small cloth purse holding a few coins beside her, warm morning light from a side window",
+    "quiz": {
+      "question": "Roughly how much were Pratham's remedial tutors in Mumbai and Vadodara paid?",
+      "options": [
+        "10 to 15 dollars a month",
+        "The same as a government teacher",
+        "Nothing, they were volunteers"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-mexico-progresa-conditions",

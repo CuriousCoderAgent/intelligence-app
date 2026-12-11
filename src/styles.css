@@ -529,6 +529,106 @@ button {
   margin-top: 6px;
 }
 
+/* ---------- Test yourself ---------- */
+
+.card--quiz {
+  justify-content: center;
+}
+
+.quiz {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: calc(var(--safe-top) + 64px) var(--pad) calc(var(--safe-bottom) + 28px);
+}
+
+.quiz .label {
+  color: var(--accent);
+}
+
+.quiz-question {
+  font-family: var(--font-display);
+  font-weight: 560;
+  font-size: clamp(1.5rem, 6.6cqw, 2rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quiz-option {
+  padding: 14px 18px;
+  border: 1.5px solid color-mix(in oklab, var(--accent) 45%, transparent);
+  border-radius: 16px;
+  background: color-mix(in oklab, var(--accent) 8%, transparent);
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+  transition: transform 150ms ease, background-color 200ms ease, border-color 200ms ease, opacity 200ms ease;
+}
+
+.quiz-option:not(:disabled):active {
+  transform: scale(0.98);
+}
+
+.quiz-option:disabled {
+  cursor: default;
+}
+
+.quiz-option.is-right {
+  border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 30%, transparent);
+}
+
+.quiz-option.is-wrong {
+  border-color: rgb(246 242 233 / 0.5);
+  background: none;
+  text-decoration: line-through;
+  text-decoration-color: rgb(246 242 233 / 0.6);
+}
+
+.quiz-option.is-dim {
+  opacity: 0.45;
+}
+
+.quiz-result {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 7.5rem;
+}
+
+.quiz-verdict {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 560;
+  line-height: 1.25;
+}
+
+.quiz-from {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.quiz .text-btn {
+  margin-top: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quiz-option {
+    transition: none;
+  }
+}
+
 /* ---------- Sheets ---------- */
 
 .sheet-backdrop {

@@ -13,6 +13,15 @@
     "body": "Observations announced in 2017 showed seven Earth-sized planets around the cool dwarf star TRAPPIST-1, all orbiting closer to it than Mercury does to the Sun. Their years last from 1.5 to about 19 days. Three orbit where a rocky planet could have liquid surface water under suitable conditions.",
     "takeaway": "Webb telescope readings suggest the two innermost planets, b and c, have little or no atmosphere left.",
     "source": "NASA (2017); NASA Science, Webb TRAPPIST-1 explainer; NASA JPL on Webb results",
-    "visual": "A small dim red star at the centre with seven rocky planets crowded into tight, nested orbits around it, lit only by the star's warm red glow against black space"
+    "visual": "A small dim red star at the centre with seven rocky planets crowded into tight, nested orbits around it, lit only by the star's warm red glow against black space",
+    "quiz": {
+      "question": "How close do TRAPPIST-1's seven planets orbit their star?",
+      "options": [
+        "All closer than Mercury is to the Sun",
+        "About as far as Earth is from the Sun",
+        "Farther than Jupiter is from the Sun"
+      ],
+      "answer": 0
+    }
   }
 ]

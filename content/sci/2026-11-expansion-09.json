@@ -21,6 +21,15 @@
     "body": "NOAA reports that average surface ocean pH has fallen by about 0.1 since industrialisation. Because pH is logarithmic, this corresponds to roughly a 30% increase in hydrogen ion concentration.",
     "takeaway": "Each whole step on the pH scale is tenfold, so a fall of a full unit would mean ten times as many hydrogen ions.",
     "source": "NOAA Pacific Marine Environmental Laboratory, A Primer on pH",
-    "visual": "a single seawater drop falling from a glass pipette into a calm sea, its tiny splash casting a towering wave-shaped shadow across the water, lit low from the left by a setting sun"
+    "visual": "a single seawater drop falling from a glass pipette into a calm sea, its tiny splash casting a towering wave-shaped shadow across the water, lit low from the left by a setting sun",
+    "quiz": {
+      "question": "Surface ocean pH has fallen about 0.1 since industrialisation. How much have hydrogen ions risen?",
+      "options": [
+        "About 30%",
+        "About 1%",
+        "About 300%"
+      ],
+      "answer": 0
+    }
   }
 ]

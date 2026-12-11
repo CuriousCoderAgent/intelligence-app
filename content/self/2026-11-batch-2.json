@@ -5,7 +5,16 @@
     "body": "In a 2002 study, 60 students were paid to proofread three passages in three weeks, earning a dime per error found and losing a dollar per day late. Those given one deadline a week found the most errors, those who set their own came next, and those with one final deadline found the fewest.",
     "takeaway": "A later replication of the proofreading study found no evidence that evenly spaced deadlines improved performance.",
     "source": "Ariely and Wertenbroch, Psychological Science (2002); later replication paper on SSRN",
-    "visual": "three identical stacks of paper spaced along a long wooden desk, a magnifying glass on each, with a faded shadow copy of the same desk behind them, warm lamplight from the left"
+    "visual": "three identical stacks of paper spaced along a long wooden desk, a magnifying glass on each, with a faded shadow copy of the same desk behind them, warm lamplight from the left",
+    "quiz": {
+      "question": "In the 2002 proofreading study, which group found the fewest errors?",
+      "options": [
+        "One final deadline for all three",
+        "Deadlines they set themselves",
+        "One deadline each week"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-walking-creativity",
@@ -13,7 +22,16 @@
     "body": "In Stanford experiments, people thought of more original uses for everyday objects while walking than while sitting, about 60% more on average. It worked on a treadmill facing a blank wall too, and the boost lingered for a while after they sat down.",
     "takeaway": "The lift was for generating ideas. On puzzles with one right answer, walking did no better than sitting.",
     "source": "Oppezzo & Schwartz, Journal of Experimental Psychology: LMC (2014)",
-    "visual": "a person walking on a treadmill facing a plain blank wall, a burst of small bright everyday objects such as a brick, a paperclip and a cup floating up around their head, soft light falling from above"
+    "visual": "a person walking on a treadmill facing a plain blank wall, a burst of small bright everyday objects such as a brick, a paperclip and a cup floating up around their head, soft light falling from above",
+    "quiz": {
+      "question": "In the Stanford experiments, how many more original ideas did people have while walking than while sitting?",
+      "options": [
+        "About 60 per cent more",
+        "About 6 per cent more",
+        "About three times as many"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-ten-thousand-hours",
@@ -29,7 +47,16 @@
     "body": "College students learned to find the volumes of four unfamiliar shapes. One group practised one shape at a time; the other had the problems shuffled. In practice the one-at-a-time group got 89% right, the shufflers 60%. On a test a week later it flipped: 63% for the shufflers, 20% for the others.",
     "takeaway": "Shuffling forces you to work out which formula each problem needs, the step that one-shape-at-a-time practice lets you skip.",
     "source": "Rohrer & Taylor, Instructional Science (2007)",
-    "visual": "four different geometric solids, a wedge, a cone, a half cone and a squashed sphere, tumbling together in mid-air above a student's desk, lit by a desk lamp from the left"
+    "visual": "four different geometric solids, a wedge, a cone, a half cone and a squashed sphere, tumbling together in mid-air above a student's desk, lit by a desk lamp from the left",
+    "quiz": {
+      "question": "In the study, which group scored higher on the test a week later?",
+      "options": [
+        "The group with shuffled problems",
+        "The group that did one shape at a time",
+        "Both groups scored about the same"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-ego-depletion",
@@ -45,7 +72,16 @@
     "body": "In the original studies, children who waited for a second marshmallow did better as teenagers. A 2018 repeat with over 900 children from more varied homes found the link was about half as strong, and most of it vanished once family background was taken into account.",
     "takeaway": "Much of the link once credited to a four-year-old's willpower turned out to track the home the child grew up in.",
     "source": "Watts, Duncan & Quan, Psychological Science (2018)",
-    "visual": "a small child at a plain table eyeing one marshmallow on a plate, a large window behind them framing their family's modest house, soft morning light falling across child and home alike"
+    "visual": "a small child at a plain table eyeing one marshmallow on a plate, a large window behind them framing their family's modest house, soft morning light falling across child and home alike",
+    "quiz": {
+      "question": "In a 2018 study, what happened to the marshmallow test's link once family background was counted?",
+      "options": [
+        "Most of it disappeared",
+        "It became twice as strong",
+        "It stayed exactly the same"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-fresh-start-effect",
@@ -53,7 +89,16 @@
     "body": "Researchers tracked gym visits, internet searches for the word diet and pledges on a goal-setting website. All of them jumped at the start of a week, a month, a year or a term, and just after birthdays. They named it the fresh start effect.",
     "takeaway": "A fresh start comes round dozens of times a year, not once: every new week and month worked like a small New Year.",
     "source": "Dai, Milkman & Riis, Management Science (2014)",
-    "visual": "a single blank calendar page tearing away from its pad and curling in the air, a pair of running shoes waiting by a door below, early morning sun streaming in from the left"
+    "visual": "a single blank calendar page tearing away from its pad and curling in the air, a pair of running shoes waiting by a door below, early morning sun streaming in from the left",
+    "quiz": {
+      "question": "What did researchers call the jump in goal-pursuit after a new week, month or birthday?",
+      "options": [
+        "The fresh start effect",
+        "The January effect",
+        "The birthday paradox"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-peak-end-rule",
@@ -69,7 +114,16 @@
     "body": "In a 1990 experiment, people tapped out well-known songs on a table while listeners tried to name them. The tappers predicted that listeners would get half right. Listeners named 3 songs out of 120. The tappers could hear the tune in their heads.",
     "takeaway": "When you explain something, assume your listener hears only the tapping. Give the context you think is obvious.",
     "source": "Elizabeth Newton, Stanford University doctoral dissertation (1990)",
-    "visual": "a hand knocking on a wooden table under a warm lamp from the left, a bright swirl of musical notes in a thought bubble above the tapper, the listener opposite seeing only plain grey ripples"
+    "visual": "a hand knocking on a wooden table under a warm lamp from the left, a bright swirl of musical notes in a thought bubble above the tapper, the listener opposite seeing only plain grey ripples",
+    "quiz": {
+      "question": "In the 1990 tapping study, how many of 120 tapped songs did listeners name correctly?",
+      "options": [
+        "3",
+        "About 60",
+        "About 40"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-spotlight-effect",
@@ -77,6 +131,15 @@
     "body": "Students were asked to walk into a room of classmates wearing an embarrassing T-shirt. They guessed that about half the room had noticed it. In fact about a quarter had. Psychologists call the gap the spotlight effect.",
     "takeaway": "The feeling of being watched was a poor guide to who was watching: it doubled the real audience.",
     "source": "Gilovich, Medvec & Savitsky, Journal of Personality and Social Psychology (2000)",
-    "visual": "a student in a bright yellow T-shirt standing in a doorway under a huge white spotlight beam from above, while most of the people seated at desks keep their heads down over their work"
+    "visual": "a student in a bright yellow T-shirt standing in a doorway under a huge white spotlight beam from above, while most of the people seated at desks keep their heads down over their work",
+    "quiz": {
+      "question": "In the embarrassing T-shirt study, about what share of the room actually noticed the shirt?",
+      "options": [
+        "About a quarter",
+        "About half",
+        "Nearly everyone"
+      ],
+      "answer": 0
+    }
   }
 ]

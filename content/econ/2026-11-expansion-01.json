@@ -5,7 +5,16 @@
     "body": "Special Drawing Rights (SDRs), created by the International Monetary Fund in 1969, are a reserve asset valued against five currencies: the US dollar, euro, Chinese renminbi, Japanese yen and British pound. In August 2021 the IMF allocated SDR 456.5 billion, about 650 billion US dollars, by far its largest allocation.",
     "takeaway": "The SDR is not a currency: no shop takes it, but a country can exchange it with other members for money it can spend.",
     "source": "International Monetary Fund, Special Drawing Rights factsheet and topic page (2021 to 2023)",
-    "visual": "a central bank vault door swung open, a tall glowing stack of plain blank tokens inside resting on five differently coloured coin piles, light pouring in from above"
+    "visual": "a central bank vault door swung open, a tall glowing stack of plain blank tokens inside resting on five differently coloured coin piles, light pouring in from above",
+    "quiz": {
+      "question": "Roughly how much were the Special Drawing Rights the IMF allocated in 2021 worth?",
+      "options": [
+        "About 650 billion US dollars",
+        "About 6.5 billion US dollars",
+        "About 65 trillion US dollars"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-new-jersey-fast-food-wage",

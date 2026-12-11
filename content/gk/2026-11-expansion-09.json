@@ -5,7 +5,16 @@
     "body": "The angklung of West Java, Indonesia, is two to four bamboo tubes hung in a bamboo frame. Shaking it sounds a single note, so a melody is shared out across a group: each player shakes theirs exactly when their note comes up in the tune.",
     "takeaway": "Because each player needs only one note, the group can be vast: 15,110 people played one tune together in Jakarta in August 2023, a world record.",
     "source": "UNESCO Intangible Cultural Heritage (2010); Indonesia Ministry of Tourism; Guinness World Records (2023)",
-    "visual": "One bamboo angklung held up mid-shake in the foreground, behind it a vast stadium crowd each holding an identical angklung, evening floodlights shining down from above"
+    "visual": "One bamboo angklung held up mid-shake in the foreground, behind it a vast stadium crowd each holding an identical angklung, evening floodlights shining down from above",
+    "quiz": {
+      "question": "How many notes does a single melody angklung sound when shaken?",
+      "options": [
+        "One",
+        "Five",
+        "A full scale of eight"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-panama-pintao-fibres",
@@ -21,6 +30,15 @@
     "body": "Palov is rice cooked with meat, vegetables and spices. A saying recorded by UNESCO holds that guests can leave a host's house only after palov has been offered. Uzbeks cook it for everyday meals and for shared events, including weddings and occasions when people help neighbours in need.",
     "takeaway": "When UNESCO listed palov culture as heritage of humanity in 2016, it called conversation an indispensable part of the tradition.",
     "source": "UNESCO Intangible Cultural Heritage, Palov Culture and Tradition (2016)",
-    "visual": "a host in a lit doorway holding out a steaming platter of golden rice palov to a departing guest in a coat, warm lamplight spilling from the house behind into the dusk"
+    "visual": "a host in a lit doorway holding out a steaming platter of golden rice palov to a departing guest in a coat, warm lamplight spilling from the house behind into the dusk",
+    "quiz": {
+      "question": "According to an Uzbek saying, when may guests leave their host's house?",
+      "options": [
+        "Only after palov has been offered",
+        "Only after tea has been poured three times",
+        "Only after the host has seen them to the gate"
+      ],
+      "answer": 0
+    }
   }
 ]

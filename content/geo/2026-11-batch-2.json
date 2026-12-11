@@ -5,7 +5,16 @@
     "body": "Lake Baikal in Siberia is the deepest lake on Earth, reaching 1,642 metres. It holds about 23,600 cubic kilometres of water, roughly 20% of all the unfrozen fresh water on the planet's surface.",
     "takeaway": "It is also the oldest lake, about 25 million years old, which is why most of its species live nowhere else.",
     "source": "UNESCO World Heritage Centre; US Geological Survey",
-    "visual": "a vast frozen lake with clear turquoise ice cracked into geometric plates, dark forested mountains on the far shore"
+    "visual": "a vast frozen lake with clear turquoise ice cracked into geometric plates, dark forested mountains on the far shore",
+    "quiz": {
+      "question": "About how much of the world's unfrozen surface fresh water is in Lake Baikal?",
+      "options": [
+        "About a fifth",
+        "About half",
+        "About a hundredth"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-diomede-islands",
@@ -21,7 +30,16 @@
     "body": "Australia measures about 4,000 km from east to west. The Moon's diameter is 3,474 km. The Moon has far more surface, because it is a sphere, but if you could set it down on Australia it would not reach both coasts.",
     "takeaway": "Even so, the Moon is a small world: its entire surface is smaller than the continent of Asia.",
     "source": "Geoscience Australia; NASA",
-    "visual": "a pale grey full Moon drawn to scale lying across the widest part of a red-ochre Australia seen from high above, a strip of desert and blue sea showing beyond it at each side, sunlight from the upper left"
+    "visual": "a pale grey full Moon drawn to scale lying across the widest part of a red-ochre Australia seen from high above, a strip of desert and blue sea showing beyond it at each side, sunlight from the upper left",
+    "quiz": {
+      "question": "Which is wider: Australia from east to west, or the Moon?",
+      "options": [
+        "Australia",
+        "The Moon",
+        "They are exactly the same width"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-amazon-no-bridges",
@@ -29,7 +47,16 @@
     "body": "The Amazon runs about 6,400 km through Peru, Colombia and Brazil, and not one bridge spans its main channel. Much of it flows through thinly populated forest, its banks are soft, and in the wet season the river can widen by many kilometres.",
     "takeaway": "Where there are few roads there is little reason to build a bridge. People cross by ferry and boat.",
     "source": "Encyclopaedia Britannica; ETH Zurich Institute of Structural Engineering",
-    "visual": "an immense brown river winding through unbroken rainforest to the horizon, a single small ferry crossing it"
+    "visual": "an immense brown river winding through unbroken rainforest to the horizon, a single small ferry crossing it",
+    "quiz": {
+      "question": "How do people usually get across the main channel of the Amazon River?",
+      "options": [
+        "By ferry and boat",
+        "By one long road bridge",
+        "Through a tunnel under the riverbed"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-lesotho-altitude",
@@ -37,7 +64,16 @@
     "body": "Lesotho, a kingdom completely surrounded by South Africa, has the highest lowest point of any country: 1,400 metres above sea level. More than 80% of its land is higher than 1,800 metres.",
     "takeaway": "Its mountains catch so much rain and snow that Lesotho sells water to South Africa.",
     "source": "CIA World Factbook; Lesotho Highlands Development Authority",
-    "visual": "a horseman in a woven blanket riding along a high green ridge above the clouds, stone huts on the slope below"
+    "visual": "a horseman in a woven blanket riding along a high green ridge above the clouds, stone huts on the slope below",
+    "quiz": {
+      "question": "What makes Lesotho unique among the world's countries?",
+      "options": [
+        "Its lowest point is higher than any other country's",
+        "It has the tallest mountain in Africa",
+        "It lies entirely below sea level"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-iceland-rift",
@@ -45,7 +81,16 @@
     "body": "Iceland sits on the Mid-Atlantic Ridge, where the North American and Eurasian plates are moving away from each other. At Thingvellir you can walk through the rift valley between them. Lava from the island's volcanoes fills the gap with new rock.",
     "takeaway": "It is one of the few places where a mid-ocean ridge rises above the sea and can be explored on foot.",
     "source": "Icelandic Meteorological Office; US Geological Survey",
-    "visual": "a tiny hiker walking along the floor of a long straight rift between two tall dark rock walls leaning apart, mossy lava plain beyond, low golden sunlight from one side"
+    "visual": "a tiny hiker walking along the floor of a long straight rift between two tall dark rock walls leaning apart, mossy lava plain beyond, low golden sunlight from one side",
+    "quiz": {
+      "question": "How fast are the two plates under Iceland moving apart?",
+      "options": [
+        "About 2 cm a year",
+        "About 2 m a year",
+        "About 2 mm a century"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-green-sahara",
@@ -53,7 +98,16 @@
     "body": "Between about 11,000 and 5,000 years ago a slow wobble in Earth's orbit strengthened the African monsoon. The Sahara had lakes, grassland, hippos and crocodiles, and people who painted swimmers on rocks that now stand in open desert.",
     "takeaway": "The return to desert took only a few centuries, and the orbital wobble behind it comes round roughly every 21,000 years.",
     "source": "deMenocal et al., Quaternary Science Reviews (2000)",
-    "visual": "a sunlit sandstone rock face painted with small swimming figures and a hippo, standing alone in bare dunes, with a pale ghost of a blue lake and green grassland behind it"
+    "visual": "a sunlit sandstone rock face painted with small swimming figures and a hippo, standing alone in bare dunes, with a pale ghost of a blue lake and green grassland behind it",
+    "quiz": {
+      "question": "What turned the Sahara green between about 11,000 and 5,000 years ago?",
+      "options": [
+        "A wobble in Earth's orbit strengthening the monsoon",
+        "A series of large volcanic eruptions",
+        "Rivers diverted by early farmers"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-caspian-sea",
@@ -61,7 +115,16 @@
     "body": "The Caspian Sea covers about 371,000 square km, larger than Germany, and has no outlet to the ocean. Whether it is legally a lake or a sea mattered for decades, because the answer decides how five countries share the oil and gas beneath it.",
     "takeaway": "In 2018 the five countries agreed to give it a special legal status that is neither.",
     "source": "Convention on the Legal Status of the Caspian Sea (2018)",
-    "visual": "a vast landlocked sea seen from orbit, wholly enclosed by tan desert and dark mountains with no channel to any ocean, tiny oil platforms near one shore, sunlight falling from the west"
+    "visual": "a vast landlocked sea seen from orbit, wholly enclosed by tan desert and dark mountains with no channel to any ocean, tiny oil platforms near one shore, sunlight falling from the west",
+    "quiz": {
+      "question": "Which body of water is the world's largest lake, even though it is called a sea?",
+      "options": [
+        "The Caspian Sea",
+        "Lake Superior",
+        "The Dead Sea"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-indonesia-islands",
@@ -69,7 +132,16 @@
     "body": "The country stretches about 5,100 km from west to east, wider than the continental United States. Only around 6,000 of its islands are inhabited, and more than half of its 280 million people live on just one of them, Java.",
     "takeaway": "Java is about the size of England and is home to more people than Russia.",
     "source": "Statistics Indonesia (BPS)",
-    "visual": "a long scatter of small dark green islands across a night-time turquoise sea, with one larger central island glowing densely with warm city lights under a soft moon from above"
+    "visual": "a long scatter of small dark green islands across a night-time turquoise sea, with one larger central island glowing densely with warm city lights under a soft moon from above",
+    "quiz": {
+      "question": "Roughly what share of Indonesia's people live on the single island of Java?",
+      "options": [
+        "More than half",
+        "About a tenth",
+        "About a quarter"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-atacama-desert",
@@ -77,6 +149,15 @@
     "body": "Chile's Atacama Desert averages about 15 mm of rain a year, and the city of Arica less than 1 mm. A cold ocean current and the Andes block moist air from both sides. Some of its soil is so lifeless that NASA tests Mars instruments there.",
     "takeaway": "Its dry, clear air also makes it home to many of the world's largest telescopes.",
     "source": "NASA; European Southern Observatory",
-    "visual": "a cracked rust-coloured desert valley under an intensely starry sky, with white telescope domes on a distant ridge"
+    "visual": "a cracked rust-coloured desert valley under an intensely starry sky, with white telescope domes on a distant ridge",
+    "quiz": {
+      "question": "What keeps moist air away from Chile's Atacama Desert?",
+      "options": [
+        "A cold ocean current and the Andes",
+        "Its distance from any ocean",
+        "Constant polar winds from Antarctica"
+      ],
+      "answer": 0
+    }
   }
 ]

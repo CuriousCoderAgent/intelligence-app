@@ -13,7 +13,16 @@
     "body": "It is guaranteed. However the acquaintances fall, a group of six always contains either three mutual friends or three mutual strangers. With only five people it can be avoided. How many people guarantee five mutual friends or five mutual strangers is still unknown: somewhere from 43 to 46.",
     "takeaway": "Paul Erdos joked that if aliens demanded the five-person answer, we should pool every computer to find it. If they asked for six, we should attack.",
     "source": "Frank Ramsey, Proceedings of the London Mathematical Society (1930)",
-    "visual": "six figures standing in a circle, every pair joined by a red or blue line, one all-red triangle glowing brightly among the tangle, soft light from above"
+    "visual": "six figures standing in a circle, every pair joined by a red or blue line, one all-red triangle glowing brightly among the tangle, soft light from above",
+    "quiz": {
+      "question": "What is the smallest group that always holds three mutual friends or three mutual strangers?",
+      "options": [
+        "Six people",
+        "Five people",
+        "Nine people"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-rice-on-chessboard",
@@ -21,7 +30,16 @@
     "body": "A legend tells of an inventor who asked a king for one grain of rice on the first square of a chessboard, two on the second, four on the third and so on. The total for all 64 squares is 18,446,744,073,709,551,615 grains, hundreds of times the rice the world grows in a year.",
     "takeaway": "Doubling looks harmless for a long time. The last square alone holds more than all the others together.",
     "source": "Ibn Khallikan, Biographical Dictionary (1256)",
-    "visual": "a chessboard seen from a low angle, single grains and small heaps on the near squares, the far corner square buried under a rice mountain dwarfing the rest of the board, warm light from the left"
+    "visual": "a chessboard seen from a low angle, single grains and small heaps on the near squares, the far corner square buried under a rice mountain dwarfing the rest of the board, warm light from the left",
+    "quiz": {
+      "question": "In the chessboard legend, how does the total rice compare with the world's yearly rice harvest?",
+      "options": [
+        "Hundreds of times larger",
+        "About the same amount",
+        "About a tenth of it"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-e-compound-interest",
@@ -45,7 +63,16 @@
     "body": "In October 2024 Luke Durant, a former Nvidia engineer, found that 136,279,841 twos multiplied together, minus 1, is prime. Written out, it has 41,024,320 digits. He used thousands of graphics processors in data centres across 17 countries.",
     "takeaway": "Euclid proved over 2,000 years ago that the primes never run out. There is always a larger one to find.",
     "source": "Great Internet Mersenne Prime Search (2024)",
-    "visual": "an endless paper scroll covered in tiny marks unrolling from a desk, out through an open window and away to the horizon, lit by low morning sun"
+    "visual": "an endless paper scroll covered in tiny marks unrolling from a desk, out through an open window and away to the horizon, lit by low morning sun",
+    "quiz": {
+      "question": "About how many digits does the largest known prime number have?",
+      "options": [
+        "About 41 million",
+        "About 41 thousand",
+        "About 41 billion"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-pythagoras-before-pythagoras",
@@ -53,7 +80,16 @@
     "body": "A Babylonian clay tablet from about 1800 BCE lists whole-number triangles that obey the rule. In India, the Baudhayana Sulba Sutra of around 800 BCE states it outright, as an instruction for building fire altars. Pythagoras was born about 570 BCE.",
     "takeaway": "In India the rule was a builder's instruction for altars, written down more than two centuries before Pythagoras was born.",
     "source": "Kim Plofker, Mathematics in India (2009); Plimpton 322, Columbia University",
-    "visual": "a clay tablet covered in wedge-shaped marks beside a square brick fire altar laid out with taut cords and pegs, warm low sunlight from the left, a small faint Greek column far behind them"
+    "visual": "a clay tablet covered in wedge-shaped marks beside a square brick fire altar laid out with taut cords and pegs, warm low sunlight from the left, a small faint Greek column far behind them",
+    "quiz": {
+      "question": "In ancient India, Pythagoras' rule was written down as an instruction for building what?",
+      "options": [
+        "Fire altars",
+        "Irrigation canals",
+        "Temple towers"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-regression-to-the-mean",
@@ -61,7 +97,16 @@
     "body": "Francis Galton noticed in 1886 that very tall parents tend to have children shorter than themselves, and very short parents taller ones. Any outcome that mixes skill with luck behaves this way: after an extreme, the next result tends to drift back towards the average.",
     "takeaway": "It is why praise seems to backfire and scolding seems to work. Performance was returning to normal either way.",
     "source": "Francis Galton, Journal of the Anthropological Institute (1886)",
-    "visual": "an archer whose first arrow has struck the exact centre of a target, with later arrows scattered around the middle rings"
+    "visual": "an archer whose first arrow has struck the exact centre of a target, with later arrows scattered around the middle rings",
+    "quiz": {
+      "question": "What did Francis Galton notice about the children of very tall parents?",
+      "options": [
+        "They tended to be shorter than their parents",
+        "They tended to be even taller than their parents",
+        "They were usually exactly as tall as their parents"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-pigeonhole-hairs",

@@ -5,7 +5,16 @@
     "body": "Phong Nha-Ke Bang and Hin Nam No straddle the Vietnam-Laos border. Their karst, limestone that water has dissolved into caves, cliffs and sinkholes, began forming about 400 million years ago, making it Asia's oldest large-scale karst system. Explorers have documented more than 220 km of caves and underground rivers.",
     "takeaway": "It holds Son Doong, the world's largest documented cave passage, and Xe Bang Fai, the largest active river cave passage.",
     "source": "UNESCO World Heritage Centre, Phong Nha-Ke Bang and Hin Nam No",
-    "visual": "a tiny lone caver with a headlamp at the bottom of a colossal limestone tunnel, a dark river running through it, a shaft of daylight falling from a hole in the ceiling far above"
+    "visual": "a tiny lone caver with a headlamp at the bottom of a colossal limestone tunnel, a dark river running through it, a shaft of daylight falling from a hole in the ceiling far above",
+    "quiz": {
+      "question": "The karst landscape on the Vietnam-Laos border is the oldest of its kind in Asia. About when did it begin forming?",
+      "options": [
+        "About 400 million years ago",
+        "About 4 million years ago",
+        "About 40,000 years ago"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-pantanal-protected-share",
@@ -21,6 +30,15 @@
     "body": "Jeju's Geomunoreum lava tubes, called by UNESCO the finest such cave system in the world, hold stalactites like those of limestone caves. The lime comes from dunes of broken shells and red algae, blown in from nearby beaches, that lie on top of some caves; rainwater carries it down into the dark lava.",
     "takeaway": "Plant roots steer that rainwater, so many formations in Yongcheon Cave grow in shapes seen in no limestone cave.",
     "source": "UNESCO World Heritage Centre (2007); cave studies by Woo and colleagues",
-    "visual": "a dark basalt lava tunnel seen in cross-section, pale cream stalactites hanging from its roof, a sunlit dune of white shell sand and grass roots above, light falling from the top"
+    "visual": "a dark basalt lava tunnel seen in cross-section, pale cream stalactites hanging from its roof, a sunlit dune of white shell sand and grass roots above, light falling from the top",
+    "quiz": {
+      "question": "Where does the lime for the stalactites in Jeju's lava caves come from?",
+      "options": [
+        "Shell sand dunes lying on top of the caves",
+        "Lava that cooled into limestone",
+        "Seawater flooding the caves at high tide"
+      ],
+      "answer": 0
+    }
   }
 ]

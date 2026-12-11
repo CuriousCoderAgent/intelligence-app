@@ -5,7 +5,16 @@
     "body": "In 2016 experiments, Jeffrey Wammes and colleagues gave students simple words such as apple and 40 seconds to either draw each one or write it out repeatedly. In a 60-second recall test, students often remembered more than twice as many drawn words as written ones.",
     "takeaway": "Drawing skill did not seem to matter, and the advantage held with just 4 seconds per picture, though the tests used single words only.",
     "source": "Wammes, Meade and Fernandes, Quarterly Journal of Experimental Psychology (2016)",
-    "visual": "a clumsy, wobbly pencil drawing of an apple glowing softly in the centre of a lined notebook page, surrounded by rows of faint grey scribbled lines fading away, light falling from the upper left"
+    "visual": "a clumsy, wobbly pencil drawing of an apple glowing softly in the centre of a lined notebook page, surrounded by rows of faint grey scribbled lines fading away, light falling from the upper left",
+    "quiz": {
+      "question": "In the 2016 drawing study, how did students' recall of drawn words compare with written ones?",
+      "options": [
+        "Often more than twice as many drawn words",
+        "About the same for both",
+        "More written words than drawn words"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-sleep-restriction-blind-spot",

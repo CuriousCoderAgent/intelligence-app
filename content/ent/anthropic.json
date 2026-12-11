@@ -61,7 +61,16 @@
     "body": "Customers can buy Claude directly or inside a cloud account they already hold: on Amazon Bedrock, on Google Cloud's Gemini Enterprise Agent Platform (named Vertex AI until April 2026) and on Microsoft Foundry. Anthropic's listing filing says these channels brought in 48% of revenue in the first half of 2026.",
     "takeaway": "A buyer who has already committed spend to a cloud provider can often pay for Claude from that budget, which shortens procurement.",
     "source": "Anthropic S-1, October 2026, as reported by CNBC and Reuters",
-    "visual": "three wide rivers flowing from separate valleys into one calm lake under an overcast sky"
+    "visual": "three wide rivers flowing from separate valleys into one calm lake under an overcast sky",
+    "quiz": {
+      "question": "In the first half of 2026, about what share of Anthropic's revenue came through Amazon, Google and Microsoft?",
+      "options": [
+        "About half",
+        "About a tenth",
+        "Nearly all of it"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "ent-anthropic-no-own-cloud",

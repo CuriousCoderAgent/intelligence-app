@@ -5,7 +5,16 @@
     "body": "In a 2015 experiment, participants could drag objects on a screen to remind themselves of later actions, and the reminders improved their performance. The less confident they felt about remembering, the more reminders they set, even after accounting for their actual memory ability.",
     "takeaway": "Even doubt about an unrelated task counted: people less sure of their judgements in a perception test also set more reminders.",
     "source": "Sam Gilbert, UCL, Consciousness and Cognition (2015)",
-    "visual": "A person tying bright string reminders around every finger while a glowing, perfectly intact brain shape floats above their head, lit warmly by a desk lamp from the left"
+    "visual": "A person tying bright string reminders around every finger while a glowing, perfectly intact brain shape floats above their head, lit warmly by a desk lamp from the left",
+    "quiz": {
+      "question": "In the 2015 reminder experiment, which people set more reminders, even after accounting for actual memory?",
+      "options": [
+        "Those less confident about remembering",
+        "Those with the best memory scores",
+        "Those most sure of their perception"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-self-reference-recall",
@@ -13,6 +22,15 @@
     "body": "A 1997 review pooling 129 published studies found that people recalled words better after judging whether each word described them than after thinking about its meaning or about another person. Psychologists call this the self-reference effect.",
     "takeaway": "The edge is much smaller when that other person is someone close, such as a parent, rather than someone familiar but not close.",
     "source": "Symons and Johnson, Psychological Bulletin (1997)",
-    "visual": "a blank word card held up to a round hand mirror on a desk, the reflected card glowing brighter than the real one, warm lamp light from the left"
+    "visual": "a blank word card held up to a round hand mirror on a desk, the reflected card glowing brighter than the real one, warm lamp light from the left",
+    "quiz": {
+      "question": "In the 1997 review, which way of thinking about a word made people remember it best?",
+      "options": [
+        "Judging whether it described them",
+        "Thinking about its meaning",
+        "Judging whether it described another person"
+      ],
+      "answer": 0
+    }
   }
 ]

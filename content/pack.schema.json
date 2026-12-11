@@ -8,7 +8,14 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["id", "title", "body", "takeaway", "source", "visual"],
+    "required": [
+      "id",
+      "title",
+      "body",
+      "takeaway",
+      "source",
+      "visual"
+    ],
     "properties": {
       "id": {
         "description": "Permanent, unique, lowercase: the topic id, a hyphen, then a short slug, e.g. \"sci-banana-radiation\". Never changed or reused once merged. Also the image file name.",
@@ -45,6 +52,39 @@
         "type": "string",
         "minLength": 20,
         "maxLength": 220
+      },
+      "quiz": {
+        "description": "Optional. One quick question the app asks a few cards after this one, to test its central fact. Answerable from the card alone. The app shuffles the options.",
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "question",
+          "options",
+          "answer"
+        ],
+        "properties": {
+          "question": {
+            "type": "string",
+            "minLength": 15,
+            "maxLength": 120
+          },
+          "options": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            }
+          },
+          "answer": {
+            "description": "Index of the correct option: 0, 1 or 2.",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2
+          }
+        }
       }
     }
   }

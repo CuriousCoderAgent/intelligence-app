@@ -5,7 +5,16 @@
     "body": "Work on the Ramappa Temple at Palampet began in 1213 CE. Its stepped tower is made of porous, so-called floating bricks. Prof Pandu Ranga Rao of the Kakatiya Heritage Trust puts their density at 0.85 to 0.9 grams per cubic centimetre, below water's 1; an ordinary brick is about 2.2.",
     "takeaway": "Volume for volume they weigh under half as much as ordinary bricks, which UNESCO says lightened the load on the temple's roof structures.",
     "source": "UNESCO World Heritage Centre (2021); Prof Pandu Ranga Rao, quoted in ThePrint (2021)",
-    "visual": "A single pale brick bobbing on the surface of still blue water, with the dark stepped tower of a stone temple reflected behind it, lit by low morning sun from the left"
+    "visual": "A single pale brick bobbing on the surface of still blue water, with the dark stepped tower of a stone temple reflected behind it, lit by low morning sun from the left",
+    "quiz": {
+      "question": "What is unusual about the bricks in the Ramappa Temple's tower?",
+      "options": [
+        "They are light enough to float on water",
+        "They are fired from volcanic glass",
+        "They are twice as heavy as normal bricks"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "eng-vizcaya-suspended-gondola",
@@ -13,7 +22,16 @@
     "body": "The 1893 Vizcaya Bridge near Bilbao has a 160-metre span. Instead of crossing on the upper structure, people and vehicles ride a platform that hangs from it and travels just above the water.",
     "takeaway": "Tall ships can pass underneath the upper span while road users cross close to the riverbank level.",
     "source": "UNESCO World Heritage Centre, Vizcaya Bridge (2006)",
-    "visual": "a flat gondola carrying small cars and people, hung on long cables from a tall steel girder bridge high above, gliding just over blue water, a tall sailing ship nearby, morning light from the left"
+    "visual": "a flat gondola carrying small cars and people, hung on long cables from a tall steel girder bridge high above, gliding just over blue water, a tall sailing ship nearby, morning light from the left",
+    "quiz": {
+      "question": "How do people and vehicles cross on the Vizcaya Bridge near Bilbao?",
+      "options": [
+        "On a platform hanging just above the water",
+        "On a road along the top of the span",
+        "Through a tunnel beneath the river"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "eng-sewell-central-staircase",
@@ -21,7 +39,16 @@
     "body": "Sewell was built in 1905 about 2,000 metres up the Andes to house workers at El Teniente, the world's largest underground copper mine. The slope was too steep for wheeled vehicles, so the town grew around a large central staircase rising from the railway station, with public squares along it.",
     "takeaway": "The town was largely abandoned in the 1970s, and its empty stairs and houses became a UNESCO World Heritage Site in 2006.",
     "source": "UNESCO World Heritage Centre, Sewell Mining Town (2006)",
-    "visual": "a steep wooden staircase climbing the middle of a snowy Andean slope, brightly painted houses stacked on both sides, a small train at its foot, low sunlight from the left"
+    "visual": "a steep wooden staircase climbing the middle of a snowy Andean slope, brightly painted houses stacked on both sides, a small train at its foot, low sunlight from the left",
+    "quiz": {
+      "question": "What served as the main route through the Chilean mining town of Sewell?",
+      "options": [
+        "A large central staircase",
+        "A funicular railway",
+        "A switchback road for lorries"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "eng-albula-railway-structures",

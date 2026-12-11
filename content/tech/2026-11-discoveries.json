@@ -5,7 +5,16 @@
     "body": "In 1971 Gary Starkweather modified an office copier at Xerox's research centre in Palo Alto. A laser drew the image inside the machine, allowing it to print a page from computer data without a paper original.",
     "takeaway": "The copier kept its own printing machinery. Only the source of the image changed, from a sheet of paper to a laser fed by computer data.",
     "source": "Computer History Museum, Gary Starkweather prototype (1971)",
-    "visual": "an early office copier with its lid open and the glass empty, a thin red laser beam inside drawing a glowing line across its cylindrical drum, lit from within"
+    "visual": "an early office copier with its lid open and the glass empty, a thin red laser beam inside drawing a glowing line across its cylindrical drum, lit from within",
+    "quiz": {
+      "question": "What machine did Gary Starkweather modify in 1971 to make the first laser printer?",
+      "options": [
+        "An office copier",
+        "An electric typewriter",
+        "A television set"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-pong-tavern-test",
@@ -29,6 +38,15 @@
     "body": "IBM's chess computer lost a six-game series to reigning world champion Garry Kasparov in 1996. It returned for another six-game match in May 1997 and won the series, becoming the first computer to defeat a reigning champion in a match.",
     "takeaway": "Even the 1996 match it lost was not a whitewash: Deep Blue won one of the six games.",
     "source": "IBM, Deep Blue",
-    "visual": "a toppled king lying on a chessboard in front of a tall dark computer cabinet, with a single spotlight shining down from above onto the board"
+    "visual": "a toppled king lying on a chessboard in front of a tall dark computer cabinet, with a single spotlight shining down from above onto the board",
+    "quiz": {
+      "question": "What happened the first time Deep Blue played a six-game match against Garry Kasparov, in 1996?",
+      "options": [
+        "It lost the series",
+        "It won the series",
+        "The match was abandoned"
+      ],
+      "answer": 0
+    }
   }
 ]

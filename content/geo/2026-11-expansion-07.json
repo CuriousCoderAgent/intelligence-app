@@ -5,7 +5,16 @@
     "body": "As a river erodes the outside of a bend, the neck between its two sides can grow narrow. When the river cuts through the neck, sediment can seal off the old loop and leave a curved lake.",
     "takeaway": "The curve of a lake beside a river can be a record of where the river itself used to flow.",
     "source": "US Geological Survey, Earthshots: Oxbow Lakes",
-    "visual": "an aerial view of a river flowing straight across the narrow neck of a tight loop, the abandoned loop becoming a crescent lake sealed by sandbars at both ends, low sunlight from the left"
+    "visual": "an aerial view of a river flowing straight across the narrow neck of a tight loop, the abandoned loop becoming a crescent lake sealed by sandbars at both ends, low sunlight from the left",
+    "quiz": {
+      "question": "How does an oxbow lake form?",
+      "options": [
+        "A river cuts through the narrow neck of its own bend",
+        "An earthquake splits a river into two channels",
+        "A glacier carves a curved basin beside a river"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-tubbataha-reef-wall",

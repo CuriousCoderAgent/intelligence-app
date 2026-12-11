@@ -13,7 +13,16 @@
     "body": "The International Cooperative Alliance's Statement on the Cooperative Identity says that in primary cooperatives, members have equal voting rights: one member, one vote. Members jointly own the business and democratically control its capital.",
     "takeaway": "Surpluses can follow the same logic: they may be paid back to members in proportion to how much business each does with the cooperative.",
     "source": "International Cooperative Alliance, Statement on the Cooperative Identity",
-    "visual": "a round wooden table where a farmer holding one coin and a merchant beside a tall stack of coins each raise an identical single ballot token, warm light falling from a lamp overhead"
+    "visual": "a round wooden table where a farmer holding one coin and a merchant beside a tall stack of coins each raise an identical single ballot token, warm light falling from a lamp overhead",
+    "quiz": {
+      "question": "In a primary cooperative, how are votes shared among members?",
+      "options": [
+        "One vote per member",
+        "In proportion to money invested",
+        "Only founding members vote"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-rajya-sabha-staggered-terms",

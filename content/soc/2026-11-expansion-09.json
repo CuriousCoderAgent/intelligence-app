@@ -5,7 +5,16 @@
     "body": "The US census recorded one-person households at 13.3% of households in 1960 and 27.6% in 2020. The figures count households rather than the share of Americans who live alone.",
     "takeaway": "Smaller households mean a country needs more homes, kitchens and front doors to house the same number of people.",
     "source": "US Census Bureau, Households and Families: 2020",
-    "visual": "A night-time apartment block seen head-on, a grid of warm lit windows, about one in every four showing a single chair at a small table set for one, light glowing from inside"
+    "visual": "A night-time apartment block seen head-on, a grid of warm lit windows, about one in every four showing a single chair at a small table set for one, light glowing from inside",
+    "quiz": {
+      "question": "In 2020, about what share of US households consisted of one person?",
+      "options": [
+        "More than one in four",
+        "About one in twenty",
+        "More than half"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-ilo-youth-neet-2023",
@@ -13,7 +22,16 @@
     "body": "The International Labour Organization estimated that 20.4 per cent of people aged 15 to 24 were not in employment, education or training in 2023. Only 6 per cent of young people counted as unemployed, because the jobless figure leaves out anyone not looking for work.",
     "takeaway": "Two in three of them are women: the rate was 28.1 per cent for young women and 13.1 per cent for young men.",
     "source": "International Labour Organization, Global Employment Trends for Youth 2024",
-    "visual": "young people streaming through a sunlit gateway towards a school and a workshop, one young woman left sitting alone on the steps in the shade, low morning sun from behind the gate"
+    "visual": "young people streaming through a sunlit gateway towards a school and a workshop, one young woman left sitting alone on the steps in the shade, low morning sun from behind the gate",
+    "quiz": {
+      "question": "In 2023, about what share of the world's young people were not in work, education or training?",
+      "options": [
+        "About one in five",
+        "About one in twenty",
+        "About half"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-summer-jobs-chicago",
@@ -21,6 +39,15 @@
     "body": "In two Chicago lottery trials, Sara Heller and colleagues found that young people offered a summer job had 42 percent and 33 percent fewer violent-crime arrests over the following year than those not offered one. The second trial took in more young people already involved in crime.",
     "takeaway": "The offer did not improve later employment, schooling or other crime; if anything, property-crime arrests rose over the next two to three years.",
     "source": "Davis and Heller, NBER Working Paper 23443 (2017)",
-    "visual": "A teenager in a work vest planting flowers in a raised bed on a Chicago street corner, brick flats behind, warm late-summer sun from the left"
+    "visual": "A teenager in a work vest planting flowers in a raised bed on a Chicago street corner, brick flats behind, warm late-summer sun from the left",
+    "quiz": {
+      "question": "In two Chicago trials, what fell among young people offered a summer job?",
+      "options": [
+        "Violent-crime arrests",
+        "Property-crime arrests",
+        "School dropout rates"
+      ],
+      "answer": 0
+    }
   }
 ]

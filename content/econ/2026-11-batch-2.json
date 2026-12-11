@@ -29,7 +29,16 @@
     "body": "Researchers gave coffee mugs to half the students in a class and let everyone trade. Owners would not sell for less than about 7 dollars. Those without mugs would pay only about 3. The mugs were identical. Only ownership differed.",
     "takeaway": "When owners ask more than twice what buyers will offer, few deals happen, and things tend to stay with whoever got them first.",
     "source": "Kahneman, Knetsch & Thaler, Journal of Political Economy (1990)",
-    "visual": "Two identical plain coffee mugs on a wooden table, one held close by a protective hand beside a tall stack of coins, the other beside a short stack, warm window light from the left"
+    "visual": "Two identical plain coffee mugs on a wooden table, one held close by a protective hand beside a tall stack of coins, the other beside a short stack, warm window light from the left",
+    "quiz": {
+      "question": "In the mug study, how did owners' asking price compare with what non-owners would pay?",
+      "options": [
+        "More than twice as much",
+        "About the same",
+        "About half as much"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-ultimatum-game",
@@ -45,7 +54,16 @@
     "body": "Simon Kuznets built the first national income accounts for the United States in 1934, to gauge the damage of the Great Depression. In his report to Congress he wrote that the welfare of a nation can scarcely be inferred from a measure of national income.",
     "takeaway": "GDP mostly counts what is bought and sold, so it leaves out unpaid care, leisure, inequality and damage to nature.",
     "source": "Simon Kuznets, National Income 1929-1932, report to the US Senate (1934)",
-    "visual": "a 1930s desk piled with ledgers and an adding machine under a cold green lamp, and through the window behind it a family tending a garden in warm afternoon sunlight, unseen"
+    "visual": "a 1930s desk piled with ledgers and an adding machine under a cold green lamp, and through the window behind it a family tending a garden in warm afternoon sunlight, unseen",
+    "quiz": {
+      "question": "What did Simon Kuznets, who built the first US national income accounts, warn about them?",
+      "options": [
+        "They could scarcely show a nation's welfare",
+        "They would overstate the Great Depression",
+        "They should be kept secret from Congress"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-first-public-shares",
@@ -53,7 +71,16 @@
     "body": "The Dutch East India Company raised money for its voyages by letting any resident of the Netherlands buy a share. More than 1,100 people in Amsterdam subscribed, among them servants and craftsmen. The shares could be resold, and a market for them grew up in the city.",
     "takeaway": "A share that could be sold on meant a small investor never had to wait for the ships to come home to get their money out.",
     "source": "Lodewijk Petram, The World's First Stock Exchange (2014)",
-    "visual": "a young servant woman in a plain apron holding a blank share paper among dark-clad merchants in a crowded Amsterdam courtyard, tall ships beyond, low afternoon light from the left"
+    "visual": "a young servant woman in a plain apron holding a blank share paper among dark-clad merchants in a crowded Amsterdam courtyard, tall ships beyond, low afternoon light from the left",
+    "quiz": {
+      "question": "Who was among the 1602 subscribers to Dutch East India Company shares in Amsterdam?",
+      "options": [
+        "Servants and craftsmen",
+        "Only members of the Dutch royal family",
+        "Only merchants with ships of their own"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "econ-india-gdp-share",
@@ -77,6 +104,15 @@
     "body": "Microcredit won its pioneer Muhammad Yunus the Nobel Peace Prize in 2006. Six randomised studies in six countries, published together in 2015, found that it helped some borrowers expand businesses but did not raise average income or lift households out of poverty.",
     "takeaway": "The Nobel came nine years before the trials, so the idea was celebrated long before it was properly tested.",
     "source": "Banerjee, Karlan & Zinman, American Economic Journal: Applied Economics (2015)",
-    "visual": "a woman at a small market stall holding a few banknotes beside a sewing machine, a large golden prize medal hanging above the stall, its long shadow falling across her table, morning light from the left"
+    "visual": "a woman at a small market stall holding a few banknotes beside a sewing machine, a large golden prize medal hanging above the stall, its long shadow falling across her table, morning light from the left",
+    "quiz": {
+      "question": "What did six randomised trials find microcredit did not do on average?",
+      "options": [
+        "Raise household income",
+        "Help any borrower expand a business",
+        "Reach borrowers in more than one country"
+      ],
+      "answer": 0
+    }
   }
 ]

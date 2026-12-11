@@ -3,6 +3,9 @@
 //   node scripts/studio/apply.mjs studio-out/pilot-1                 every card of the run
 //   node scripts/studio/apply.mjs studio-out/pilot-1 sci-petrichor   only the cards named
 //   ... --text   only the wording        ... --pictures   only the pictures
+//   ... --quiz   only the quiz questions, and only on cards that read exactly as
+//                the editor left them, so a question never tests a fact the
+//                card no longer states
 //
 // Wording is written into the card's pack file in content/. Pictures are put
 // in image-inbox/, where `npm run images` turns them into what the app ships.
@@ -18,8 +21,9 @@ if (!dir || !existsSync(join(dir, 'cards'))) {
   console.error('Usage: node scripts/studio/apply.mjs <run folder> [card id ...] [--text | --pictures]')
   process.exit(1)
 }
-const text = !flags.has('--pictures')
-const pictures = !flags.has('--text')
+const quizOnly = flags.has('--quiz')
+const text = !flags.has('--pictures') && !quizOnly
+const pictures = !flags.has('--text') && !quizOnly
 
 const results = readdirSync(join(dir, 'cards'))
   .filter((file) => file.endsWith('.json'))
@@ -28,6 +32,8 @@ const results = readdirSync(join(dir, 'cards'))
 
 let rewritten = 0
 let drawn = 0
+let quizzed = 0
+let skipped = 0
 for (const result of results) {
   if (text && result.after && !result.errors.some((error) => error.startsWith('edit'))) {
     const path = join(CONTENT_DIR, result.topic, result.pack)
@@ -41,6 +47,18 @@ for (const result of results) {
       console.log(`${result.id}: ${changed.join(', ')} updated`)
     }
   }
+  if (quizOnly && result.quiz) {
+    const path = join(CONTENT_DIR, result.topic, result.pack)
+    const pack = JSON.parse(readFileSync(path, 'utf8'))
+    const card = pack.find((entry) => entry.id === result.id)
+    const asWritten = card && ['title', 'body', 'takeaway'].every((field) => card[field] === result.after[field])
+    if (!asWritten) skipped += 1
+    else if (JSON.stringify(card.quiz) !== JSON.stringify(result.quiz)) {
+      card.quiz = result.quiz
+      writeFileSync(path, `${JSON.stringify(pack, null, 2)}\n`)
+      quizzed += 1
+    }
+  }
   const png = join(dir, 'png', `${result.id}.png`)
   if (pictures && existsSync(png)) {
     mkdirSync('image-inbox', { recursive: true })
@@ -48,6 +66,7 @@ for (const result of results) {
     drawn += 1
   }
 }
-console.log(`${rewritten} card(s) reworded, ${drawn} picture(s) placed in image-inbox/.`)
+if (quizOnly) console.log(`${quizzed} quiz question(s) added; ${skipped} skipped because the card now reads differently.`)
+else console.log(`${rewritten} card(s) reworded, ${drawn} picture(s) placed in image-inbox/.`)
 if (drawn) console.log('Next: npm run images && npm run sync')
 else if (rewritten) console.log('Next: npm run sync')

@@ -5,7 +5,16 @@
     "body": "In the 1970s Roger Penrose found pairs of shapes that can tile an infinite plane. Match their edges by his rules and no shift in any direction will make the entire pattern line up with itself.",
     "takeaway": "In 1982 Dan Shechtman found atoms in a metal alloy arranged in a similar never-repeating order, and won the 2011 Nobel Prize in Chemistry.",
     "source": "Encyclopedia of Mathematics, Penrose tiling",
-    "visual": "a wide floor of interlocking kite and dart tiles in two colours, five-pointed stars scattered unevenly across it with no two neighbourhoods alike, soft light falling from the upper left"
+    "visual": "a wide floor of interlocking kite and dart tiles in two colours, five-pointed stars scattered unevenly across it with no two neighbourhoods alike, soft light falling from the upper left",
+    "quiz": {
+      "question": "What happens when Penrose's tile shapes are fitted together by his rules?",
+      "options": [
+        "They cover a plane in a pattern that never repeats",
+        "They cover a plane in a pattern that repeats every ten tiles",
+        "They always leave gaps that cannot be filled"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-buffon-needle-pi",
@@ -13,6 +22,15 @@
     "body": "Draw evenly spaced lines one needle-length apart and drop a needle at random. In Buffon's problem the chance it crosses a line is 2 divided by pi. Over many drops, divide twice the number of drops by the number of crossings to estimate pi.",
     "takeaway": "The circle hiding in this experiment comes from the directions the needle can point.",
     "source": "Wolfram MathWorld, Buffon's Needle Problem",
-    "visual": "dozens of slim silver needles scattered at random angles across pale wooden floorboards with evenly spaced dark seams, some needles crossing a seam and some not, soft light from the upper left"
+    "visual": "dozens of slim silver needles scattered at random angles across pale wooden floorboards with evenly spaced dark seams, some needles crossing a seam and some not, soft light from the upper left",
+    "quiz": {
+      "question": "Dropping a needle at random on evenly spaced parallel lines can be used to estimate which number?",
+      "options": [
+        "Pi",
+        "The square root of 2",
+        "The golden ratio"
+      ],
+      "answer": 0
+    }
   }
 ]

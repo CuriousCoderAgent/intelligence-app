@@ -13,7 +13,16 @@
     "body": "Silbo Gomero turns Spanish into whistles on La Gomera, in the Canary Islands. UNESCO, which listed it in 2009, describes two whistles for the five Spanish vowels and four for consonants; other studies count up to five vowels. Since 1999 it has been a required subject in the island's primary and secondary schools.",
     "takeaway": "Listeners fill in distinctions from context, much as readers do when they make sense of a partly smudged word.",
     "source": "UNESCO Intangible Cultural Heritage (2009); Spanish Ministry of Culture, Libro Verde del Patrimonio",
-    "visual": "a schoolchild on a terraced hillside on La Gomera, fingers at the lips, whistling across a deep ravine to a small figure on the far ridge, late afternoon sun from the left"
+    "visual": "a schoolchild on a terraced hillside on La Gomera, fingers at the lips, whistling across a deep ravine to a small figure on the far ridge, late afternoon sun from the left",
+    "quiz": {
+      "question": "On La Gomera, what has been a required school subject since 1999?",
+      "options": [
+        "Whistling Spanish",
+        "Drumming messages",
+        "Spanish sign language"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-world-cup-football-panels",

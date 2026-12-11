@@ -5,7 +5,16 @@
     "body": "The international second is defined by setting the frequency of a particular transition in a caesium-133 atom to exactly 9,192,631,770 cycles per second. Atomic clocks tune a signal to match that transition.",
     "takeaway": "Because the second rests on an atom rather than an object, any well-equipped laboratory can build it from caesium itself.",
     "source": "US National Institute of Standards and Technology, Meet the Constants",
-    "visual": "A single glowing caesium atom at the centre, wrapped in a tight spiral of fine wave crests that flow outward into a plain clock face without numerals, soft light from the upper left"
+    "visual": "A single glowing caesium atom at the centre, wrapped in a tight spiral of fine wave crests that flow outward into a plain clock face without numerals, soft light from the upper left",
+    "quiz": {
+      "question": "Which atom is used to define the international second?",
+      "options": [
+        "Caesium-133",
+        "Hydrogen-1",
+        "Carbon-12"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-light-defines-metre",
@@ -13,7 +22,16 @@
     "body": "Since 1983 the metre has been tied to light's speed in a vacuum, set exactly at 299,792,458 metres per second. A metre is the distance light travels in one of that many equal slices of a second.",
     "takeaway": "So light's speed is exact by definition: no experiment can revise it; better measurements only sharpen how precisely labs mark out a metre.",
     "source": "US National Institute of Standards and Technology, Defining the International System of Units",
-    "visual": "a single glowing pulse of light frozen mid-flight just past the end of a plain wooden metre rule on a dark bench, a numberless clock face behind, the pulse itself the only light source"
+    "visual": "a single glowing pulse of light frozen mid-flight just past the end of a plain wooden metre rule on a dark bench, a numberless clock face behind, the pulse itself the only light source",
+    "quiz": {
+      "question": "Since 1983, what has the metre been defined by?",
+      "options": [
+        "How far light travels in a set fraction of a second",
+        "The length of a metal bar kept in a vault",
+        "A fraction of the distance around the Earth"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-pumice-raft",

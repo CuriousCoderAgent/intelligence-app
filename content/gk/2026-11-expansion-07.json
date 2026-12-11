@@ -5,7 +5,16 @@
     "body": "In the traditional Garba of Gujarat, dancers move anticlockwise around a central image of the goddess Amba or a perforated earthen pot containing an oil lamp. UNESCO listed the dance tradition in 2023.",
     "takeaway": "Because the pot is pierced, the flame's light leaks out through the holes, so the whole ring of dancers turns around a single glowing point.",
     "source": "UNESCO Intangible Cultural Heritage, Garba of Gujarat (2023)",
-    "visual": "Overhead night view of a ring of dancers in swirling skirts moving round a pierced clay pot, dots of lamplight spilling from its holes across the dark floor, the pot the only light source"
+    "visual": "Overhead night view of a ring of dancers in swirling skirts moving round a pierced clay pot, dots of lamplight spilling from its holes across the dark floor, the pot the only light source",
+    "quiz": {
+      "question": "In traditional Garba, what can sit at the centre of the dancers' circle?",
+      "options": [
+        "A pierced clay pot holding an oil lamp",
+        "A brass bell hung from a pole",
+        "A drummer seated on a platform"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-kalbelia-serpent-dance",
@@ -13,7 +22,16 @@
     "body": "Kalbelia women in flowing black skirts swirl like serpents, while men play the poongi, a wind instrument traditionally played to capture snakes. The community were professional snake handlers until India's Wildlife Protection Act of 1972 banned snake charming.",
     "takeaway": "The tradition has no written manual: it passes down orally, and singers are known for making up lyrics on the spot during performances.",
     "source": "UNESCO Intangible Cultural Heritage, Kalbelia Folk Songs and Dances (2010); ThePrint",
-    "visual": "a woman in a swirling black skirt bending sideways like a rising cobra, a seated man playing a gourd wind instrument before her, an empty snake basket at his feet, warm desert light from the left"
+    "visual": "a woman in a swirling black skirt bending sideways like a rising cobra, a seated man playing a gourd wind instrument before her, an empty snake basket at his feet, warm desert light from the left",
+    "quiz": {
+      "question": "What did the Kalbelia community do for a living before India banned snake charming in 1972?",
+      "options": [
+        "Snake handling",
+        "Camel herding",
+        "Salt mining"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-couscous-shared-tradition",
@@ -21,6 +39,15 @@
     "body": "Couscous grains are handmade: ground cereal becomes semolina that is rolled by hand into tiny pellets, then steamed. In 2020 Algeria, Mauritania, Morocco and Tunisia jointly placed this know-how, with its special tools, on UNESCO's heritage list.",
     "takeaway": "UNESCO called the joint bid an example of international cooperation. The skill is still passed on mostly by watching and copying.",
     "source": "UNESCO Intangible Cultural Heritage, Couscous Production and Consumption (2020)",
-    "visual": "two pairs of hands reaching from opposite sides of one wide shallow platter, rolling semolina into tiny grains, a steaming clay couscous pot behind, warm light from a window on the left"
+    "visual": "two pairs of hands reaching from opposite sides of one wide shallow platter, rolling semolina into tiny grains, a steaming clay couscous pot behind, warm light from a window on the left",
+    "quiz": {
+      "question": "How many countries jointly placed couscous know-how on UNESCO's heritage list in 2020?",
+      "options": [
+        "Four",
+        "One",
+        "Ten"
+      ],
+      "answer": 0
+    }
   }
 ]

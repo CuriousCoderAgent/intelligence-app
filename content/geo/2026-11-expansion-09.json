@@ -5,7 +5,16 @@
     "body": "UNESCO counts more than 350 species of mbuna, the small, brightly coloured cichlid fish of Lake Malawi's rocky shores, and all but five are found only in this lake. They are part of many hundreds of cichlid species in its national park.",
     "takeaway": "UNESCO says these fish matter to science as much as Darwin's Galapagos finches for showing how new species arise.",
     "source": "UNESCO World Heritage Centre, Lake Malawi National Park",
-    "visual": "a cluster of vividly coloured small cichlids, each a different pattern, darting around a single sunlit boulder on a clear lake floor, light falling from the surface above"
+    "visual": "a cluster of vividly coloured small cichlids, each a different pattern, darting around a single sunlit boulder on a clear lake floor, light falling from the surface above",
+    "quiz": {
+      "question": "Of Lake Malawi's more than 350 mbuna fish species, how many are also found outside the lake?",
+      "options": [
+        "Only five",
+        "About half",
+        "More than 300"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-ngoro-caldera-wildlife",
@@ -21,6 +30,15 @@
     "body": "Jiuzhaigou in northern Sichuan covers about 720 square kilometres and rises from about 2,000 to more than 4,800 metres. Going up, cool mixed forest gives way to conifer forest and taiga, then to tundra, the treeless ground near the peaks.",
     "takeaway": "Its old-growth forests are habitat for threatened species, including the giant panda, according to UNESCO.",
     "source": "UNESCO World Heritage Centre (1992); PLOS ONE study of Jiuzhaigou forests",
-    "visual": "A steep mountain slope in bands: rounded broadleaf trees beside a turquoise lake at the foot, dark pointed conifers above, bare tundra and a snowy peak at the top, morning sun from the left"
+    "visual": "A steep mountain slope in bands: rounded broadleaf trees beside a turquoise lake at the foot, dark pointed conifers above, bare tundra and a snowy peak at the top, morning sun from the left",
+    "quiz": {
+      "question": "On Jiuzhaigou's slopes, what lies above the conifer forest and taiga, near the peaks?",
+      "options": [
+        "Treeless tundra",
+        "Cool mixed forest",
+        "Tropical rainforest"
+      ],
+      "answer": 0
+    }
   }
 ]

@@ -5,7 +5,16 @@
     "body": "Introduced as a research computer in 1973, the Alto had a portrait screen of 606 by 808 dots that could show several fonts and italics, when most terminals showed 80 by 24 plain characters. Its editor, Bravo, is widely regarded as the first to show a page on screen exactly as it would print.",
     "takeaway": "Xerox never sold the Alto. About 1,500 were built and used inside Xerox, at universities and at other sites.",
     "source": "Computer History Museum, Xerox Alto Source Code and Revolution exhibit; IEEE Milestones",
-    "visual": "a tall monochrome screen on a desk showing a page of grey lines and a small picture, an identical printed sheet beside it, a wired mouse in front, daylight from a window at left"
+    "visual": "a tall monochrome screen on a desk showing a page of grey lines and a small picture, an identical printed sheet beside it, a wired mouse in front, daylight from a window at left",
+    "quiz": {
+      "question": "What could the Xerox Alto's Bravo editor show on its tall screen?",
+      "options": [
+        "A page exactly as it would print",
+        "A colour photograph of the user",
+        "Only 80 by 24 plain characters"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-encyclopedia-cd-rom",

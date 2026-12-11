@@ -5,7 +5,16 @@
     "body": "The Socotra Archipelago lies off the Horn of Africa in the northwestern Indian Ocean. UNESCO reports that about 90% of its reptile species and 37% of its plant species are found nowhere else.",
     "takeaway": "For these species, disappearing from Socotra would mean disappearing from the wild altogether.",
     "source": "UNESCO World Heritage Centre, Socotra Archipelago (2008)",
-    "visual": "a single small lizard on a pale boulder beneath an umbrella-shaped dragon's blood tree, on a lone island ringed by open blue sea, low sun from the left casting long shadows"
+    "visual": "a single small lizard on a pale boulder beneath an umbrella-shaped dragon's blood tree, on a lone island ringed by open blue sea, low sun from the left casting long shadows",
+    "quiz": {
+      "question": "According to UNESCO, about what share of Socotra's reptile species are found nowhere else?",
+      "options": [
+        "About 90%",
+        "About 37%",
+        "About 10%"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-purnululu-dark-bands",
@@ -13,7 +22,16 @@
     "body": "The beehive-shaped sandstone domes of the Bungle Bungle Range in Western Australia are striped grey and orange. The grey bands are a crust of cyanobacteria, microbes powered by light, growing on layers that hold moisture. The orange layers, made of oxidised iron, dry out too quickly for them.",
     "takeaway": "The living bands are up to several metres wide but only a few millimetres thick, and they help protect the fragile sandstone.",
     "source": "Australian Government (DCCEEW); WA Dept of Biodiversity, Conservation and Attractions; UNESCO",
-    "visual": "One beehive-shaped sandstone dome in the centre, wrapped in alternating orange and dark grey horizontal stripes, a cutaway showing a paper-thin grey living crust on the rock, low sun from the left"
+    "visual": "One beehive-shaped sandstone dome in the centre, wrapped in alternating orange and dark grey horizontal stripes, a cutaway showing a paper-thin grey living crust on the rock, low sun from the left",
+    "quiz": {
+      "question": "Why do the grey bands on the Bungle Bungle domes grow only on certain layers of sandstone?",
+      "options": [
+        "Those layers hold moisture",
+        "Those layers get the most sun",
+        "Those layers are rich in iron"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-coral-bleaching-partners",
@@ -21,7 +39,16 @@
     "body": "Many reef-building corals house tiny algae in their tissues. When heat or other stresses disrupt that partnership, corals can expel the algae, revealing the pale skeleton beneath.",
     "takeaway": "A coral can still be alive when it turns white, though losing its partners makes survival harder.",
     "source": "NOAA Ocean Service, Are Corals Animals or Plants?",
-    "visual": "a branching coral whose tips have turned stark white, tiny golden-brown specks drifting away from them into blue water, coloured branches below, sunlight slanting down from the surface"
+    "visual": "a branching coral whose tips have turned stark white, tiny golden-brown specks drifting away from them into blue water, coloured branches below, sunlight slanting down from the surface",
+    "quiz": {
+      "question": "What makes a stressed coral turn pale?",
+      "options": [
+        "It expels the algae living in its tissues",
+        "Its skeleton grows a new white crust",
+        "Sand settles over its branches"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-old-faithful-timing",
@@ -29,6 +56,15 @@
     "body": "Yellowstone's Old Faithful can go about 40 to 100 minutes between eruptions. Shorter eruptions are generally followed by shorter waits, while longer eruptions tend to precede longer ones.",
     "takeaway": "A geyser named for reliability can see its gap more than double, so each forecast starts from the eruption just seen.",
     "source": "US Geological Survey, Old Faithful Geyser",
-    "visual": "Old Faithful's white plume rising from a low pale rocky mound, an open pocket watch with a blank face lying on the rock in front, low morning sun from the left"
+    "visual": "Old Faithful's white plume rising from a low pale rocky mound, an open pocket watch with a blank face lying on the rock in front, low morning sun from the left",
+    "quiz": {
+      "question": "At Old Faithful, what usually follows a short eruption?",
+      "options": [
+        "A short wait for the next eruption",
+        "A long wait for the next eruption",
+        "An eruption exactly one hour later"
+      ],
+      "answer": 0
+    }
   }
 ]
