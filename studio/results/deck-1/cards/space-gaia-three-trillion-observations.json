@@ -1,0 +1,41 @@
+{
+  "id": "space-gaia-three-trillion-observations",
+  "topic": "space",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Gaia recorded more than three trillion observations",
+    "body": "Between July 2014 and January 2025, the European Space Agency's Gaia mission gathered more than three trillion observations of about two billion stars and other objects. Repeated measurements let it track where stars were moving as well as where they were.",
+    "takeaway": "A sky map can record motion when the same objects are measured many times.",
+    "source": "European Space Agency, Gaia Mission",
+    "visual": "a small survey telescope set against a dense field of stars"
+  },
+  "after": {
+    "title": "Gaia watched about two billion sky objects so often it saw them move",
+    "body": "Between July 2014 and January 2025, the European Space Agency's Gaia mission gathered more than three trillion observations of about two billion stars and other objects. Repeated measurements let it track where stars were moving as well as where they were.",
+    "takeaway": "That works out to about 1,500 measurements of each object on average, enough to catch stars slowly shifting position over the years.",
+    "source": "European Space Agency, Gaia Mission",
+    "visual": "A small gold spacecraft with a wide round sunshield at the centre, facing a dense field of stars, each star trailed by a short line of fading dots marking its path, light from the lower left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Because Gaia measured the same stars many times, what could it track besides their positions?",
+    "options": [
+      "How the stars were moving",
+      "The sounds the stars make",
+      "Which stars have life nearby"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the surprise (Gaia saw stars move) instead of a total of observations, and the abstract takeaway is replaced by the per-object average worked out from the body's own figures. Body and source are unchanged, and the visual now shows motion.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 300,
+    "cacheWrite": 2529,
+    "cacheRead": 34503,
+    "output": 3163,
+    "searches": 2,
+    "usd": 0.1109
+  }
+}

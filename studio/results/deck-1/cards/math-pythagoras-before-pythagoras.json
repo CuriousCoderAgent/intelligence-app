@@ -1,0 +1,41 @@
+{
+  "id": "math-pythagoras-before-pythagoras",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Pythagoras' theorem was known long before Pythagoras",
+    "body": "A Babylonian clay tablet from about 1800 BCE lists whole-number triangles that obey the rule. In India, the Baudhayana Sulba Sutra of around 800 BCE states it outright, as an instruction for building fire altars. Pythagoras was born about 570 BCE.",
+    "takeaway": "Discoveries are often named for whoever made them famous in one tradition. Ask who else knew.",
+    "source": "Kim Plofker, Mathematics in India (2009); Plimpton 322, Columbia University",
+    "visual": "an ancient clay tablet marked with wedge-shaped signs beside a brick fire altar laid out with ropes and pegs"
+  },
+  "after": {
+    "title": "Pythagoras' theorem is over a thousand years older than Pythagoras",
+    "body": "A Babylonian clay tablet from about 1800 BCE lists whole-number triangles that obey the rule. In India, the Baudhayana Sulba Sutra of around 800 BCE states it outright, as an instruction for building fire altars. Pythagoras was born about 570 BCE.",
+    "takeaway": "In India the rule was a builder's instruction for altars, written down more than two centuries before Pythagoras was born.",
+    "source": "Kim Plofker, Mathematics in India (2009); Plimpton 322, Columbia University",
+    "visual": "a clay tablet covered in wedge-shaped marks beside a square brick fire altar laid out with taut cords and pegs, warm low sunlight from the left, a small faint Greek column far behind them"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In ancient India, Pythagoras' rule was written down as an instruction for building what?",
+    "options": [
+      "Fire altars",
+      "Irrigation canals",
+      "Temple towers"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title to state the time gap the body's dates show (about 1,230 years). I replaced the 'ask who else knew' takeaway with a concrete comparison taken from the body: the Indian text came more than two centuries before Pythagoras. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 377,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2299,
+    "searches": 0,
+    "usd": 0.0506
+  }
+}

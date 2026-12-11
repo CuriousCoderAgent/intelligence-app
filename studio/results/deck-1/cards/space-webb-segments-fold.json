@@ -1,0 +1,60 @@
+{
+  "id": "space-webb-segments-fold",
+  "topic": "space",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Webb's primary mirror was folded for launch",
+    "body": "Webb's mirror was too wide to fit inside its rocket as a single piece. Three mirror segments on each side were mounted on a folding wing. Both wings opened after launch.",
+    "takeaway": "The deployed mirror had to line up its separate pieces so they could bring light to the same focus.",
+    "source": "NASA Science, Webb's Mirrors and FAQs",
+    "visual": "gold mirror segments opening on the wing of a space telescope"
+  },
+  "after": {
+    "title": "Webb's 6.5-metre mirror flew into space folded like a drop-leaf table",
+    "body": "Webb's primary mirror is 6.5 metres across, built from 18 hexagonal segments, and too wide to fit inside its Ariane 5 rocket fully open. Three segments on each side sat on folding wings, which opened after launch. Hubble's mirror is 2.4 metres.",
+    "takeaway": "Once unfolded, the 18 separate pieces had to be lined up so their light met at one focus, letting them act as a single mirror.",
+    "source": "NASA Science, Webb's Mirrors and FAQs; KU Leuven Institute of Astronomy",
+    "visual": "A golden honeycomb mirror of hexagons in the centre, its two side wings swinging open like the leaves of a table, against black space, lit from the left by a distant sun"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why was the Webb telescope's primary mirror folded?",
+    "options": [
+      "It was too wide to fit in its rocket fully open",
+      "To shield it from sunlight during launch",
+      "To let engineers swap segments in orbit"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the mirror's 6.5-metre width, its 18 hexagonal segments, the Ariane 5 rocket and a Hubble comparison, so the fold is something a reader can picture. The title now states the surprise rather than a label, and the takeaway names the concrete problem the fold created.",
+  "evidence": [
+    {
+      "claim": "Webb's primary mirror is 6.5 metres across and too wide to fit inside its Ariane 5 rocket fully open",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/svs/galleries/james-webb-space-telescope/",
+      "quote": "Both the mirror and sunshade are too large to fit onto the Ariane 5 rocket fully open"
+    },
+    {
+      "claim": "The mirror is built from 18 hexagonal segments",
+      "source": "KU Leuven Institute of Astronomy",
+      "url": "https://fys.kuleuven.be/ster/instruments/james-webb-space-telescope-miri",
+      "quote": "6.5-metre primary mirror, made up of 18 hexagonal segments"
+    },
+    {
+      "claim": "Hubble's mirror is 2.4 metres",
+      "source": "KU Leuven Institute of Astronomy",
+      "url": "https://fys.kuleuven.be/ster/instruments/james-webb-space-telescope-miri",
+      "quote": "the Hubble telescope, which 'only' has a mirror of 2.4 metre"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 299,
+    "cacheWrite": 3418,
+    "cacheRead": 34354,
+    "output": 3181,
+    "searches": 1,
+    "usd": 0.1056
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sci-single-photon-vision",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The human eye can detect a single particle of light",
+    "body": "In a 2016 experiment, volunteers sat in total darkness while a device sent exactly one photon into their eye on some trials. They judged whether one had arrived correctly more often than chance, and did better when another photon had come shortly before.",
+    "takeaway": "After about 40 minutes in the dark, your eyes approach the limit that physics allows.",
+    "source": "Tinsley et al., Nature Communications (2016)",
+    "visual": "a close view of a human eye in darkness with one tiny point of light travelling toward the pupil"
+  },
+  "after": {
+    "title": "Volunteers sensed a single particle of light, but only just",
+    "body": "In a 2016 experiment, volunteers in total darkness were sent one photon, the smallest unit of light, at either an early or a late moment and asked which. They chose right 51.6 per cent of the time, against 50 per cent for guessing, and 60 per cent when they felt confident.",
+    "takeaway": "Rod cells were known to respond to one photon. This still-debated result is the best evidence so far that the signal can reach awareness.",
+    "source": "Tinsley et al., Nature Communications (2016); critique on arXiv (2017)",
+    "visual": "a dark room with a lone seated figure in silhouette, one tiny bright point of light crossing the black space toward their open eye, faint glow at the pupil"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2016 single-photon experiment, how often did volunteers pick the right moment overall?",
+    "options": [
+      "About 51.6 per cent of the time",
+      "About 90 per cent of the time",
+      "About 25 per cent of the time"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said single-photon vision was settled, but the effect was tiny (51.6 per cent against 50 per cent chance) and has been disputed. I corrected the task description, added the verified numbers, and replaced the takeaway's unverifiable 40-minute claim with the scientific context of the debate.",
+  "evidence": [
+    {
+      "claim": "Volunteers chose right 51.6 per cent of the time, slightly above chance",
+      "source": "National University of Singapore, Society of Physics Students blog, summarising Tinsley et al. 2016",
+      "url": "https://sps.nus.edu.sg/blog/2022/08/08/single-photon-detection-limits-of-the-human-eye/",
+      "quote": "Tinsley found that the participants managed to obtain the correct answer at a rate slightly above random chance (51.6%)"
+    },
+    {
+      "claim": "60 per cent correct when volunteers felt confident",
+      "source": "Vaziri Lab, Rockefeller University (authors' lab)",
+      "url": "https://vaziri.rockefeller.edu/direct-detection-of-a-single-photon-by-humans/",
+      "quote": "a higher probability of correct response and a more significant evidence for detection of single photons (0.60 ± 0.03 (p = 0.0010))"
+    },
+    {
+      "claim": "Photons were sent at an early or a late moment and volunteers judged which",
+      "source": "Correspondence: Still no evidence for single photon detection by humans, arXiv 1707.09341",
+      "url": "https://arxiv.org/abs/1707.09341",
+      "quote": "single photons which were sent to an observer at either an early or late time, Tinsley and Molodtsov et al. (2016) had observers judge when the photon was seen"
+    },
+    {
+      "claim": "Rod cells were known to respond to one photon; the question was whether the signal reaches perception",
+      "source": "arXiv 1707.09341",
+      "url": "https://arxiv.org/abs/1707.09341",
+      "quote": "The rod photoreceptors in the retina are known to be sensitive to single photons, but it has long been debated whether these single-photon signals propagate"
+    },
+    {
+      "claim": "The result is still debated but is the best evidence so far",
+      "source": "arXiv 1707.09341",
+      "url": "https://arxiv.org/abs/1707.09341",
+      "quote": "consider the Tinsley et al. study to be the best evidence for single-photon vision so far"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 6892,
+    "cacheRead": 71591,
+    "output": 4869,
+    "searches": 2,
+    "usd": 0.1818
+  }
+}

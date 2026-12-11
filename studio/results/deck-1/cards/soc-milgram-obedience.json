@@ -1,0 +1,41 @@
+{
+  "id": "soc-milgram-obedience",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Two thirds of people obeyed orders to give a severe shock",
+    "body": "In Stanley Milgram's 1961 experiment, volunteers were told to shock a stranger for each wrong answer. The shocks were fake but they did not know it. In the main version 26 of 40 went to the maximum 450 volts. When two fellow participants refused, only 4 of 40 did.",
+    "takeaway": "Obedience was strong, but seeing others refuse was enough to free most people to refuse too.",
+    "source": "Stanley Milgram, Obedience to Authority (1974)",
+    "visual": "a 1960s laboratory desk with a large panel of switches, a hesitant hand hovering over it and a man in a grey coat standing behind"
+  },
+  "after": {
+    "title": "Two peers refusing cut full obedience in Milgram's study from 26 of 40 to 4",
+    "body": "In Stanley Milgram's 1961 experiment, volunteers were told to shock a stranger for each wrong answer. The shocks were fake but they did not know it. In the main version 26 of 40 went to the maximum 450 volts. When two fellow participants refused, only 4 of 40 did.",
+    "takeaway": "The orders and the experimenter stayed the same; what broke their hold was watching someone else say no.",
+    "source": "Stanley Milgram, Obedience to Authority (1974)",
+    "visual": "a 1960s laboratory shock panel at the centre, two figures in shirtsleeves walking away from it, a third person lifting a hand off the switches, a man in a grey coat behind, window light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In Milgram's study, how many of 40 volunteers went to the maximum shock after two peers refused?",
+    "options": [
+      "4",
+      "26",
+      "20"
+    ],
+    "answer": 0
+  },
+  "changes": "I moved the title onto the card's real surprise, the drop from 26 to 4. The old title rounded 65 per cent up to two thirds and could be read as saying real shocks were given. I also rewrote the takeaway so it no longer repeats the body, and redrew the visual around the moment people refuse. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 366,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 3372,
+    "searches": 0,
+    "usd": 0.072
+  }
+}

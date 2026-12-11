@@ -1,0 +1,60 @@
+{
+  "id": "econ-potosi-water-powered-silver",
+  "topic": "econ",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Potosi's silver industry depended on artificial lakes",
+    "body": "In the 16th century, Potosi in what is now Bolivia was a major industrial centre. Aqueducts carried water from artificial lakes to hydraulic mills that processed silver ore from Cerro Rico.",
+    "takeaway": "A valuable deposit is only one part of a mining economy. Processing it requires its own supply of power.",
+    "source": "UNESCO World Heritage Centre, City of Potosi (1987)",
+    "visual": "an old stone mill and aqueduct below the slopes of Cerro Rico"
+  },
+  "after": {
+    "title": "Potosi's silver boom ran on water from man-made lakes",
+    "body": "UNESCO says 16th-century Potosi, in what is now Bolivia, was considered the biggest industrial complex in the world. Silver ore from the Cerro Rico mountain was processed in a series of water-powered mills, fed by aqueducts from the artificial Kari-Kari lakes.",
+    "takeaway": "The World Heritage listing protects the lakes and aqueducts too, alongside the mountain, the colonial mint and the Church of San Lorenzo.",
+    "source": "UNESCO World Heritage Centre, City of Potosi (1987)",
+    "visual": "a stone aqueduct carrying water from a still blue mountain lake down to a turning wooden waterwheel mill, the red cone of Cerro Rico behind, morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What powered the mills that processed Potosi's silver ore in the 16th century?",
+    "options": [
+      "Water from artificial lakes",
+      "Steam engines burning coal",
+      "Windmills on the mountain ridge"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title and takeaway, and expanded the body with UNESCO's description of Potosi as the biggest industrial complex in the world in the 16th century, plus the Kari-Kari lakes. The UNESCO text was checked through a page that reproduces it, so it is worth confirming against UNESCO's own page.",
+  "evidence": [
+    {
+      "claim": "UNESCO says 16th-century Potosi was considered the biggest industrial complex in the world, relying on a series of hydraulic mills",
+      "source": "UNESCO World Heritage listing text for City of Potosi, as reproduced on a third-party page",
+      "url": "https://stampsunescoheritage.pagesperso-orange.fr/images%20bolivie%20potosi.htm",
+      "quote": "Considered, in the 16th century, to be the biggest industrial complex in the world"
+    },
+    {
+      "claim": "The artificial lakes are the Kari-Kari lakes",
+      "source": "UNESCO World Heritage listing text (French), as reproduced on a third-party page",
+      "url": "https://stampsunescoheritage.pagesperso-orange.fr/images%20bolivie%20potosi.htm",
+      "quote": "les lagunes artificielles de Kari-Kari"
+    },
+    {
+      "claim": "The listed site includes the aqueducts and artificial lakes, the colonial mint (Casa de la Moneda) and the Church of San Lorenzo",
+      "source": "UNESCO World Heritage listing text for City of Potosi, as reproduced on a third-party page",
+      "url": "https://stampsunescoheritage.pagesperso-orange.fr/images%20bolivie%20potosi.htm",
+      "quote": "aquaducts and artificial lakes, the colonial town with the Casa de la Moneda, the Church of San Lorenzo"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 2254,
+    "cacheRead": 24274,
+    "output": 3475,
+    "searches": 1,
+    "usd": 0.1018
+  }
+}

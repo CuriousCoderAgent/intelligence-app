@@ -1,0 +1,72 @@
+{
+  "id": "eng-singapore-water-reuse",
+  "topic": "eng",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Singapore made treated wastewater a national water source",
+    "body": "Singapore commissioned its first NEWater factories in 2003. At the plants, used water that has already been treated is purified further, including by forcing it through membranes in a process called reverse osmosis.",
+    "takeaway": "Reusing water gives a dense city a source it can keep drawing on after water goes down the drain.",
+    "source": "PUB, Singapore's National Water Agency, NEWater Quality",
+    "visual": "rows of membrane tubes and pipes inside a Singapore water reclamation plant"
+  },
+  "after": {
+    "title": "Recycled used water can meet up to 40% of Singapore's water demand",
+    "body": "Singapore opened its first NEWater factories in 2003. They take used water that has already been treated and purify it again with fine membranes, reverse osmosis (forcing water through a membrane with tiny pores) and ultraviolet light. NEWater can now meet up to 40% of national demand; the plan is up to 55% by 2060.",
+    "takeaway": "Its biggest users are chip factories, which need water purer than drinking water. In dry spells, NEWater is also added to reservoirs.",
+    "source": "PUB, Singapore's National Water Agency, 2018 and 2024; Singapore Environment Ministry",
+    "visual": "a glass of clear water at the centre filling from a pipe that rises out of a street drain grate, rows of white membrane tubes behind it, cool daylight from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Up to what share of Singapore's water demand can recycled NEWater meet today?",
+    "options": [
+      "Up to 40%",
+      "Up to 5%",
+      "Up to 90%"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only explained the process, so I added the share of national demand NEWater can meet now and the 2060 target, both checked against PUB. The new takeaway says chip factories are its biggest users and that it is added to reservoirs in dry spells. The title now leads with the number.",
+  "evidence": [
+    {
+      "claim": "NEWater can now meet up to 40% of national demand; the plan is up to 55% by 2060.",
+      "source": "PUB press release, R&D blueprint (2018), National Archives of Singapore",
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20180704002/Press%20Release_PUB%20RD%20blueprint.pdf",
+      "quote": "NEWater currently makes up to 40% of water demand and will meet up to 55% of future demand in 2060"
+    },
+    {
+      "claim": "Purified with fine membranes, reverse osmosis and ultraviolet light",
+      "source": "Singapore Ministry of Sustainability and the Environment",
+      "url": "https://www.mse.gov.sg/policies/water/",
+      "quote": "produced through a 3-step treatment process (microfiltration, reverse osmosis, disinfection) using advanced membrane technologies"
+    },
+    {
+      "claim": "Reverse osmosis forces water through a membrane with tiny pores",
+      "source": "Water360 case study reproducing PUB's NEWater process description",
+      "url": "https://water360.com.au/case-study/singapore-pubnewater/",
+      "quote": "a semi-permeable membrane with very small pores is used"
+    },
+    {
+      "claim": "Its biggest users are chip factories, which need water purer than drinking water.",
+      "source": "Singapore Ministry of Sustainability and the Environment",
+      "url": "https://www.mse.gov.sg/policies/water/",
+      "quote": "The biggest users of NEWater are wafer fabrication plants, which require water quality that is even more stringent than water for drinking."
+    },
+    {
+      "claim": "In dry spells, NEWater is also added to reservoirs.",
+      "source": "Singapore Ministry of Sustainability and the Environment",
+      "url": "https://www.mse.gov.sg/policies/water/",
+      "quote": "During dry periods, NEWater is added to our reservoirs"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 319,
+    "cacheWrite": 7657,
+    "cacheRead": 38689,
+    "output": 3661,
+    "searches": 2,
+    "usd": 0.1483
+  }
+}

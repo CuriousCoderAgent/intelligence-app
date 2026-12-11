@@ -1,0 +1,41 @@
+{
+  "id": "geo-indonesia-islands",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Indonesia has more than 17,000 islands",
+    "body": "The country stretches about 5,100 km from west to east, wider than the continental United States. Only around 6,000 of its islands are inhabited, and more than half of its 280 million people live on just one of them, Java.",
+    "takeaway": "Java is about the size of England and is home to more people than Russia.",
+    "source": "Statistics Indonesia (BPS)",
+    "visual": "a chain of green volcanic islands curving across a turquoise sea into the distance, one of them densely lit with city lights"
+  },
+  "after": {
+    "title": "Indonesia has 17,000 islands, but more than half its people live on one",
+    "body": "The country stretches about 5,100 km from west to east, wider than the continental United States. Only around 6,000 of its islands are inhabited, and more than half of its 280 million people live on just one of them, Java.",
+    "takeaway": "Java is about the size of England and is home to more people than Russia.",
+    "source": "Statistics Indonesia (BPS)",
+    "visual": "a long scatter of small dark green islands across a night-time turquoise sea, with one larger central island glowing densely with warm city lights under a soft moon from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Roughly what share of Indonesia's people live on the single island of Java?",
+    "options": [
+      "More than half",
+      "About a tenth",
+      "About a quarter"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title only stated the island count, which many people already know. The new title adds the more striking contrast the body already contains: more than half the population lives on one island. Body, takeaway and source are unchanged, and the picture now shows that contrast. My web searches failed (search limit reached), so nothing new was added.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 306,
+    "cacheWrite": 1164,
+    "cacheRead": 15602,
+    "output": 1954,
+    "searches": 0,
+    "usd": 0.0524
+  }
+}

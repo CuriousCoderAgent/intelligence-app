@@ -1,0 +1,66 @@
+{
+  "id": "pol-finland-women-mps",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The world's first women members of parliament were elected in Finland",
+    "body": "In 1906 Finland gave all adult women both the right to vote and the right to stand for election. In the election of 1907, 19 women won seats in its 200-member parliament. No country had elected a woman to a national legislature before.",
+    "takeaway": "The right to vote and the right to be elected often arrived decades apart. Finland granted both at once.",
+    "source": "Parliament of Finland",
+    "visual": "a group of women in early 1900s dress walking up the steps of a grand northern parliament building in winter light"
+  },
+  "after": {
+    "title": "In 1907 Finland elected 19 women to parliament, the first anywhere",
+    "body": "In 1906 Finland gave every citizen over 24, women included, both the right to vote and the right to stand for election. In March 1907, 19 women won seats in its new 200-member parliament. No woman had been elected to a national parliament anywhere before.",
+    "takeaway": "Finland was not yet an independent country. It was still a grand duchy of the Russian Empire when these 19 women took their seats.",
+    "source": "Parliament of Finland; National Library of Finland; EBSCO Research Starters",
+    "visual": "a cluster of women in long early 1900s dresses standing together among rows of seated men in dark suits inside a tall parliament chamber, pale northern daylight from high windows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many women won seats in Finland's parliament in 1907, the world's first women MPs?",
+    "options": [
+      "19",
+      "2",
+      "100"
+    ],
+    "answer": 0
+  },
+  "changes": "I made the voting age precise (citizens over 24, not all adults) and changed 'no country' to 'anywhere', since Finland was not yet a sovereign country. I also gave the title its year and number, and swapped a takeaway that repeated the body for a checked fact: Finland was still part of the Russian Empire at the time.",
+  "evidence": [
+    {
+      "claim": "The 1906 reform gave the vote to citizens over the age of 24",
+      "source": "Parliament of Finland",
+      "url": "https://www.eduskunta.fi/en/parliament-and-its-activities/brief-history-of-parliament",
+      "quote": "The parliamentary reform brought with it universal suffrage for citizens over the age of 24."
+    },
+    {
+      "claim": "Women gained both the right to vote and the right to stand for parliament, and were the first in the world to be able to stand",
+      "source": "National Library of Finland, via Europeana Newspapers",
+      "url": "http://www.europeana-newspapers.eu/the-story-of-women-and-the-right-to-vote-in-finland/",
+      "quote": "first in the world to be granted the right to stand for parliament"
+    },
+    {
+      "claim": "In March 1907, 19 women were elected, the first women MPs in the world",
+      "source": "Parliament of Finland",
+      "url": "https://www.parliament.fi/en/parliament-and-its-activities/brief-history-of-parliament",
+      "quote": "The 19 women who were elected to Parliament in March 1907 were the first women MPs in the world."
+    },
+    {
+      "claim": "Finland was still a grand duchy of the Russian Empire when the first women were elected",
+      "source": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/womens-studies-and-feminism/finland-elects-its-first-female-members-parliament",
+      "quote": "was still a Grand Duchy of the Russian Empire at the time of the first election of women"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 4899,
+    "cacheRead": 34932,
+    "output": 3411,
+    "searches": 2,
+    "usd": 0.128
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "hist-terracotta-army",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Farmers digging a well found an army of 8,000 clay soldiers",
+    "body": "In March 1974 villagers near the Chinese city of Xi'an struck fragments of a clay figure. Archaeologists uncovered an army of about 8,000 life-size soldiers with horses and chariots, buried around 210 BCE to guard the first emperor of China, Qin Shi Huang. No two faces are alike.",
+    "takeaway": "The emperor's own tomb chamber nearby has still not been opened.",
+    "source": "UNESCO World Heritage Centre; Emperor Qin Shi Huang's Mausoleum Site Museum",
+    "visual": "long ranks of life-size clay warriors standing in earthen trenches, each face different, lit by shafts of light"
+  },
+  "after": {
+    "title": "Farmers digging a well hit a buried army of about 8,000 clay soldiers",
+    "body": "In March 1974 farmers digging a well near Xi'an, China, struck pieces of a clay figure. Below lay life-size soldiers, horses and chariots buried around 210 BCE to guard China's first emperor, Qin Shi Huang. The pits are thought to hold about 8,000 figures, most still unexcavated. Scans of 30 found no two ears alike.",
+    "takeaway": "The emperor's own tomb chamber nearby has still not been opened.",
+    "source": "Britannica; UNESCO World Heritage Centre; UCL and Mausoleum Site Museum study, J. Archaeol. Sci., 2014",
+    "visual": "a farmer's spade beside a narrow well shaft, at its bottom a clay soldier's head breaking through the earth, ranks of buried warriors fading into the soil beyond, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What were the farmers doing when they found the clay army in 1974?",
+    "options": [
+      "Digging a well",
+      "Building a road",
+      "Ploughing a rice field"
+    ],
+    "answer": 0
+  },
+  "changes": "The body said archaeologists had uncovered 8,000 soldiers. The figure is actually an estimate and most are still buried, so the body now says that. I also replaced the unchecked line 'No two faces are alike' with a 2014 study that found no two ears alike among 30 scanned warriors. In the title, 'found' became 'hit' because the farmers struck the edge of an army estimated at about 8,000. The takeaway and subject are unchanged.",
+  "evidence": [
+    {
+      "claim": "The pits are thought to hold about 8,000 figures, most still unexcavated.",
+      "source": "Wikipedia, Terracotta Army (citing Portal 2007)",
+      "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+      "quote": "Estimates from 2007 were that the three pits containing the Terracotta Army hold more than 8,000 soldiers ... the majority of which remain in situ."
+    },
+    {
+      "claim": "Scans of 30 found no two ears alike.",
+      "source": "Archaeology Magazine, reporting the UCL and Emperor Qin Shi Huang's Mausoleum Site Museum study",
+      "url": "https://archaeology.org/news/2014/11/17/141117-ears-terra-cotta-army/",
+      "quote": "Statistical analysis of the measurements of the 3-D ears shows that no two ears in the sample group were exactly the same."
+    },
+    {
+      "claim": "The 2014 study scanned 30 warriors' ears and was published in the Journal of Archaeological Science.",
+      "source": "UCL Terracotta Army project",
+      "url": "https://www.ucl.ac.uk/terracotta-army/news/2014/dec/terracotta-warriors-and-portrait-debate",
+      "quote": "we used a set of 30 ears as a case study"
+    },
+    {
+      "claim": "In March 1974 farmers digging a well struck the army.",
+      "source": "Encyclopaedia Britannica, Qin tomb",
+      "url": "https://www.britannica.com/place/Qin-tomb",
+      "quote": "found in March 1974 by farmers drilling a well"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 386,
+    "cacheWrite": 12745,
+    "cacheRead": 72175,
+    "output": 4526,
+    "searches": 3,
+    "usd": 0.2147
+  }
+}

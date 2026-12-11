@@ -1,0 +1,66 @@
+{
+  "id": "sci-purnululu-dark-bands",
+  "topic": "sci",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Microbes make dark stripes on Australia's sandstone towers",
+    "body": "The Bungle Bungle Range in Western Australia has beehive-shaped sandstone towers. Some of their distinctive dark bands are a crust of cyanobacteria, microbes that get energy from light.",
+    "takeaway": "From a distance, living cells can mark a rocky landscape as clearly as minerals do.",
+    "source": "UNESCO World Heritage Centre, Purnululu National Park (2003)",
+    "visual": "banded beehive-shaped sandstone towers at Purnululu"
+  },
+  "after": {
+    "title": "The dark stripes on Australia's Bungle Bungle towers are alive",
+    "body": "The beehive-shaped sandstone domes of the Bungle Bungle Range in Western Australia are striped grey and orange. The grey bands are a crust of cyanobacteria, microbes powered by light, growing on layers that hold moisture. The orange layers, made of oxidised iron, dry out too quickly for them.",
+    "takeaway": "The living bands are up to several metres wide but only a few millimetres thick, and they help protect the fragile sandstone.",
+    "source": "Australian Government (DCCEEW); WA Dept of Biodiversity, Conservation and Attractions; UNESCO",
+    "visual": "One beehive-shaped sandstone dome in the centre, wrapped in alternating orange and dark grey horizontal stripes, a cutaway showing a paper-thin grey living crust on the rock, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why do the grey bands on the Bungle Bungle domes grow only on certain layers of sandstone?",
+    "options": [
+      "Those layers hold moisture",
+      "Those layers get the most sun",
+      "Those layers are rich in iron"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title leads with the fact that the stripes are alive. The body now explains why the colours alternate (moist layers versus fast-drying iron layers). The takeaway replaces an abstract line with two verified facts: the bands are only millimetres thick, and they help protect the towers.",
+  "evidence": [
+    {
+      "claim": "The grey bands are cyanobacteria growing on layers that hold moisture.",
+      "source": "Department of Biodiversity, Conservation and Attractions, Western Australia",
+      "url": "https://www.dbca.wa.gov.au/management/world-heritage-areas/purnululu-national-park-world-heritage-area",
+      "quote": "cyanobacteria, which grows on layers of sandstone where moisture accumulates"
+    },
+    {
+      "claim": "The orange layers are oxidised iron and dry out too quickly for the cyanobacteria.",
+      "source": "Department of Biodiversity, Conservation and Attractions, Western Australia",
+      "url": "https://www.dbca.wa.gov.au/management/world-heritage-areas/purnululu-national-park-world-heritage-area",
+      "quote": "The orange bands are oxidised iron compounds that have dried out too quickly for the cyanobacteria to grow."
+    },
+    {
+      "claim": "The bands are up to several metres wide but only a few millimetres thick.",
+      "source": "Australian Government, DCCEEW",
+      "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/purnululu",
+      "quote": "The cyanobacterial bands are up to several metres wide, yet only a few millimetres thick."
+    },
+    {
+      "claim": "The bands help protect the fragile sandstone.",
+      "source": "Australian Government, DCCEEW",
+      "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/purnululu",
+      "quote": "The crusts help stabilise and protect the ancient and fragile sandstone towers."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 5826,
+    "cacheRead": 46456,
+    "output": 3534,
+    "searches": 2,
+    "usd": 0.1397
+  }
+}

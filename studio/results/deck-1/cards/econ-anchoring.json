@@ -1,0 +1,72 @@
+{
+  "id": "econ-anchoring",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A random number can change what you think something is worth",
+    "body": "In a 1974 experiment a rigged wheel of fortune stopped at 10 or at 65. People were then asked what share of African countries belonged to the United Nations. Those who saw 10 guessed 25% on average. Those who saw 65 guessed 45%.",
+    "takeaway": "The first number mentioned in a negotiation pulls everything after it. Be careful who sets it.",
+    "source": "Tversky & Kahneman, Science (1974)",
+    "visual": "a heavy ship's anchor resting on the seabed with a small boat above it tugged off course by the chain"
+  },
+  "after": {
+    "title": "A random-looking spin of a wheel moved people's guesses by 20 points",
+    "body": "In a 1974 experiment a rigged wheel of fortune stopped at 10 or at 65. People were then asked what share of African countries belonged to the United Nations. Those who saw 10 gave a median guess of 25%. Those who saw 65 gave a median guess of 45%.",
+    "takeaway": "Experienced German judges did the same in 2006: after rolling dice rigged to land high, they proposed shoplifting sentences of about 8 months, not 5.",
+    "source": "Tversky & Kahneman, Science (1974); Englich, Mussweiler & Strack (2006)",
+    "visual": "a carnival wheel of fortune in the centre lit by a single overhead spotlight, a taut rope from its pointer tugging a seated person's thought bubble sideways, dark plain background"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 1974 wheel experiment, what median guess did people give after the wheel stopped at 65?",
+    "options": [
+      "45%",
+      "25%",
+      "65%"
+    ],
+    "answer": 0
+  },
+  "changes": "The paper reports medians, not averages, so I fixed that one word in the body. The old title implied the study was about value when it was about a percentage estimate, so the new title states what happened. The old takeaway gave negotiation advice the study does not support, so I replaced it with a checked second finding about judges and dice.",
+  "evidence": [
+    {
+      "claim": "The figures 25% and 45% were median guesses, not averages",
+      "source": "UCD Behavioural Science and Policy course notes summarising Tversky and Kahneman (1974)",
+      "url": "https://bsp.ucd.ie/wp-content/uploads/2019/11/3.pdf",
+      "quote": "median estimates of the percentage of African countries in the United Nations were for 25% and 45% for groups that received 10 and 65"
+    },
+    {
+      "claim": "Experienced German judges rolled dice rigged to land high or low before proposing a sentence for shoplifting",
+      "source": "Communications of the ACM, describing Englich, Mussweiler and Strack (2006)",
+      "url": "https://cacm.acm.org/practice/the-effects-of-mixing-machine-learning-and-human-judgment/",
+      "quote": "The researchers rigged the dice so they would land on a low number (low anchor) for half of the participants and a high number"
+    },
+    {
+      "claim": "Judges who rolled high proposed about 8 months, those who rolled low about 5",
+      "source": "Communications of the ACM, describing Englich, Mussweiler and Strack (2006)",
+      "url": "https://cacm.acm.org/practice/the-effects-of-mixing-machine-learning-and-human-judgment/",
+      "quote": "an average sentence of five months, whereas the judges who rolled a high number provided an average sentence of eight months"
+    },
+    {
+      "claim": "The exact means were 5.28 and 7.81 months, so 'about 8 months, not 5' is fair",
+      "source": "ResearchGate page for Englich, Mussweiler and Strack (2006)",
+      "url": "https://www.researchgate.net/publication/7389517_Playing_Dice_With_Criminal_Sentences_The_Influence_of_Irrelevant_Anchors_on_Experts'_Judicial_Decision_Making",
+      "quote": "where mean sentences increased from 5.28 to 7.81 months"
+    },
+    {
+      "claim": "The judges in the 2006 study were experienced German criminal judges",
+      "source": "Yu-kai Chou, summary of Englich, Mussweiler and Strack (2006)",
+      "url": "https://yukaichou.com/behavioral-analysis/anchoring-adjustment-heuristic-decision-design/",
+      "quote": "experienced German criminal judges recommending sentences that tracked dice they had rolled themselves"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 7766,
+    "cacheRead": 39465,
+    "output": 4747,
+    "searches": 3,
+    "usd": 0.1809
+  }
+}

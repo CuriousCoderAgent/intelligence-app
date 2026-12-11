@@ -1,0 +1,41 @@
+{
+  "id": "eng-lhc-colder-than-space",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The Large Hadron Collider is colder than outer space",
+    "body": "The 27 km ring near Geneva steers protons with more than 1,200 superconducting magnets. They only work when chilled by liquid helium to 1.9 degrees above absolute zero. Deep space is 2.7 degrees above it.",
+    "takeaway": "Inside the same machine, collisions briefly create temperatures over 100,000 times hotter than the Sun's core.",
+    "source": "CERN",
+    "visual": "a long curving underground tunnel lined with a blue cylindrical machine receding into the distance, frost on its pipes"
+  },
+  "after": {
+    "title": "The Large Hadron Collider is colder than outer space",
+    "body": "The 27 km ring near Geneva steers protons with more than 1,200 superconducting magnets. They only work when chilled by liquid helium to 1.9 degrees above absolute zero. Deep space is 2.7 degrees above it.",
+    "takeaway": "Inside the same machine, collisions briefly create temperatures over 100,000 times hotter than the Sun's core.",
+    "source": "CERN",
+    "visual": "a cutaway of one blue cylindrical magnet in a dim underground tunnel, its inner core glazed pale icy blue, a tiny white-hot starburst glowing at its centre and lighting the tunnel walls"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "How cold are the Large Hadron Collider's magnets kept?",
+    "options": [
+      "1.9 degrees above absolute zero",
+      "2.7 degrees above absolute zero",
+      "Minus 100 degrees Celsius"
+    ],
+    "answer": 0
+  },
+  "changes": "The text was already strong and is unchanged. I only rewrote the visual: the old brief asked for frost, but the magnets are vacuum-insulated and never frost over, and the new picture shows deep cold and intense heat in one machine. I couldn't check the figures with a web search this time; they match CERN's published numbers as I know them.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 1729,
+    "cacheRead": 24772,
+    "output": 2272,
+    "searches": 2,
+    "usd": 0.0853
+  }
+}

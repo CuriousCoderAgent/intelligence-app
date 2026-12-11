@@ -1,0 +1,41 @@
+{
+  "id": "econ-cost-of-light",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Light is about 3,000 times cheaper than it was in 1800",
+    "body": "Two economists traced the cost of lighting in Britain across seven centuries, from tallow candles through gas and paraffin lamps to electric bulbs. By 2000 a given amount of light cost roughly one three-thousandth of what it had in 1800, after allowing for inflation.",
+    "takeaway": "Reading after dark was once a luxury. Some of the largest gains in living standards never show up as a pay rise.",
+    "source": "Fouquet & Pearson, The Energy Journal (2006)",
+    "visual": "a single candle on a dark table in the foreground and a brilliantly lit modern city at night through the window behind"
+  },
+  "after": {
+    "title": "Light in Britain got about 3,000 times cheaper between 1800 and 2000",
+    "body": "Two economists traced the cost of lighting in Britain across seven centuries, from tallow candles through gas and paraffin lamps to electric bulbs. By 2000 a given amount of light cost roughly one three-thousandth of what it had in 1800, after allowing for inflation.",
+    "takeaway": "Reading after dark was once a luxury. Some of the largest gains in living standards never show up as a pay rise.",
+    "source": "Fouquet & Pearson, The Energy Journal (2006)",
+    "visual": "a single guttering candle on a dark wooden table in the foreground, its small warm glow lighting only the tabletop, and a brilliantly lit modern city at night filling the window behind"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Between 1800 and 2000, roughly how much cheaper did light become in Britain?",
+    "options": [
+      "About 3,000 times cheaper",
+      "About 30 times cheaper",
+      "About 300,000 times cheaper"
+    ],
+    "answer": 0
+  },
+  "changes": "Added 'in Britain' and the 1800 to 2000 time span to the title so it matches what the study measured and doesn't read as a worldwide claim that is still true today. Body, takeaway and source checked against the paper's abstract and left unchanged. If you want a stronger takeaway, the same abstract says per person use of light rose 6,500 times; adding that would make this a deepened card.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 11499,
+    "cacheRead": 35253,
+    "output": 2880,
+    "searches": 3,
+    "usd": 0.1606
+  }
+}

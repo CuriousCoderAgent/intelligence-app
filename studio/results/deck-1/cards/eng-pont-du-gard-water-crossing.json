@@ -1,0 +1,66 @@
+{
+  "id": "eng-pont-du-gard-water-crossing",
+  "topic": "eng",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "A 50 km Roman aqueduct crossed a river on three tiers of arches",
+    "body": "The Pont du Gard in southern France stands about 48 metres high. Its stacked arches carried the water channel across the Gardon as part of a roughly 50 km route supplying Roman Nimes.",
+    "takeaway": "Keeping the channel above the valley let water continue along its carefully graded path by gravity.",
+    "source": "UNESCO World Heritage Centre, Pont du Gard",
+    "visual": "three tiers of stone arches spanning a wide river valley"
+  },
+  "after": {
+    "title": "The Pont du Gard's aqueduct fell only about 12 metres in 50 km",
+    "body": "The Pont du Gard in southern France stands about 48 metres high and carried a Roman water channel across the Gardon on three tiers of arches. The 50 km aqueduct to Nimes fell on average only 25 cm per kilometre, about 12 metres in all, one of the gentlest slopes built at the time.",
+    "takeaway": "That slight slope still carried 30,000 to 40,000 cubic metres of water a day to Nimes, by gravity alone.",
+    "source": "Pont du Gard official site; France.fr; UNESCO World Heritage Centre, Pont du Gard",
+    "visual": "A three-tier stone arch bridge over a green river, a thin ribbon of water running almost perfectly level along its top towards far hills, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how far did the Pont du Gard's aqueduct fall over its whole 50 km route?",
+    "options": [
+      "About 12 metres",
+      "About 120 metres",
+      "About 480 metres"
+    ],
+    "answer": 0
+  },
+  "changes": "The title only described the bridge. I made it about the aqueduct's tiny slope, about 12 metres of fall over 50 km, which explains why the bridge had to be so tall. I added the verified slope to the body, gave the takeaway the daily water volume, and changed the visual to show how level the channel is.",
+  "evidence": [
+    {
+      "claim": "The 50 km aqueduct to Nimes fell on average only 25 cm per kilometre, one of the gentlest slopes built at the time.",
+      "source": "Pont du Gard official site (Site du Pont du Gard)",
+      "url": "https://pontdugard.fr/en/discover/history",
+      "quote": "With an average gradient of 25 cm per kilometre, one of the lowest ever achieved at the time"
+    },
+    {
+      "claim": "About 12 metres of fall in all over 50 km.",
+      "source": "France.fr, official site of the French tourist board",
+      "url": "https://www.france.fr/en/article/pont-gard-0/",
+      "quote": "its average slope is only 12m over a course 50km long"
+    },
+    {
+      "claim": "It carried 30,000 to 40,000 cubic metres of water a day to Nimes by gravity.",
+      "source": "Pont du Gard official site (Site du Pont du Gard)",
+      "url": "https://pontdugard.fr/en/discover/history",
+      "quote": "the aqueduct carried 30,000 to 40,000 m3 of running water per day by gravity from a spring in Uzès"
+    },
+    {
+      "claim": "The slope was an average and varied along the route, which is why the card says 'on average'.",
+      "source": "romanaqueducts.info, Nimes aqueduct survey",
+      "url": "http://www.romanaqueducts.info/aquasite/nimes1/index.html",
+      "quote": "with a maximum of 45 cm/km near the source and near Nîmes, and only 8 cm/km in the long central section"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 8755,
+    "cacheRead": 49367,
+    "output": 3866,
+    "searches": 3,
+    "usd": 0.1721
+  }
+}

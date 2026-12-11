@@ -1,0 +1,60 @@
+{
+  "id": "self-mental-rotation-angle",
+  "topic": "self",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A larger turn took longer to picture in a mental rotation test",
+    "body": "In a 1971 experiment, people judged whether drawings showed the same three-dimensional shape from different angles. Responses typically took longer as the angle between the two views increased.",
+    "takeaway": "How long a task takes can reveal something about the mental work a person is doing unseen.",
+    "source": "Shepard and Metzler, Science (1971)",
+    "visual": "two matching angular block shapes shown at different orientations"
+  },
+  "after": {
+    "title": "In a 1971 test, people turned shapes in their minds at about 60 degrees a second",
+    "body": "In a 1971 experiment, people judged whether two drawings showed the same three-dimensional block shape from different angles. Response time rose in a strikingly straight line with the angle between the views, as if they turned one shape in their mind at roughly 60 degrees a second.",
+    "takeaway": "So a half-turn cost about 3 extra seconds: a stopwatch could time an imagined movement that nobody else could see.",
+    "source": "Shepard and Metzler, Science (1971)",
+    "visual": "a plain unmarked stopwatch at centre whose face holds two identical angular block shapes, one tilted halfway round, joined by a soft curved motion trail, lit from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 1971 test, at about what speed did people seem to turn shapes in their minds?",
+    "options": [
+      "About 60 degrees a second",
+      "About 6 degrees a second",
+      "About 600 degrees a second"
+    ],
+    "answer": 0
+  },
+  "changes": "The old card only said bigger turns took longer. It now gives the paper's main finding: time rose in a straight line with the angle, at about 60 degrees a second. The title and takeaway are built on that number, with the qualifiers kept, and the source stays the same.",
+  "evidence": [
+    {
+      "claim": "Response time rose in a strikingly straight line with the angle between the views",
+      "source": "Shepard and Metzler, Science (1971), reprint hosted by Hope College",
+      "url": "https://facultypsy.hope.edu/psychlabs/exp/rotate/readings/ShepardMetzler_1971.pdf",
+      "quote": "reaction time is a strikingly linear function of the angular difference between the two three-dimensional objects"
+    },
+    {
+      "claim": "as if they turned one shape in their mind at roughly 60 degrees a second (and so a half-turn of 180 degrees cost about 3 extra seconds)",
+      "source": "Shepard and Metzler, Science (1971), reprint hosted by Hope College",
+      "url": "https://facultypsy.hope.edu/psychlabs/exp/rotate/readings/ShepardMetzler_1971.pdf",
+      "quote": "the average rate at which these particular objects can be thus \"rotated\" is roughly 60' per second"
+    },
+    {
+      "claim": "The rate was about 60 degrees per second",
+      "source": "Emory University, Psychology course page on mental rotation",
+      "url": "https://faculty.college.emory.edu/sites/wyttenbach/psycog/cogn/rotation/index.html",
+      "quote": "They found a rate of 60 degrees/s with very clean consistent data."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 299,
+    "cacheWrite": 6289,
+    "cacheRead": 71921,
+    "output": 3476,
+    "searches": 2,
+    "usd": 0.1509
+  }
+}

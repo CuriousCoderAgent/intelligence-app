@@ -1,0 +1,72 @@
+{
+  "id": "pol-un-council-abstention",
+  "topic": "pol",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "A permanent UN member can abstain without using its veto",
+    "body": "On a substantive UN Security Council vote, an abstention by a permanent member is not treated as a veto. A resolution can still pass if at least nine members vote in favour and no permanent member votes against.",
+    "takeaway": "The published voting record can show that a country let a measure pass without supporting it.",
+    "source": "United Nations Security Council, Voting System",
+    "visual": "empty chairs at a curved council table with one microphone unlit"
+  },
+  "after": {
+    "title": "Abstaining is not a UN veto, though the Charter's words suggest it is",
+    "body": "Article 27 of the UN Charter says substantive Security Council decisions need nine votes \"including the concurring votes of the permanent members\". Yet in practice since 1946, beginning with Soviet abstentions, an abstention by any of the five has not counted as a veto.",
+    "takeaway": "The International Court of Justice upheld this in 1971, on a resolution about Namibia that passed while two permanent members abstained.",
+    "source": "UN Charter, Article 27; UN Security Council; International Court of Justice, Namibia opinion, 1971",
+    "visual": "a curved council table seen from above with four hands raising green cards and one hand resting flat beside its card, a gavel mid-strike in the centre, light falling from a tall window behind"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What happens when a permanent UN Security Council member abstains on a substantive vote?",
+    "options": [
+      "It does not count as a veto",
+      "It counts as a veto",
+      "The vote is postponed"
+    ],
+    "answer": 0
+  },
+  "changes": "The card kept its central fact. I added the twist that makes it worth repeating: the Charter's literal wording requires permanent members' concurring votes, yet since 1946 an abstention has not counted as a veto, and the International Court of Justice upheld this in 1971. The old takeaway was abstract and has been replaced by that ruling.",
+  "evidence": [
+    {
+      "claim": "Article 27 requires nine votes \"including the concurring votes of the permanent members\"",
+      "source": "United Nations Security Council, Voting System",
+      "url": "https://main.un.org/securitycouncil/en/content/voting-system",
+      "quote": "an affirmative vote of nine members including the concurring votes of the permanent members"
+    },
+    {
+      "claim": "A permanent member's abstention is not a veto",
+      "source": "United Nations Security Council, Voting System",
+      "url": "https://main.un.org/securitycouncil/en/content/voting-system",
+      "quote": "does not wish to cast a veto, it may choose to abstain, thus allowing the resolution to be adopted"
+    },
+    {
+      "claim": "The practice dates from 1946, beginning with Soviet abstentions",
+      "source": "United Nations, record of General Assembly committee A/AC.24/SR.44",
+      "url": "https://digitallibrary.un.org/nanna/record/1641408/files/A_AC-24_SR-44-EN.pdf",
+      "quote": "the USSR delegation at the Security Council meeting of 29 April 1946 when it had given very similar reasons for its own abstention"
+    },
+    {
+      "claim": "The International Court of Justice upheld the practice in 1971",
+      "source": "International Court of Justice, Namibia Advisory Opinion, 21 June 1971 (via Refworld)",
+      "url": "https://www.refworld.org/jurisprudence/caselaw/icj/1971/en/15371",
+      "quote": "voluntary abstention of a permanent member has consistently been interpreted as not constituting a bar to the adoption of resolutions"
+    },
+    {
+      "claim": "The Namibia resolution passed while two permanent members abstained",
+      "source": "International Court of Justice, Reports 1971, Namibia Advisory Opinion",
+      "url": "https://www.icj-cij.org/public/files/case-related/53/053-19710621-ADV-01-00-BI.pdf",
+      "quote": "in the voting on the resolution two permanent members of the Security Council abstained"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 296,
+    "cacheWrite": 9866,
+    "cacheRead": 64755,
+    "output": 4414,
+    "searches": 3,
+    "usd": 0.1947
+  }
+}

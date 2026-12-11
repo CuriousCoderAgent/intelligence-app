@@ -1,0 +1,41 @@
+{
+  "id": "eng-great-zimbabwe-dry-stone",
+  "topic": "eng",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "A 10-metre wall at Great Zimbabwe stands without mortar",
+    "body": "At Great Zimbabwe, a city built by ancestors of the Shona, the Great Enclosure has an outer wall about 10 metres high and up to 5 metres thick. Builders laid its granite blocks in courses without mortar to bind them.",
+    "takeaway": "The wall itself preserves evidence of how southern African builders shaped and stacked stone centuries ago.",
+    "source": "Smithsonian Institution, Great Enclosure archive and The Metropolitan Museum of Art, Great Zimbabwe",
+    "visual": "the curved outer wall of the Great Enclosure at Great Zimbabwe with shallow light catching the granite courses"
+  },
+  "after": {
+    "title": "A 10-metre wall at Great Zimbabwe stands without mortar",
+    "body": "At Great Zimbabwe, a city built by ancestors of the Shona, the Great Enclosure has an outer wall about 10 metres high and up to 5 metres thick. Builders laid its granite blocks in courses without mortar to bind them.",
+    "takeaway": "Nothing glues the blocks together: the wall stays up through the weight of its granite and how closely each course is fitted.",
+    "source": "Smithsonian Institution, Great Enclosure archive and The Metropolitan Museum of Art, Great Zimbabwe",
+    "visual": "A towering curved wall of neatly stacked grey granite blocks with clean empty seams between them, a tiny figure at its base for scale, low morning sun from the left raking across the courses"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How was the outer wall of Great Zimbabwe's Great Enclosure built?",
+    "options": [
+      "Granite blocks laid without mortar",
+      "Fired bricks set in lime mortar",
+      "Rammed earth faced with stone"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title, body and source unchanged and replaced the abstract takeaway with what the body implies: only weight and close fitting hold the wall up. The visual now shows the mortarless seams and the wall's scale. Web search was unavailable, so I added no new facts.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 384,
+    "cacheWrite": 1522,
+    "cacheRead": 24417,
+    "output": 2433,
+    "searches": 1,
+    "usd": 0.0776
+  }
+}

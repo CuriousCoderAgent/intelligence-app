@@ -1,0 +1,41 @@
+{
+  "id": "math-efron-dice-cycle",
+  "topic": "math",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Four dice can each be favoured against one of the others",
+    "body": "Bradley Efron's four dice have different sets of numbers on their faces. The first beats the second two-thirds of the time, and the same odds apply from the second to the third, the third to the fourth and the fourth back to the first.",
+    "takeaway": "The best die to choose depends on the one your opponent chooses.",
+    "source": "Wolfram MathWorld, Efron's Dice",
+    "visual": "four different-coloured dice arranged in a loose circle"
+  },
+  "after": {
+    "title": "Four dice where each usually beats the next, and the last beats the first",
+    "body": "Bradley Efron's four dice have different sets of numbers on their faces. The first beats the second two-thirds of the time, and the same odds apply from the second to the third, the third to the fourth and the fourth back to the first.",
+    "takeaway": "Whoever picks second can always choose a die that wins two-thirds of the time.",
+    "source": "Wolfram MathWorld, Efron's Dice",
+    "visual": "Four dice in four colours set in a ring on green felt, each one tipping into the next clockwise so the last knocks the first, closing the loop, lit by a single lamp from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How often does each of Efron's four dice beat the next one in the loop?",
+    "options": [
+      "Two-thirds of the time",
+      "Half of the time",
+      "Every single roll"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title to state the surprise, a loop with no best die. Changed the takeaway to a consequence of the loop instead of a restatement. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 294,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1727,
+    "searches": 0,
+    "usd": 0.0388
+  }
+}

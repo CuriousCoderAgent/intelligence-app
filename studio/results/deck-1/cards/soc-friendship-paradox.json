@@ -1,0 +1,66 @@
+{
+  "id": "soc-friendship-paradox",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Your friends probably have more friends than you do",
+    "body": "A sociologist proved in 1991 that this is true for most people in any social network. Popular people appear in many friend lists, so they are over-counted when you look at your own. A 2011 study of Facebook found the average user had 190 friends, while their friends averaged 635.",
+    "takeaway": "The people you compare yourself with are not a fair sample. Feeling less popular than your friends is built into the maths.",
+    "source": "Scott Feld, American Journal of Sociology (1991); Ugander et al. (2011)",
+    "visual": "a person looking at a web of connected figures in which a few brightly lit figures have far more links than all the rest"
+  },
+  "after": {
+    "title": "Your friends probably have more friends than you do",
+    "body": "In 1991 the sociologist Scott Feld proved that wherever friend counts vary, friends average more friends than people do, because the popular appear on many lists. On Facebook in 2011, users averaged 190 friends and their friends 635; 92.7 per cent had fewer friends than their friends' average.",
+    "takeaway": "Even against the middle friend rather than the average, about 84 per cent of Facebook users found most of their friends had more friends.",
+    "source": "Scott Feld, American Journal of Sociology (1991); Ugander et al., Facebook social graph study (2011)",
+    "visual": "a small dim figure at the edge of a flat vector web of figures, every line from it running to brightly lit figures who each sprout dozens of links, light falling from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In a 2011 Facebook study, what share of users had fewer friends than their friends' average?",
+    "options": [
+      "About 93 per cent",
+      "About 50 per cent",
+      "About 20 per cent"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body said Feld proved the effect holds for most people in any network. In fact he proved it for averages, so I corrected that and added the measured Facebook figure of 92.7 per cent. The takeaway now gives a second finding, about the middle friend, which shows a few very popular friends are not the whole explanation.",
+  "evidence": [
+    {
+      "claim": "Feld proved that the average number of friends that friends have exceeds the average number of friends people have, wherever friend counts vary",
+      "source": "Friends You Can Count On (course reading, McGill biostatistics), discussing Feld 1991",
+      "url": "https://jhanley.biostat.mcgill.ca/bios601/Applications/Friends%20You%20Can%20Count%20On.pdf",
+      "quote": "For any network where some people have more friends than others, it's a theorem that the average number of friends of friends is always greater"
+    },
+    {
+      "claim": "92.7 per cent of Facebook users had fewer friends than their friends' average",
+      "source": "Ugander, Karrer, Backstrom, Marlow, The Anatomy of the Facebook Social Graph (arXiv, 2011)",
+      "url": "https://arxiv.org/pdf/1111.4503",
+      "quote": "92.7% of users have less friends than the average friend count of their friends."
+    },
+    {
+      "claim": "About 84 per cent of Facebook users found most of their friends had more friends than they did (median comparison)",
+      "source": "Review on arXiv citing Ugander et al. 2011; the original paper also says these users find more than half their friends have more friends than they do",
+      "url": "https://arxiv.org/pdf/2611.29945",
+      "quote": "H_md = 83.6% of users experience the median-based FP."
+    },
+    {
+      "claim": "The 2011 study covered Facebook users in May 2011 (about 721 million users)",
+      "source": "Review on arXiv describing Ugander et al. 2011",
+      "url": "https://arxiv.org/pdf/2611.29945",
+      "quote": "the entire graph of active Facebook users as of May 2011 with N approx 721M users"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 355,
+    "cacheWrite": 8233,
+    "cacheRead": 39955,
+    "output": 3439,
+    "searches": 3,
+    "usd": 0.1573
+  }
+}

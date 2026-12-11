@@ -1,0 +1,66 @@
+{
+  "id": "econ-one-rupee-government-note",
+  "topic": "econ",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "India's one-rupee note returned as a government issue in 1940",
+    "body": "The Reserve Bank of India took over note issuance in 1935. When the one-rupee note returned as a wartime measure in 1940, the Government of India issued it directly.",
+    "takeaway": "Two notes can serve as money in the same country even if they come from different issuing authorities.",
+    "source": "Reserve Bank of India, Bank Notes: Retrospect on Indian Currency",
+    "visual": "the backs of two old unmarked note-sized slips on a marble counter"
+  },
+  "after": {
+    "title": "India's one-rupee note is the only one not signed by the central bank's governor",
+    "body": "The Reserve Bank of India took over note issuance in 1935, but when the one-rupee note returned as a wartime measure in 1940, the Government of India issued it directly. It still does: the note is printed by the government and signed by the Finance Secretary, not the Reserve Bank Governor.",
+    "takeaway": "After a gap of more than 20 years, the government brought the one-rupee note back in March 2015, still under its own name.",
+    "source": "Reserve Bank of India, Retrospect on Indian Currency; RBI press release, 29 March 2016",
+    "visual": "a single small banknote lying apart on a wooden desk beside a fountain pen, a tall stack of larger notes behind it in shadow, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Whose signature appears on India's one-rupee note?",
+    "options": [
+      "The Finance Secretary",
+      "The Reserve Bank Governor",
+      "The Prime Minister"
+    ],
+    "answer": 0
+  },
+  "changes": "I kept the 1935 and 1940 facts and added that the government still issues the one-rupee note today, signed by the Finance Secretary rather than the RBI Governor. That present-day fact is now the title. The abstract takeaway is replaced with the note's 2015 return.",
+  "evidence": [
+    {
+      "claim": "The one-rupee note is printed by the government and signed by the Finance Secretary",
+      "source": "Reserve Bank of India, press release, 29 March 2016",
+      "url": "https://www.rbi.org.in/commonman/English/scripts/PressReleases.aspx?Id=1714",
+      "quote": "The notes have been printed by the Government of India."
+    },
+    {
+      "claim": "Signed by the Finance Secretary",
+      "source": "Reserve Bank of India, press release, 29 March 2016",
+      "url": "https://www.rbi.org.in/commonman/English/scripts/PressReleases.aspx?Id=1714",
+      "quote": "bilingual signature of Shri Ratan P. Watal, Finance Secretary"
+    },
+    {
+      "claim": "It is the only note signed by the Finance Secretary rather than the RBI Governor",
+      "source": "Wikipedia, Indian 1-rupee note",
+      "url": "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+      "quote": "the one rupee note is the only note bearing the signature of the Finance Secretary and not the Governor of the RBI"
+    },
+    {
+      "claim": "The government brought the note back in March 2015 after a gap of more than 20 years",
+      "source": "Wikipedia, Indian 1-rupee note",
+      "url": "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+      "quote": "After a hiatus of more than 20 years, the Government of India reintroduced the one-rupee note on 5 March 2015"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 316,
+    "cacheWrite": 5324,
+    "cacheRead": 56608,
+    "output": 3418,
+    "searches": 1,
+    "usd": 0.1289
+  }
+}

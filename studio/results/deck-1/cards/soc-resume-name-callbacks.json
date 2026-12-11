@@ -1,0 +1,41 @@
+{
+  "id": "soc-resume-name-callbacks",
+  "topic": "soc",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Changing a name changed interview callbacks in a 2004 study",
+    "body": "Researchers sent fictitious applications to employers in Boston and Chicago. Randomly assigning names perceived as white got about 50% more interview callbacks than assigning names perceived as Black to otherwise comparable CVs.",
+    "takeaway": "An audit can test for unequal treatment at a point in hiring that applicants rarely get to observe.",
+    "source": "Bertrand and Mullainathan, American Economic Review (2004)",
+    "visual": "a pile of face-down application sheets beside a desk phone"
+  },
+  "after": {
+    "title": "Swapping a Black-sounding name for a white one raised callbacks by about 50%",
+    "body": "Researchers sent fictitious applications to employers in Boston and Chicago. Randomly assigning names perceived as white got about 50% more interview callbacks than assigning names perceived as Black to otherwise comparable CVs.",
+    "takeaway": "Because names were assigned at random, the gap points to the name itself, not to any difference in the applicants.",
+    "source": "Bertrand and Mullainathan, American Economic Review (2004)",
+    "visual": "two identical blank application sheets side by side on a desk, a telephone ringing beside only one of them, warm lamp light falling from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the 2004 Boston and Chicago CV study, how did white-sounding names fare against Black-sounding ones?",
+    "options": [
+      "About 50% more callbacks",
+      "About the same callbacks",
+      "About 5% more callbacks"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the result (about 50% more callbacks) instead of only saying that callbacks changed. The abstract takeaway is replaced with why the random design matters, and the visual now shows the surprise. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 322,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2048,
+    "searches": 0,
+    "usd": 0.0454
+  }
+}

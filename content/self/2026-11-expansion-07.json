@@ -1,19 +1,19 @@
 [
   {
     "id": "self-familiarity-and-liking",
-    "title": "Repeated exposure can make a new thing more likeable",
-    "body": "A 2017 review combined experiments on the mere exposure effect. On average people tended to like things more after seeing them again, though the gains did not keep rising without limit.",
-    "takeaway": "Give an unfamiliar song a few listens before deciding whether your first impression holds up.",
+    "title": "Seeing something again makes you like it more, up to a point",
+    "body": "A 2017 meta-analysis, a study that pools earlier experiments, combined 268 results from 81 articles on the mere exposure effect. Liking rose with repeated exposure, then levelled off and fell back: an inverted U, not a steady climb.",
+    "takeaway": "The rise-then-fall curve appeared for every type of visual stimulus in the review, but not for sounds.",
     "source": "Montoya et al., Psychological Bulletin (2017)",
-    "visual": "a hand returning a plain record to a turntable"
+    "visual": "A row of identical plain framed prints along a gallery wall, a warm glow brightening on each frame toward the middle of the row and fading again at the far end, soft light from a skylight above"
   },
   {
     "id": "self-decorative-animation-recall",
-    "title": "Decorative animations hurt recall in one learning experiment",
-    "body": "In a study published in 2020, students viewed lessons with or without decorative animations or still pictures. Participants presented with the decorative animations recalled less of the instructional content.",
-    "takeaway": "When making slides, let any movement point to the thing you want people to notice.",
-    "source": "Decorative Animations Impair Recall, Advances in Physiology Education (2020)",
-    "visual": "a person watching a simple presentation with a small distracting moving shape at the edge"
+    "title": "In one study, animated slide pictures cut recall compared with still ones",
+    "body": "Researchers showed first-year university students PowerPoint slides paired with either a still picture or one of PowerPoint's built-in decorative animations. In two experiments, on human physiology and enzyme kinetics (how fast enzymes work), students recalled less of the content shown next to an animation.",
+    "takeaway": "The animations were also harder to remember than the still pictures, and students said remembering them took more mental effort.",
+    "source": "Pink and Newton, Advances in Physiology Education (2020)",
+    "visual": "a lecture slide glowing on a screen in a dim hall, a plain diagram in the centre beside a bouncing cartoon shape trailing motion lines, a student's silhouette in the foreground lit by the projector beam"
   },
   {
     "id": "self-social-jetlag",

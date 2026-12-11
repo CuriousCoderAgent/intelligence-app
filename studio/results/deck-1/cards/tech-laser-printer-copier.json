@@ -1,0 +1,41 @@
+{
+  "id": "tech-laser-printer-copier",
+  "topic": "tech",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "The first laser printer grew out of a photocopier",
+    "body": "In 1971 Gary Starkweather modified an office copier at Xerox's research centre in Palo Alto. A laser drew the image inside the machine, allowing it to print a page from computer data without a paper original.",
+    "takeaway": "An invention can come from changing how an existing machine gets its instructions.",
+    "source": "Computer History Museum, Gary Starkweather prototype (1971)",
+    "visual": "an open early office copier with a thin beam of light directed towards its cylindrical drum"
+  },
+  "after": {
+    "title": "The first laser printer was a modified office copier",
+    "body": "In 1971 Gary Starkweather modified an office copier at Xerox's research centre in Palo Alto. A laser drew the image inside the machine, allowing it to print a page from computer data without a paper original.",
+    "takeaway": "The copier kept its own printing machinery. Only the source of the image changed, from a sheet of paper to a laser fed by computer data.",
+    "source": "Computer History Museum, Gary Starkweather prototype (1971)",
+    "visual": "an early office copier with its lid open and the glass empty, a thin red laser beam inside drawing a glowing line across its cylindrical drum, lit from within"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What machine did Gary Starkweather modify in 1971 to make the first laser printer?",
+    "options": [
+      "An office copier",
+      "An electric typewriter",
+      "A television set"
+    ],
+    "answer": 0
+  },
+  "changes": "Made the title state the body's fact directly (a modified copier, not 'grew out of'). Replaced the abstract takeaway with one that explains what changed inside the machine, and made the picture show the empty glass with the laser drawing on the drum. Search was unavailable, so I added no new facts and left the body and source unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 1102,
+    "cacheRead": 15602,
+    "output": 1942,
+    "searches": 0,
+    "usd": 0.0518
+  }
+}

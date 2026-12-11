@@ -1,0 +1,66 @@
+{
+  "id": "gk-ladakh-buddhist-chanting",
+  "topic": "gk",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Ladakh's monasteries preserve sacred texts through chanting",
+    "body": "Buddhist monks in Ladakh recite sacred texts in a practice UNESCO listed in 2012. Chanting is used in monasteries and village settings, with styles that vary between traditions.",
+    "takeaway": "A text preserved in sound can be passed on through listening and practice as well as through reading.",
+    "source": "UNESCO Intangible Cultural Heritage, Buddhist Chanting of Ladakh (2012)",
+    "visual": "a group of robed monks seated in a Ladakhi monastery hall"
+  },
+  "after": {
+    "title": "Ladakh's young monks learn sacred texts by chanting them until memorised",
+    "body": "In Ladakh's monasteries and villages, lamas chant Buddhist texts in groups, making hand gestures called mudras while bells, drums, cymbals and trumpets keep the rhythm. Novices recite each text again and again under senior monks until they know it by heart. UNESCO listed the practice in 2012.",
+    "takeaway": "The chants mark life-cycle rituals and farming-calendar days, and some are sung to appease the wrath of evil spirits.",
+    "source": "UNESCO Intangible Cultural Heritage, Buddhist chanting of Ladakh (inscribed 2012)",
+    "visual": "a young novice monk in maroon robes chanting from memory with eyes closed, a senior monk beside him holding a hand drum, butter lamps glowing in a dim monastery hall, light from a high window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How do novice monks in Ladakh learn their sacred texts?",
+    "options": [
+      "By chanting them repeatedly until memorised",
+      "By copying them out in gold ink",
+      "By reading them silently alone"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only said that monks chant and styles vary, so I rebuilt it from UNESCO's listing page. The new version covers how novices memorise texts through repeated chanting, the mudras and instruments, and, in the takeaway, the rituals the chants serve, including appeasing evil spirits. The subject, the 2012 listing and the Ladakh setting stay the same.",
+  "evidence": [
+    {
+      "claim": "Novices recite each text again and again under senior monks until they know it by heart.",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/buddhist-chanting-of-ladakh-recitation-of-sacred-buddhist-texts-in-the-trans-himalayan-ladakh-region-jammu-and-kashmir-india-00839",
+      "quote": "Acolytes are trained under the rigorous supervision of senior monks, reciting texts frequently until they are memorized."
+    },
+    {
+      "claim": "Lamas chant in groups, making hand gestures called mudras while bells, drums, cymbals and trumpets keep the rhythm.",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/buddhist-chanting-of-ladakh-recitation-of-sacred-buddhist-texts-in-the-trans-himalayan-ladakh-region-jammu-and-kashmir-india-00839",
+      "quote": "The chanting is performed in groups... make hand gestures (mudras)... instruments such as bells, drums, cymbals and trumpets lend musicality and rhythm"
+    },
+    {
+      "claim": "The chants mark life-cycle rituals and farming-calendar days.",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/buddhist-chanting-of-ladakh-recitation-of-sacred-buddhist-texts-in-the-trans-himalayan-ladakh-region-jammu-and-kashmir-india-00839",
+      "quote": "practised during life-cycle rituals and on important days in the Buddhist and agrarian calendars"
+    },
+    {
+      "claim": "Some chants are sung to appease the wrath of evil spirits.",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/buddhist-chanting-of-ladakh-recitation-of-sacred-buddhist-texts-in-the-trans-himalayan-ladakh-region-jammu-and-kashmir-india-00839",
+      "quote": "to appease the wrath of evil spirits"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 341,
+    "cacheWrite": 8865,
+    "cacheRead": 49751,
+    "output": 3398,
+    "searches": 2,
+    "usd": 0.1535
+  }
+}

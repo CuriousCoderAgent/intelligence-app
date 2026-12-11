@@ -1,0 +1,66 @@
+{
+  "id": "econ-imf-reserve-basket",
+  "topic": "econ",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "An IMF reserve asset is valued against five currencies",
+    "body": "The International Monetary Fund created Special Drawing Rights in 1969 to supplement countries' reserves. The IMF's basket includes the US dollar, euro, Chinese renminbi, Japanese yen and British pound.",
+    "takeaway": "Countries can exchange these reserve assets for usable currency even though people cannot spend them in shops.",
+    "source": "International Monetary Fund, Special Drawing Rights Factsheet (2023)",
+    "visual": "a balance holding a small stack of plain coins beside an open ledger"
+  },
+  "after": {
+    "title": "In 2021 the IMF gave countries new reserves worth about 650 billion US dollars",
+    "body": "Special Drawing Rights (SDRs), created by the International Monetary Fund in 1969, are a reserve asset valued against five currencies: the US dollar, euro, Chinese renminbi, Japanese yen and British pound. In August 2021 the IMF allocated SDR 456.5 billion, about 650 billion US dollars, by far its largest allocation.",
+    "takeaway": "The SDR is not a currency: no shop takes it, but a country can exchange it with other members for money it can spend.",
+    "source": "International Monetary Fund, Special Drawing Rights factsheet and topic page (2021 to 2023)",
+    "visual": "a central bank vault door swung open, a tall glowing stack of plain blank tokens inside resting on five differently coloured coin piles, light pouring in from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly how much were the Special Drawing Rights the IMF allocated in 2021 worth?",
+    "options": [
+      "About 650 billion US dollars",
+      "About 6.5 billion US dollars",
+      "About 65 trillion US dollars"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a label and the body was close to a definition. I kept the SDR and its five-currency basket and added the IMF-verified 2021 allocation of about 650 billion US dollars, the largest in its history, as the hook. The takeaway now says plainly that the SDR is not a currency but can be exchanged for one.",
+  "evidence": [
+    {
+      "claim": "In August 2021 the IMF allocated SDR 456.5 billion, about 650 billion US dollars, by far its largest allocation.",
+      "source": "International Monetary Fund, Special Drawing Rights topic page",
+      "url": "https://www.imf.org/en/topics/special-drawing-right",
+      "quote": "SDR 456.5 billion (equivalent to about US$650 billion) was allocated on August 23, 2021, by far the largest allocation to date"
+    },
+    {
+      "claim": "The 2021 allocation was the largest in the IMF's history.",
+      "source": "International Monetary Fund blog, 23 August 2021",
+      "url": "https://www.imf.org/en/Blogs/Articles/2021/08/23/how-the-world-can-make-the-most-of-new-special-drawing-rights",
+      "quote": "the new $650 billion special drawing rights allocation, the largest in the Fund's history"
+    },
+    {
+      "claim": "The SDR is not a currency.",
+      "source": "International Monetary Fund, Special Drawing Rights topic page",
+      "url": "https://www.imf.org/en/topics/special-drawing-right",
+      "quote": "The SDR is not a currency."
+    },
+    {
+      "claim": "A country can exchange SDRs with other members for money it can spend.",
+      "source": "IMF Factsheet on Special Drawing Rights (archived copy)",
+      "url": "https://static.bullionstar.com/blogs/uploads/2015/03/SDR-factsheet.pdf",
+      "quote": "The SDR is neither a currency, nor a claim on the IMF. Rather, it is a potential claim on the freely usable currencies of IMF members"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 13525,
+    "cacheRead": 50434,
+    "output": 3764,
+    "searches": 2,
+    "usd": 0.1844
+  }
+}

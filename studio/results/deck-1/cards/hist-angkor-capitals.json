@@ -1,0 +1,54 @@
+{
+  "id": "hist-angkor-capitals",
+  "topic": "hist",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Angkor preserves several Khmer capitals in one landscape",
+    "body": "Angkor Archaeological Park in Cambodia stretches across about 400 square kilometres. It includes remains of different Khmer capitals from the ninth to the 15th centuries, including Angkor Thom with its Bayon temple.",
+    "takeaway": "The famous temple is one part of a landscape where centres of power changed over centuries.",
+    "source": "UNESCO World Heritage Centre, Angkor (1992)",
+    "visual": "the stone face towers of the Bayon rising from forest"
+  },
+  "after": {
+    "title": "Angkor was the most extensive urban area of the pre-industrial world",
+    "body": "Angkor Archaeological Park in Cambodia covers about 400 square kilometres and holds the remains of several Khmer capitals from the ninth to the 15th centuries, including Angkor Thom and its Bayon temple. A 2007 map found the wider settlement and its water network spread over more than 1,000 square kilometres.",
+    "takeaway": "The researchers called it the most extensive pre-industrial urban complex: a low-density sprawl held together by a vast water management network.",
+    "source": "UNESCO World Heritage Centre, Angkor (1992); Evans et al., PNAS (2007)",
+    "visual": "the stone face towers of the Bayon at the centre, surrounding forest opening onto a wide grid of canals and square reservoirs reaching the horizon, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "A 2007 map found that greater Angkor and its water network covered about how much land?",
+    "options": [
+      "More than 1,000 square kilometres",
+      "About 40 square kilometres",
+      "About 10 square kilometres"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label and the takeaway was abstract. I kept the original capitals and 400-square-kilometre facts and added the 2007 PNAS finding that greater Angkor covered more than 1,000 square kilometres, the most extensive pre-industrial urban complex. I described it as low-density so nobody reads it as a population claim.",
+  "evidence": [
+    {
+      "claim": "A 2007 map found the wider settlement and its water network spread over more than 1,000 square kilometres, the most extensive pre-industrial urban complex, low-density.",
+      "source": "Evans, Pottier, Fletcher et al., Proceedings of the National Academy of Sciences 104(36), 2007",
+      "url": "https://ui.adsabs.harvard.edu/abs/2007PNAS..10414277E",
+      "quote": "a vast, low-density settlement landscape integrated by an elaborate water management network covering >1,000 km2, the most extensive urban complex of the preindustrial world"
+    },
+    {
+      "claim": "The park covers about 400 square kilometres and holds the remains of Khmer capitals from the ninth to the 15th centuries, including Angkor Thom and the Bayon (original card facts, reconfirmed).",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/668/",
+      "quote": "It extends over approximately 400 square kilometres and consists of scores of temples, hydraulic structures"
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input": 9008,
+    "cacheWrite": 6229,
+    "cacheRead": 41724,
+    "output": 4469,
+    "searches": 2,
+    "usd": 0.1932
+  }
+}

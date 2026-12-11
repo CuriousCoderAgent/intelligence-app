@@ -1,0 +1,41 @@
+{
+  "id": "eng-otis-safety-brake",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Skyscrapers exist because of a brake",
+    "body": "Lifts existed before the 1850s but nobody trusted them: if the rope snapped, the cabin fell. In 1854 Elisha Otis stood on a platform high above a New York crowd and had the rope cut. His spring-loaded brake gripped the guide rails and the platform held.",
+    "takeaway": "Before safe lifts, the top floors were the cheapest. Afterwards they became the most valuable.",
+    "source": "Otis Elevator Company; Smithsonian Institution",
+    "visual": "a man in a top hat standing calmly on an open hoist platform high inside an exhibition hall, a cut rope dangling above him"
+  },
+  "after": {
+    "title": "To sell his lift, Elisha Otis had its rope cut while he stood on it",
+    "body": "Lifts existed before the 1850s but nobody trusted them: if the rope snapped, the cabin fell. In 1854 Elisha Otis stood on a platform high above a New York crowd and had the rope cut. His spring-loaded brake gripped the guide rails and the platform held.",
+    "takeaway": "Before safe lifts, top floors were the cheap rooms reached by stairs. Once lifts could be trusted, height became something people paid extra for.",
+    "source": "Otis Elevator Company; Smithsonian Institution",
+    "visual": "a man in a top hat standing calmly on an open wooden hoist platform high in a glass exhibition hall, a severed rope whipping above him, iron catches biting the guide rails, daylight pouring through the glass roof"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How did Elisha Otis show crowds in 1854 that his lift was safe?",
+    "options": [
+      "He had the rope cut while he stood on the platform",
+      "He dropped a cabin of sandbags down a mine shaft",
+      "He rode a lift to the top of a church spire"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said the brake alone made skyscrapers possible, which overstates it, so the new title states the rope-cutting stunt from the body instead. I toned down 'most valuable' in the takeaway to something clearly true, and added lighting and the moment the brake catches to the visual. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 359,
+    "cacheWrite": 3613,
+    "cacheRead": 24726,
+    "output": 2360,
+    "searches": 2,
+    "usd": 0.0966
+  }
+}

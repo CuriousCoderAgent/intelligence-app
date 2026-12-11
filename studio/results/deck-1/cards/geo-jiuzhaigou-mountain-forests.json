@@ -1,0 +1,60 @@
+{
+  "id": "geo-jiuzhaigou-mountain-forests",
+  "topic": "geo",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "A single Sichuan valley rises through several forest ecosystems",
+    "body": "Jiuzhaigou in northern Sichuan covers about 720 square kilometres and reaches more than 4,800 metres above sea level. Its range of elevations includes several distinct forest ecosystems.",
+    "takeaway": "Walking uphill can take you through ecological transitions that would otherwise require travelling much farther.",
+    "source": "UNESCO World Heritage Centre, Jiuzhaigou Valley (1992)",
+    "visual": "wooded slopes around a long mountain lake under a high ridge"
+  },
+  "after": {
+    "title": "A single Sichuan valley climbs from mixed forest to treeless tundra",
+    "body": "Jiuzhaigou in northern Sichuan covers about 720 square kilometres and rises from about 2,000 to more than 4,800 metres. Going up, cool mixed forest gives way to conifer forest and taiga, then to tundra, the treeless ground near the peaks.",
+    "takeaway": "Its old-growth forests are habitat for threatened species, including the giant panda, according to UNESCO.",
+    "source": "UNESCO World Heritage Centre (1992); PLOS ONE study of Jiuzhaigou forests",
+    "visual": "A steep mountain slope in bands: rounded broadleaf trees beside a turquoise lake at the foot, dark pointed conifers above, bare tundra and a snowy peak at the top, morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "On Jiuzhaigou's slopes, what lies above the conifer forest and taiga, near the peaks?",
+    "options": [
+      "Treeless tundra",
+      "Cool mixed forest",
+      "Tropical rainforest"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only said the valley held several forest ecosystems. It now names the bands from about 2,000 metres to the peaks, using a peer-reviewed study, and the takeaway adds UNESCO's note that the old-growth forest shelters the giant panda. The title now states that climb instead of a label.",
+  "evidence": [
+    {
+      "claim": "Jiuzhaigou rises from about 2,000 metres, and going up, cool mixed forest gives way to conifer forest and taiga, then to tundra near the peaks.",
+      "source": "PLOS ONE, Forest Structure, Stand Composition, and Climate-Growth Response in Montane Forests of Jiuzhaigou National Nature Reserve, China",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0071559",
+      "quote": "With an elevation range spanning from 2000 to 4800 m, JNNR includes several major vegetation zones, from cool mixed forest at low elevations through cool conifer forest and taiga at mid elevations, to tundra at the upper elevations"
+    },
+    {
+      "claim": "The forest types are arranged by height on the valley's slopes.",
+      "source": "UNEP-WCMC World Heritage datasheet",
+      "url": "http://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/jiuzhaigou-valley-scenic-historic-interest-area/",
+      "quote": "clothed in a series of forest ecosystems stratified by elevation"
+    },
+    {
+      "claim": "Its old-growth forests are habitat for threatened species, including the giant panda, according to UNESCO.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/637/",
+      "quote": "old-growth forests which provide important habitat for numerous threatened species of plants and animals, including the giant panda and takin"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 13660,
+    "cacheRead": 73267,
+    "output": 4381,
+    "searches": 2,
+    "usd": 0.2066
+  }
+}

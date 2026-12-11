@@ -1,0 +1,66 @@
+{
+  "id": "soc-koutammakou-tower-houses",
+  "topic": "soc",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Mud tower houses anchor village life in Koutammakou",
+    "body": "In the Togo-Benin border region, Batammariba communities build earthen tower houses called takienta. The houses form part of villages that include places for ceremonies, springs and sacred sites.",
+    "takeaway": "A village's layout can show how dwelling, farming and ceremony fit together in everyday life.",
+    "source": "UNESCO World Heritage Centre, Koutammakou (2004)",
+    "visual": "an earthen tower house beside a small cluster of cylindrical granaries"
+  },
+  "after": {
+    "title": "Batammariba mud tower houses double as shrines to their male ancestors",
+    "body": "In Koutammakou, on the Togo-Benin border, the Batammariba, whose name means \"those who model the earth\", build two-storey mud tower houses called takienta, with conical thatched and flat roofs. The houses hold altars honouring male ancestors.",
+    "takeaway": "When heavy rains in 2018 collapsed takienta, UNESCO recorded the loss of ancestral altars alongside lost food and livestock.",
+    "source": "UNESCO World Heritage Centre, Koutammakou listing (2004) and damage mission report (2018)",
+    "visual": "a two-storey mud tower house with conical thatched turrets, a small clay ancestor altar at its doorway, dry savanna around it, warm low sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Besides being homes, what do Batammariba takienta tower houses hold?",
+    "options": [
+      "Altars honouring male ancestors",
+      "The village's only water supply",
+      "A royal family's treasury"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only defined takienta, so I rebuilt it around facts verified on UNESCO pages: the houses are two-storey, the builders' name means 'those who model the earth', and the houses hold altars to male ancestors. The title now states that surprise, and the takeaway uses the 2018 flood damage instead of an abstraction.",
+  "evidence": [
+    {
+      "claim": "Takienta are two-storey mud tower houses",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/news/1932",
+      "quote": "the two-storey mud \"tower\" houses known as Takienta"
+    },
+    {
+      "claim": "Batammariba means \"those who model the earth\"; takienta have conical thatched and flat roofs",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/news/1932",
+      "quote": "Built by the Batammariba or \"those who model the earth\", the Takienta with their conical thatched and flat roofs"
+    },
+    {
+      "claim": "The houses hold altars honouring male ancestors",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/news/1932",
+      "quote": "damaged Takienta housed altars in honour of the Batammariba's male ancestors"
+    },
+    {
+      "claim": "Heavy rains in 2018 collapsed takienta, with loss of food and livestock",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/news/1932",
+      "quote": "the partial or complete collapse of the Takienta houses, the loss of food and livestock"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 3768,
+    "cacheRead": 55235,
+    "output": 3517,
+    "searches": 1,
+    "usd": 0.1226
+  }
+}

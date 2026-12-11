@@ -1,0 +1,41 @@
+{
+  "id": "math-buffon-needle-pi",
+  "topic": "math",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "Dropping a needle on parallel lines can estimate pi",
+    "body": "Draw evenly spaced lines one needle-length apart and drop a needle at random. In Buffon's problem the chance it crosses a line is 2 divided by pi. Over many drops, divide twice the number of drops by the number of crossings to estimate pi.",
+    "takeaway": "The circle hiding in this experiment comes from the directions the needle can point.",
+    "source": "Wolfram MathWorld, Buffon's Needle Problem",
+    "visual": "a slender needle resting diagonally across a groove on a surface with evenly spaced parallel grooves"
+  },
+  "after": {
+    "title": "Dropping a needle on parallel lines can estimate pi",
+    "body": "Draw evenly spaced lines one needle-length apart and drop a needle at random. In Buffon's problem the chance it crosses a line is 2 divided by pi. Over many drops, divide twice the number of drops by the number of crossings to estimate pi.",
+    "takeaway": "The circle hiding in this experiment comes from the directions the needle can point.",
+    "source": "Wolfram MathWorld, Buffon's Needle Problem",
+    "visual": "dozens of slim silver needles scattered at random angles across pale wooden floorboards with evenly spaced dark seams, some needles crossing a seam and some not, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Dropping a needle at random on evenly spaced parallel lines can be used to estimate which number?",
+    "options": [
+      "Pi",
+      "The square root of 2",
+      "The golden ratio"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card as it was: the title states the surprise, the body gives a method a reader can try, and the takeaway explains why pi appears. Only the picture brief changed. It now shows many needles scattered at random, some crossing lines and some not, so the image shows the experiment itself.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 1652,
+    "cacheRead": 24873,
+    "output": 2271,
+    "searches": 2,
+    "usd": 0.085
+  }
+}

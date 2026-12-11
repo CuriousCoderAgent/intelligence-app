@@ -1,0 +1,41 @@
+{
+  "id": "tech-spam-origin",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Junk email is named after a comedy sketch about tinned meat",
+    "body": "In a 1970 Monty Python sketch, a cafe's customers are drowned out by a chorus chanting Spam, the tinned pork. Early internet users borrowed the word for messages that swamp everything else. The first mass email advert went to about 400 ARPANET users in 1978.",
+    "takeaway": "Roughly half of all email sent today is spam. Most of it is filtered out before you see it.",
+    "source": "Internet Society; Computer History Museum",
+    "visual": "an overflowing letterbox bursting with identical envelopes that pile up and bury a single handwritten letter"
+  },
+  "after": {
+    "title": "Junk email is named after a comedy sketch about tinned meat",
+    "body": "In a 1970 Monty Python sketch, a cafe's customers are drowned out by a chorus chanting Spam, the tinned pork. Early internet users borrowed the word for messages that swamp everything else. The first mass email advert went to about 400 ARPANET users in 1978.",
+    "takeaway": "Roughly half of all email sent today is spam. Most of it is filtered out before you see it.",
+    "source": "Internet Society; Computer History Museum",
+    "visual": "a red front-door letterbox overflowing with identical blue tins of pork instead of letters, the tins piling up and burying one small handwritten envelope, warm light from the upper left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Junk email takes its name from a Monty Python sketch about what?",
+    "options": [
+      "Tinned pork",
+      "A broken printer",
+      "A noisy telegraph office"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the card unchanged because the title, body and takeaway are already strong, and I checked the 1978 and roughly-half figures against sources. Only the visual changed: it now shows tins of meat pouring out of a letterbox, so the picture matches the title's surprise and not just the topic.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 1642,
+    "cacheRead": 24705,
+    "output": 1611,
+    "searches": 2,
+    "usd": 0.0717
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "tech-odyssey-no-software",
+  "topic": "tech",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "A 1972 home games console ran without stored software",
+    "body": "The Magnavox Odyssey connected to a television and could play several games, including a form of table tennis. It used electronic circuitry to make the screen images without a microprocessor or stored software.",
+    "takeaway": "The same kind of screen play can be built with dedicated circuits or with instructions for a general-purpose chip.",
+    "source": "Computer History Museum, Playing at Home",
+    "visual": "an unbranded early games console next to a television with simple dots of light"
+  },
+  "after": {
+    "title": "A 1972 games console with no software got its scenery from plastic on the TV",
+    "body": "The Magnavox Odyssey of 1972 used plain electronic circuits, with no microprocessor or software, and could draw only a few small white blocks and a vertical line. For backgrounds such as a haunted house, players stuck translucent coloured plastic overlays to the screen, held on by static electricity.",
+    "takeaway": "The box also held dice, playing cards, play money and poker chips, possibly to make it feel like the board games people already knew.",
+    "source": "Computer History Museum, Revolution exhibition; Smithsonian National Museum of American History",
+    "visual": "a 1970s television whose dark screen shows three small white squares and a line, half covered by a peeling sheet of coloured plastic showing a spooky house, lamp glow from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did the 1972 Magnavox Odyssey show game backgrounds?",
+    "options": [
+      "Plastic overlays stuck to the TV screen",
+      "Pictures stored on a memory chip",
+      "A built-in colour graphics processor"
+    ],
+    "answer": 0
+  },
+  "changes": "The card kept its central fact (no microprocessor or software) but the body only defined it. I added the verified detail that the console could draw just white blocks and a line, so players stuck coloured plastic overlays to the TV. The takeaway now adds a second fact: the box came with dice, cards, play money and poker chips. I also updated the source line.",
+  "evidence": [
+    {
+      "claim": "The Odyssey used electronics with no microprocessor or software, and players attached plastic overlays to the screen for backgrounds",
+      "source": "Computer History Museum, Revolution",
+      "url": "https://www.computerhistory.org/revolution/story/190",
+      "quote": "players attached plastic overlays to the screen to provide the game background. Odyssey used just electronics—no microprocessors or software."
+    },
+    {
+      "claim": "It could draw only a few small white blocks and a vertical line, and the overlays were translucent and coloured",
+      "source": "Smithsonian National Museum of American History",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_1302004",
+      "quote": "displayed only a few small white blocks and a vertical line on the screen, Magnavox included translucent color overlays"
+    },
+    {
+      "claim": "Overlays, including a haunted house one, were held on the screen by static electricity",
+      "source": "Computer History Museum, Haunted House overlay for Odyssey game system",
+      "url": "https://www.computerhistory.org/revolution/computer-games/16/190/783",
+      "quote": "Plastic overlays that stuck to a TV screen by static electricity augmented Odyssey's limited graphics."
+    },
+    {
+      "claim": "The box held dice, playing cards, play money and poker chips, possibly to make it feel like existing physical games",
+      "source": "Smithsonian National Museum of American History",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_1302004",
+      "quote": "nonelectronic game accessories such as dice, decks of cards, play money, and poker chips"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 302,
+    "cacheWrite": 10155,
+    "cacheRead": 50701,
+    "output": 3007,
+    "searches": 3,
+    "usd": 0.1624
+  }
+}

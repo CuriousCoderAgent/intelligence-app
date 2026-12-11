@@ -1,0 +1,41 @@
+{
+  "id": "tech-euv-lithography",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The most advanced chips are printed with light from exploding tin",
+    "body": "Inside an EUV lithography machine, a laser strikes 50,000 droplets of molten tin every second. Each becomes a plasma that gives off light with a wavelength of 13.5 nanometres. Mirrors polished almost to the level of single atoms focus it onto silicon.",
+    "takeaway": "Only one company, ASML in the Netherlands, makes these machines. Each costs well over 150 million dollars.",
+    "source": "ASML Holding; Carl Zeiss SMT",
+    "visual": "a laser beam striking a tiny falling droplet of molten metal inside a vacuum chamber, producing a violet flash"
+  },
+  "after": {
+    "title": "The most advanced chips are printed with light from exploding tin",
+    "body": "Inside an EUV lithography machine, a laser strikes 50,000 droplets of molten tin every second. Each becomes a plasma that gives off light with a wavelength of 13.5 nanometres. Mirrors polished almost to the level of single atoms focus it onto silicon.",
+    "takeaway": "Only one company, ASML in the Netherlands, makes these machines. Each costs well over 150 million dollars.",
+    "source": "ASML Holding; Carl Zeiss SMT",
+    "visual": "a single falling droplet of molten tin bursting into a small white-hot plasma glow as a red laser beam strikes it, inside a dark vacuum chamber, with a large curved mirror behind it catching the light"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "In an EUV chipmaking machine, what does the laser hit to make the light?",
+    "options": [
+      "Droplets of molten tin",
+      "A block of pure silicon",
+      "A jet of neon gas"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the text as it was: the title is a concrete surprise, the body has checkable specifics and the takeaway adds new facts. The only change is the picture brief. It no longer asks for a violet flash, because EUV light is invisible, and it now includes the mirror that collects the light.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 1996,
+    "cacheRead": 24720,
+    "output": 1751,
+    "searches": 2,
+    "usd": 0.0763
+  }
+}

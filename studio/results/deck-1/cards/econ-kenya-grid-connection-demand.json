@@ -1,0 +1,78 @@
+{
+  "id": "econ-kenya-grid-connection-demand",
+  "topic": "econ",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Power lines nearby did not guarantee connections in a Kenyan trial",
+    "body": "In 2016 researchers reported on a field experiment that varied the cost of connecting rural Kenyan households to the electricity grid. Demand dropped sharply as the price of connecting rose.",
+    "takeaway": "Building a network and making the last connection affordable are separate problems.",
+    "source": "Lee, Miguel and Wolfram, NBER Working Paper 22292 (2016)",
+    "visual": "a utility pole near a rural Kenyan home at dusk"
+  },
+  "after": {
+    "title": "Most rural Kenyan homes near the grid stayed off it even at 57 percent off",
+    "body": "Kenyan homes within 600 metres of a transformer could connect to the grid for 398 US dollars, yet only about 5 percent in the 150 rural communities studied had. Offered random discounts, 95 percent took a free connection, but only 28 percent paid the 171 dollars left after a 57 percent cut.",
+    "takeaway": "The same researchers found households valued a connection at far less than it cost to build, at every price level they examined.",
+    "source": "Lee, Miguel and Wolfram, NBER Working Papers 22292 (2016) and 26528 (2019)",
+    "visual": "A single rural Kenyan mud-brick home with a dark window, beside a tall wooden power pole whose wires glow overhead, other lit poles receding into a dusky field, last orange light from the west"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the Kenyan trial, about what share of households connected at a 57 percent discount?",
+    "options": [
+      "About 28 percent",
+      "About 95 percent",
+      "About 75 percent"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only said demand fell with price, so I added the trial's verified numbers: 5 percent connected beforehand, 95 percent took a free connection, 28 percent paid at a 57 percent discount. I also added the finding that a connection was worth less to households than it cost to build, and named both papers in the source line. An earlier write-up of the same trial puts the 57 percent discount effect nearer 23 percentage points, so 28 percent is the researchers' later figure.",
+  "evidence": [
+    {
+      "claim": "Kenyan homes within 600 metres of a transformer could connect for 398 US dollars",
+      "source": "J-PAL, Rural Electric Power Project evaluation summary",
+      "url": "https://povertyactionlab.org/evaluation/rural-electric-power-project",
+      "quote": "any household in Kenya within 600 meters of an electric transformer could apply for an electricity connection at a fixed price of KES 35,000 (US$398"
+    },
+    {
+      "claim": "150 rural communities studied",
+      "source": "J-PAL, Rural Electric Power Project evaluation summary",
+      "url": "https://povertyactionlab.org/evaluation/rural-electric-power-project",
+      "quote": "2289 non-electrified households in 150 rural communities"
+    },
+    {
+      "claim": "Only about 5 percent of homes in the communities studied were connected",
+      "source": "Lee, Miguel and Wolfram (2016), via eScholarship",
+      "url": "https://escholarship.org/content/qt9t94g4nd/qt9t94g4nd.pdf",
+      "quote": "community electrification rates were low, averaging 5 percent for rural households"
+    },
+    {
+      "claim": "95 percent took a free connection and 28 percent connected at a 57 percent discount",
+      "source": "Lee, Miguel and Wolfram, NBER Working Paper 26528",
+      "url": "https://www.nber.org/system/files/working_papers/w26528/w26528.pdf",
+      "quote": "95 percent of households accepted a fully subsidized connection; 28 percent took up at a 57 percent discount"
+    },
+    {
+      "claim": "The price after the 57 percent discount was 171 dollars",
+      "source": "J-PAL, Rural Electric Power Project evaluation summary",
+      "url": "https://povertyactionlab.org/evaluation/rural-electric-power-project",
+      "quote": "offered a 57 percent subsidy (US$227) and paid US$171 to connect to the grid"
+    },
+    {
+      "claim": "Households valued a connection at far less than it cost to build, at every price level examined",
+      "source": "Lee, Miguel and Wolfram, Center for Effective Global Action, eScholarship",
+      "url": "https://escholarship.org/uc/item/1s55t761",
+      "quote": "consumer surplus is far less than total costs at all price levels"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 8829,
+    "cacheRead": 92357,
+    "output": 5251,
+    "searches": 2,
+    "usd": 0.2074
+  }
+}

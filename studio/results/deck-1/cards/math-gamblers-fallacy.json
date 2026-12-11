@@ -1,0 +1,41 @@
+{
+  "id": "math-gamblers-fallacy",
+  "topic": "math",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The roulette wheel does not remember",
+    "body": "On 18 August 1913 at the Monte Carlo Casino the ball landed on black 26 times in a row. Gamblers lost millions betting ever larger sums on red, convinced that it was due. Each spin had exactly the same odds as the first.",
+    "takeaway": "Independent events have no memory. A run of bad luck does not make good luck any more likely.",
+    "source": "Darrell Huff, How to Take a Chance (1959)",
+    "visual": "an ornate casino roulette wheel in motion with a crowd in evening dress leaning in around the table"
+  },
+  "after": {
+    "title": "A roulette ball once landed on black 26 times in a row",
+    "body": "On 18 August 1913 at the Monte Carlo Casino the ball landed on black 26 times in a row. Gamblers lost millions betting ever larger sums on red, convinced that it was due. Each spin had exactly the same odds as the first.",
+    "takeaway": "The streak felt like a debt that red had to repay, but chance keeps no tally, so the 26th spin owed red nothing.",
+    "source": "Darrell Huff, How to Take a Chance (1959)",
+    "visual": "a roulette wheel seen from above with the ball dropping into a black pocket, a towering stack of chips on the red square beside it, crowd in evening dress leaning in, warm chandelier light from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "At the Monte Carlo Casino in 1913, how many times in a row did the ball land on black?",
+    "options": [
+      "26",
+      "12",
+      "41"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title states the 26-black streak instead of a general principle. The new takeaway names the gamblers' mistake (treating the streak as a debt red had to repay) instead of restating the body. The visual now shows the bets on red against the ball landing in black. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2153,
+    "searches": 0,
+    "usd": 0.0475
+  }
+}

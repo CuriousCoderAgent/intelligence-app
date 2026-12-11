@@ -1,0 +1,41 @@
+{
+  "id": "pol-condorcet-paradox",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A majority can prefer A to B, B to C and C to A",
+    "body": "The Marquis de Condorcet showed in 1785 that when three groups of voters rank three options differently, majority preferences can run in a circle. Each option loses a head-to-head vote to one of the others, so there is no clear winner.",
+    "takeaway": "The result then depends on the order of the votes, which hands real power to whoever sets the agenda.",
+    "source": "Marquis de Condorcet, Essay on the Application of Analysis (1785)",
+    "visual": "three figures seated in a triangle, each pointing at the next, joined by a loop of glowing arrows of light on the floor"
+  },
+  "after": {
+    "title": "Majority rule can prefer A to B, B to C and C to A",
+    "body": "The Marquis de Condorcet showed in 1785 that when three groups of voters rank three options differently, majority preferences can run in a circle. Each option loses a head-to-head vote to one of the others, so there is no clear winner.",
+    "takeaway": "The result then depends on the order of the votes, which hands real power to whoever sets the agenda.",
+    "source": "Marquis de Condorcet, Essay on the Application of Analysis (1785)",
+    "visual": "three seated figures in a triangle on a round rug, each pointing at the next, a glowing loop of light on the floor linking them, lit softly by a single lamp hanging overhead"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did Condorcet show majority preferences among three options can do?",
+    "options": [
+      "Run in a circle with no clear winner",
+      "Always settle on the middle option",
+      "Always pick the most popular first choice"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now says 'Majority rule' because 'A majority' wrongly suggested one group holds contradictory preferences, when in fact a different majority wins each vote. The body and source are unchanged, and the visual now names a light source.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 340,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1323,
+    "searches": 0,
+    "usd": 0.0309
+  }
+}

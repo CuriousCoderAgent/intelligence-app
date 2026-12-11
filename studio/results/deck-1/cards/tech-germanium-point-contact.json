@@ -1,0 +1,60 @@
+{
+  "id": "tech-germanium-point-contact",
+  "topic": "tech",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "The first transistor used two contacts on a sliver of germanium",
+    "body": "In 1947 John Bardeen and Walter Brattain demonstrated a semiconductor amplifier at Bell Labs. Their point-contact transistor used two metal contacts touching a small piece of germanium.",
+    "takeaway": "The device showed that a solid semiconductor could amplify a signal, work previously done by vacuum tubes.",
+    "source": "Computer History Museum, Invention of the Point-Contact Transistor (1947)",
+    "visual": "two fine metal contacts touching a tiny piece of germanium on a laboratory bench"
+  },
+  "after": {
+    "title": "The first transistor's two contacts were gold foil slit with a razor blade",
+    "body": "In December 1947 at Bell Labs, John Bardeen and Walter Brattain built the first transistor. Brattain wrapped gold foil over the tip of a plastic triangle and sliced it at the point with a razor blade, making two contacts. Pressed onto a small slab of germanium, they amplified a signal up to 100 times.",
+    "takeaway": "It proved a solid crystal could amplify, work previously done by vacuum tubes. Lab officials saw it demonstrated on 23 December 1947.",
+    "source": "Computer History Museum, Invention of the Point-Contact Transistor (1947); Franklin Institute",
+    "visual": "a small plastic triangle wrapped in shining gold foil, split at its tip, pressing down on a grey germanium slab on a lab bench, a razor blade lying beside it, lamp light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did Walter Brattain make the two contacts of the first transistor?",
+    "options": [
+      "He slit gold foil with a razor blade",
+      "He twisted copper wire with pliers",
+      "He painted silver lines with a brush"
+    ],
+    "answer": 0
+  },
+  "changes": "The original card was accurate but the title was only a description. I added verified details showing how makeshift the device was (gold foil on a plastic triangle, slit with a razor blade) and how well it worked (up to 100 times amplification), and kept the two contacts on germanium as the central fact.",
+  "evidence": [
+    {
+      "claim": "Brattain wrapped gold foil over the tip of a plastic triangle and sliced it at the point with a razor blade, making two contacts.",
+      "source": "The Franklin Institute, Case Files: Drs. John Bardeen and Walter Brattain",
+      "url": "https://fi.edu/en/news/case-files-drs-john-bardeen-and-walter-brattain",
+      "quote": "Brattain attached a single strip of gold foil over the point of a plastic triangle, and then used a razor blade to slice through the gold"
+    },
+    {
+      "claim": "Pressed onto germanium, the two gold contacts amplified a signal up to 100 times.",
+      "source": "Computer History Museum, Revolution: Inventing the Transistor",
+      "url": "https://www.computerhistory.org/revolution/digital-logic/12/273",
+      "quote": "A plastic wedge secured two gold contacts to the first transistor's germanium surface ... amplifying the input signal up to 100 times."
+    },
+    {
+      "claim": "Lab officials saw it demonstrated on 23 December 1947.",
+      "source": "Computer History Museum, 1947: Invention of the Point-Contact Transistor",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+      "quote": "On December 23 they demonstrated their device to lab officials"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 8504,
+    "cacheRead": 64528,
+    "output": 3988,
+    "searches": 3,
+    "usd": 0.1795
+  }
+}

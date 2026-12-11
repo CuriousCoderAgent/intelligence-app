@@ -1,0 +1,38 @@
+{
+  "id": "sci-petrichor",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The smell of rain is made by bacteria",
+    "body": "Soil bacteria called Streptomyces produce a compound named geosmin. Raindrops hitting dry ground fling it into the air. Human noses are extraordinarily sensitive to it and can detect a few parts per trillion. Two Australian scientists named the smell petrichor in 1964.",
+    "takeaway": "The same compound gives beetroot its earthy taste.",
+    "source": "Bear & Thomas, Nature (1964); Joung & Buie, Nature Communications (2015)",
+    "visual": "the first heavy raindrops striking dry cracked earth and throwing up tiny misty plumes in low evening light"
+  },
+  "after": {
+    "title": "The smell of rain is made by bacteria",
+    "body": "Soil bacteria called Streptomyces produce a compound named geosmin. Raindrops hitting dry ground fling it into the air. Human noses are extraordinarily sensitive to it and can detect a few parts per trillion. Two Australian scientists named the smell petrichor in 1964.",
+    "takeaway": "The same compound gives beetroot its earthy taste.",
+    "source": "Bear & Thomas, Nature (1964); Joung & Buie, Nature Communications (2015)",
+    "visual": "the first heavy raindrops striking dry cracked earth and throwing up tiny misty plumes in low evening light"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "changes": "No changes: the title is concrete and surprising, the body's claims all check out against current sources, and the takeaway adds a real second fact. Possible later improvement: beetroot makes its own geosmin rather than getting it from bacteria, which would make a stronger takeaway if you want to add a source for it.",
+  "evidence": [],
+  "drawing": {
+    "characters": 8045,
+    "shapes": 93,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 9518,
+    "cacheWrite": 6710,
+    "cacheRead": 36258,
+    "output": 17704,
+    "searches": 3,
+    "usd": 0.4702
+  }
+}

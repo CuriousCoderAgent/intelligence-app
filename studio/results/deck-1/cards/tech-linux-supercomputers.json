@@ -1,0 +1,41 @@
+{
+  "id": "tech-linux-supercomputers",
+  "topic": "tech",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A student's hobby project runs every top supercomputer",
+    "body": "In 1991 Linus Torvalds, a 21-year-old student in Helsinki, posted that he was writing a free operating system, just a hobby that would not be big and professional. Linux has run all 500 of the world's fastest supercomputers since November 2017, and it is the core of Android.",
+    "takeaway": "Giving software away and letting anyone improve it built something no single company matched.",
+    "source": "TOP500 project; Linus Torvalds, comp.os.minix (25 August 1991)",
+    "visual": "a student at a cluttered desk with an early 1990s computer, behind him a faint vision of endless rows of server racks"
+  },
+  "after": {
+    "title": "A student's hobby project runs every top supercomputer",
+    "body": "In 1991 Linus Torvalds, a 21-year-old student in Helsinki, posted that he was writing a free operating system, just a hobby that would not be big and professional. Linux has run all 500 of the world's fastest supercomputers since November 2017, and it is the core of Android.",
+    "takeaway": "Giving software away and letting anyone improve it built something no single company matched.",
+    "source": "TOP500 project; Linus Torvalds, comp.os.minix (25 August 1991)",
+    "visual": "a generic young student at a small cluttered desk with a beige early 1990s computer, lit by a warm desk lamp, behind him a vast faint hall of endless server racks glowing cool blue"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Since November 2017, how many of the world's 500 fastest supercomputers have run Linux?",
+    "options": [
+      "All 500",
+      "About half",
+      "Fewer than 100"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title, body, takeaway and source as they were. The TOP500 November 2025 list still shows Linux on all 500 systems, and the 1991 quote is paraphrased accurately. I only changed the picture brief: it now sets the lighting, makes the student generic so he doesn't look like Torvalds, and makes the small desk against the huge server hall more striking.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 357,
+    "cacheWrite": 2076,
+    "cacheRead": 24946,
+    "output": 2760,
+    "searches": 2,
+    "usd": 0.097
+  }
+}

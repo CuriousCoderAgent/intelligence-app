@@ -1,0 +1,72 @@
+{
+  "id": "econ-pratham-remedial-learning",
+  "topic": "econ",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Basic lessons raised scores in two Indian school trials",
+    "body": "In Mumbai and Vadodara, Pratham hired local young women to teach basic reading and arithmetic to children who were behind. A 2007 study of the programme found gains, especially among pupils whose scores had begun lowest.",
+    "takeaway": "The material a pupil needs today may be different from what their grade's syllabus assumes.",
+    "source": "Banerjee et al., Quarterly Journal of Economics (2007)",
+    "visual": "a tutor helping children arrange counting stones on a classroom mat"
+  },
+  "after": {
+    "title": "Tutors paid 10 to 15 dollars a month lifted lagging pupils in India",
+    "body": "Pratham, an Indian charity, hired young local women for 500 to 750 rupees a month to teach basic reading and arithmetic to children in grades 2 to 4 who were falling behind in Mumbai and Vadodara. Children sent to these tutors made test gains the researchers called very large, at about 2.25 dollars per pupil a year.",
+    "takeaway": "A year after the tutoring ended most of the gain had faded, though the weakest third of pupils still kept a small, measurable lead.",
+    "source": "Banerjee, Cole, Duflo and Linden, Quarterly Journal of Economics (2007); J-PAL",
+    "visual": "a young tutor on a classroom floor mat with four children arranging counting stones, a small cloth purse holding a few coins beside her, warm morning light from a side window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly how much were Pratham's remedial tutors in Mumbai and Vadodara paid?",
+    "options": [
+      "10 to 15 dollars a month",
+      "The same as a government teacher",
+      "Nothing, they were volunteers"
+    ],
+    "answer": 0
+  },
+  "changes": "The body said only that the programme 'found gains'. I added what I checked in the paper and in J-PAL's summary: what the tutors were paid, which pupils they taught, that the researchers called the gain very large, and the cost per pupil. The title now leads with how cheap the programme was, and the takeaway now says that the gains mostly faded after the programme ended.",
+  "evidence": [
+    {
+      "claim": "Tutors were paid 500 to 750 rupees, or 10 to 15 dollars, a month",
+      "source": "Banerjee, Cole, Duflo and Linden, Remedying Education, QJE 2007 (accepted manuscript)",
+      "url": "https://files.givewell.org/files/DWDA%202009/Interventions/Accepted%20QJE%20Remedying%20Ed%202006-10-09.pdf",
+      "quote": "balsakhis were paid Rs 500 to Rs 750 per month, or a little over $10 to $15"
+    },
+    {
+      "claim": "Tutors were young local women teaching children in grades 2 to 4 who were falling behind",
+      "source": "J-PAL evaluation summary",
+      "url": "https://www.povertyactionlab.org/evaluation/balsakhi-remedial-tutoring-vadodara-and-mumbai-india",
+      "quote": "usually a young woman recruited from the local community ... worked with children in grades 2, 3 and 4"
+    },
+    {
+      "claim": "Children sent to the tutors made test gains the researchers called very large",
+      "source": "J-PAL evaluation summary",
+      "url": "https://www.povertyactionlab.org/evaluation/balsakhi-remedial-tutoring-vadodara-and-mumbai-india",
+      "quote": "a very large (0.6 standard deviations) improvement in average test scores among the children who were sent"
+    },
+    {
+      "claim": "The programme cost about 2.25 dollars per pupil a year",
+      "source": "J-PAL evaluation summary",
+      "url": "https://www.povertyactionlab.org/evaluation/balsakhi-remedial-tutoring-vadodara-and-mumbai-india",
+      "quote": "the Balsakhi program cost approximately US$2.25 per child per year"
+    },
+    {
+      "claim": "A year after the programme ended most of the gain had faded, but the bottom third kept a significant effect",
+      "source": "Banerjee, Cole, Duflo and Linden, Remedying Education, QJE 2007 (accepted manuscript)",
+      "url": "https://files.givewell.org/files/DWDA%202009/Interventions/Accepted%20QJE%20Remedying%20Ed%202006-10-09.pdf",
+      "quote": "the average effect becomes insignificant. However, the effect for the bottom third of the children ... remains significant"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 331,
+    "cacheWrite": 11132,
+    "cacheRead": 87429,
+    "output": 5095,
+    "searches": 3,
+    "usd": 0.2239
+  }
+}

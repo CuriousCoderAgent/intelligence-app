@@ -1,0 +1,66 @@
+{
+  "id": "math-mersenne-prime-exponents",
+  "topic": "math",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "A prime exponent does not guarantee a Mersenne prime",
+    "body": "A Mersenne number is a power of 2 minus one. The exponent 11 is prime, but raising 2 to 11 and subtracting one gives 2,047, which is 23 times 89.",
+    "takeaway": "A condition can rule out many candidates without proving that the remaining ones work.",
+    "source": "Wolfram MathWorld, Mersenne Number",
+    "visual": "a formation of small tiles divided into a neat rectangular array"
+  },
+  "after": {
+    "title": "The prime-making pattern that works for 2, 3, 5 and 7 fails at 11",
+    "body": "A Mersenne number is 2 raised to a power, minus one. Prime exponents (the power) 2, 3, 5 and 7 give the primes 3, 7, 31 and 127. The next prime, 11, breaks the run: 2 to the power 11, minus one, is 2,047, which is 23 times 89. It is the smallest such failure.",
+    "takeaway": "Yet the largest prime known is a Mersenne prime: 2 to the power 136,279,841, minus one, found in October 2024, with 41,024,320 digits.",
+    "source": "Wolfram MathWorld; Prime Curios; Great Internet Mersenne Prime Search, October 2024",
+    "visual": "a staircase of four glowing stone blocks rising left to right, the fifth and highest block split cleanly in two, soft light falling from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which prime exponent is the first to give a Mersenne number that is not prime?",
+    "options": [
+      "11",
+      "7",
+      "13"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title around the real surprise: the pattern holds for 2, 3, 5 and 7, then breaks at 11. I added the run of primes before 11 and the fact that 11 is the smallest failure. I replaced the abstract takeaway with the 2024 record: the largest known prime is a Mersenne prime.",
+  "evidence": [
+    {
+      "claim": "Prime exponents 2, 3, 5 and 7 give the primes 3, 7, 31 and 127",
+      "source": "Mathwords, Mersenne Prime",
+      "url": "https://www.mathwords.com/m/mersenne_prime.htm",
+      "quote": "The exponents 2, 3, 5, and 7 produce Mersenne primes (3, 7, 31, 127)."
+    },
+    {
+      "claim": "2,047 is the smallest failure: the smallest Mersenne number with a prime exponent that is not prime",
+      "source": "Prime Curios (PrimePages)",
+      "url": "https://t5k.org/curios/page.php/2047.html",
+      "quote": "2047 is the smallest composite Mersenne number with a prime exponent (2^11 - 1 = 23 x 89)."
+    },
+    {
+      "claim": "The largest prime known is 2 to the power 136,279,841, minus one, a Mersenne prime with 41,024,320 digits",
+      "source": "Great Internet Mersenne Prime Search (GIMPS)",
+      "url": "https://www.mersenne.org/primes/?press=M136279841",
+      "quote": "discovered the largest known prime number, 2^136,279,841-1, having 41,024,320 decimal digits."
+    },
+    {
+      "claim": "It was found in October 2024",
+      "source": "Great Internet Mersenne Prime Search (GIMPS)",
+      "url": "https://www.mersenne.org/primes/?press=M136279841",
+      "quote": "2^136279841-1 is prime! Discovered: 2024 Oct 12"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 306,
+    "cacheWrite": 6821,
+    "cacheRead": 47942,
+    "output": 3787,
+    "searches": 2,
+    "usd": 0.1502
+  }
+}

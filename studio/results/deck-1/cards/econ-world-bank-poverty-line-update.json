@@ -1,0 +1,66 @@
+{
+  "id": "econ-world-bank-poverty-line-update",
+  "topic": "econ",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "The World Bank recalibrated its global poverty line in 2025",
+    "body": "The international extreme poverty line changed from 2.15 to 3 international dollars per person per day in June 2025. The update uses a newer set of price comparisons between economies.",
+    "takeaway": "A change in the poverty estimate can come from how prices are measured as well as from how much people earn.",
+    "source": "World Bank, June 2025 Update to Global Poverty Lines",
+    "visual": "a small basket of daily necessities on a market counter"
+  },
+  "after": {
+    "title": "A new yardstick in 2025 counted 125 million more people as extremely poor",
+    "body": "In June 2025 the World Bank lifted its extreme poverty line from 2.15 to 3 international dollars a day (dollars adjusted to buy the same goods in every country). Using newer price data, its count for 2022 rose by about 125 million, to 838 million people, or 10.5 percent of humanity.",
+    "takeaway": "The rise came largely from a higher yardstick, not new hardship: the line follows the poverty lines the poorest countries set for themselves.",
+    "source": "World Bank, June 2025 Update to Global Poverty Lines; Our World in Data; UNU-WIDER, 2025",
+    "visual": "a crowd of small figures beside a tall measuring post whose marker has just slid upward, leaving more of the crowd beneath it, soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "When the World Bank raised its extreme poverty line in 2025, about how many more people did it count as extremely poor?",
+    "options": [
+      "About 125 million",
+      "About 12 million",
+      "About 1.2 billion"
+    ],
+    "answer": 0
+  },
+  "changes": "The title went from a label to the card's real surprise: changing the line alone added about 125 million people to the 2022 count, taking it to 838 million. The body now gives those figures and explains international dollars, and the takeaway says why the line rose (the poorest countries' own poverty lines) and no longer just repeats the body in general terms.",
+  "evidence": [
+    {
+      "claim": "The June 2025 change added about 125 million people to the extreme poverty count",
+      "source": "Our World in Data",
+      "url": "https://ourworldindata.org/new-international-poverty-line-3-dollars-per-day",
+      "quote": "Around 125 million more people are now counted as living in extreme poverty under this new, higher threshold."
+    },
+    {
+      "claim": "The 2022 count under the 3 dollar line is 838 million, 10.5 percent of the world's population",
+      "source": "UNU-WIDER",
+      "url": "https://www.wider.unu.edu/publication/global-poverty-what-do-we-know-why-do-estimates-vary-so-much",
+      "quote": "Using the $3.00 line (2021 PPP), the 2022 headcount is 838 million, equal to 10.5% of the world's population in 2022."
+    },
+    {
+      "claim": "The rise came largely from updated national poverty lines and new price data",
+      "source": "fundsforNGOs News, summarising the World Bank",
+      "url": "https://news.fundsforngos.org/2025/10/14/world-bank-revises-global-poverty-figures-upward-with-new-data-and-ppps/",
+      "quote": "This revision is largely attributed to updated national poverty lines and the new PPPs."
+    },
+    {
+      "claim": "The line reflects the poverty standards of the poorest countries",
+      "source": "World Bank Voices blog",
+      "url": "https://blogs.worldbank.org/en/voices/further-strengthening-how-we-measure-global-poverty",
+      "quote": "according to the standards of the world's poorest countries"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 306,
+    "cacheWrite": 6590,
+    "cacheRead": 47637,
+    "output": 4571,
+    "searches": 3,
+    "usd": 0.1746
+  }
+}

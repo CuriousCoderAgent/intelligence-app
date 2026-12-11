@@ -1,0 +1,66 @@
+{
+  "id": "soc-census-mother-tongue-returns",
+  "topic": "soc",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "India's 2011 census recorded 19,569 mother-tongue labels",
+    "body": "Census takers wrote down the mother tongue that each respondent reported. The 2011 count produced 19,569 raw labels, which census linguists checked and grouped before publishing language totals.",
+    "takeaway": "A count of language names depends on how people name their speech and how the census classifies those answers.",
+    "source": "Census of India 2011, Language Paper C-16 (2018)",
+    "visual": "a census worker's closed notebook on a table between two people in conversation"
+  },
+  "after": {
+    "title": "India's 2011 census logged 19,569 mother-tongue names and listed 121 languages",
+    "body": "Asked for their mother tongue, people in India gave 19,569 different names in 2011. Census linguists checked every one, kept 1,369 as distinct mother tongues, set 1,474 aside as unclassified, and grouped those with 10,000 or more speakers into 121 languages, 22 of them in the Constitution's Eighth Schedule.",
+    "takeaway": "Languages with fewer than 10,000 speakers nationally are not named in the totals; their speakers are counted together under other languages.",
+    "source": "Census of India 2011, Language Paper C-16 (2018)",
+    "visual": "a wide funnel in the centre with hundreds of tiny speech bubbles in many colours pouring in at the top and a short neat row of larger bubbles dropping out below, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many languages did India's 2011 census list after sorting 19,569 mother-tongue names?",
+    "options": [
+      "121",
+      "About 2,000",
+      "About 9,000"
+    ],
+    "answer": 0
+  },
+  "changes": "The card stopped at the raw count. I added the census's own reduction from 19,569 names to 1,369 mother tongues and 121 languages, all checked against the census report. The title now leads with that drop, the new takeaway says what happens to smaller languages, and the picture shows the funnel instead of a closed notebook.",
+  "evidence": [
+    {
+      "claim": "Census linguists kept 1,369 as distinct mother tongues and set 1,474 aside as unclassified",
+      "source": "Census of India 2011, Paper 1 of 2018, Language (Office of the Registrar General)",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf",
+      "quote": "This resulted in 1369 rationalized mother tongues and 1474 names which were treated as 'unclassified'"
+    },
+    {
+      "claim": "Mother tongues with 10,000 or more speakers were grouped into 121 languages",
+      "source": "Census of India 2011, Paper 1 of 2018, Language (Office of the Registrar General)",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf",
+      "quote": "an inventory of classified mother tongues returned by 10,000 or more speakers are grouped under appropriate languages... The total number of languages arrived at is 121."
+    },
+    {
+      "claim": "22 of the 121 languages are in the Constitution's Eighth Schedule",
+      "source": "Census of India 2011, Paper 1 of 2018, Language (Office of the Registrar General)",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf",
+      "quote": "The 121 languages are presented in two parts viz. (Scheduled Languages) comprising of 22 languages"
+    },
+    {
+      "claim": "Languages with fewer than 10,000 speakers are counted together under other languages",
+      "source": "Deccan Chronicle, reporting the 2011 census language report (July 2018)",
+      "url": "https://www.deccanchronicle.com/nation/in-other-news/010718/over-19500-languages-spoken-in-india-as-mother-tongue-census.html",
+      "quote": "the category 'total of other languages', which includes all other languages which returned less than 10,000 speakers"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 315,
+    "cacheWrite": 7756,
+    "cacheRead": 47550,
+    "output": 3886,
+    "searches": 2,
+    "usd": 0.1568
+  }
+}

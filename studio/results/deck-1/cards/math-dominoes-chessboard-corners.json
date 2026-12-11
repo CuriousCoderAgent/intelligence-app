@@ -1,0 +1,48 @@
+{
+  "id": "math-dominoes-chessboard-corners",
+  "topic": "math",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Dominoes cannot tile a chessboard missing opposite corners",
+    "body": "Opposite corners of an ordinary chessboard have the same colour. Remove both and the board has 32 squares of one colour and 30 of the other. Each domino would have to cover exactly one of each.",
+    "takeaway": "An impossibility can be proved by counting colours without trying possible arrangements.",
+    "source": "Wolfram MathWorld, Gomory's Theorem and Chessboard",
+    "visual": "a checkerboard with opposite corners missing and dominoes resting beside it"
+  },
+  "after": {
+    "title": "Dominoes cannot tile a chessboard missing opposite corners",
+    "body": "Opposite corners of an ordinary chessboard have the same colour. Remove both and the board has 32 squares of one colour and 30 of the other. Each domino would have to cover exactly one of each.",
+    "takeaway": "Remove one white and one black square from anywhere instead, and 31 dominoes always fit: this is Gomory's theorem.",
+    "source": "Wolfram MathWorld, Gomory's Theorem and Chessboard",
+    "visual": "a chessboard with two opposite corner squares missing, dominoes laid across nearly all of it, two leftover squares of the same colour lit up, soft light from the top left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Why can dominoes not cover a chessboard with two opposite corners removed?",
+    "options": [
+      "Both removed corners are the same colour",
+      "The board has an odd number of squares",
+      "Dominoes cannot fit along the edges"
+    ],
+    "answer": 0
+  },
+  "changes": "Body, title and source are unchanged. The abstract takeaway now gives Gomory's theorem, which is already named in the source line: removing one square of each colour always leaves a board that can be tiled. The visual now shows the two stranded squares of the same colour.",
+  "evidence": [
+    {
+      "claim": "Remove one white and one black square from anywhere, and 31 dominoes always fit: this is Gomory's theorem.",
+      "source": "Wolfram MathWorld, Gomory's Theorem",
+      "url": "https://mathworld.wolfram.com/GomorysTheorem.html",
+      "quote": "regardless of where one white and one black square are deleted from an ordinary 8x8 chessboard, the reduced board can always be covered exactly with 31 dominoes"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 3135,
+    "cacheRead": 34378,
+    "output": 2767,
+    "searches": 2,
+    "usd": 0.1061
+  }
+}

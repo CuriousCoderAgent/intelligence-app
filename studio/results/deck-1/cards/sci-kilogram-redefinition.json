@@ -1,0 +1,78 @@
+{
+  "id": "sci-kilogram-redefinition",
+  "topic": "sci",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "The kilogram stopped depending on one piece of metal",
+    "body": "Until 2019, the kilogram was defined by the mass of a single platinum-iridium cylinder. The definition now fixes the value of Planck's constant, a number that links the energy and frequency of light.",
+    "takeaway": "Labs can realise the same unit independently, even if a particular reference weight changes mass.",
+    "source": "US National Institute of Standards and Technology, Defining the International System of Units",
+    "visual": "a single polished cylinder resting inside a glass bell jar on a laboratory bench"
+  },
+  "after": {
+    "title": "The master kilogram drifted about 50 micrograms from its copies",
+    "body": "Until May 2019 the kilogram was one platinum-iridium cylinder kept in a vault outside Paris. Over more than a century it drifted about 50 micrograms, about the mass of a fingerprint, from the average of its copies. The kilogram is now fixed by Planck's constant, a number linking the energy and frequency of light.",
+    "takeaway": "A constant of nature cannot drift like a metal object, so any well-equipped lab can rebuild the exact kilogram without a master.",
+    "source": "NIST; BIPM physicist Richard Davis via NBC News, 2007; NBC News and Science News, 2019",
+    "visual": "a polished metal cylinder under three nested glass bell jars in a dark vault, a row of identical cylinders beside it, one faint fingerprint hovering between them, lit from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How far had the old master kilogram drifted from the average of its copies?",
+    "options": [
+      "About 50 micrograms",
+      "About 50 grams",
+      "It never drifted at all"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title and body didn't say why the change mattered. I added the checked fact that the master cylinder drifted about 50 micrograms, about a fingerprint's mass, from its copies. I described it as a drift relative to the copies, not a loss of weight, because the measurement can only support that.",
+  "evidence": [
+    {
+      "claim": "It drifted about 50 micrograms from the average of its copies",
+      "source": "NBC News, quoting BIPM physicist Richard Davis (2007)",
+      "url": "https://www.nbcnews.com/id/wbna20744160",
+      "quote": "appears to have lost 50 micrograms compared with the average of dozens of copies"
+    },
+    {
+      "claim": "50 micrograms is about the mass of a fingerprint",
+      "source": "NBC News (2007)",
+      "url": "https://www.nbcnews.com/id/wbna20744160",
+      "quote": "50 micrograms is roughly equivalent to the weight of a fingerprint"
+    },
+    {
+      "claim": "The drift happened over more than a century",
+      "source": "NBC News (2019)",
+      "url": "https://www.nbcnews.com/mach/science/definition-kilogram-just-changed-here-s-what-means-ncna1007731",
+      "quote": "More than a century of cleanings and exposure to air had caused the original French prototype"
+    },
+    {
+      "claim": "A constant-based kilogram does not drift like a metal object",
+      "source": "NBC News (2019)",
+      "url": "https://www.nbcnews.com/mach/science/definition-kilogram-just-changed-here-s-what-means-ncna1007731",
+      "quote": "the new kilogram isn't subject to such changes"
+    },
+    {
+      "claim": "The cylinder lost its defining role in May 2019",
+      "source": "Science News (2019)",
+      "url": "https://www.sciencenews.org/article/official-redefining-kilogram-units-measurement",
+      "quote": "On May 20, 2019, Le Grand K will lose its special status"
+    },
+    {
+      "claim": "The cylinder is kept in a vault outside Paris, under three bell jars",
+      "source": "Engineering (Chinese Academy of Engineering journal), 2019",
+      "url": "https://www.engineering.org.cn/engi/EN/PDF/10.1016/j.eng.2019.04.004",
+      "quote": "Le Grand K sits under three glass bell jars in a vault outside Paris"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 6825,
+    "cacheRead": 59429,
+    "output": 5023,
+    "searches": 2,
+    "usd": 0.1796
+  }
+}

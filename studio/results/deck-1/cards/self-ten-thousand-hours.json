@@ -1,0 +1,48 @@
+{
+  "id": "self-ten-thousand-hours",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The 10,000-hour rule is not a rule",
+    "body": "The figure comes from a 1993 study of violinists, where 10,000 hours was an average and not a threshold. A 2014 review of 88 studies found that deliberate practice explained about 26% of skill differences in games, 21% in music and 18% in sports.",
+    "takeaway": "Practice matters a great deal, but no fixed number of hours guarantees mastery.",
+    "source": "Macnamara, Hambrick & Oswald, Psychological Science (2014)",
+    "visual": "a violinist practising alone in a dim room with a large hourglass beside them, its sand only partly run through"
+  },
+  "after": {
+    "title": "Practice explains about a fifth of the skill differences between musicians",
+    "body": "The figure comes from a 1993 study of violinists, where 10,000 hours was an average and not a threshold. A 2014 review of 88 studies found that deliberate practice explained about 26% of skill differences in games, 21% in music and 18% in sports.",
+    "takeaway": "The same review found practice explained about 4% of performance differences in education and under 1% in professional work.",
+    "source": "Macnamara, Hambrick & Oswald, Psychological Science (2014)",
+    "visual": "two violinists side by side on a dark stage, each beside an identical fully emptied hourglass, one lit by a bright overhead spotlight and the other left in shadow"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the 2014 review, about how much of the skill differences in music did practice explain?",
+    "options": [
+      "About a fifth",
+      "About half",
+      "Nearly all of it"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the card's most surprising number (practice explains about a fifth of skill differences in music) instead of saying what the rule is not. The takeaway now adds a second finding from the same paper (4% in education, under 1% in professions) instead of repeating the body. Body and source are unchanged. The takeaway's new numbers have an evidence entry below.",
+  "evidence": [
+    {
+      "claim": "The same review found practice explained about 4% of performance differences in education and under 1% in professional work.",
+      "source": "Macnamara, Hambrick & Oswald, Psychological Science 25(8), 2014",
+      "url": "https://repository.rice.edu/server/api/core/bitstreams/5c97be46-9886-4b8a-8010-91eb62914588/content",
+      "quote": "18% for sports (r = .42, p < .001), 4% for education (r = .21, p < .001), and less than 1% for professions (r = .05, p = .62"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 5050,
+    "cacheRead": 25019,
+    "output": 3971,
+    "searches": 2,
+    "usd": 0.1361
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "hist-timbuktu-schools-mosques",
+  "topic": "hist",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Timbuktu was a centre of learning in the 15th and 16th centuries",
+    "body": "Timbuktu in present-day Mali was home to Sankore and other Islamic schools. The city's three great mosques, Sankore, Djingareyber and Sidi Yahia, are surviving landmarks of that period.",
+    "takeaway": "The buildings mark a place where scholarship and religious life were closely connected.",
+    "source": "UNESCO World Heritage Centre, Timbuktu (1988)",
+    "visual": "the earthen walls and wooden projections of Sankore Mosque"
+  },
+  "after": {
+    "title": "Timbuktu's great mosque of 1327 is built almost entirely of raw earth",
+    "body": "Timbuktu in present-day Mali was a centre of Islamic learning in the 15th and 16th centuries. Djingareyber, the oldest of its three great mosques, dates from 1327 and is made almost entirely of banco, raw earth used for both bricks and plaster. Sankore and Sidi Yahia date from the 14th century and about 1400.",
+    "takeaway": "Earth wears away, so the mosques survive because local masons and residents keep replastering them, work UNESCO calls continuous.",
+    "source": "UNESCO World Heritage Centre, Timbuktu (1988, 2017 reports); Archnet, Djingareyber Mosque",
+    "visual": "A tall earthen mosque wall bristling with wooden beams, masons perched on the beams smoothing fresh mud on it, low morning sun from the left casting long shadows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What is Timbuktu's Djingareyber mosque, built in 1327, mostly made of?",
+    "options": [
+      "Raw earth",
+      "Cut limestone",
+      "Fired brick and marble"
+    ],
+    "answer": 0
+  },
+  "changes": "The title only labelled Timbuktu a centre of learning, and the body named three mosques with nothing memorable about them. I added verified details from UNESCO and Archnet: Djingareyber's date (1327), its raw-earth construction, dates for the other two mosques, and the regular replastering that keeps them standing. Learning stays in the body and nothing about the subject was dropped. I left out the claim of 25,000 Sankore students because I couldn't find a reliable source for it.",
+  "evidence": [
+    {
+      "claim": "Djingareyber is the oldest of the three great mosques and dates from 1327",
+      "source": "Archnet, Djingareyber Mosque Restoration",
+      "url": "https://www.archnet.org/sites/4668",
+      "quote": "Djingarey Ber, 'the Great Mosque', is Timbuktu's oldest monument ... Timbuktu 1327, restored 2000"
+    },
+    {
+      "claim": "Djingareyber is made almost entirely of banco, raw earth used for both bricks and plaster",
+      "source": "Archnet, Djingareyber Mosque Restoration",
+      "url": "https://www.archnet.org/sites/4668",
+      "quote": "almost entirely built in banco (raw earth), which is used for mud bricks and rendering"
+    },
+    {
+      "claim": "Sankore dates from the 14th century",
+      "source": "UNESCO World Heritage Centre, Timbuktu",
+      "url": "https://whc.unesco.org/en/list/119/",
+      "quote": "Built in the 14th century, the Sankore Mosque"
+    },
+    {
+      "claim": "Sidi Yahia dates from about 1400",
+      "source": "UNESCO World Heritage Centre, Timbuktu",
+      "url": "https://whc.unesco.org/en/list/119/",
+      "quote": "The Sidi Yahia Mosque ... was built around 1400"
+    },
+    {
+      "claim": "The mosques are kept up by local masons and residents through repeated replastering, which UNESCO describes as continuous",
+      "source": "UNESCO World Heritage Centre, state of conservation reports",
+      "url": "https://whc.unesco.org/en/soc/4674",
+      "quote": "Periodic plastering of the Djingareyber and Sankore Mosques ... the Masons' Corporation"
+    },
+    {
+      "claim": "Replastering is done with local communities",
+      "source": "UNESCO World Heritage Centre, state of conservation 2017",
+      "url": "https://whc.unesco.org/en/soc/3527",
+      "quote": "The plaster work of the Djingareyber mosque was also carried out with the participation of local communities"
+    },
+    {
+      "claim": "UNESCO calls the restoration continuous",
+      "source": "UNESCO World Heritage Centre, Timbuktu",
+      "url": "https://whc.unesco.org/en/list/119/",
+      "quote": "Although continuously restored, these monuments are today under threat from desertification."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 10706,
+    "cacheRead": 72502,
+    "output": 5502,
+    "searches": 2,
+    "usd": 0.2139
+  }
+}

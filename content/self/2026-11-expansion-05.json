@@ -1,18 +1,18 @@
 [
   {
     "id": "self-background-speech-order",
-    "title": "Background speech can disrupt recall of a sequence",
+    "title": "Background speech disrupts memory for the order of words, not of places",
     "body": "In a 2023 paper, researchers asked children and adults to remember visually presented items in order. Overheard sequences of syllables hurt recall of the verbal items, but the study found no such effect for spatial positions.",
-    "takeaway": "If you need to keep a sequence of words straight, a conversation nearby may matter more than it seems.",
+    "takeaway": "Since places were spared, the speech seems to clash with holding words in mind specifically, not to drain attention in general.",
     "source": "Leist et al., Memory & Cognition (2023)",
-    "visual": "a person trying to recall a sequence while two figures speak in the distance"
+    "visual": "a person at a desk beside a row of small picture cards tumbling out of line, next to a neat grid of dots holding still, empty speech bubbles drifting in from two figures behind, light from a left window"
   },
   {
     "id": "self-mednick-nap-texture",
-    "title": "A nap helped people improve at a visual task in one study",
-    "body": "In a 2003 experiment, people practised distinguishing visual textures. Participants whose 60 to 90 minute naps included both deep and rapid eye movement sleep showed improved performance after the nap.",
-    "takeaway": "Some changes from practice occur after a session ends, including during daytime sleep.",
+    "title": "In one study, a midday nap did as much for a visual skill as a night's sleep",
+    "body": "In a 2003 experiment, people practised telling visual textures apart. Those who then took a 60 to 90 minute nap with both deep and rapid eye movement (dreaming) sleep improved about as much as people usually do after an 8-hour night. Those who skipped the nap got worse by evening.",
+    "takeaway": "Gains stacked: a nap plus that night's sleep gave as much improvement in 24 hours as normally takes two nights.",
     "source": "Mednick, Nakayama and Stickgold, Nature Neuroscience (2003)",
-    "visual": "a shaded window beside a resting chair in a sleep laboratory"
+    "visual": "a person asleep on a sofa in a sunlit afternoon room, a small glowing patch of striped texture floating above their head, warm light from a side window"
   }
 ]

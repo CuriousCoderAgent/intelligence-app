@@ -1,0 +1,72 @@
+{
+  "id": "econ-qe-digital-reserves",
+  "topic": "econ",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Quantitative easing pays for bonds with newly created digital reserves",
+    "body": "In quantitative easing, a central bank creates reserves electronically and uses them to buy assets such as government bonds from investors. The purchases aim to lower longer-term borrowing costs.",
+    "takeaway": "It is a way to try to influence long-term rates even when the short-term policy rate has little room to fall.",
+    "source": "Bank of England, Quantitative Easing",
+    "visual": "a face-down bond certificate beside a computer terminal in a central bank"
+  },
+  "after": {
+    "title": "The Bank of England bought £895 billion of bonds with money it created digitally",
+    "body": "In quantitative easing, a central bank creates money electronically, as 'central bank reserves', and uses it to buy bonds. The Bank of England bought £895 billion of bonds this way, £875 billion of them UK government bonds and £20 billion from companies.",
+    "takeaway": "None of that money came from taxes or government borrowing. Buying bonds pushes their prices up and long-term interest rates down, to lift spending.",
+    "source": "Bank of England, Quantitative easing explainer",
+    "visual": "a towering stack of bond certificates rising from a glowing computer screen in a dim central bank vault, light streaming from the screen onto the papers"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where did the money the Bank of England used for quantitative easing come from?",
+    "options": [
+      "It was created digitally as central bank reserves",
+      "It was raised through taxes",
+      "It was borrowed from other countries"
+    ],
+    "answer": 0
+  },
+  "changes": "The body was only a definition, so I added the Bank of England's own figures: £895 billion of bonds bought with digitally created reserves, split between government and corporate bonds. I also added its point that the money came from neither taxes nor borrowing. The title now leads with that scale, and the takeaway keeps the original purpose of lowering long-term rates.",
+  "evidence": [
+    {
+      "claim": "The Bank of England bought £895 billion of bonds, £875 billion of them UK government bonds and £20 billion corporate bonds",
+      "source": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/quantitative-easing",
+      "quote": "In total, we bought £895 billion worth of bonds. Most of those (£875 billion) were UK government bonds."
+    },
+    {
+      "claim": "£20 billion of the purchases were corporate bonds",
+      "source": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/quantitative-easing",
+      "quote": "The remaining £20 billion were UK corporate bonds."
+    },
+    {
+      "claim": "The money was created digitally as central bank reserves",
+      "source": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/quantitative-easing",
+      "quote": "we can create money digitally in the form of 'central bank reserves'."
+    },
+    {
+      "claim": "None of that money came from taxes or government borrowing",
+      "source": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/quantitative-easing",
+      "quote": "The money we used to buy bonds when we were doing QE did not come from government taxation or borrowing."
+    },
+    {
+      "claim": "Buying bonds pushes their prices up and long-term interest rates down, to lift spending",
+      "source": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/quantitative-easing",
+      "quote": "QE involves us buying bonds to push up their prices and bring down long-term interest rates."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 314,
+    "cacheWrite": 3837,
+    "cacheRead": 53953,
+    "output": 2845,
+    "searches": 1,
+    "usd": 0.1089
+  }
+}

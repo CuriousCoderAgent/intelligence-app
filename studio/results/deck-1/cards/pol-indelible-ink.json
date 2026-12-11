@@ -1,0 +1,41 @@
+{
+  "id": "pol-indelible-ink",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The ink on every Indian voter's finger comes from one factory",
+    "body": "Mysore Paints and Varnish, a company owned by the government of Karnataka, has been the sole maker of India's election ink since 1962. The ink contains silver nitrate, which stains skin on exposure to light and cannot be washed off for weeks.",
+    "takeaway": "A cheap purple mark is a simple defence against voting twice. The company exports it to more than 25 countries.",
+    "source": "Election Commission of India; Mysore Paints and Varnish Limited",
+    "visual": "a row of raised index fingers each marked with a dark purple line across the nail, a polling booth blurred behind"
+  },
+  "after": {
+    "title": "The ink on every Indian voter's finger comes from one factory",
+    "body": "Mysore Paints and Varnish, a company owned by the government of Karnataka, has been the sole maker of India's election ink since 1962. The ink contains silver nitrate, which stains skin on exposure to light and cannot be washed off for weeks.",
+    "takeaway": "A cheap purple mark is a simple defence against voting twice. The company exports it to more than 25 countries.",
+    "source": "Election Commission of India; Mysore Paints and Varnish Limited",
+    "visual": "a single small factory with one chimney in the centre, a long winding queue of raised index fingers with purple-marked nails stretching from its door to the horizon, warm morning light from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Who has made all of India's election ink since 1962?",
+    "options": [
+      "A company owned by the Karnataka government",
+      "The Election Commission's own laboratory",
+      "A private chemicals firm in Mumbai"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text alone because the card is already strong: a concrete, surprising title, a specific body, and a takeaway that adds both the reason for the ink and the export fact. I only rewrote the visual so it shows the surprise (one factory supplying a whole nation) and not just inked fingers. I tried to recheck the facts, but the search tool was unavailable.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 348,
+    "cacheWrite": 1391,
+    "cacheRead": 24592,
+    "output": 1941,
+    "searches": 2,
+    "usd": 0.077
+  }
+}

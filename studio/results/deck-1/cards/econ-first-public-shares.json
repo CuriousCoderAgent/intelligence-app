@@ -1,0 +1,41 @@
+{
+  "id": "econ-first-public-shares",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The first company to sell shares to the public began in 1602",
+    "body": "The Dutch East India Company raised money for its voyages by letting any resident of the Netherlands buy a share. More than 1,100 people in Amsterdam subscribed, among them servants and craftsmen. The shares could be resold, and a market for them grew up in the city.",
+    "takeaway": "Spreading the cost of a risky venture across many small investors is the idea behind every stock market since.",
+    "source": "Lodewijk Petram, The World's First Stock Exchange (2014)",
+    "visual": "merchants in dark seventeenth-century dress trading papers in a crowded Amsterdam courtyard, tall ships visible beyond"
+  },
+  "after": {
+    "title": "Amsterdam servants and craftsmen were buying company shares in 1602",
+    "body": "The Dutch East India Company raised money for its voyages by letting any resident of the Netherlands buy a share. More than 1,100 people in Amsterdam subscribed, among them servants and craftsmen. The shares could be resold, and a market for them grew up in the city.",
+    "takeaway": "A share that could be sold on meant a small investor never had to wait for the ships to come home to get their money out.",
+    "source": "Lodewijk Petram, The World's First Stock Exchange (2014)",
+    "visual": "a young servant woman in a plain apron holding a blank share paper among dark-clad merchants in a crowded Amsterdam courtyard, tall ships beyond, low afternoon light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Who was among the 1602 subscribers to Dutch East India Company shares in Amsterdam?",
+    "options": [
+      "Servants and craftsmen",
+      "Only members of the Dutch royal family",
+      "Only merchants with ships of their own"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title to lead with the ordinary investors and dropped its 'first company' claim, which historians dispute. I rewrote the takeaway to explain why being able to resell a share mattered, and changed the visual to show the surprise. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 358,
+    "cacheWrite": 3540,
+    "cacheRead": 24950,
+    "output": 2384,
+    "searches": 2,
+    "usd": 0.0968
+  }
+}

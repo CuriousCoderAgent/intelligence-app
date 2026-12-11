@@ -1,0 +1,66 @@
+{
+  "id": "pol-black-rod-door",
+  "topic": "pol",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "The Commons shuts its door on Black Rod at State Opening",
+    "body": "At the UK's State Opening of Parliament, the official called Black Rod approaches to summon MPs to hear the monarch's speech. The Commons door is shut, and Black Rod knocks three times before entering.",
+    "takeaway": "The ceremony makes the Commons' independence visible even while the chambers gather for a shared event.",
+    "source": "UK Parliament, State Opening: The Public Sequence of Events",
+    "visual": "a ceremonial rod held before a tall closed door in Parliament"
+  },
+  "after": {
+    "title": "The Commons slams its door on the monarch's messenger at every State Opening",
+    "body": "At the UK's State Opening of Parliament, the official called Black Rod is sent from the Lords to summon MPs to hear the monarch's speech. The Commons Serjeant at Arms slams the chamber door in Black Rod's face, and it opens only after three knocks with the rod.",
+    "takeaway": "It recalls 1642, when Charles I entered the Commons with soldiers to arrest five MPs. No monarch has entered the chamber since.",
+    "source": "UK Parliament, State Opening: The Public Sequence of Events; UK Parliament, Black Rod",
+    "visual": "a black ceremonial rod raised to knock on a tall carved oak door slammed shut, light spilling only through the gap beneath it, red-robed figures waiting in a dim stone corridor"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which event does the slammed Commons door at State Opening commemorate?",
+    "options": [
+      "Charles I trying to arrest five MPs in 1642",
+      "A fire that destroyed Parliament",
+      "The first woman elected as an MP"
+    ],
+    "answer": 0
+  },
+  "changes": "The original said the door was merely shut, and its takeaway was abstract. Parliament's own pages say the door is slammed in Black Rod's face to recall Charles I's attempt to arrest five MPs in 1642, so I built the title, body and takeaway around that.",
+  "evidence": [
+    {
+      "claim": "The Commons Serjeant at Arms slams the chamber door in Black Rod's face, and it opens only after three knocks.",
+      "source": "UK Parliament, State Opening: The public sequence of events",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentwork/offices-and-ceremonies/overview/state-opening/public-sequence-of-events/",
+      "quote": "Upon Black Rod's approach, the Serjeant at Arms of the Commons slams the doors in her face."
+    },
+    {
+      "claim": "Black Rod is sent from the Lords to summon MPs.",
+      "source": "UK Parliament, Black Rod",
+      "url": "https://www.parliament.uk/about/mps-and-lords/principal/black-rod/",
+      "quote": "Black Rod is sent from the Lords Chamber to the Commons Chamber to summon MPs to hear the King's Speech."
+    },
+    {
+      "claim": "It recalls 1642, when Charles I tried to arrest five MPs; no monarch has entered the chamber since.",
+      "source": "UK Parliament, State Opening: The public sequence of events",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentwork/offices-and-ceremonies/overview/state-opening/public-sequence-of-events/",
+      "quote": "commemorates the events of 1642, the last time a sovereign entered the Commons, when King Charles I tried to arrest five MPs"
+    },
+    {
+      "claim": "Charles I entered the Commons with soldiers.",
+      "source": "Hansard Society, Parliament Matters podcast, Episode 102",
+      "url": "https://www.hansardsociety.org.uk/news/parliament-matters-podcast-e102",
+      "quote": "King Charles I enters the House of Commons with armed soldiers to arrest five MPs"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 321,
+    "cacheWrite": 7228,
+    "cacheRead": 47397,
+    "output": 3436,
+    "searches": 2,
+    "usd": 0.1451
+  }
+}

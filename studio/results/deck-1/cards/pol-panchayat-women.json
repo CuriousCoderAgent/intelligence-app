@@ -1,0 +1,41 @@
+{
+  "id": "pol-panchayat-women",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "India has more than a million elected women in local government",
+    "body": "A 1992 constitutional amendment created village, block and district councils across India and reserved at least one third of their seats for women. Many states have since raised that to half. About 1.4 million women now hold these seats.",
+    "takeaway": "A study of villages with reserved seats found that councils led by women invested more in drinking water.",
+    "source": "Ministry of Panchayati Raj; Chattopadhyay & Duflo, Econometrica (2004)",
+    "visual": "a woman in a sari chairing a village council meeting under a large banyan tree, villagers seated in a circle"
+  },
+  "after": {
+    "title": "About 1.4 million women hold elected seats on India's rural councils",
+    "body": "A 1992 constitutional amendment created village, block and district councils across India and reserved at least one third of their seats for women. Many states have since raised that to half. About 1.4 million women now hold these seats.",
+    "takeaway": "A study of villages with reserved seats found that councils led by women invested more in drinking water.",
+    "source": "Ministry of Panchayati Raj; Chattopadhyay & Duflo, Econometrica (2004)",
+    "visual": "a woman in a sari chairing a village council meeting under a large banyan tree, villagers seated in a circle"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how many women hold elected seats on India's village, block and district councils?",
+    "options": [
+      "About 1.4 million",
+      "About 14,000",
+      "About 140 million"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now uses the body's exact figure of 1.4 million instead of the vaguer 'more than a million', and names rural councils, which is what that figure counts. The body, takeaway, source and visual are unchanged because they were already accurate and strong.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 332,
+    "cacheWrite": 4538,
+    "cacheRead": 33955,
+    "output": 2349,
+    "searches": 2,
+    "usd": 0.1046
+  }
+}

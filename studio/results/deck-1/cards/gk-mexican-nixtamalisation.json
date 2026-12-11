@@ -1,0 +1,66 @@
+{
+  "id": "gk-mexican-nixtamalisation",
+  "topic": "gk",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Making traditional tortillas starts by treating maize with lime",
+    "body": "In Mexico, maize for tortillas is traditionally treated with slaked lime, an alkaline mineral. The process, called nixtamalisation, loosens the hull and makes the grain easier to grind into dough.",
+    "takeaway": "What looks like one simple staple begins with a chemical change in the grain.",
+    "source": "UNESCO Intangible Cultural Heritage, Traditional Mexican Cuisine (2010)",
+    "visual": "hands shaping maize dough beside a grinding stone"
+  },
+  "after": {
+    "title": "Cooking maize in lime releases a vitamin whose lack causes pellagra",
+    "body": "In Mexico, maize for tortillas is cooked in slaked lime, an alkaline mineral. This step, nixtamalisation, loosens the hull and releases niacin, a B vitamin. When maize reached Europe after Columbus, a new disease, pellagra, appeared where it was eaten heavily: it is caused by too little niacin.",
+    "takeaway": "The lime also raises the calcium in the dough, so one old kitchen step improves the grain in two ways.",
+    "source": "UNESCO Intangible Cultural Heritage (2010); US patent 9113651 on maize flour",
+    "visual": "a clay pot of maize kernels simmering in milky lime water at the centre, a stone grinder and stack of tortillas beside it, warm firelight from below"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Cooking maize in slaked lime releases which nutrient, whose lack causes pellagra?",
+    "options": [
+      "Niacin, a B vitamin",
+      "Vitamin C",
+      "Iron"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only defined nixtamalisation, so I added that it releases niacin and that pellagra, a niacin-deficiency disease, appeared in maize-heavy parts of Europe; the takeaway now adds the calcium gain. The only source for the new facts is a US patent, so check them against an FAO or WHO text before publishing.",
+  "evidence": [
+    {
+      "claim": "Nixtamalisation releases niacin, a B vitamin",
+      "source": "US Patent and Trademark Office, patent 9113651, Method for producing maize flour",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9113651",
+      "quote": "Besides the niacin release, the nixtamalization process comprises other positive effects."
+    },
+    {
+      "claim": "When maize reached Europe after Columbus, pellagra appeared where it was eaten heavily",
+      "source": "US Patent and Trademark Office, patent 9113651, Method for producing maize flour",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9113651",
+      "quote": "In areas with high consumption of maize, a new disease, today known as Pellagra, has been observed."
+    },
+    {
+      "claim": "Pellagra is caused by too little niacin",
+      "source": "US Patent and Trademark Office, patent 9113651, Method for producing maize flour",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9113651",
+      "quote": "Pellagra is caused by a deficit of niacin."
+    },
+    {
+      "claim": "The lime treatment raises the calcium in the dough",
+      "source": "US Patent and Trademark Office, patent 9113651, Method for producing maize flour",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9113651",
+      "quote": "increase in the calcium level with improvement in the Ca to P ratio"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 331,
+    "cacheWrite": 6207,
+    "cacheRead": 49265,
+    "output": 3638,
+    "searches": 3,
+    "usd": 0.1548
+  }
+}

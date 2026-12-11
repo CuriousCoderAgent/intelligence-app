@@ -1,0 +1,41 @@
+{
+  "id": "ent-anthropic-three-clouds",
+  "topic": "ent",
+  "pack": "anthropic.json",
+  "before": {
+    "title": "About half of Anthropic's revenue is sold through Amazon, Google and Microsoft",
+    "body": "Customers can buy Claude directly or inside a cloud account they already hold: on Amazon Bedrock, on Google Cloud's Gemini Enterprise Agent Platform (named Vertex AI until April 2026) and on Microsoft Foundry. Anthropic's listing filing says these channels brought in 48% of revenue in the first half of 2026.",
+    "takeaway": "A buyer who has already committed spend to a cloud provider can often pay for Claude from that budget, which shortens procurement.",
+    "source": "Anthropic S-1, October 2026, as reported by CNBC and Reuters",
+    "visual": "three wide rivers flowing from separate valleys into one calm lake under an overcast sky"
+  },
+  "after": {
+    "title": "About half of Anthropic's revenue is sold through Amazon, Google and Microsoft",
+    "body": "Customers can buy Claude directly or inside a cloud account they already hold: on Amazon Bedrock, on Google Cloud's Gemini Enterprise Agent Platform (named Vertex AI until April 2026) and on Microsoft Foundry. Anthropic's listing filing says these channels brought in 48% of revenue in the first half of 2026.",
+    "takeaway": "A buyer who has already committed spend to a cloud provider can often pay for Claude from that budget, which shortens procurement.",
+    "source": "Anthropic S-1, October 2026, as reported by CNBC and Reuters",
+    "visual": "a calm round lake filled from the left by three narrow rivers and from the right by one broad river carrying the same amount of water, soft morning light from above"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "In the first half of 2026, about what share of Anthropic's revenue came through Amazon, Google and Microsoft?",
+    "options": [
+      "About half",
+      "About a tenth",
+      "Nearly all of it"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged: the title states a surprising, accurate figure, the body backs it up, and the takeaway adds why buyers use this route. I only changed the picture brief so it shows the half-and-half split. Note: the 2 November amended filing gives 44% for the first nine months, and the CNBC/Reuters credit and the Vertex AI rename were not confirmed in my search.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 406,
+    "cacheWrite": 1663,
+    "cacheRead": 24160,
+    "output": 2271,
+    "searches": 1,
+    "usd": 0.075
+  }
+}

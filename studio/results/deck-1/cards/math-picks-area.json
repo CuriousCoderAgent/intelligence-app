@@ -1,0 +1,41 @@
+{
+  "id": "math-picks-area",
+  "topic": "math",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Grid dots can reveal a polygon's area",
+    "body": "Draw a simple polygon whose corners are on an evenly spaced square grid. Pick's theorem gives its area in grid squares by adding the number of interior dots and half the boundary dots, then subtracting one.",
+    "takeaway": "Even a crooked outline can be measured by counting points instead of slicing it into triangles.",
+    "source": "Wolfram MathWorld, Pick's Theorem",
+    "visual": "an irregular polygon made of fine thread stretched around pegs on a square grid"
+  },
+  "after": {
+    "title": "Counting dots gives a grid polygon's exact area",
+    "body": "Draw a simple polygon whose corners are on an evenly spaced square grid. Pick's theorem gives its area in grid squares by adding the number of interior dots and half the boundary dots, then subtracting one.",
+    "takeaway": "Try it on one grid square: no dots inside and four on the edge, so 0 plus 2 minus 1 gives an area of exactly 1.",
+    "source": "Wolfram MathWorld, Pick's Theorem",
+    "visual": "a jagged polygon of taut red thread wound around pegs on a square pegboard, pegs inside glowing gold and pegs on the thread pale blue, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Pick's theorem: add the interior dots and half the boundary dots, then what?",
+    "options": [
+      "Subtract one",
+      "Add one",
+      "Double the total"
+    ],
+    "answer": 0
+  },
+  "changes": "I changed the title to say the surprising part plainly: counting dots gives the exact area. The takeaway now works one grid square through the body's formula instead of repeating the body. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 305,
+    "cacheWrite": 7801,
+    "cacheRead": 0,
+    "output": 1603,
+    "searches": 0,
+    "usd": 0.0723
+  }
+}

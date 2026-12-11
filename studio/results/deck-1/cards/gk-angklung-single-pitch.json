@@ -1,0 +1,60 @@
+{
+  "id": "gk-angklung-single-pitch",
+  "topic": "gk",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "An angklung melody is often split among several players",
+    "body": "An Indonesian angklung contains two to four bamboo tubes suspended in a frame. Shaking it produces its pitch, so several people can take turns sounding their instruments to make a melody.",
+    "takeaway": "A tune becomes an exercise in timing together when each player supplies only part of it.",
+    "source": "UNESCO Intangible Cultural Heritage, Indonesian Angklung (2010)",
+    "visual": "hands shaking a bamboo angklung within a group of musicians"
+  },
+  "after": {
+    "title": "A melody angklung plays just one note, so a tune takes a whole team",
+    "body": "The angklung of West Java, Indonesia, is two to four bamboo tubes hung in a bamboo frame. Shaking it sounds a single note, so a melody is shared out across a group: each player shakes theirs exactly when their note comes up in the tune.",
+    "takeaway": "Because each player needs only one note, the group can be vast: 15,110 people played one tune together in Jakarta in August 2023, a world record.",
+    "source": "UNESCO Intangible Cultural Heritage (2010); Indonesia Ministry of Tourism; Guinness World Records (2023)",
+    "visual": "One bamboo angklung held up mid-shake in the foreground, behind it a vast stadium crowd each holding an identical angklung, evening floodlights shining down from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many notes does a single melody angklung sound when shaken?",
+    "options": [
+      "One",
+      "Five",
+      "A full scale of eight"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now says clearly that each melody angklung sounds only one note, which was the point the card was hinting at. The abstract takeaway is replaced by a verified Guinness record that follows from that design.",
+  "evidence": [
+    {
+      "claim": "Shaking a melody angklung sounds a single note, so a melody is shared across a group of players",
+      "source": "Indonesia Ministry of Tourism (indonesia.travel)",
+      "url": "https://www.indonesia.travel/gb/en/travel-ideas/culture/angklung",
+      "quote": "Each angklung produces a single note, requiring multiple players to work together to create a melody"
+    },
+    {
+      "claim": "The angklung is from West Java, Indonesia",
+      "source": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/34144-largest-angklung-ensemble",
+      "quote": "a bamboo instrument traditional to West Java Province, Indonesia"
+    },
+    {
+      "claim": "15,110 people played one tune together in Jakarta in August 2023, a world record",
+      "source": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/34144-largest-angklung-ensemble",
+      "quote": "The largest angklung ensemble consists of 15,110 participants ... in Jakarta, Indonesia, on 5 August 2023"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 314,
+    "cacheWrite": 8690,
+    "cacheRead": 33937,
+    "output": 3192,
+    "searches": 3,
+    "usd": 0.1521
+  }
+}

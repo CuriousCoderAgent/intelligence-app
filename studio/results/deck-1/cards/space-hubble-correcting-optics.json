@@ -1,0 +1,66 @@
+{
+  "id": "space-hubble-correcting-optics",
+  "topic": "space",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Astronauts corrected Hubble's vision without replacing its mirror",
+    "body": "After Hubble's 1990 launch, NASA found a flaw in the primary mirror that blurred images. In December 1993, astronauts installed instruments with optics that compensated for how the mirror bent the light.",
+    "takeaway": "A known error in one part can sometimes be counteracted elsewhere in the optical path.",
+    "source": "NASA Science, Hubble Servicing Mission 1",
+    "visual": "an astronaut working beside the open instrument bay of a space telescope"
+  },
+  "after": {
+    "title": "A flaw a fiftieth of a hair deep blurred Hubble until astronauts corrected it",
+    "body": "Hubble launched in 1990 with the outer edge of its main mirror ground too flat by 2.2 micrometres, about a fiftieth the thickness of a human hair. In December 1993, astronauts fitted instruments with corrective optics, including a box of 10 small mirrors, and left the flawed mirror in place.",
+    "takeaway": "The repair took five back-to-back spacewalks totalling 35 hours and 28 minutes.",
+    "source": "NASA Science; ESA/Hubble; Smithsonian National Air and Space Museum",
+    "visual": "a large telescope mirror glowing in sunlight from the left, its blurry reflected beam passing through a small box of tiny mirrors and emerging as one sharp point of light, an astronaut beside it"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did astronauts fix Hubble's blurred images in 1993?",
+    "options": [
+      "They fitted instruments with corrective optics",
+      "They replaced the main mirror",
+      "They brought the telescope back to Earth"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now gives the size of the mirror error, 2.2 micrometres or about a fiftieth of a hair, and says the fix used a box of 10 small corrective mirrors. The abstract takeaway is replaced with a verified fact about the five spacewalks, and the title now leads with how small the flaw was.",
+  "evidence": [
+    {
+      "claim": "The outer edge of the main mirror was ground too flat by 2.2 micrometres, about a fiftieth the thickness of a human hair",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/missions/hubble/nasa-provides-venerable-hubble-hardware-to-smithsonian/",
+      "quote": "The outer edge of the mirror was ground too flat by a depth of 2.2 microns, roughly equal to one-fiftieth the thickness of a human hair."
+    },
+    {
+      "claim": "Corrective optics including a box of 10 small mirrors were installed in December 1993",
+      "source": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/costar-corrective-optics-space-telescope-axial-replacementhubble-flown/nasm_A20120157000",
+      "quote": "COSTAR fits into one of the axial modules and contains 5 pairs of small corrective mirrors"
+    },
+    {
+      "claim": "More than one instrument provided the correction",
+      "source": "NASA Scientific Visualization Studio",
+      "url": "https://svs.gsfc.nasa.gov/13082/",
+      "quote": "the spherical abberation was corrected by using the COSTAR and the WFPC2"
+    },
+    {
+      "claim": "The repair took five back-to-back spacewalks totalling 35 hours and 28 minutes",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1",
+      "quote": "It took five back-to-back space walks totaling 35 hours and 28 minutes to complete Hubble's first servicing mission"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 320,
+    "cacheWrite": 7760,
+    "cacheRead": 47590,
+    "output": 3919,
+    "searches": 2,
+    "usd": 0.1575
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "space-saturn-rings",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Saturn's rings are wider than Jupiter and thinner than a house is tall",
+    "body": "The main rings stretch about 280,000 km from edge to edge, yet in most places they are only around 10 metres thick. They are made of countless lumps of water ice, from dust grains to boulders, each in its own orbit.",
+    "takeaway": "Data from the Cassini probe suggest the rings may be only a few hundred million years old, though some scientists dispute that.",
+    "source": "NASA Cassini mission",
+    "visual": "a razor-thin band of icy rings seen edge-on beside a huge pale gold planet, tiny ice boulders glinting in the foreground"
+  },
+  "after": {
+    "title": "Saturn's rings are wider than Jupiter yet only about 10 metres thick",
+    "body": "The main rings stretch about 280,000 km from edge to edge, yet in most places they are only around 10 metres thick. They are made of countless lumps of water ice, from dust grains to boulders, each in its own orbit.",
+    "takeaway": "Data from the Cassini probe suggest the rings may be only a few hundred million years old, though some scientists dispute that.",
+    "source": "NASA Cassini mission",
+    "visual": "a razor-thin band of icy rings seen almost edge-on, stretching far past a huge pale gold planet, sunlight from the left glinting on tiny ice boulders in the foreground"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In most places, how thick are Saturn's main rings?",
+    "options": [
+      "About 10 metres",
+      "About 10 kilometres",
+      "About 1,000 kilometres"
+    ],
+    "answer": 0
+  },
+  "changes": "I changed only the title. 'Thinner than a house is tall' overstated it, because 10 metres is about the height of a house, so the title now gives the real figure. The body and source are unchanged, and the picture description now says where the light comes from.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 346,
+    "cacheWrite": 4165,
+    "cacheRead": 34697,
+    "output": 2544,
+    "searches": 2,
+    "usd": 0.107
+  }
+}

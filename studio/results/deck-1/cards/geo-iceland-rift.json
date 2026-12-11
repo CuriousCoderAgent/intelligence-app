@@ -1,0 +1,41 @@
+{
+  "id": "geo-iceland-rift",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Iceland is being pulled apart by about 2 cm a year",
+    "body": "Iceland sits on the Mid-Atlantic Ridge, where the North American and Eurasian plates are moving away from each other. At Thingvellir you can walk through the rift valley between them. Lava from the island's volcanoes fills the gap with new rock.",
+    "takeaway": "It is one of the few places where a mid-ocean ridge rises above the sea and can be explored on foot.",
+    "source": "Icelandic Meteorological Office; US Geological Survey",
+    "visual": "a deep rocky fissure splitting a mossy lava plain in two, a tiny hiker standing at its edge under a wide northern sky"
+  },
+  "after": {
+    "title": "Iceland is being pulled apart by about 2 cm a year",
+    "body": "Iceland sits on the Mid-Atlantic Ridge, where the North American and Eurasian plates are moving away from each other. At Thingvellir you can walk through the rift valley between them. Lava from the island's volcanoes fills the gap with new rock.",
+    "takeaway": "It is one of the few places where a mid-ocean ridge rises above the sea and can be explored on foot.",
+    "source": "Icelandic Meteorological Office; US Geological Survey",
+    "visual": "a tiny hiker walking along the floor of a long straight rift between two tall dark rock walls leaning apart, mossy lava plain beyond, low golden sunlight from one side"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "How fast are the two plates under Iceland moving apart?",
+    "options": [
+      "About 2 cm a year",
+      "About 2 m a year",
+      "About 2 mm a century"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the text alone because the title is concrete and true, the body supports it, and the takeaway adds that this is a rare place to see a mid-ocean ridge on land. I only rewrote the visual so it shows the two sides moving apart, gives the scale, and says where the light comes from.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 354,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1156,
+    "searches": 0,
+    "usd": 0.0277
+  }
+}

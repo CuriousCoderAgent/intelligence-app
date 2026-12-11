@@ -1,0 +1,41 @@
+{
+  "id": "gk-badminton-poona",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Badminton took shape in Pune",
+    "body": "British army officers stationed in Poona, now Pune, in the 1860s and 1870s added a net to an old shuttlecock game and wrote down rules. They took the game home, where it was played in 1873 at Badminton House, the Duke of Beaufort's estate, and took its name.",
+    "takeaway": "For some years the sport was simply known as Poona.",
+    "source": "Badminton World Federation",
+    "visual": "nineteenth-century players in white on a lawn hitting a feathered shuttlecock over a net, an Indian cantonment building behind"
+  },
+  "after": {
+    "title": "Badminton is named after an English estate but took shape in India",
+    "body": "British army officers stationed in Poona, now Pune, in the 1860s and 1870s added a net to an old shuttlecock game and wrote down rules. They took the game home, where it was played in 1873 at Badminton House, the Duke of Beaufort's estate, and took its name.",
+    "takeaway": "For some years the sport was simply known as Poona.",
+    "source": "Badminton World Federation",
+    "visual": "two officers in white hitting a feathered shuttlecock over a net on a lawn, an arched Indian cantonment veranda behind them, low afternoon sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In which town did British officers add a net and write rules for the game later called badminton?",
+    "options": [
+      "Poona, now Pune",
+      "Calcutta, now Kolkata",
+      "Bath, in England"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title so it states the surprise the body already contains: the sport is named after an English house but took shape in India. I also made the visual show that contrast. Body, takeaway and source are unchanged. Search was unavailable, so it would be worth checking the 1873 date and the name Poona against the BWF's history before publishing.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 1326,
+    "cacheRead": 24559,
+    "output": 2116,
+    "searches": 2,
+    "usd": 0.0801
+  }
+}

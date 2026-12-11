@@ -1,0 +1,72 @@
+{
+  "id": "pol-canada-chief-electoral-officer",
+  "topic": "pol",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Canada created a chief election officer in 1920",
+    "body": "Canada's Dominion Elections Act of 1920 created the position of Chief Electoral Officer. The office oversees federal elections, a recurring function that continues between votes.",
+    "takeaway": "Election administration includes registration and preparation long before the day people cast ballots.",
+    "source": "Elections Canada, Chief Electoral Officer of Canada",
+    "visual": "rows of empty polling booths waiting to open in a community hall"
+  },
+  "after": {
+    "title": "Canada's chief election officer is not allowed to vote in federal elections",
+    "body": "Canada's Dominion Elections Act of 1920 created the post of Chief Electoral Officer to run federal elections. Today the holder is appointed by a resolution of the House of Commons and is barred by law from voting in the elections the office runs.",
+    "takeaway": "Stéphane Perrault, appointed in 2018, said he chose not to vote even while rising through Elections Canada, so as not to put a finger on the scale.",
+    "source": "Elections Canada; Library of Parliament bill summary (1999); The Globe and Mail interview",
+    "visual": "a lone ballot box on a table in an empty polling hall, one unused pencil and a blank ballot set aside on an empty chair, morning light slanting in from a high window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What is Canada's Chief Electoral Officer barred from doing?",
+    "options": [
+      "Voting in federal elections",
+      "Serving longer than two years",
+      "Living in Ottawa"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only defined the job. I rebuilt it around the verified fact that the officer is barred from voting, added the Commons appointment, and used the current officer's own reason as the takeaway. The 1920 origin stays.",
+  "evidence": [
+    {
+      "claim": "The Chief Electoral Officer is barred from voting in federal elections",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/politics/article-canadas-chief-electoral-officer-faces-most-significant-challenge-in/",
+      "quote": "Mr. Perrault, as Canada's chief electoral officer, is barred from voting by the terms of his employment."
+    },
+    {
+      "claim": "The ban is set in law",
+      "source": "Library of Parliament, Bill C-2: the Canada Elections Act (LS-343E)",
+      "url": "https://publications.gc.ca/Pilot/LoPBdP/LS/362/c2-e.htm",
+      "quote": "Clause 4 sets out a list of persons who are not entitled to vote: the Chief Electoral Officer"
+    },
+    {
+      "claim": "The holder is appointed by a resolution of the House of Commons",
+      "source": "Library of Parliament, Bill C-2: the Canada Elections Act (LS-343E)",
+      "url": "https://publications.gc.ca/Pilot/LoPBdP/LS/362/c2-e.htm",
+      "quote": "the Chief Electoral Officer will continue to be appointed by resolution of the House of Commons"
+    },
+    {
+      "claim": "Stéphane Perrault was appointed in 2018 and chose not to vote even while rising through Elections Canada",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/politics/article-canadas-chief-electoral-officer-faces-most-significant-challenge-in/",
+      "quote": "even while he was working his way up to the leadership of Elections Canada, a position he was appointed to in 2018, he chose not to vote"
+    },
+    {
+      "claim": "He did so so as not to put a finger on the scale",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/politics/article-canadas-chief-electoral-officer-faces-most-significant-challenge-in/",
+      "quote": "to put a finger on the scale in any way"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 301,
+    "cacheWrite": 5486,
+    "cacheRead": 55190,
+    "output": 4861,
+    "searches": 1,
+    "usd": 0.1579
+  }
+}

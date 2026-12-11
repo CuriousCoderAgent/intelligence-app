@@ -1,0 +1,60 @@
+{
+  "id": "soc-population-peaked-countries",
+  "topic": "soc",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "In 2024, 28% of people lived where population had already peaked",
+    "body": "The UN's 2024 estimates put 63 countries and areas in this group, including China and Japan. They held 28% of the global population that year even though the world total was still increasing.",
+    "takeaway": "A growing world total can conceal very different trajectories for the places within it.",
+    "source": "United Nations, World Population Prospects 2024",
+    "visual": "neighbours walking through a quiet residential area in a Japanese city"
+  },
+  "after": {
+    "title": "In 2024, over a quarter of humanity lived where population had already peaked",
+    "body": "The UN's 2024 estimates put 63 countries and areas in this group, including China, Germany, Japan and Russia. They held 28% of the world's 8.2 billion people, even though the world total is projected to keep rising until about the mid-2080s.",
+    "takeaway": "The UN projects that the combined population of these 63 places will shrink by 14% over the next 30 years.",
+    "source": "United Nations, World Population Prospects 2024",
+    "visual": "a small walker stepping over the crest of a gentle hill and starting down the far side, while behind him a much larger hill still rises into the distance, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In 2024, about what share of the world's people lived in places whose population had already peaked?",
+    "options": [
+      "About 28%",
+      "About 5%",
+      "About 60%"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the abstract takeaway with the UN's projection that these 63 places will shrink by 14% over 30 years. I added Germany, Russia, the 8.2 billion world total and the projected mid-2080s world peak to the body to sharpen the contrast. The title now says 'over a quarter of humanity' and keeps the 2024 date.",
+  "evidence": [
+    {
+      "claim": "The 63 countries and areas include Germany and Russia as well as China and Japan",
+      "source": "UN DESA Population Division, World Population Prospects 2024: Summary of Results",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+      "quote": "This group includes China, Germany, Japan and the Russian Federation."
+    },
+    {
+      "claim": "The world had 8.2 billion people in 2024 and its total is projected to keep rising until about the mid-2080s",
+      "source": "UN DESA Population Division, World Population Prospects 2024: Summary of Results",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+      "quote": "reaching a peak of around 10.3 billion people in the mid-2080s, up from 8.2 billion in 2024"
+    },
+    {
+      "claim": "The UN projects that the combined population of these 63 places will shrink by 14% over the next 30 years",
+      "source": "United Nations, press release on World Population Prospects 2024, 11 July 2024",
+      "url": "https://www.un.org/en/node/219445",
+      "quote": "the total population of this group is projected to decline by 14 per cent over the next thirty years"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 293,
+    "cacheWrite": 7123,
+    "cacheRead": 47941,
+    "output": 3409,
+    "searches": 2,
+    "usd": 0.1441
+  }
+}

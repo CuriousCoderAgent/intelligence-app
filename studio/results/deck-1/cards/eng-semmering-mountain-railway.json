@@ -1,0 +1,78 @@
+{
+  "id": "eng-semmering-mountain-railway",
+  "topic": "eng",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "An 1850s railway crossed 41 km of Austrian mountain terrain",
+    "body": "The Semmering Railway was built between 1848 and 1854. It crossed a mountainous stretch by joining a series of bridges, viaducts and tunnels into a railway that opened up settlements along the route.",
+    "takeaway": "Rail access changed who could reach mountain districts and encouraged new buildings for visitors.",
+    "source": "UNESCO World Heritage Centre, Semmering Railway (1998)",
+    "visual": "an old railway curving across a two-storey stone viaduct in the mountains"
+  },
+  "after": {
+    "title": "Austria began building a mountain railway before it had an engine to climb it",
+    "body": "About 20,000 workers began the 41 km Semmering Railway in 1848, when many engineers doubted any locomotive could handle its steep gradients and tight curves. In 1851 Austria held a contest for engines able to haul 140 tonnes up a slope rising 22 metres per kilometre. The line opened in 1854.",
+    "takeaway": "Every contest engine met the rules, yet none proved satisfactory in daily service; the line ended up running on a different design.",
+    "source": "UNESCO World Heritage Centre (1998); Wikipedia; Garrattfan, The Semmering contest (1851)",
+    "visual": "a steam locomotive straining up a steep curve onto a two-tier stone viaduct across a deep Alpine gorge, pine slopes around it, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why did Austria hold a locomotive contest in 1851 while building the Semmering Railway?",
+    "options": [
+      "To find engines that could climb its gradients",
+      "To choose the fastest express for Vienna",
+      "To pick a builder for its stone viaducts"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a label and the body only listed structures, so I rebuilt the card around the verified surprise: construction started before anyone knew a locomotive could climb the line, and Austria had to hold a contest in 1851 to find one. The contest details come from Wikipedia and a hobbyist site, not a primary archive, so they are worth checking against a primary source.",
+  "evidence": [
+    {
+      "claim": "About 20,000 workers built the line, starting in 1848",
+      "source": "Wikipedia, Semmering railway",
+      "url": "https://en.wikipedia.org/wiki/Semmering_railway",
+      "quote": "constructed between 1848 and 1854 by some 20,000 workers"
+    },
+    {
+      "claim": "The line is 41 km long",
+      "source": "Semmering tourism (semmering.at)",
+      "url": "https://semmering.at/en/tourism/world-cultural-heritage-semmering-railway/",
+      "quote": "the 41-kilometre-long railway line from Gloggnitz to Mürzzuschlag"
+    },
+    {
+      "claim": "Many engineers doubted any locomotive could handle its gradients and curves",
+      "source": "Garrattfan, The Semmering contest",
+      "url": "https://www.modelrailroading.nl/articulation/introduction/pages/Semmering%20contest.htm",
+      "quote": "Many even believed it was impossible to build locomotives that could master the conditions on this railroad."
+    },
+    {
+      "claim": "In 1851 Austria held a contest to choose locomotives for the line",
+      "source": "Wikipedia, Semmering railway",
+      "url": "https://en.wikipedia.org/wiki/Semmering_railway",
+      "quote": "A competition was held in 1851 to decide which locomotives would be bought for operation on the Semmering Railway."
+    },
+    {
+      "claim": "Contest engines had to haul 140 tonnes up a slope rising 22 metres per kilometre",
+      "source": "Garrattfan, The Semmering contest",
+      "url": "https://www.modelrailroading.nl/articulation/introduction/pages/Semmering%20contest.htm",
+      "quote": "draw trains of 140 tons - up a gradient of 22 per mille"
+    },
+    {
+      "claim": "Every contest engine met the rules, yet none proved satisfactory in daily service; a different design ran the line",
+      "source": "Garrattfan, The Semmering contest",
+      "url": "https://www.modelrailroading.nl/articulation/introduction/pages/Semmering%20contest.htm",
+      "quote": "All these locomotives fulfilled the conditions of the competition, but, in subsequent regular service, none of them gave satisfaction."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 11398,
+    "cacheRead": 59984,
+    "output": 4272,
+    "searches": 3,
+    "usd": 0.1978
+  }
+}

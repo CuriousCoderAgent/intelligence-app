@@ -1,0 +1,54 @@
+{
+  "id": "econ-botswana-diamond-equity",
+  "topic": "econ",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Botswana's government owns half of the diamond miner Debswana",
+    "body": "Debswana operates as an equal partnership between Botswana's government and the De Beers group. Each holds half of the company, which mines diamonds in Botswana.",
+    "takeaway": "A government can share in mining profits through ownership as well as collecting taxes on the activity.",
+    "source": "World Bank, Botswana Mining Investment and Governance Review (2017)",
+    "visual": "an uncut diamond resting on dark ore under a small examination lamp"
+  },
+  "after": {
+    "title": "Botswana owns half its main diamond miner but takes over 80 per cent of returns",
+    "body": "Debswana, which mines diamonds in Botswana, is an equal partnership between the government and the De Beers group. Yet De Beers says the government receives more than 80 per cent of the returns from Debswana, because royalties and taxes come on top of its half share of the dividends.",
+    "takeaway": "Botswana also owns 15 per cent of De Beers itself, so it shares in its partner's profits as well.",
+    "source": "De Beers, reported by Reuters (2023); World Bank, Botswana Mining Investment and Governance Review (2017)",
+    "visual": "a rough diamond in the centre split into five slices, four sliding toward a domed government building and one toward a miner's helmet, lit by a single lamp from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly what share of Debswana's returns goes to Botswana's government?",
+    "options": [
+      "More than 80 per cent",
+      "Exactly half",
+      "About 15 per cent"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the 50/50 ownership but added the more surprising fact: through royalties and taxes, the government gets more than 80 per cent of Debswana's returns, as De Beers says. The new takeaway adds that Botswana also owns 15 per cent of De Beers.",
+  "evidence": [
+    {
+      "claim": "De Beers says the government receives more than 80 per cent of the returns from Debswana, through royalties and taxes as well as its share",
+      "source": "The Brief (Namibia), reporting Reuters, March 2023",
+      "url": "https://thebrief.com.na/2023/03/botswana-intent-on-selling-more-diamonds-without-de-beers/",
+      "quote": "De Beers says Botswana's government receives more than 80% of returns from Debswana, including taxes and royalties."
+    },
+    {
+      "claim": "Botswana also owns 15 per cent of De Beers itself",
+      "source": "IDEX Online, Anglo American and Botswana: Divorcing and Remarrying",
+      "url": "https://www.idexonline.com/Memo?id=50736",
+      "quote": "its 15% direct ownership of De Beers"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 311,
+    "cacheWrite": 4807,
+    "cacheRead": 54790,
+    "output": 3642,
+    "searches": 1,
+    "usd": 0.13
+  }
+}

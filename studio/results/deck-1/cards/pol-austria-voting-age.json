@@ -1,0 +1,66 @@
+{
+  "id": "pol-austria-voting-age",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "In Austria you can vote at 16",
+    "body": "In 2007 Austria became the first country in the European Union to lower the voting age to 16 for all elections. Studies there found that 16 and 17 year olds were about as informed and as able to pick a party matching their views as older first-time voters.",
+    "takeaway": "Most countries settled on 18 only around the 1970s. Before that the usual age was 21.",
+    "source": "Wagner, Johann & Kritzinger, Electoral Studies (2012)",
+    "visual": "a teenager with a school backpack dropping a ballot into a box in a bright polling room, older voters queuing behind"
+  },
+  "after": {
+    "title": "Austria was the first EU country to let 16-year-olds vote in every election",
+    "body": "In 2007 Austria lowered its voting age from 18 to 16 for all elections, from local councils to the European Parliament, the first EU country to do so. A 2012 study found that voters under 18 picked parties matching their own views about as well as older voters did.",
+    "takeaway": "The change started in the regions: by 2003 four Austrian states, including Vienna, already let 16-year-olds vote in their own elections.",
+    "source": "Austrian Parliament; Council of Europe; Wagner, Johann and Kritzinger, Electoral Studies (2012)",
+    "visual": "a teenager with a school backpack slipping a ballot into a box in the centre of a bright polling room, a grey-haired voter waiting behind, daylight from tall windows on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which was the first EU country to let 16-year-olds vote in all elections?",
+    "options": [
+      "Austria",
+      "Sweden",
+      "Ireland"
+    ],
+    "answer": 0
+  },
+  "changes": "The body said teenagers did as well as older first-time voters and were about as informed. The study compared them with older voters in general and measured how well their vote matched their views, so I corrected that. I replaced the unsourced takeaway about the voting age dropping from 21 to 18 with a verified fact about Austria's regions, and the title now leads with the first-in-the-EU fact.",
+  "evidence": [
+    {
+      "claim": "In 2007 Austria lowered its voting age from 18 to 16 for all elections",
+      "source": "Austrian Parliament",
+      "url": "https://www.parlament.gv.at/en/services/inquiry-service/faq/elections",
+      "quote": "With the 2007 electoral reform, the voting age in Austria was lowered to 16 (from 18 previously)."
+    },
+    {
+      "claim": "from local councils to the European Parliament, the first EU country to do so",
+      "source": "Council of Europe Parliamentary Assembly, Doc. 12546",
+      "url": "http://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=13110&lang=EN",
+      "quote": "first member of the Council of Europe and of the European Union ... for all municipal, state, national and European elections"
+    },
+    {
+      "claim": "A 2012 study found that voters under 18 picked parties matching their own views about as well as older voters did",
+      "source": "Wagner, Johann and Kritzinger, Electoral Studies 31(2), 2012",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Downloads/PublicTestimonyDocument/51134",
+      "quote": "Their quality of vote choice is no lower than among older voter cohorts."
+    },
+    {
+      "claim": "by 2003 four Austrian states, including Vienna, already let 16-year-olds vote in their own elections",
+      "source": "Council of Europe Parliamentary Assembly, Doc. 12546",
+      "url": "http://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=13110&lang=EN",
+      "quote": "Three Federal states had made the change by 2003 (Burgenland, Carinthia and Styria) and, in May 2003, Vienna became the fourth."
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input": 9787,
+    "cacheWrite": 6575,
+    "cacheRead": 71415,
+    "output": 5929,
+    "searches": 2,
+    "usd": 0.2392
+  }
+}

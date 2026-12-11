@@ -1,0 +1,60 @@
+{
+  "id": "self-generate-word-memory",
+  "topic": "self",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Finishing a word yourself can make it easier to recall",
+    "body": "In 1978 Norman Slamecka and Peter Graf compared reading words with producing the same words from clues. Across five experiments, people generally remembered more of the words they had generated themselves.",
+    "takeaway": "When making flashcards, leave the answer out of sight and make yourself complete the clue before turning it over.",
+    "source": "Slamecka and Graf, Journal of Experimental Psychology (1978)",
+    "visual": "a hand poised to turn over a small blank flashcard"
+  },
+  "after": {
+    "title": "Words you work out from a clue tend to stick better than words you read",
+    "body": "In 1978 Norman Slamecka and Peter Graf had people either read words or produce them from clues, such as a synonym for rapid that begins with f. Across five experiments, people generally remembered more of the words they had generated themselves.",
+    "takeaway": "A 2007 review of 86 studies confirmed the effect, though its size varied a lot with the task and the test.",
+    "source": "Slamecka and Graf, Journal of Experimental Psychology (1978); Bertsch et al., Memory and Cognition (2007)",
+    "visual": "two blank flashcards side by side on a desk, one being written on by a pencil whose tip gives off a warm glow, the other lying flat and grey, soft light falling from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Slamecka and Graf's 1978 experiments, which words did people generally remember better?",
+    "options": [
+      "Words they produced from clues",
+      "Words they simply read",
+      "Words read aloud to them"
+    ],
+    "answer": 0
+  },
+  "changes": "I added the study's own example to the body so readers can see the task, and made the title say the finding plainly with a 'tend to'. The flashcard tip in the takeaway is replaced by the 2007 meta-analysis of 86 studies, which shows the effect holds up but varies in size.",
+  "evidence": [
+    {
+      "claim": "Example clue: a synonym for rapid that begins with f",
+      "source": "Slamecka and Graf, The Generation Effect: Delineation of a Phenomenon (1978)",
+      "url": "https://andymatuschak.org/prompts/Slamecka1978.pdf",
+      "quote": "To illustrate, with the rule synonym, the stimulus rapid, and the letter f"
+    },
+    {
+      "claim": "A 2007 review of 86 studies confirmed the effect",
+      "source": "Bertsch, Pesta, Wiscott and McDaniel, Memory and Cognition 35 (2007)",
+      "url": "https://www.semanticscholar.org/paper/The-generation-effect:-A-meta-analytic-review-Bertsch-Pesta/44727fee56dc25b9205f06a765b9a8bdb833835c",
+      "quote": "The size of the generation effect across the 86 studies was .40, a benefit of almost half a standard deviation of generation over reading."
+    },
+    {
+      "claim": "Its size varied a lot with the task and the test",
+      "source": "Bertsch, Pesta, Wiscott and McDaniel, Memory and Cognition 35 (2007)",
+      "url": "https://www.semanticscholar.org/paper/The-generation-effect:-A-meta-analytic-review-Bertsch-Pesta/44727fee56dc25b9205f06a765b9a8bdb833835c",
+      "quote": "The variability of the effect size due to moderator type was substantial"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 311,
+    "cacheWrite": 3893,
+    "cacheRead": 24927,
+    "output": 3446,
+    "searches": 2,
+    "usd": 0.1196
+  }
+}

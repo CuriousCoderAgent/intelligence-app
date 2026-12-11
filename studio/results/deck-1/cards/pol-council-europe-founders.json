@@ -1,0 +1,66 @@
+{
+  "id": "pol-council-europe-founders",
+  "topic": "pol",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Ten countries founded the Council of Europe in 1949",
+    "body": "On 5 May 1949, ten countries founded the Council of Europe in London. The organisation later established a human rights convention enforced through a court in Strasbourg.",
+    "takeaway": "The continent's human rights court comes from a separate institution to the European Union's courts.",
+    "source": "Council of Europe, The Council of Europe in Brief",
+    "visual": "a closed treaty folder on a meeting table in a post-war conference room"
+  },
+  "after": {
+    "title": "People in 46 countries can take their own state to a court in Strasbourg",
+    "body": "On 5 May 1949, ten countries founded the Council of Europe in London. It now has 46 member states, only 27 of them in the European Union. Its human rights convention lets citizens who have exhausted every court at home bring a case against their own state in Strasbourg.",
+    "takeaway": "The Strasbourg court is not an EU body: it has 46 judges, one from each member state, and covers about 700 million people.",
+    "source": "Council of Europe; Swiss Federal Department of Foreign Affairs",
+    "visual": "a lone citizen holding a thin folder before a long curved judges' bench of dozens of empty high-backed chairs, pale morning light falling from tall windows behind"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many countries founded the Council of Europe in 1949?",
+    "options": [
+      "Ten",
+      "46",
+      "27"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label, so I rebuilt the card around what makes the Council of Europe remarkable: citizens can take their own state to the Strasbourg court. I added verified figures on membership, EU overlap, judges and population covered, and kept the 1949 founding by ten countries.",
+  "evidence": [
+    {
+      "claim": "The Council of Europe now has 46 member states, 27 of them in the European Union",
+      "source": "Council of Europe portal",
+      "url": "https://www.coe.int/en/web/portal/home?_101_instance_1jlh8qojgw3k_viewmode=view",
+      "quote": "It includes 46 member states, 27 of which are members of the European Union."
+    },
+    {
+      "claim": "Citizens who have exhausted every court at home can bring a case against their own state in Strasbourg",
+      "source": "Swiss Federal Department of Foreign Affairs",
+      "url": "https://www.eda.admin.ch/en/council-of-europe",
+      "quote": "the right to bring a case before the European Court of Human Rights ... provided that all domestic remedies have been exhausted"
+    },
+    {
+      "claim": "The court has 46 judges, one from each member state",
+      "source": "Wikipedia, European Court of Human Rights",
+      "url": "https://en.wikipedia.org/wiki/European_Court_of_Human_Rights",
+      "quote": "46 judges, one from each of the 46 member states"
+    },
+    {
+      "claim": "The Council covers about 700 million people",
+      "source": "Council of Europe portal",
+      "url": "https://www.coe.int/en/web/portal/home?_101_instance_1jlh8qojgw3k_viewmode=view",
+      "quote": "guardian of Human Rights, Democracy and the Rule of Law for 700 million citizens"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 296,
+    "cacheWrite": 2919,
+    "cacheRead": 43585,
+    "output": 3856,
+    "searches": 1,
+    "usd": 0.1203
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "gk-penny-black",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "British stamps are the only ones without a country's name",
+    "body": "Britain issued the world's first adhesive postage stamp, the Penny Black, in 1840. Since no other stamps existed, there was no need to say where it came from. By international agreement Britain still shows only the monarch's head.",
+    "takeaway": "Before stamps, the person receiving a letter usually paid for it, and many refused.",
+    "source": "The Postal Museum, London",
+    "visual": "a small black Victorian postage stamp with a queen's profile on an old handwritten envelope sealed with red wax"
+  },
+  "after": {
+    "title": "British stamps are the only ones without a country's name",
+    "body": "Britain issued the world's first adhesive postage stamp, the Penny Black, in 1840. Since no other stamps existed, there was no need to say where it came from. By international agreement Britain still shows only the monarch's head.",
+    "takeaway": "Before stamps, the person receiving a letter usually paid for it, and many refused.",
+    "source": "The Postal Museum, London",
+    "visual": "a small black Victorian postage stamp bearing nothing but a young queen's profile, on an old folded letter sealed with red wax, lit by warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What do British stamps show instead of the country's name?",
+    "options": [
+      "The monarch's head",
+      "The Union flag",
+      "A crown above a lion"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text alone: the title is a concrete surprise, the body explains it and the takeaway adds a second fact. Search results support both the 'only country' claim and the refused letters. Only the visual changed, to add a light source and to make the head-only stamp the clear subject.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 314,
+    "cacheWrite": 3474,
+    "cacheRead": 24553,
+    "output": 2025,
+    "searches": 2,
+    "usd": 0.0889
+  }
+}

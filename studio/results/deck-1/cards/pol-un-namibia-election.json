@@ -1,0 +1,84 @@
+{
+  "id": "pol-un-namibia-election",
+  "topic": "pol",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "The UN supervised Namibia's independence election in 1989",
+    "body": "UN personnel monitored voter registration and supervised the 1989 election of Namibia's Constituent Assembly. The assembly then prepared the constitution for the country, which became independent in 1990.",
+    "takeaway": "International supervision can help establish agreement on who has the authority to draft the rules of a new state.",
+    "source": "United Nations, Namibia UNTAG Mission Background",
+    "visual": "a line of voters outside a simple Namibian polling station"
+  },
+  "after": {
+    "title": "Namibia's UN-supervised founding election drew 97 per cent of registered voters",
+    "body": "From 7 to 11 November 1989, with almost 8,000 UN personnel in the country, more than 97 per cent of Namibia's 701,483 registered voters cast ballots. They chose a 72-member Constituent Assembly to write the constitution; Namibia became independent in 1990.",
+    "takeaway": "SWAPO won 57 per cent, short of the two-thirds needed to adopt a constitution alone, yet the assembly passed it unanimously within 80 days.",
+    "source": "United Nations, UNTAG mission records; Constituent Assembly minutes, 1990",
+    "visual": "a long line of voters stretching across dry red earth to a small whitewashed polling hut flying a plain pale blue flag, low morning sun from the left casting long shadows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What share of Namibia's registered voters cast ballots in the UN-supervised 1989 election?",
+    "options": [
+      "About 97 per cent",
+      "About 57 per cent",
+      "About 72 per cent"
+    ],
+    "answer": 0
+  },
+  "changes": "The original was correct but had no number worth repeating. I added the verified 97 per cent turnout, the voter and UN staff figures, and in the takeaway how a party without a two-thirds majority still ended up with a constitution passed unanimously in 80 days.",
+  "evidence": [
+    {
+      "claim": "Voting ran from 7 to 11 November 1989 and more than 97 per cent of registered voters cast ballots, choosing a 72-member Constituent Assembly",
+      "source": "United Nations Peacekeeping, UNTAG background",
+      "url": "https://peacekeeping.un.org/sites/default/files/past/untagS.htm",
+      "quote": "The elections, held from 7 to 11 November 1989 to choose the 72 delegates to the Constituent Assembly, saw a voter turn-out of 97 per cent."
+    },
+    {
+      "claim": "Namibia had 701,483 registered voters",
+      "source": "United Nations Peacekeeping, UNTAG background",
+      "url": "https://peacekeeping.un.org/sites/default/files/past/untagS.htm",
+      "quote": "When the process ended on 23 September, 701,483 Namibians had registered"
+    },
+    {
+      "claim": "Almost 8,000 UN personnel were in the country during the election",
+      "source": "United Nations Peacekeeping, UNTAG facts and figures",
+      "url": "https://peacekeeping.un.org/sites/default/files/past/untagFT.htm",
+      "quote": "during the elections from 7 to 11 November 1989, UNTAG's overall strength was almost 8,000"
+    },
+    {
+      "claim": "SWAPO won 57 per cent, short of a two-thirds majority",
+      "source": "Walter Dorn, Namibia 1989",
+      "url": "https://www.walterdorn.net/184-namibia-1989",
+      "quote": "57 percent of whom voted for SWAPO. While the victory was not decisive enough to grant SWAPO a two-thirds majority"
+    },
+    {
+      "claim": "A two-thirds majority was needed to adopt the constitution",
+      "source": "Dawid van Wyk, The making of the Namibian Constitution: lessons for Africa",
+      "url": "https://journals.co.za/doi/pdf/10.10520/AJA00104051_536",
+      "quote": "to adopt the constitution with a two-thirds majority of all the members of the Assembly"
+    },
+    {
+      "claim": "The assembly adopted the constitution unanimously within 80 days (first met 21 November 1989, adopted 9 February 1990)",
+      "source": "Dawid van Wyk, The making of the Namibian Constitution: lessons for Africa",
+      "url": "https://journals.co.za/doi/pdf/10.10520/AJA00104051_536",
+      "quote": "The Constitution was formally and unanimously adopted on 9 February 1990."
+    },
+    {
+      "claim": "The constitution was drafted in 80 days",
+      "source": "Hage G Geingob, Drafting of Namibia's Constitution (Konrad Adenauer Stiftung)",
+      "url": "https://www.kas.de/c/document_library/get_file?uuid=a5fa370c-004f-c92d-0ba3-7b3ca48aab38&groupId=252038",
+      "quote": "The miracle of 80 days was accomplished."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 308,
+    "cacheWrite": 8997,
+    "cacheRead": 64710,
+    "output": 4298,
+    "searches": 3,
+    "usd": 0.1881
+  }
+}

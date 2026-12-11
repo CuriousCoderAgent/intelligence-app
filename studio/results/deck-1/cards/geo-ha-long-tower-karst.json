@@ -1,0 +1,54 @@
+{
+  "id": "geo-ha-long-tower-karst",
+  "topic": "geo",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "The sea flooded a landscape of limestone towers in Vietnam",
+    "body": "Ha Long Bay and the neighbouring Cat Ba Archipelago include 1,133 islands and islets within their World Heritage boundary. Their steep limestone towers are part of a landscape shaped by the erosion of soluble rock and later invaded by the sea.",
+    "takeaway": "Some features that look like islands from a boat began as part of a landscape on land.",
+    "source": "UNESCO World Heritage Centre, Ha Long Bay and Cat Ba Archipelago",
+    "visual": "steep limestone pillars rising from still water in Ha Long Bay"
+  },
+  "after": {
+    "title": "Ha Long Bay's islands are limestone towers from a landscape the sea drowned",
+    "body": "Ha Long Bay and the neighbouring Cat Ba Archipelago in northeast Viet Nam include 1,133 islands and islets. Their steep limestone towers were shaped on land by the erosion of soluble rock, and only later did the sea flood in around them.",
+    "takeaway": "UNESCO calls it the most extensive example in the world of tower karst invaded by the sea.",
+    "source": "UNESCO World Heritage Centre, Ha Long Bay - Cat Ba Archipelago",
+    "visual": "Cross-section of steep limestone towers in calm green sea, their bases continuing below the waterline to a flat drowned plain, a small wooden boat between them, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to the card, how did Ha Long Bay's limestone towers become islands?",
+    "options": [
+      "The sea flooded in around towers formed on land",
+      "Volcanic eruptions pushed them up from the seabed",
+      "Coral reefs grew upward into towers"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the surprise: the islands are towers from a drowned landscape. The takeaway now gives UNESCO's 'most extensive in the world' ranking instead of restating the body. I added northeast Viet Nam to the body and made the order of events clear, using the same UNESCO source.",
+  "evidence": [
+    {
+      "claim": "UNESCO calls it the most extensive example in the world of tower karst invaded by the sea.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/672/",
+      "quote": "Ha Long Bay - Cat Ba Archipelago is the most extensive example of marine-invaded tower karst globally"
+    },
+    {
+      "claim": "Ha Long Bay and the Cat Ba Archipelago are in northeast Viet Nam.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/672/",
+      "quote": "located in the Northeast of Viet Nam, within Quang Ninh Province and Hai Phong City"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 354,
+    "cacheWrite": 7103,
+    "cacheRead": 47501,
+    "output": 3774,
+    "searches": 2,
+    "usd": 0.1514
+  }
+}

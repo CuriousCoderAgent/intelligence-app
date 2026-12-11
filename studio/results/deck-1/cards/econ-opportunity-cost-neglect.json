@@ -1,0 +1,60 @@
+{
+  "id": "econ-opportunity-cost-neglect",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "People forget that money spent here cannot be spent elsewhere",
+    "body": "Shoppers were offered a film on disc for 14.99 dollars. When the choice was buy or not buy, 75% bought it. When the second option was worded as keep the 14.99 for other purchases, only 55% did. The facts were the same.",
+    "takeaway": "Before any purchase, name the specific thing you would do with the money otherwise.",
+    "source": "Frederick, Novemsky, Wang, Dhar & Nowlis, Journal of Consumer Research (2009)",
+    "visual": "a hand holding a banknote between two shop windows, one showing a single item and the other a row of different ones"
+  },
+  "after": {
+    "title": "A reminder that unspent money buys other things makes people buy less",
+    "body": "In a 2009 study, 150 Arizona State University students imagined buying a film on DVD for 14.99 dollars. When the alternative was worded as not buy, 75% chose to buy it. When it was worded as keep the 14.99 for other purchases, only 55% did. The choice itself was identical.",
+    "takeaway": "A 2023 review of 39 studies with 14,005 people found the effect is real but much smaller than this first study suggested.",
+    "source": "Frederick et al., Journal of Consumer Research (2009); Maguire, Persson and Tinghog, JESA (2023)",
+    "visual": "a hand hovering over a single DVD case on a shop shelf, with a faint thought cloud behind it holding a coffee cup, a book and a train ticket, light from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2009 study, what happened when not buying was described as keeping the money for other purchases?",
+    "options": [
+      "Fewer people chose to buy the film",
+      "More people chose to buy the film",
+      "The share who bought did not change"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now says the participants were students imagining a purchase, not real shoppers. The takeaway was money advice, which is against the rules, so it now reports the 2023 review of 39 studies showing the effect is much smaller than first reported. The title now states the finding instead of a general label.",
+  "evidence": [
+    {
+      "claim": "The 2009 participants were 150 Arizona State University students who imagined buying a DVD for 14.99 dollars",
+      "source": "Frederick, Novemsky, Wang, Dhar and Nowlis, Journal of Consumer Research (2009)",
+      "url": "http://bear.warrington.ufl.edu/brenner/mar7588/Papers/frederick-jcr-2009.pdf",
+      "quote": "One hundred and fifty students at Arizona State University were asked to imagine they could purchase a DVD for $ 14.99."
+    },
+    {
+      "claim": "A 2023 review covered 39 studies with 14,005 people",
+      "source": "Maguire, Persson and Tinghog, Journal of the Economic Science Association (2023)",
+      "url": "https://link.springer.com/article/10.1007/s40881-023-00134-6",
+      "quote": "In total, 39 experimental studies were included in the meta-analysis (N = 14,005)."
+    },
+    {
+      "claim": "The effect is real but much smaller than the first study suggested",
+      "source": "Maguire, Persson and Tinghog, Journal of the Economic Science Association (2023)",
+      "url": "https://link.springer.com/article/10.1007/s40881-023-00134-6",
+      "quote": "the magnitude of opportunity cost neglect is likely much smaller than has been suggested in previous studies, including the seminal paper"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 357,
+    "cacheWrite": 11355,
+    "cacheRead": 58466,
+    "output": 3480,
+    "searches": 3,
+    "usd": 0.1812
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pol-us-senators-direct-election",
+  "topic": "pol",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "US senators were once chosen by state legislatures",
+    "body": "The original US Constitution assigned the choice of senators to state legislatures. The 17th Amendment, ratified in 1913, transferred that choice to voters in each state while keeping two senators per state.",
+    "takeaway": "Who chooses a representative can change even if the offices and their geographical allocation stay the same.",
+    "source": "Constitution Annotated, United States Congress, Seventeenth Amendment",
+    "visual": "a small ballot box on the table of an early twentieth-century polling place"
+  },
+  "after": {
+    "title": "Until 1913, state legislatures chose US senators, and could leave seats empty",
+    "body": "The original US Constitution gave state legislatures the choice of senators. When a legislature deadlocked, seats sat empty: Delaware had no senators at all from 1901 to 1903. The 17th Amendment, ratified in 1913, handed the choice to each state's voters.",
+    "takeaway": "Deadlocks often came when one party held a state's lower house and another its senate, and they fuelled the push for direct election.",
+    "source": "Center for the Study of Federalism, Encyclopedia of Federalism; Constitution Annotated, US Congress",
+    "visual": "an empty wooden desk and chair in a grand senate chamber, the neighbouring desks in shadow, pale light from a tall window falling on the vacant seat"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Before the 17th Amendment of 1913, who chose US senators?",
+    "options": [
+      "State legislatures",
+      "Voters in each state",
+      "The President"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a label and the old takeaway was abstract. I rewrote the body around a verified example of why the system changed: Delaware had no senators for two years because its legislature deadlocked. The takeaway now explains why such deadlocks happened and how they helped bring in direct election.",
+  "evidence": [
+    {
+      "claim": "Delaware had no senators at all from 1901 to 1903 because its legislature deadlocked",
+      "source": "Center for the Study of Federalism, Encyclopedia of Federalism, 'Seventeenth Amendment'",
+      "url": "https://federalism.org/encyclopedia/no-topic/seventeenth-amendment/",
+      "quote": "was without any representation at all from 1901 to 1903"
+    },
+    {
+      "claim": "Deadlocks often came when one party held a state's lower house and another its senate",
+      "source": "Center for the Study of Federalism, Encyclopedia of Federalism, 'Seventeenth Amendment'",
+      "url": "https://federalism.org/encyclopedia/no-topic/seventeenth-amendment/",
+      "quote": "brought about when one party controlled the state assembly or house and another the state senate"
+    },
+    {
+      "claim": "Deadlocks fuelled the push for direct election",
+      "source": "Center for the Study of Federalism, Encyclopedia of Federalism, 'Seventeenth Amendment'",
+      "url": "https://federalism.org/encyclopedia/no-topic/seventeenth-amendment/",
+      "quote": "powerfully served to rally the proponents of direct election"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 5031,
+    "cacheRead": 37008,
+    "output": 3591,
+    "searches": 3,
+    "usd": 0.143
+  }
+}

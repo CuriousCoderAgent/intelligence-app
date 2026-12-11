@@ -1,0 +1,72 @@
+{
+  "id": "self-sleep-restriction-blind-spot",
+  "topic": "self",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "In a sleep study, alertness fell faster than people noticed",
+    "body": "In a 2003 lab study, adults assigned 4 or 6 hours in bed per night for 14 nights made progressively more lapses on attention tests. Their reported sleepiness rose much less after the first few days.",
+    "takeaway": "Feeling used to a schedule can tell you less about your performance than an objective check does.",
+    "source": "Van Dongen et al., Sleep (2003)",
+    "visual": "a person at a quiet desk beside a shaded lamp before dawn"
+  },
+  "after": {
+    "title": "Two weeks of short nights impaired people more than they felt it",
+    "body": "In a 2003 lab study, adults spent 4, 6 or 8 hours in bed per night for 14 nights. The 4- and 6-hour groups made more lapses on attention tests day after day, reaching deficits equal to up to two nights with no sleep. Their reported sleepiness jumped at first, then barely rose.",
+    "takeaway": "The 4-hour and 6-hour groups rated their sleepiness about the same, even though the 4-hour group did worse on the tests.",
+    "source": "Van Dongen et al., Sleep (2003)",
+    "visual": "a calm, half-smiling person at a desk before dawn, lit by one lamp from the left, while a growing heap of dropped pencils piles up unnoticed at their feet"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2003 study, what happened to people's attention over two weeks of short nights?",
+    "options": [
+      "It kept getting worse while felt sleepiness levelled off",
+      "It recovered once they got used to the schedule",
+      "It stayed steady while felt sleepiness kept rising"
+    ],
+    "answer": 0
+  },
+  "changes": "I added the study's own comparison to the body: by the end, deficits matched up to two nights without sleep. The takeaway now uses the finding that the 4-hour and 6-hour groups felt equally sleepy but did not perform equally. The title now states the gap between how impaired people were and how they felt.",
+  "evidence": [
+    {
+      "claim": "Adults spent 4, 6 or 8 hours in bed per night for 14 nights.",
+      "source": "Van Dongen et al., Sleep 2003, abstract via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/The-cumulative-cost-of-additional-wakefulness:-on-Dongen-Maislin/1859697f2f65b93c91e54e985e61f14e8a185c0b/figure/0",
+      "quote": "Noctumal sleep periods were restricted to 8 h, 6 h or 4 h per day for 14 days"
+    },
+    {
+      "claim": "Deficits in the 4- and 6-hour groups reached up to the equivalent of two nights with no sleep.",
+      "source": "Van Dongen et al., Sleep 2003, abstract via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/The-cumulative-cost-of-additional-wakefulness:-on-Dongen-Maislin/1859697f2f65b93c91e54e985e61f14e8a185c0b/figure/0",
+      "quote": "cognitive performance deficits equivalent to up to 2 nights of total sleep deprivation"
+    },
+    {
+      "claim": "Reported sleepiness jumped at first, then barely rose.",
+      "source": "Van Dongen et al., Sleep 2003, abstract via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/The-cumulative-cost-of-additional-wakefulness:-on-Dongen-Maislin/1859697f2f65b93c91e54e985e61f14e8a185c0b/figure/0",
+      "quote": "showed an acute response to sleep restriction but only small further increases on subsequent days"
+    },
+    {
+      "claim": "The 4-hour and 6-hour groups rated their sleepiness about the same.",
+      "source": "Van Dongen et al., Sleep 2003, abstract via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/The-cumulative-cost-of-additional-wakefulness:-on-Dongen-Maislin/1859697f2f65b93c91e54e985e61f14e8a185c0b/figure/0",
+      "quote": "did not significantly differentiate the 6 h and 4 h conditions"
+    },
+    {
+      "claim": "The 4-hour group did worse on the tests than the 6-hour group.",
+      "source": "Van Dongen et al., Sleep 2003, abstract via Mendeley",
+      "url": "https://www.mendeley.com/catalogue/4de3e8c5-fc11-3f09-a3a7-2056972b6e52/",
+      "quote": "resulted in significant cumulative, dose-dependent deficits in cognitive performance on all tasks"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 319,
+    "cacheWrite": 3840,
+    "cacheRead": 35455,
+    "output": 3885,
+    "searches": 1,
+    "usd": 0.1224
+  }
+}

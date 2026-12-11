@@ -1,0 +1,78 @@
+{
+  "id": "geo-chiribiquete-table-mountains",
+  "topic": "geo",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Colombia's Chiribiquete has flat-topped mountains above the forest",
+    "body": "In Chiribiquete National Park, sheer-sided sandstone plateaux rise from the northwestern Amazon. These table mountains, called tepuis, stand where four major regions of plants and animals meet.",
+    "takeaway": "A flat summit can be ecologically isolated from the forest at its foot even when both appear together on a map.",
+    "source": "UNESCO World Heritage Centre, Chiribiquete National Park (2018)",
+    "visual": "a sheer sandstone plateau rising above a continuous rainforest canopy"
+  },
+  "after": {
+    "title": "Colombia's jungle table mountains bear more than 75,000 rock paintings",
+    "body": "In Chiribiquete National Park, sheer-sided sandstone table mountains called tepuis rise from the Amazon forest. In 60 rock shelters at their feet, Indigenous people painted more than 75,000 figures, often jaguars. The oldest may be about 20,000 years old, though that age is hard to prove.",
+    "takeaway": "IUCN reports that uncontacted peoples protected inside the park still make such figures today.",
+    "source": "UNESCO World Heritage Centre (2018); IUCN World Heritage Outlook; National Geographic",
+    "visual": "a sheer sandstone cliff rising from dense rainforest canopy, a large red-ochre jaguar painted across its wall, low morning sun lighting the rock from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many rock paintings have been found around the tepuis of Chiribiquete?",
+    "options": [
+      "More than 75,000",
+      "About 750",
+      "About 7,500"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only defined tepuis and the takeaway was abstract. I rebuilt the card around the verified rock art on these same table mountains, hedged the disputed 20,000-year date and attributed the claim that painting continues today to IUCN, since another source disagrees.",
+  "evidence": [
+    {
+      "claim": "In 60 rock shelters Indigenous people painted more than 75,000 figures",
+      "source": "IUCN World Heritage Outlook, Chiribiquete National Park",
+      "url": "https://worldheritageoutlook.iucn.org/node/1800",
+      "quote": "Over 75,000 figures have been made by indigenous people on the walls of the 60 rock shelters"
+    },
+    {
+      "claim": "The rock shelters are at the feet of the tepuis",
+      "source": "World Heritage Site travel guide, Chiribiquete National Park",
+      "url": "https://www.worldheritagesite.org/list/chiribiquete-national-park/",
+      "quote": "Sixty rock shelters with ca. 75,000 paintings are present at the foot of the tepuis."
+    },
+    {
+      "claim": "The figures are often jaguars",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/environment/article/perpetual-planet-cliff-art-majesty-amazon-aquatic-region",
+      "quote": "Large jaguars and aquatic life are common motifs."
+    },
+    {
+      "claim": "The oldest may be about 20,000 years old",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/environment/article/perpetual-planet-cliff-art-majesty-amazon-aquatic-region",
+      "quote": "Some are 20,000 years old, making them the most ancient rock art in the Americas."
+    },
+    {
+      "claim": "That age is hard to prove",
+      "source": "Bradshaw Foundation, reporting Jean Clottes",
+      "url": "https://bradshawfoundation.com/news/cave_art_paintings.php?id=Rock-Art-Discovered-in-Columbian-Jungle",
+      "quote": "it would be hard to determine their age because radiocarbon dating could not be used"
+    },
+    {
+      "claim": "IUCN reports that uncontacted peoples protected inside the park still make such figures today",
+      "source": "IUCN World Heritage Outlook, Chiribiquete National Park",
+      "url": "https://worldheritageoutlook.iucn.org/node/1800",
+      "quote": "are still made nowadays by the uncontacted peoples protected by the National Park"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 346,
+    "cacheWrite": 9042,
+    "cacheRead": 64876,
+    "output": 4128,
+    "searches": 2,
+    "usd": 0.1751
+  }
+}

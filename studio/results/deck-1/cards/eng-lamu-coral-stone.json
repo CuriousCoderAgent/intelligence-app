@@ -1,0 +1,72 @@
+{
+  "id": "eng-lamu-coral-stone",
+  "topic": "eng",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Lamu's old houses were built with coral stone and mangrove wood",
+    "body": "In Kenya's island town of Lamu, builders used coral stone for walls and mangrove timber for structural elements. Courtyards, verandas and elaborately carved wooden doors are features of the old town's buildings.",
+    "takeaway": "The choice of materials shows how coastal environments shape local building traditions.",
+    "source": "UNESCO World Heritage Centre, Lamu Old Town",
+    "visual": "a carved wooden door set in a coral-stone wall on a narrow lane in Lamu"
+  },
+  "after": {
+    "title": "In Lamu, the length of a mangrove pole set the width of a room",
+    "body": "Lamu, an island town in Kenya, is the oldest and best-preserved Swahili settlement in East Africa, built of coral stone and mangrove timber. Its roofs and floors are thick coral laid on mangrove poles, which span only about 3 metres, so the rooms are long and narrow.",
+    "takeaway": "To make these narrow rooms feel wider, builders set niches into the walls.",
+    "source": "UNESCO World Heritage Centre; Archnet, Vernacular Housing of Lamu; World History Encyclopedia",
+    "visual": "a cutaway of a long, narrow coral-stone room in Lamu, its thick pale ceiling resting on a row of dark mangrove poles laid wall to wall, sunlight entering from a courtyard doorway at one end"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Lamu's old houses, what limited how wide a room could be?",
+    "options": [
+      "How far a mangrove pole could span",
+      "The width of a carved wooden door",
+      "How high the coral walls could rise"
+    ],
+    "answer": 0
+  },
+  "changes": "The old card just listed materials and had a vague takeaway. I rebuilt it around a verified engineering fact: the span of a mangrove pole, about 3 metres, set the width of the rooms. I also added Lamu's UNESCO status and a takeaway about wall niches.",
+  "evidence": [
+    {
+      "claim": "Lamu is the oldest and best-preserved Swahili settlement in East Africa, built of coral stone and mangrove timber.",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1055/",
+      "quote": "Lamu Old Town is the oldest and best-preserved Swahili settlement in East Africa, retaining its traditional functions."
+    },
+    {
+      "claim": "Its roofs and floors are thick coral laid on mangrove poles.",
+      "source": "Archnet, Vernacular Housing of Lamu (Swahili Housing)",
+      "url": "https://www.archnet.org/sites/6076",
+      "quote": "Typically, roofs and floors are constructed out of thick coral that is supported on wood joists roughly 30 cm apart on center."
+    },
+    {
+      "claim": "Mangrove poles span only about 3 metres, so the rooms are long and narrow.",
+      "source": "Archnet, Vernacular Housing of Lamu (Swahili Housing)",
+      "url": "https://www.archnet.org/sites/6076",
+      "quote": "This often results in the 3 meter (9.8 feet) width seen in the roofs along the Lamu archipelago."
+    },
+    {
+      "claim": "Room width was limited by the length of the mangrove poles that hold up the coral roof.",
+      "source": "World History Encyclopedia, Swahili Coast",
+      "url": "https://www.worldhistory.org/Swahili_Coast/",
+      "quote": "width was limited by the length of mangrove poles needed to support the coral roofing"
+    },
+    {
+      "claim": "To make these narrow rooms feel wider, builders set niches into the walls.",
+      "source": "Archnet, Vernacular Housing of Lamu (Swahili Housing)",
+      "url": "https://www.archnet.org/sites/6076",
+      "quote": "The architectural device of the niche also introduces visual width to otherwise narrow rooms."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 6056,
+    "cacheRead": 66807,
+    "output": 3984,
+    "searches": 2,
+    "usd": 0.158
+  }
+}

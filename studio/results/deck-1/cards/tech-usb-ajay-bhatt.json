@@ -1,0 +1,41 @@
+{
+  "id": "tech-usb-ajay-bhatt",
+  "topic": "tech",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "USB was made free so that everyone would use it",
+    "body": "In the early 1990s every printer, mouse and keyboard needed its own kind of port. Ajay Bhatt, an engineer born in India working at Intel, led the team that designed one plug for everything. USB appeared in 1996, and Intel charged no royalties for it.",
+    "takeaway": "A standard is worth more the more people adopt it. Billions of USB devices are now sold every year.",
+    "source": "Intel Corporation; USB Implementers Forum",
+    "visual": "a tangle of many different old computer cables on a desk with a single small rectangular plug resting on top"
+  },
+  "after": {
+    "title": "USB spread to billions of devices partly because it carried no royalties",
+    "body": "In the early 1990s every printer, mouse and keyboard needed its own kind of port. Ajay Bhatt, an engineer born in India working at Intel, led the team that designed one plug for everything. USB appeared in 1996, and Intel charged no royalties for it.",
+    "takeaway": "Every maker that added a USB port made the plug more useful for everyone else, and billions of USB devices now sell each year.",
+    "source": "Intel Corporation; USB Implementers Forum",
+    "visual": "a single small rectangular plug glowing at the centre of a desk, surrounded by a tangle of chunky old printer, mouse and keyboard cables fading into shadow, soft light falling from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did Intel charge other companies in royalties for USB?",
+    "options": [
+      "Nothing",
+      "One cent per port",
+      "Five per cent of each sale"
+    ],
+    "answer": 0
+  },
+  "changes": "I changed only the title, takeaway and visual. The title now says 'no royalties', as the body does, instead of the vaguer 'made free'. The takeaway now describes what one maker's choice meant for everyone else instead of stating an abstract principle. Body and source are unchanged. Search was unavailable, so no new facts were added, and the 'billions a year' figure comes from the original card without being checked.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 1124,
+    "cacheRead": 15602,
+    "output": 2930,
+    "searches": 0,
+    "usd": 0.0718
+  }
+}

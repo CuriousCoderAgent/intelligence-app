@@ -1,19 +1,19 @@
 [
   {
     "id": "sci-caesium-defines-second",
-    "title": "A second is defined using 9,192,631,770 cycles",
+    "title": "A second is exactly 9,192,631,770 cycles of a caesium atom",
     "body": "The international second is defined by setting the frequency of a particular transition in a caesium-133 atom to exactly 9,192,631,770 cycles per second. Atomic clocks tune a signal to match that transition.",
-    "takeaway": "A unit of time can be reproduced with the same kind of atom in laboratories far apart.",
+    "takeaway": "Because the second rests on an atom rather than an object, any well-equipped laboratory can build it from caesium itself.",
     "source": "US National Institute of Standards and Technology, Meet the Constants",
-    "visual": "a caesium atomic clock with a softly lit vacuum chamber"
+    "visual": "A single glowing caesium atom at the centre, wrapped in a tight spiral of fine wave crests that flow outward into a plain clock face without numerals, soft light from the upper left"
   },
   {
     "id": "sci-light-defines-metre",
-    "title": "The metre is defined by how far light travels",
+    "title": "A metre is how far light travels in a 299,792,458th of a second",
     "body": "Since 1983 the metre has been tied to light's speed in a vacuum, set exactly at 299,792,458 metres per second. A metre is the distance light travels in one of that many equal slices of a second.",
-    "takeaway": "Any laboratory that can reproduce the second can, in principle, realise the same unit of length.",
+    "takeaway": "So light's speed is exact by definition: no experiment can revise it; better measurements only sharpen how precisely labs mark out a metre.",
     "source": "US National Institute of Standards and Technology, Defining the International System of Units",
-    "visual": "a narrow beam crossing a dark optical bench between two mirrors"
+    "visual": "a single glowing pulse of light frozen mid-flight just past the end of a plain wooden metre rule on a dark bench, a numberless clock face behind, the pulse itself the only light source"
   },
   {
     "id": "sci-pumice-raft",

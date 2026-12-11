@@ -1,0 +1,72 @@
+{
+  "id": "space-philae-three-touchdowns",
+  "topic": "space",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A comet lander bounced twice before coming to rest",
+    "body": "On 12 November 2014 the European Space Agency's Philae probe reached comet 67P. Its anchoring system failed to secure it at first contact, and the probe touched down three times before settling.",
+    "takeaway": "With so little gravity, an ordinary bounce can send a lander far from its first landing site.",
+    "source": "European Space Agency, Three Touchdowns for Rosetta's Lander (2014)",
+    "visual": "a small lander floating just above the rough dark surface of a comet"
+  },
+  "after": {
+    "title": "Philae's first bounce off a comet lasted almost two hours",
+    "body": "On 12 November 2014 the European Space Agency's Philae probe landed on comet 67P, but its anchoring harpoons did not fire. In gravity about 100,000 times weaker than Earth's, it flew up about 1 km and touched down again almost two hours later, then once more before settling.",
+    "takeaway": "It ended up so far off course that it was only spotted in September 2016, wedged in a dark crack, weeks before the mission ended.",
+    "source": "European Space Agency (2014, 2016); NASA JPL, Rosetta's Comet Lander Landed Three Times (2014)",
+    "visual": "a small three-legged lander drifting high above the dark cratered surface of a comet, a long faint dotted arc behind it tracing the bounce, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "After first touching comet 67P, how long was Philae in the air before it touched down again?",
+    "options": [
+      "Almost two hours",
+      "About ten seconds",
+      "Almost two days"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the two-hour bounce instead of the bare count. The body adds the failed harpoons, the weak gravity and the bounce's height and duration. The takeaway replaces a vague comment about low gravity with what happened next: Philae was lost until September 2016.",
+  "evidence": [
+    {
+      "claim": "Its anchoring harpoons did not fire",
+      "source": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/news/rosettas-comet-lander-landed-three-times/",
+      "quote": "Partially due to anchoring harpoons not firing, and the comet's low gravity"
+    },
+    {
+      "claim": "Gravity about 100,000 times weaker than Earth's",
+      "source": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/news/rosettas-comet-lander-landed-three-times/",
+      "quote": "a hundred-thousand times less than that of Earth"
+    },
+    {
+      "claim": "It flew up about 1 km",
+      "source": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/news/rosettas-comet-lander-landed-three-times/",
+      "quote": "flew up to about six-tenths of a mile (1 kilometer) both above the comet's surface as well as downrange"
+    },
+    {
+      "claim": "Touched down again almost two hours later, then once more before settling",
+      "source": "European Space Agency, Rosetta blog (2014)",
+      "url": "https://blogs.esa.int/rosetta/2014/11/13/philae-the-happy-lander/",
+      "quote": "There were three touchdowns at 15:34, 17:25 and 17:32 UTC; in other words, the lander bounced"
+    },
+    {
+      "claim": "Only spotted in September 2016, wedged in a dark crack, weeks before the mission ended",
+      "source": "European Space Agency, Philae found! (5 September 2016)",
+      "url": "https://sci.esa.int/web/rosetta/-/58220-philae-found",
+      "quote": "Less than a month before the end of the mission, Rosetta's high-resolution camera has revealed the Philae lander wedged into a dark crack"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 316,
+    "cacheWrite": 10779,
+    "cacheRead": 50901,
+    "output": 3859,
+    "searches": 3,
+    "usd": 0.1827
+  }
+}

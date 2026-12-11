@@ -1,0 +1,60 @@
+{
+  "id": "pol-human-rights-declaration",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "An Indian delegate changed the first line of the Universal Declaration",
+    "body": "The draft of the Universal Declaration of Human Rights began by saying that all men are born free and equal. Hansa Mehta of India insisted on all human beings, warning that the first wording could be used to exclude women. The United Nations adopted it on 10 December 1948.",
+    "takeaway": "It has been translated into more than 500 languages, more than any other document.",
+    "source": "United Nations; Office of the High Commissioner for Human Rights",
+    "visual": "a woman in a sari speaking at a long conference table in the 1940s, delegates from many countries listening"
+  },
+  "after": {
+    "title": "An Indian delegate made the UN declare all human beings, not all men, born free",
+    "body": "The draft of Article 1 of the Universal Declaration of Human Rights said that all men are born free and equal. Hansa Mehta of India insisted on all human beings, warning that the first wording could be used to exclude women. The United Nations adopted it on 10 December 1948.",
+    "takeaway": "Her wording now exists in more than 500 languages: the Declaration is the most translated document in the world.",
+    "source": "United Nations, Women who shaped the Universal Declaration; OHCHR, 2016 and 2018",
+    "visual": "a woman in a sari at a long 1940s conference table, her pen crossing out a line on a page with no readable writing, delegates turned toward her, soft window light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Hansa Mehta get changed in Article 1 of the Universal Declaration of Human Rights?",
+    "options": [
+      "All men became all human beings",
+      "Born free became born equal",
+      "Citizens became all persons"
+    ],
+    "answer": 0
+  },
+  "changes": "I corrected 'first line' to Article 1, since the Declaration actually opens with a preamble. The title now states the swap from 'all men' to 'all human beings', and the takeaway ties the translation record back to her wording.",
+  "evidence": [
+    {
+      "claim": "The draft wording 'all men are born free and equal' was in Article 1, and Mehta got it changed to 'all human beings'.",
+      "source": "United Nations, Human Rights Day: Women who shaped the Universal Declaration",
+      "url": "https://www.un.org/en/observances/human-rights-day/women-who-shaped-the-universal-declaration",
+      "quote": "changing the phrase \"All men are born free and equal\" to \"All human beings are born free and equal\" in Article 1"
+    },
+    {
+      "claim": "Hansa Mehta of India was the drafter behind the change.",
+      "source": "OHCHR, Universal Declaration of Human Rights at 70: 30 Articles on 30 Articles - Article 1 (2018)",
+      "url": "https://www.ohchr.org/en/press-releases/2018/11/universal-declaration-human-rights-70-30-articles-30-articles-article-1?LangID=E&NewsID=23857",
+      "quote": "Thanks to the tenacious Indian drafter Hansa Mehta, the French phrase \"all men are born free and equal\" became \"all human beings are born free and equal.\""
+    },
+    {
+      "claim": "The Declaration is in more than 500 languages and is the most translated document in the world.",
+      "source": "United Nations, Global Issues: Human Rights; OHCHR news release, 2 November 2016",
+      "url": "https://www.un.org/en/global-issues/human-rights",
+      "quote": "UDHR has been translated into more than 500 languages - the most translated document in the world"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 342,
+    "cacheWrite": 6291,
+    "cacheRead": 47563,
+    "output": 3313,
+    "searches": 2,
+    "usd": 0.1381
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "math-penrose-nonrepeating-tiles",
+  "topic": "math",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "Two tile shapes can force a floor never to repeat",
+    "body": "In the 1970s Roger Penrose found pairs of shapes that can tile an infinite plane. Match their edges by his rules and no shift in any direction will make the entire pattern line up with itself.",
+    "takeaway": "A motif can recur many times without the whole design having a repeating unit.",
+    "source": "Encyclopedia of Mathematics, Penrose tiling",
+    "visual": "a patch of interlocking kite and dart tiles forming star shapes on a dark surface"
+  },
+  "after": {
+    "title": "Two tile shapes can force a floor never to repeat",
+    "body": "In the 1970s Roger Penrose found pairs of shapes that can tile an infinite plane. Match their edges by his rules and no shift in any direction will make the entire pattern line up with itself.",
+    "takeaway": "In 1982 Dan Shechtman found atoms in a metal alloy arranged in a similar never-repeating order, and won the 2011 Nobel Prize in Chemistry.",
+    "source": "Encyclopedia of Mathematics, Penrose tiling",
+    "visual": "a wide floor of interlocking kite and dart tiles in two colours, five-pointed stars scattered unevenly across it with no two neighbourhoods alike, soft light falling from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What happens when Penrose's tile shapes are fitted together by his rules?",
+    "options": [
+      "They cover a plane in a pattern that never repeats",
+      "They cover a plane in a pattern that repeats every ten tiles",
+      "They always leave gaps that cannot be filled"
+    ],
+    "answer": 0
+  },
+  "changes": "Title, body and source kept: they are accurate and concrete. I replaced the abstract takeaway with a checked real-world twist (quasicrystals, 2011 Nobel Prize in Chemistry) and gave evidence for it despite the sharpened verdict, because it adds new facts. The visual now shows the non-repetition, not only the tiles.",
+  "evidence": [
+    {
+      "claim": "In 1982 Dan Shechtman found atoms in a metal alloy arranged in a never-repeating order",
+      "source": "Royal Swedish Academy of Sciences, Nobel Prize in Chemistry 2011 scientific background",
+      "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2011.pdf",
+      "quote": "The notebook of Dan Shechtman dating the discovery of quasicrystals to 8 April 1982"
+    },
+    {
+      "claim": "the material was a metal alloy",
+      "source": "NIST, The Nobel Moment: Dan Shechtman",
+      "url": "https://www.nist.gov/nist-and-nobel/dan-shechtman/nobel-moment-dan-shechtman",
+      "quote": "The compound in question was an alloy of aluminum and manganese."
+    },
+    {
+      "claim": "its order was similar to a Penrose tiling",
+      "source": "Physics Today, 1 December 2011",
+      "url": "https://physicstoday.aip.org/news/nobel-prize-in-chemistry-honors-the-discovery-of-quasicrystals",
+      "quote": "The pattern was a near-perfect match to one that he and Levine had computed for a 3D Penrose tiling."
+    },
+    {
+      "claim": "Shechtman won the 2011 Nobel Prize in Chemistry",
+      "source": "Physics Today, 1 December 2011",
+      "url": "https://physicstoday.aip.org/news/nobel-prize-in-chemistry-honors-the-discovery-of-quasicrystals",
+      "quote": "For its discovery, Shechtman was awarded the 2011 Nobel Prize in Chemistry."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 316,
+    "cacheWrite": 6793,
+    "cacheRead": 35107,
+    "output": 3948,
+    "searches": 2,
+    "usd": 0.1482
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gk-la-gomera-whistling",
+  "topic": "gk",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "On La Gomera, people can whistle Spanish sentences",
+    "body": "Silbo Gomero encodes Spanish speech as whistles on the Canary Island of La Gomera. It uses two distinct whistle sounds to represent the five Spanish vowels and four for consonants. UNESCO listed the tradition in 2009.",
+    "takeaway": "Listeners fill in distinctions from context, much as readers do when they make sense of a partly smudged word.",
+    "source": "UNESCO Intangible Cultural Heritage, Silbo Gomero (2009)",
+    "visual": "a distant figure signalling from a ridge above a deep ravine on La Gomera"
+  },
+  "after": {
+    "title": "On La Gomera, whistling Spanish is a school subject",
+    "body": "Silbo Gomero turns Spanish into whistles on La Gomera, in the Canary Islands. UNESCO, which listed it in 2009, describes two whistles for the five Spanish vowels and four for consonants; other studies count up to five vowels. Since 1999 it has been a required subject in the island's primary and secondary schools.",
+    "takeaway": "Listeners fill in distinctions from context, much as readers do when they make sense of a partly smudged word.",
+    "source": "UNESCO Intangible Cultural Heritage (2009); Spanish Ministry of Culture, Libro Verde del Patrimonio",
+    "visual": "a schoolchild on a terraced hillside on La Gomera, fingers at the lips, whistling across a deep ravine to a small figure on the far ridge, late afternoon sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "On La Gomera, what has been a required school subject since 1999?",
+    "options": [
+      "Whistling Spanish",
+      "Drumming messages",
+      "Spanish sign language"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title and body use the verified fact that whistled Spanish has been a compulsory school subject on La Gomera since 1999. The vowel and consonant count is now credited to UNESCO, with a note that other studies count up to five vowels, because the figure is disputed. The takeaway is unchanged, and the visual now shows a child whistling, to match the surprise.",
+  "evidence": [
+    {
+      "claim": "Since 1999 Silbo Gomero has been a required subject in La Gomera's primary and secondary schools",
+      "source": "Spanish Ministry of Culture, Libro Verde del Patrimonio",
+      "url": "https://www.cultura.gob.es/libro-verde-patrimonio/en/buenas-practicas-todas/silbogomero.html",
+      "quote": "In 1999, the Regional Education, Culture and Sports Department ... mandated its inclusion in both primary and secondary education in schools in La Gomera"
+    },
+    {
+      "claim": "Since 1999 Silbo Gomero has been a required subject in La Gomera's primary and secondary schools (corroboration)",
+      "source": "La Gomera tourism board",
+      "url": "https://lagomera.travel/en/silbo-gomero-the-whistling-language-of-la-gomera/",
+      "quote": "Since 1999, it has been a compulsory subject at primary and secondary schools"
+    },
+    {
+      "claim": "Other studies count up to five vowels",
+      "source": "Wikipedia, Silbo Gomero",
+      "url": "https://en.wikipedia.org/wiki/Silbo_Gomero",
+      "quote": "According to different studies, Silbo Gomero has between two and five vowels"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 362,
+    "cacheWrite": 7524,
+    "cacheRead": 75571,
+    "output": 4203,
+    "searches": 2,
+    "usd": 0.1734
+  }
+}

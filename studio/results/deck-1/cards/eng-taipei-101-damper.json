@@ -1,0 +1,41 @@
+{
+  "id": "eng-taipei-101-damper",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A 660-tonne steel ball keeps a skyscraper steady",
+    "body": "Near the top of the 508-metre Taipei 101 hangs a golden sphere made of stacked steel plates, held by thick cables. When wind or an earthquake pushes the tower one way, the ball lags behind and pulls it back. In a 2015 typhoon it swung a full metre.",
+    "takeaway": "Most tall towers hide their dampers. This one is on public view and has its own cartoon mascot.",
+    "source": "Taipei 101; Thornton Tomasetti",
+    "visual": "an enormous golden steel sphere hanging from cables inside the upper floors of a skyscraper, tiny visitors on a walkway beside it"
+  },
+  "after": {
+    "title": "A 660-tonne steel ball keeps a skyscraper steady",
+    "body": "Near the top of the 508-metre Taipei 101 hangs a golden sphere made of stacked steel plates, held by thick cables. When wind or an earthquake pushes the tower one way, the ball lags behind and pulls it back. In a 2015 typhoon it swung a full metre.",
+    "takeaway": "Most tall towers hide their dampers. This one is on public view and has its own cartoon mascot.",
+    "source": "Taipei 101; Thornton Tomasetti",
+    "visual": "an enormous golden steel sphere on thick cables swinging sideways inside a skyscraper's upper floors, rain-streaked windows behind it, grey storm light from the left, tiny visitors on a walkway"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What keeps Taipei 101 steady in strong wind?",
+    "options": [
+      "A 660-tonne steel ball hung near the top",
+      "A tank of water in the basement",
+      "Steel cables anchored to nearby hills"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text alone because the title is concrete, the body has the specifics, and the takeaway adds a new fact. A news report citing Taipei 101 confirms the 660-tonne weight and the 1-metre swing during the 2015 typhoon. Only the visual changed, so it shows the ball swinging in a storm.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 370,
+    "cacheWrite": 2213,
+    "cacheRead": 24886,
+    "output": 1739,
+    "searches": 2,
+    "usd": 0.0773
+  }
+}

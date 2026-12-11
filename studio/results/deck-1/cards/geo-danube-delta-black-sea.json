@@ -1,0 +1,66 @@
+{
+  "id": "geo-danube-delta-black-sea",
+  "topic": "geo",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "More than 300 bird species use the Danube Delta",
+    "body": "The Danube fans out into lakes, marshes and channels before it reaches the Black Sea. UNESCO records more than 300 bird species in this European delta, where habitats include both open water and thick reed beds.",
+    "takeaway": "A river mouth can provide several habitats in the same area as water spreads out and slows.",
+    "source": "UNESCO World Heritage Centre, Danube Delta (1991)",
+    "visual": "a low aerial view of reed beds and channels opening towards the Black Sea"
+  },
+  "after": {
+    "title": "In the Danube Delta, pelicans nest on islands of floating reed",
+    "body": "Before it meets the Black Sea, the Danube spreads into probably the largest stretch of reed beds on Earth, about 1,700 square kilometres. Floating reed islands, called plaur, cover about 1,000 square kilometres. UNESCO records more than 300 bird species in the delta.",
+    "takeaway": "Rare Dalmatian pelicans build their nests on the floating islands: WWF estimated about 500 pairs on two of the delta's lakes.",
+    "source": "UNESCO World Heritage Centre (1991); IUCN World Heritage Outlook (2025); WWF Danube Delta factsheet",
+    "visual": "a pelican sitting on its nest on a floating mat of reed in a still lagoon, tall reed beds all around, low morning sun from the left glinting on the water"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What do some pelicans in the Danube Delta build their nests on?",
+    "options": [
+      "Floating islands of reed",
+      "Cliffs above the Black Sea",
+      "Rooftops in delta villages"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the subject and UNESCO's 300-plus bird species, but built the card around the delta's floating reed islands and the pelicans that nest on them. That replaces a label-style title and an abstract takeaway. IUCN's 'probably' is kept in the claim about the world's largest reed beds.",
+  "evidence": [
+    {
+      "claim": "The Danube Delta has probably the largest stretch of reed beds on Earth",
+      "source": "IUCN World Heritage Outlook",
+      "url": "https://worldheritageoutlook.iucn.org/explore-sites/danube-delta",
+      "quote": "probably includes the greatest stretch of reedbeds in the world"
+    },
+    {
+      "claim": "Reed beds cover about 1,700 square kilometres; floating reed islands, called plaur, cover about 1,000 square kilometres",
+      "source": "IUCN World Heritage Outlook",
+      "url": "https://worldheritageoutlook.iucn.org/explore-sites/danube-delta",
+      "quote": "Reeds cover some 1,700 km2 and the floating reed islands (plaur) 1,000 km2"
+    },
+    {
+      "claim": "UNESCO records more than 300 bird species in the delta",
+      "source": "UNESCO text quoted on IUCN World Heritage Outlook",
+      "url": "https://worldheritageoutlook.iucn.org/explore-sites/danube-delta",
+      "quote": "The Danube delta hosts over 300 species of birds"
+    },
+    {
+      "claim": "Dalmatian pelicans nest on the floating islands; WWF estimated about 500 pairs on two of the delta's lakes",
+      "source": "WWF Danube Delta factsheet",
+      "url": "https://wwfint.awsassets.panda.org/downloads/delta_factsheet_051006_se.doc",
+      "quote": "Dalmatian pelican (estimated at 500 pairs on the floating islands on lake Hrecisca and Sinoie"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 321,
+    "cacheWrite": 9929,
+    "cacheRead": 49512,
+    "output": 4189,
+    "searches": 2,
+    "usd": 0.1745
+  }
+}

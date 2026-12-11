@@ -1,0 +1,60 @@
+{
+  "id": "self-growth-mindset-study",
+  "topic": "self",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A one-hour lesson raised struggling students' grades, slightly",
+    "body": "More than 12,000 American ninth-graders took a short online course teaching that ability grows with effort and good strategies. Among lower-achieving students, grades rose by about a tenth of a grade point. It worked best in schools where trying hard was the norm.",
+    "takeaway": "Believing you can improve helps a little, and only where the surroundings support the effort. It is no magic switch.",
+    "source": "Yeager et al., Nature (2019)",
+    "visual": "a student at a desk looking at a small seedling growing out of an open textbook, classroom light behind"
+  },
+  "after": {
+    "title": "Under an hour online lifted struggling students' grades, slightly",
+    "body": "More than 12,000 American ninth-graders took an online course of under an hour teaching that ability grows with effort and good strategies. Among lower-achieving students, grades rose by about a tenth of a grade point. It worked best in schools where trying hard was the norm.",
+    "takeaway": "In average and lower-performing schools with that culture, the share of struggling students on a D or F average fell 8 percentage points.",
+    "source": "Yeager et al., Nature (2019); National Study of Learning Mindsets results summary",
+    "visual": "a small seedling in a pot on a school desk, ringed by neighbouring desks whose taller seedlings lean towards it, soft morning light from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Among lower-achieving students, how much did the short online growth lesson raise grades?",
+    "options": [
+      "About a tenth of a grade point",
+      "About one full grade point",
+      "Not at all"
+    ],
+    "answer": 0
+  },
+  "changes": "The paper says the lesson took less than one hour, so the title and body now say 'under an hour' instead of 'one-hour' and 'short'. The takeaway repeated the body, so it now gives the study's verified drop in D or F averages where classmates valued effort, keeping the qualifier about which schools that figure applies to.",
+  "evidence": [
+    {
+      "claim": "The course took under an hour",
+      "source": "Yeager et al., Nature (2019), abstract",
+      "url": "https://www.academia.edu/94943915/A_national_experiment_reveals_where_a_growth_mindset_improves_achievement",
+      "quote": "a short (less than one hour), online growth mindset intervention"
+    },
+    {
+      "claim": "More than 12,000 ninth-graders; grades of lower-achieving students rose by about a tenth of a grade point (checking the original body)",
+      "source": "Yeager et al., Nature (2019)",
+      "url": "https://www.nature.com/articles/s41586-019-1466-y",
+      "quote": "65 regular public schools in the United States that included 12,490 ninth-grade adolescents"
+    },
+    {
+      "claim": "In average and lower-performing schools where classmates valued hard work, the share of struggling students on a D or F average fell 8 percentage points",
+      "source": "Student Experience Research Network, press release on National Study of Learning Mindsets results",
+      "url": "https://studentexperiencenetwork.org/press-release-results-from-the-national-study-of-learning-mindsets/",
+      "quote": "reduced the likelihood of D or F averages in core courses by 8 percentage points"
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input": 9253,
+    "cacheWrite": 6217,
+    "cacheRead": 42478,
+    "output": 5020,
+    "searches": 2,
+    "usd": 0.2055
+  }
+}

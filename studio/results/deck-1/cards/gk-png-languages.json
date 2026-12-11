@@ -1,0 +1,41 @@
+{
+  "id": "gk-png-languages",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "One country has about 840 living languages",
+    "body": "Papua New Guinea has roughly 10 million people and around 840 languages, more than any other country and about 12% of all the languages on Earth. Steep mountains, dense forest and swamps kept communities apart for thousands of years.",
+    "takeaway": "India is fourth with about 450. Around 40% of the world's languages are now at risk of dying out.",
+    "source": "Ethnologue: Languages of the World (2024)",
+    "visual": "a mountainous tropical island with dozens of separate villages in deep valleys, each sending up its own thread of smoke"
+  },
+  "after": {
+    "title": "Papua New Guinea has about 840 languages, more than any other country",
+    "body": "Papua New Guinea has roughly 10 million people and around 840 languages, more than any other country and about 12% of all the languages on Earth. Steep mountains, dense forest and swamps kept communities apart for thousands of years.",
+    "takeaway": "India is fourth with about 450. Around 40% of the world's languages are now at risk of dying out.",
+    "source": "Ethnologue: Languages of the World (2024)",
+    "visual": "a steep green tropical island at dawn, light from the left, with dozens of small villages each cut off in its own deep valley by sharp forested ridges, each village sending up a single thread of smoke"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which country has more living languages than any other?",
+    "options": [
+      "Papua New Guinea",
+      "India",
+      "Brazil"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title so it names the country and says it has more languages than any other, using only what the body already states. Added a light source and clearer isolation to the visual. Body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 1598,
+    "cacheRead": 24680,
+    "output": 2228,
+    "searches": 2,
+    "usd": 0.0837
+  }
+}

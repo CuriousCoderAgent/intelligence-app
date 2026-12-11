@@ -1,18 +1,18 @@
 [
   {
     "id": "pol-speaker-tie-convention",
-    "title": "The Commons Speaker can break a tied vote",
+    "title": "The Speaker breaks Commons ties by rule, not by personal opinion",
     "body": "If a division in the UK House of Commons is tied, the Speaker casts the deciding vote. By convention the Speaker favours further debate where possible, or leaves the existing position in place when a final decision is required.",
-    "takeaway": "The convention asks a tied chamber to find its own majority before making a lasting change.",
+    "takeaway": "A tie goes to whatever keeps the question open, so any final change still needs a real majority of members, not the Speaker.",
     "source": "UK Parliament, Erskine May, Principles on the Speaker's Casting Vote",
-    "visual": "an empty Speaker's chair overlooking two facing rows of benches"
+    "visual": "A tall green Speaker's chair at the head of two facing rows of green benches, a perfectly level brass balance scale resting on its seat, soft light falling from high windows above"
   },
   {
     "id": "pol-un-namibia-election",
-    "title": "The UN supervised Namibia's independence election in 1989",
-    "body": "UN personnel monitored voter registration and supervised the 1989 election of Namibia's Constituent Assembly. The assembly then prepared the constitution for the country, which became independent in 1990.",
-    "takeaway": "International supervision can help establish agreement on who has the authority to draft the rules of a new state.",
-    "source": "United Nations, Namibia UNTAG Mission Background",
-    "visual": "a line of voters outside a simple Namibian polling station"
+    "title": "Namibia's UN-supervised founding election drew 97 per cent of registered voters",
+    "body": "From 7 to 11 November 1989, with almost 8,000 UN personnel in the country, more than 97 per cent of Namibia's 701,483 registered voters cast ballots. They chose a 72-member Constituent Assembly to write the constitution; Namibia became independent in 1990.",
+    "takeaway": "SWAPO won 57 per cent, short of the two-thirds needed to adopt a constitution alone, yet the assembly passed it unanimously within 80 days.",
+    "source": "United Nations, UNTAG mission records; Constituent Assembly minutes, 1990",
+    "visual": "a long line of voters stretching across dry red earth to a small whitewashed polling hut flying a plain pale blue flag, low morning sun from the left casting long shadows"
   }
 ]

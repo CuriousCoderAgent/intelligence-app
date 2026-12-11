@@ -1,0 +1,54 @@
+{
+  "id": "econ-jevons-paradox",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "More efficient engines made Britain burn more coal",
+    "body": "In 1865 William Stanley Jevons noticed that as steam engines needed less coal for the same work, total coal use rose. Cheaper power found new uses faster than efficiency saved fuel. Economists call it the Jevons paradox, or the rebound effect.",
+    "takeaway": "Efficiency alone may not cut total use. Lighting, driving and computing have all been used more as they got cheaper.",
+    "source": "W. S. Jevons, The Coal Question (1865)",
+    "visual": "a Victorian industrial town with ever more factory chimneys multiplying toward the horizon, a gleaming new steam engine in front"
+  },
+  "after": {
+    "title": "More efficient engines made Britain burn more coal",
+    "body": "In 1865 William Stanley Jevons noticed that as steam engines needed less coal for the same work, total coal use rose. Cheaper power found new uses faster than efficiency saved fuel. Economists call this the Jevons paradox: the extreme case of the rebound effect, when extra use outweighs the saving.",
+    "takeaway": "Efficiency alone may not cut total use. Lighting, driving and computing have all been used more as they got cheaper.",
+    "source": "W. S. Jevons, The Coal Question (1865); Frontiers in Energy Research (2018)",
+    "visual": "a small gleaming steam engine in the foreground dwarfed by a coal heap rising behind it like a mountain, factory chimneys multiplying toward the horizon, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What happened to Britain's total coal use as steam engines became more efficient?",
+    "options": [
+      "It rose",
+      "It fell",
+      "It stayed the same"
+    ],
+    "answer": 0
+  },
+  "changes": "Only the last sentence of the body changed. It treated the Jevons paradox and the rebound effect as the same thing, but the paradox is only the extreme case where total use rises (rebound above 100 percent). The title and takeaway are unchanged, the source line now names where the definition comes from, and the visual now shows the surprise rather than just the setting.",
+  "evidence": [
+    {
+      "claim": "The Jevons paradox is the extreme case of the rebound effect, when extra use outweighs the saving",
+      "source": "Frontiers in Energy Research, 'A Vicious Tenacity: The Efficiency Strategy Confronted With the Rebound Effect' (2018)",
+      "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2018.00114/full",
+      "quote": "A rebound effect in excess of 100% is called a \"backfire,\" meaning that the Jevons Paradox has manifested"
+    },
+    {
+      "claim": "Rebound usually leaves some saving intact; only rebound above 100 percent is the Jevons paradox",
+      "source": "ACEEE Summer Study proceedings, 'Rebound, Technology and People' (2010)",
+      "url": "https://www.aceee.org/wp-content/uploads/proceedings-1980-2020/2010/2142.pdf",
+      "quote": "Studies of rebound suggest that it usually falls in the range of zero to 100 percent. ... (In other words, the rebound effect is greater than 100 percent.) This effect is also known as the Jevons paradox."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 8091,
+    "cacheRead": 49696,
+    "output": 3694,
+    "searches": 2,
+    "usd": 0.1557
+  }
+}

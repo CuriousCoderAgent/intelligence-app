@@ -1,0 +1,78 @@
+{
+  "id": "soc-fertility-decline",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The world's birth rate has more than halved since 1950",
+    "body": "In 1950 the average woman had about 5 children. Today the figure is about 2.3, and a level of 2.1 keeps a population stable. India's rate has fallen to about 2.0. Two thirds of people now live in countries below that replacement level.",
+    "takeaway": "The fall followed girls' schooling, access to contraception and fewer children dying, almost everywhere it happened.",
+    "source": "UN World Population Prospects (2024); India National Family Health Survey 5",
+    "visual": "a family portrait in three generations, the oldest with many children around them and the youngest couple with two"
+  },
+  "after": {
+    "title": "Women worldwide now have less than half as many children as in 1950",
+    "body": "In 1950 the average woman had about 5 children. Today the figure is about 2.3, while about 2.1 is the level that holds a population steady in the long run. India's rate has fallen to about 2.0. Two thirds of people now live in countries below that replacement level.",
+    "takeaway": "By the late 2040s the world as a whole is projected to fall to 2.1 children per woman, the replacement level itself.",
+    "source": "UN World Population Prospects 2022 and 2024; India National Family Health Survey 5 (2019-21)",
+    "visual": "two framed family portraits side by side on a wall: an old sepia one of a mother with five children, a bright modern one of a mother with two, lit by a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many children did the average woman have in 1950?",
+    "options": [
+      "About 5",
+      "About 3",
+      "About 8"
+    ],
+    "answer": 0
+  },
+  "changes": "Changed the title from 'birth rate' to 'children per woman' so it matches what the body measures, and added 'in the long run' to the line about 2.1, as the UN does. I replaced the takeaway about causes, which I could not check, with the UN's projection that the world will reach replacement level by the late 2040s.",
+  "evidence": [
+    {
+      "claim": "In 1950 the average woman had about 5 children; today about 2.3",
+      "source": "UN DESA, World Population Prospects 2022: Summary of Results",
+      "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2022_summary_of_results.pdf",
+      "quote": "stood at 2.3 births per woman over a lifetime, having fallen from about 5 births per woman in 1950"
+    },
+    {
+      "claim": "About 2.1 is the level that holds a population steady in the long run",
+      "source": "UN DESA, World Population Prospects 2022: Summary of Results",
+      "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2022_summary_of_results.pdf",
+      "quote": "roughly the level required for zero growth in the long run for a population with low mortality"
+    },
+    {
+      "claim": "Current global figure is about 2.25, less than half of 1950",
+      "source": "UN DESA, World Population Prospects 2024: Summary of Results",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+      "quote": "global fertility rate stands at 2.25 live births per woman"
+    },
+    {
+      "claim": "Two thirds of people live in countries below replacement level",
+      "source": "UN DESA, World Population Prospects 2024 (advance unedited)",
+      "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_wpp_2024_advance_unedited_0.pdf",
+      "quote": "two thirds of the global population live in a country or area where average fertility is below 2.1 births"
+    },
+    {
+      "claim": "By the late 2040s the world is projected to fall to 2.1",
+      "source": "UN DESA, World Population Prospects 2024 (advance unedited)",
+      "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_wpp_2024_advance_unedited_0.pdf",
+      "quote": "By the late 2040s, the global fertility rate is projected to decline to 2.1."
+    },
+    {
+      "claim": "India's rate has fallen to about 2.0 (NFHS-5, 2019-21)",
+      "source": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086511&reg=48&lang=2",
+      "quote": "India has achieved a Total Fertility Rate (TFR) of 2.0 as per NFHS-5 (2019-21)"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 6599,
+    "cacheRead": 47991,
+    "output": 4297,
+    "searches": 3,
+    "usd": 0.1695
+  }
+}

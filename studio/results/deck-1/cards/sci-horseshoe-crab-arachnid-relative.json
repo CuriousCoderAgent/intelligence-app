@@ -1,0 +1,72 @@
+{
+  "id": "sci-horseshoe-crab-arachnid-relative",
+  "topic": "sci",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Horseshoe crabs are closer kin to spiders than to crabs",
+    "body": "The horseshoe crab has a broad shell and lives near the coast, but it belongs to the lineage that includes spiders and scorpions. Crabs are crustaceans, part of a different branch of the arthropods.",
+    "takeaway": "A name can describe an animal's appearance without identifying its closest living relatives.",
+    "source": "Smithsonian National Zoo, Horseshoe Crab",
+    "visual": "a horseshoe crab moving along a rippled seabed"
+  },
+  "after": {
+    "title": "Horseshoe crabs are closer kin to spiders than to crabs",
+    "body": "Despite the name and the broad shell, horseshoe crabs group with spiders, scorpions, ticks and mites. Crabs are crustaceans, on a different branch of the arthropods. A 2019 University of Wisconsin-Madison genetic analysis went further and placed horseshoe crabs inside the arachnid family tree.",
+    "takeaway": "The study's authors said earlier theories of arachnid evolution must be revised, and why this arachnid stayed in the sea is still unknown.",
+    "source": "Smithsonian Ocean; Ballesteros and Sharma, Systematic Biology, 2019",
+    "visual": "a horseshoe crab crawling over wet sand at low tide, a low sun behind it casting its long shadow across the sand in the shape of a large spider"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which animals are horseshoe crabs most closely related to?",
+    "options": [
+      "Spiders and scorpions",
+      "Crabs and lobsters",
+      "Snails and clams"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the title and central fact, but replaced the vague takeaway. Added the 2019 Systematic Biology genetic study that placed horseshoe crabs inside the arachnids, credited as one study, and redrew the visual to show the spider link.",
+  "evidence": [
+    {
+      "claim": "Horseshoe crabs are more closely related to spiders, scorpions, ticks and mites than to true crabs",
+      "source": "Smithsonian Ocean",
+      "url": "https://ocean.si.edu/ocean-life/invertebrates/creature-feature-amazing-horseshoe-crab",
+      "quote": "They are more closely related to spiders and other arachnids like ticks, mites, and scorpions"
+    },
+    {
+      "claim": "A 2019 University of Wisconsin-Madison genetic analysis placed horseshoe crabs inside the arachnid family tree",
+      "source": "University of Wisconsin-Madison via phys.org, March 2019",
+      "url": "https://phys.org/news/2019-03-horseshoe-crabs-relatives-spiders-scorpions.html",
+      "quote": "used robust genetic analysis to demonstrate that horseshoe crabs are arachnids like spiders, scorpions and ticks"
+    },
+    {
+      "claim": "The study was published in Systematic Biology",
+      "source": "University of Wisconsin-Madison via phys.org, March 2019",
+      "url": "https://phys.org/news/2019-03-horseshoe-crabs-relatives-spiders-scorpions.html",
+      "quote": "their recent study published in the journal Systematic Biology"
+    },
+    {
+      "claim": "The authors said earlier theories of arachnid evolution must be revised",
+      "source": "University of Wisconsin-Madison via phys.org, March 2019",
+      "url": "https://phys.org/news/2019-03-horseshoe-crabs-relatives-spiders-scorpions.html",
+      "quote": "all previous hypotheses on the evolution of arachnids need to be revised"
+    },
+    {
+      "claim": "Why horseshoe crabs stayed in the sea is still unknown",
+      "source": "University of Wisconsin-Madison via phys.org, March 2019",
+      "url": "https://phys.org/news/2019-03-horseshoe-crabs-relatives-spiders-scorpions.html",
+      "quote": "Why horseshoe crabs are water dwellers while other arachnids colonized land remains an open question."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 322,
+    "cacheWrite": 4663,
+    "cacheRead": 35948,
+    "output": 3432,
+    "searches": 2,
+    "usd": 0.1276
+  }
+}

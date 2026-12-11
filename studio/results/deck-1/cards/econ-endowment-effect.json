@@ -1,0 +1,41 @@
+{
+  "id": "econ-endowment-effect",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Owning something makes you value it about twice as much",
+    "body": "Researchers gave coffee mugs to half the students in a class and let everyone trade. Owners would not sell for less than about 7 dollars. Those without mugs would pay only about 3. The mugs were identical. Only ownership differed.",
+    "takeaway": "It is why free trials and test drives work, and why clearing out a cupboard is hard.",
+    "source": "Kahneman, Knetsch & Thaler, Journal of Political Economy (1990)",
+    "visual": "two hands across a table, one clutching a plain coffee mug protectively and the other offering a few coins for it"
+  },
+  "after": {
+    "title": "Students given a free mug asked more than twice what others would pay",
+    "body": "Researchers gave coffee mugs to half the students in a class and let everyone trade. Owners would not sell for less than about 7 dollars. Those without mugs would pay only about 3. The mugs were identical. Only ownership differed.",
+    "takeaway": "When owners ask more than twice what buyers will offer, few deals happen, and things tend to stay with whoever got them first.",
+    "source": "Kahneman, Knetsch & Thaler, Journal of Political Economy (1990)",
+    "visual": "Two identical plain coffee mugs on a wooden table, one held close by a protective hand beside a tall stack of coins, the other beside a short stack, warm window light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the mug study, how did owners' asking price compare with what non-owners would pay?",
+    "options": [
+      "More than twice as much",
+      "About the same",
+      "About half as much"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title so it reports the study's result instead of stating a universal rule, and so it matches the 7 versus 3 dollar figures. I replaced the unsupported claim about free trials with a consequence that follows from the body. Search was unavailable, so please verify the later replication dispute (possibly Plott and Zeiler, 2005) and add it to the card.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 1113,
+    "cacheRead": 15602,
+    "output": 2886,
+    "searches": 0,
+    "usd": 0.0709
+  }
+}

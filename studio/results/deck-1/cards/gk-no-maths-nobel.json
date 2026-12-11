@@ -1,0 +1,41 @@
+{
+  "id": "gk-no-maths-nobel",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "There is no Nobel Prize in mathematics",
+    "body": "Alfred Nobel's will named physics, chemistry, medicine, literature and peace. Nobody knows for certain why he left maths out, and the popular story about a romantic rival has no evidence behind it. Mathematicians have the Fields Medal and the Abel Prize.",
+    "takeaway": "The economics prize is not an original Nobel either. Sweden's central bank created it in 1968.",
+    "source": "Nobel Prize Organisation; International Mathematical Union",
+    "visual": "a row of five gleaming gold medals on dark velvet with one empty space at the end"
+  },
+  "after": {
+    "title": "There is no Nobel Prize in mathematics",
+    "body": "Alfred Nobel's will named physics, chemistry, medicine, literature and peace. Nobody knows for certain why he left maths out, and the popular story about a romantic rival has no evidence behind it. Mathematicians have the Fields Medal and the Abel Prize.",
+    "takeaway": "The economics prize is not an original Nobel either. Sweden's central bank created it in 1968.",
+    "source": "Nobel Prize Organisation; International Mathematical Union",
+    "visual": "a row of five gleaming gold medals resting in hollows on dark velvet, lit from above, with a sixth hollow at the end of the row left conspicuously empty and in shadow"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Which of these subjects did Alfred Nobel's will leave out of his prizes?",
+    "options": [
+      "Mathematics",
+      "Chemistry",
+      "Literature"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card unchanged because the title states the surprise, the body is accurate and fair about the myth, and the takeaway adds a separate fact. Only the visual brief was tightened to add a light source and make the empty sixth place stand out.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1296,
+    "searches": 0,
+    "usd": 0.0304
+  }
+}

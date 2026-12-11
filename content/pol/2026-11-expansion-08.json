@@ -1,18 +1,18 @@
 [
   {
     "id": "pol-commons-walk-to-vote",
-    "title": "British MPs can cast a vote by walking down a corridor",
-    "body": "For a formal vote in the House of Commons, MPs enter either the Aye or the No lobby beside the chamber. Tellers count people as they pass through, and the published division list records how each MP voted.",
-    "takeaway": "A recorded division lets a voter see how their own representative stood on an individual question.",
-    "source": "UK Parliament, Divisions and Aye and No Lobbies",
-    "visual": "a parliamentary corridor opening into two separate passages"
+    "title": "British MPs vote by walking, and the lobby doors lock after eight minutes",
+    "body": "For a formal vote, called a division, MPs walk through either the Aye or the No lobby beside the Commons chamber, where clerks record their names and tellers count them. Members get eight minutes to arrive; then the Speaker says \"Lock the doors\" and doorkeepers lock the lobby entrances.",
+    "takeaway": "The time allowed was once just two minutes; it was later raised to six, then to the eight used today.",
+    "source": "House of Commons Library, Divisions in the House of Commons; Commons Standing Orders",
+    "visual": "Two tall wooden doorways side by side at the end of a stone corridor, a doorkeeper swinging one shut as a hurrying figure in a suit runs towards it, warm lamplight spilling from within"
   },
   {
     "id": "pol-council-europe-founders",
-    "title": "Ten countries founded the Council of Europe in 1949",
-    "body": "On 5 May 1949, ten countries founded the Council of Europe in London. The organisation later established a human rights convention enforced through a court in Strasbourg.",
-    "takeaway": "The continent's human rights court comes from a separate institution to the European Union's courts.",
-    "source": "Council of Europe, The Council of Europe in Brief",
-    "visual": "a closed treaty folder on a meeting table in a post-war conference room"
+    "title": "People in 46 countries can take their own state to a court in Strasbourg",
+    "body": "On 5 May 1949, ten countries founded the Council of Europe in London. It now has 46 member states, only 27 of them in the European Union. Its human rights convention lets citizens who have exhausted every court at home bring a case against their own state in Strasbourg.",
+    "takeaway": "The Strasbourg court is not an EU body: it has 46 judges, one from each member state, and covers about 700 million people.",
+    "source": "Council of Europe; Swiss Federal Department of Foreign Affairs",
+    "visual": "a lone citizen holding a thin folder before a long curved judges' bench of dozens of empty high-backed chairs, pale morning light falling from tall windows behind"
   }
 ]

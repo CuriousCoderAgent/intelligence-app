@@ -1,0 +1,41 @@
+{
+  "id": "econ-green-revolution",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "India went from importing grain to feeding itself in under a decade",
+    "body": "In 1966 India depended on shiploads of foreign wheat. That year it imported 18,000 tonnes of high-yielding dwarf wheat seed developed in Mexico by Norman Borlaug. With irrigation and fertiliser, the wheat harvest rose from about 12 million tonnes in 1965 to 20 million by 1970.",
+    "takeaway": "It ended the threat of famine. It also drained groundwater in Punjab, a cost India is still managing.",
+    "source": "M. S. Swaminathan Research Foundation; Food and Agriculture Organization",
+    "visual": "golden fields of short sturdy wheat stretching across the Punjab plain, a farmer holding up a heavy sheaf"
+  },
+  "after": {
+    "title": "Mexican seed lifted India's wheat harvest by two thirds in five years",
+    "body": "In 1966 India depended on shiploads of foreign wheat. That year it imported 18,000 tonnes of high-yielding dwarf wheat seed developed in Mexico by Norman Borlaug. With irrigation and fertiliser, the wheat harvest rose from about 12 million tonnes in 1965 to 20 million by 1970.",
+    "takeaway": "The thirsty irrigated wheat came at a price: it drew down Punjab's groundwater, a cost India is still managing.",
+    "source": "M. S. Swaminathan Research Foundation; Food and Agriculture Organization",
+    "visual": "an open sack of wheat seed in the foreground spilling grain onto flat Punjab soil, short dense golden wheat rising behind it to the horizon, low morning sun from the right"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Where was the dwarf wheat seed that India imported in 1966 developed?",
+    "options": [
+      "Mexico",
+      "Japan",
+      "Canada"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said India was 'feeding itself', but the body only shows wheat figures, and 'ended the threat of famine' was too strong, so I rewrote both from the body's verified numbers (12 to 20 million tonnes, 1965 to 1970). The body and source are unchanged, and the picture now shows imported seed turning into a harvest.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 390,
+    "cacheWrite": 5733,
+    "cacheRead": 34901,
+    "output": 2807,
+    "searches": 3,
+    "usd": 0.1303
+  }
+}

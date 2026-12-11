@@ -1,0 +1,60 @@
+{
+  "id": "pol-new-zealand-women-candidates",
+  "topic": "pol",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "New Zealand women waited 26 years to stand for Parliament",
+    "body": "New Zealand women won the right to vote in parliamentary elections in 1893. The Women's Parliamentary Rights Act became law on 29 October 1919, allowing them to stand for the House of Representatives.",
+    "takeaway": "Casting a vote and running for a seat are separate rights, and reforms can grant them decades apart.",
+    "source": "New Zealand Parliament, Women's Parliamentary Rights centenary (2019)",
+    "visual": "an empty candidate's chair beneath a tall window in an early twentieth-century parliamentary chamber"
+  },
+  "after": {
+    "title": "New Zealand women waited 26 years to stand for Parliament",
+    "body": "New Zealand women won the vote in 1893, but only on 29 October 1919 did the Women's Parliamentary Rights Act let them stand for the House of Representatives. Seven weeks later, three women stood in the general election. None of them won.",
+    "takeaway": "Ten more women lost before Elizabeth McCombs became New Zealand's first female MP in 1933, 40 years after women first voted.",
+    "source": "NZHistory, Ministry for Culture and Heritage; New Zealand Parliament (2019)",
+    "visual": "three empty green leather benches in an early twentieth-century debating chamber, a single woman's hat resting on one, pale light slanting in from tall windows on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How long after winning the vote could New Zealand women stand for Parliament?",
+    "options": [
+      "26 years",
+      "5 years",
+      "50 years"
+    ],
+    "answer": 0
+  },
+  "changes": "The title stays the same. I added the 1919 election, where three women stood and none won, and replaced the abstract takeaway with a concrete second fact: the first woman MP was elected in 1933.",
+  "evidence": [
+    {
+      "claim": "The 1919 general election came seven weeks after the Act passed.",
+      "source": "NZHistory, Ministry for Culture and Heritage",
+      "url": "https://nzhistory.govt.nz/page/women-can-stand-parliament",
+      "quote": "The general election was contested just seven weeks after the passage of the Act."
+    },
+    {
+      "claim": "Three women stood in the 1919 election and none won.",
+      "source": "NZHistory, Ministry for Culture and Heritage",
+      "url": "https://nzhistory.govt.nz/page/women-can-stand-parliament",
+      "quote": "Three women stood: Rosetta Baume in Parnell, Aileen Cooke in Thames, and Ellen Melville in Grey Lynn. None were elected"
+    },
+    {
+      "claim": "Ten more women lost before Elizabeth McCombs became the first female MP in 1933.",
+      "source": "NZHistory, Ministry for Culture and Heritage",
+      "url": "https://nzhistory.govt.nz/page/women-can-stand-parliament",
+      "quote": "Ten more women candidates were unsuccessful before Elizabeth McCombs became New Zealand's first female MP in 1933."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 3551,
+    "cacheRead": 35734,
+    "output": 2597,
+    "searches": 3,
+    "usd": 0.1154
+  }
+}

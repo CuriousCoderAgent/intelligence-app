@@ -1,0 +1,66 @@
+{
+  "id": "pol-separation-of-powers",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "One book gave us the idea of three branches of government",
+    "body": "In The Spirit of the Laws, published in 1748, the French thinker Montesquieu argued that liberty is safe only if the power to make laws, the power to carry them out and the power to judge are held by different bodies, each able to check the others.",
+    "takeaway": "The framers of the United States constitution followed him closely, and most modern constitutions, including India's, reflect the idea.",
+    "source": "Montesquieu, The Spirit of the Laws (1748)",
+    "visual": "three stone pillars of equal height holding up a single roof, each lit from a different side"
+  },
+  "after": {
+    "title": "Montesquieu based his case for separate powers on England, where they overlapped",
+    "body": "In The Spirit of the Laws (1748), the French thinker Montesquieu argued that liberty is safe only if making, carrying out and judging the law are held by different bodies. His model was England, which he called the mirror of political liberty, yet there the king was part of the legislature and appointed every judge.",
+    "takeaway": "In 1788 James Madison cited that overlap to argue the rule means checks, not walls; most modern constitutions, including India's, reflect the idea.",
+    "source": "Montesquieu, The Spirit of the Laws (1748); James Madison, Federalist No. 47 (1788)",
+    "visual": "three stone pillars holding up a single roof, joined to one another by stone braces so each leans on the others, a small crown resting on the middle brace, warm light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which country did Montesquieu treat as his model for separating powers?",
+    "options": [
+      "England",
+      "The Dutch Republic",
+      "Venice"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title claimed one book invented the three branches, but even Madison wrote only that Montesquieu set out and promoted the idea. I rebuilt the card around the twist Madison pointed out in Federalist No. 47: Montesquieu's model, England, mixed its powers together. The India detail is kept.",
+  "evidence": [
+    {
+      "claim": "Montesquieu's model was England, which he called the mirror of political liberty",
+      "source": "James Madison, Federalist No. 47 (1788), via Founders Online, US National Archives",
+      "url": "https://www.founders.archives.gov/documents/Madison/01-10-02-0266",
+      "quote": "appears to have viewed the Constitution of England as the standard, or to use his own expression, as the mirror of political liberty"
+    },
+    {
+      "claim": "In England the king was part of the legislature and appointed every judge",
+      "source": "James Madison, Federalist No. 47 (1788), Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/18th_century/fed47.asp",
+      "quote": "The executive magistrate forms an integral part of the legislative authority. ... All the members of the judiciary department are appointed by him"
+    },
+    {
+      "claim": "Madison used that overlap in 1788 to argue the rule means checks, not walls",
+      "source": "James Madison, Federalist No. 47 (1788), via Founders Online, US National Archives",
+      "url": "https://www.founders.archives.gov/documents/Madison/01-10-02-0266",
+      "quote": "the legislative, executive, and judiciary departments are by no means totally separate and distinct from each other. This however is not among the vices of that constitution."
+    },
+    {
+      "claim": "Madison named Montesquieu as the authority on the subject (1788)",
+      "source": "James Madison, Federalist No. 47, Constitution Society",
+      "url": "https://constitution.org/1-Constitution/fed/federa47.htm",
+      "quote": "The oracle who is always consulted and cited on this subject is the celebrated Montesquieu."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 341,
+    "cacheWrite": 9005,
+    "cacheRead": 97630,
+    "output": 5580,
+    "searches": 2,
+    "usd": 0.217
+  }
+}

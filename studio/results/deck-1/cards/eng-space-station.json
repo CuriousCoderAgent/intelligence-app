@@ -1,0 +1,41 @@
+{
+  "id": "eng-space-station",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The most expensive thing ever built orbits overhead",
+    "body": "The International Space Station is as long as a football pitch and has a mass of about 420 tonnes. It was assembled in orbit from 1998 over more than 40 flights by 15 countries, at a cost of over 100 billion dollars. People have lived on it without a break since November 2000.",
+    "takeaway": "You can see it with the naked eye: a bright, steady light crossing the sky in a few minutes.",
+    "source": "NASA; European Space Agency",
+    "visual": "a sprawling space station with long golden solar panels crossing above the blue curve of the Earth at sunrise"
+  },
+  "after": {
+    "title": "A 420-tonne space station was assembled in orbit over 40 flights",
+    "body": "The International Space Station is as long as a football pitch and has a mass of about 420 tonnes. It was assembled in orbit from 1998 over more than 40 flights by 15 countries, at a cost of over 100 billion dollars. People have lived on it without a break since November 2000.",
+    "takeaway": "You can see it with the naked eye: a bright, steady light crossing the sky in a few minutes.",
+    "source": "NASA; European Space Agency",
+    "visual": "a half-finished space station above the blue curve of the Earth, a robotic arm swinging a new cylindrical module into place, sunlight striking from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How was the International Space Station built?",
+    "options": [
+      "Assembled in orbit over more than 40 flights",
+      "Built on the ground and launched in one piece",
+      "Assembled on the Moon and moved to Earth orbit"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said 'most expensive thing ever built', but the body doesn't back that up and the usual 150 billion dollar figure traces to a blog. The new title uses the body's own facts: the station was assembled in orbit over 40 flights. Body, takeaway and source are unchanged; the visual now shows the station being built.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 8246,
+    "cacheRead": 48756,
+    "output": 3451,
+    "searches": 2,
+    "usd": 0.1511
+  }
+}

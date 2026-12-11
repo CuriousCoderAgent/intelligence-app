@@ -1,0 +1,41 @@
+{
+  "id": "hist-hammurabi-code",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A king had 282 laws carved in stone 3,700 years ago",
+    "body": "Hammurabi of Babylon ruled around 1750 BCE. His laws, cut into a black stone pillar more than two metres tall, cover theft, wages, divorce, building standards and doctors' fees. Many take the form: if someone does this, then that follows.",
+    "takeaway": "Laws on public display could be checked against a written text. The pillar is now in the Louvre.",
+    "source": "Musée du Louvre",
+    "visual": "a tall polished black stone pillar covered in fine wedge-shaped carving, a king and a seated god carved at its top"
+  },
+  "after": {
+    "title": "A king had 282 laws carved in stone 3,700 years ago",
+    "body": "Hammurabi of Babylon ruled around 1750 BCE. His laws, cut into a black stone pillar more than two metres tall, cover theft, wages, divorce, building standards and doctors' fees. Many take the form: if someone does this, then that follows.",
+    "takeaway": "Laws on public display could be checked against a written text. The pillar is now in the Louvre.",
+    "source": "Musée du Louvre",
+    "visual": "a tall black stone pillar standing alone in a pale museum hall, a standing king facing a seated god carved at its top, its sides covered in dense fine carved texture, warm light from a high window on the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "About how long ago were Hammurabi's laws carved into a stone pillar?",
+    "options": [
+      "About 3,700 years ago",
+      "About 1,700 years ago",
+      "About 700 years ago"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text alone because it is concrete, accurate and already has a second fact in the takeaway. Only the visual changed: it no longer asks for wedge-shaped script, which counts as text, and it now says where the light comes from. A good future upgrade would be that the pillar was taken to Susa in Iran as plunder and found there in 1901, once that is confirmed from the Louvre or Britannica.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 3322,
+    "cacheRead": 35020,
+    "output": 3920,
+    "searches": 2,
+    "usd": 0.1304
+  }
+}

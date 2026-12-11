@@ -1,19 +1,19 @@
 [
   {
     "id": "soc-resume-name-callbacks",
-    "title": "Changing a name changed interview callbacks in a 2004 study",
+    "title": "Swapping a Black-sounding name for a white one raised callbacks by about 50%",
     "body": "Researchers sent fictitious applications to employers in Boston and Chicago. Randomly assigning names perceived as white got about 50% more interview callbacks than assigning names perceived as Black to otherwise comparable CVs.",
-    "takeaway": "An audit can test for unequal treatment at a point in hiring that applicants rarely get to observe.",
+    "takeaway": "Because names were assigned at random, the gap points to the name itself, not to any difference in the applicants.",
     "source": "Bertrand and Mullainathan, American Economic Review (2004)",
-    "visual": "a pile of face-down application sheets beside a desk phone"
+    "visual": "two identical blank application sheets side by side on a desk, a telephone ringing beside only one of them, warm lamp light falling from the left"
   },
   {
     "id": "soc-census-mother-tongue-returns",
-    "title": "India's 2011 census recorded 19,569 mother-tongue labels",
-    "body": "Census takers wrote down the mother tongue that each respondent reported. The 2011 count produced 19,569 raw labels, which census linguists checked and grouped before publishing language totals.",
-    "takeaway": "A count of language names depends on how people name their speech and how the census classifies those answers.",
+    "title": "India's 2011 census logged 19,569 mother-tongue names and listed 121 languages",
+    "body": "Asked for their mother tongue, people in India gave 19,569 different names in 2011. Census linguists checked every one, kept 1,369 as distinct mother tongues, set 1,474 aside as unclassified, and grouped those with 10,000 or more speakers into 121 languages, 22 of them in the Constitution's Eighth Schedule.",
+    "takeaway": "Languages with fewer than 10,000 speakers nationally are not named in the totals; their speakers are counted together under other languages.",
     "source": "Census of India 2011, Language Paper C-16 (2018)",
-    "visual": "a census worker's closed notebook on a table between two people in conversation"
+    "visual": "a wide funnel in the centre with hundreds of tiny speech bubbles in many colours pouring in at the top and a short neat row of larger bubbles dropping out below, soft light from the upper left"
   },
   {
     "id": "soc-older-adults-children-projection",

@@ -1,0 +1,41 @@
+{
+  "id": "eng-albula-railway-structures",
+  "topic": "eng",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "A 67 km Alpine railway needed 42 tunnels and galleries",
+    "body": "The Albula railway opened in 1904 through the Swiss Alps. Along its 67 km route, the line crosses 144 viaducts and bridges and runs through 42 tunnels and covered galleries.",
+    "takeaway": "In steep terrain, a railway's length tells you little about how much structure is needed to make it usable.",
+    "source": "UNESCO World Heritage Centre, Rhaetian Railway (2008)",
+    "visual": "a mountain railway on a curved stone viaduct above a wooded gorge"
+  },
+  "after": {
+    "title": "A 67 km Alpine railway crosses 144 bridges, more than two per kilometre",
+    "body": "The Albula railway opened in 1904 through the Swiss Alps. Along its 67 km route, the line crosses 144 viaducts and bridges and runs through 42 tunnels and covered galleries.",
+    "takeaway": "Counting the tunnels too, that makes 186 structures, about one for every 360 metres of track.",
+    "source": "UNESCO World Heritage Centre, Rhaetian Railway (2008)",
+    "visual": "a small red train leaving a tunnel mouth onto a curved stone viaduct, with more viaducts and tunnel portals stacked up the steep wooded slope behind, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how many viaducts and bridges does the 67 km Albula railway cross?",
+    "options": [
+      "144",
+      "42",
+      "12"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the body's most striking figure, 144 bridges in 67 km. The takeaway now gives a figure worked out from the body (186 structures, about one every 360 metres) instead of a general statement. The body and source are unchanged, and UNESCO's page confirms them.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 7825,
+    "cacheRead": 34097,
+    "output": 2644,
+    "searches": 2,
+    "usd": 0.127
+  }
+}

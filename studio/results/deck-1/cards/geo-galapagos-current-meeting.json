@@ -1,0 +1,78 @@
+{
+  "id": "geo-galapagos-current-meeting",
+  "topic": "geo",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Three ocean currents meet near the Galapagos",
+    "body": "The Galapagos lie about 1,000 km west of continental Ecuador. The islands sit where three currents meet, creating a mix of ocean conditions in one location.",
+    "takeaway": "Land animals face the barrier of a wide ocean, while marine species can reach the same islands along different currents.",
+    "source": "UNESCO World Heritage Centre, Galapagos Islands",
+    "visual": "a small volcanic island where bands of differently coloured water meet"
+  },
+  "after": {
+    "title": "Cold currents let a penguin live on the equator in the Galapagos",
+    "body": "The Galapagos lie about 1,000 km west of continental Ecuador, where three ocean currents meet. Cold water carried north by the Humboldt Current, and pushed up from the deep by the Cromwell Current, lets the Galapagos penguin survive at a tropical latitude. It is the only penguin found north of the equator.",
+    "takeaway": "UNESCO calls the islands a melting pot of marine species: the same waters hold corals and sharks as well as penguins.",
+    "source": "UNESCO World Heritage Centre; IUCN World Heritage Outlook 2020; Wikipedia, Galapagos penguin",
+    "visual": "a small penguin on black volcanic rock under a high equatorial sun, cold dark-blue water swirling in on one side and warm turquoise water with a coral and reef fish on the other"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What lets a penguin live at the equator in the Galapagos?",
+    "options": [
+      "Cold water brought by ocean currents",
+      "Snow on the volcano summits",
+      "Shade from mangrove forests"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only said the currents create a mix of conditions, so I rebuilt it around the most striking result: cold currents let a penguin live on the equator. I also replaced the off-topic land-animal takeaway with UNESCO's melting-pot point. The only-penguin-north-of-the-equator claim rests on Wikipedia, which cites the Galapagos Conservation Trust; check it against the Trust's own page before publishing.",
+  "evidence": [
+    {
+      "claim": "Three ocean currents meet at the Galapagos, which UNESCO calls a melting pot of marine species",
+      "source": "UNESCO World Heritage Centre, Galapagos Islands",
+      "url": "https://whc.unesco.org/en/list/1",
+      "quote": "Located at the confluence of three ocean currents, the Galapagos are a 'melting pot' of marine species."
+    },
+    {
+      "claim": "Cold water from the Humboldt and Cromwell Currents lets the Galapagos penguin survive at a tropical latitude",
+      "source": "Wikipedia, Galapagos penguin",
+      "url": "https://en.wikipedia.org/wiki/Galapagos_penguin",
+      "quote": "The cool waters of the Humboldt and Cromwell Currents allow it to survive despite the tropical latitude."
+    },
+    {
+      "claim": "It is the only penguin found north of the equator",
+      "source": "Wikipedia, Galapagos penguin (citing Galapagos Conservation Trust)",
+      "url": "https://en.wikipedia.org/wiki/Galapagos_penguin",
+      "quote": "It is the only penguin found north of the equator."
+    },
+    {
+      "claim": "The Cromwell Current pushes cold water up from the deep",
+      "source": "Aqua-Firma, Galapagos penguins",
+      "url": "https://www.aqua-firma.com/marine-life/penguins/galapagos-penguins",
+      "quote": "driving nutrient rich waters up from the cold depths of the Pacific"
+    },
+    {
+      "claim": "The Humboldt Current carries cold water north",
+      "source": "MarineBio Conservation Society, Galapagos penguins",
+      "url": "https://www.marinebio.org/species/galapagos-penguins/spheniscus-mendiculus/",
+      "quote": "the Humboldt Current, which brings cold waters and nutrients north from Antarctica"
+    },
+    {
+      "claim": "The same waters hold corals and sharks as well as penguins",
+      "source": "IUCN World Heritage Outlook, Galapagos Islands 2020",
+      "url": "https://worldheritageoutlook.iucn.org/node/957/pdf?year=2020",
+      "quote": "abundant life ranging from corals to sharks to penguins to marine mammals"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 310,
+    "cacheWrite": 20607,
+    "cacheRead": 87414,
+    "output": 5105,
+    "searches": 3,
+    "usd": 0.2713
+  }
+}

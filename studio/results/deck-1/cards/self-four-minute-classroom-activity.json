@@ -1,0 +1,41 @@
+{
+  "id": "self-four-minute-classroom-activity",
+  "topic": "self",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Four minutes of movement improved attention in one school study",
+    "body": "A 2015 study tested short classroom activity breaks with children aged 9 to 11. On a measure of selective attention, pupils performed better after four minutes of interval activity than after a sedentary break.",
+    "takeaway": "A break can occupy very little class time and still change how the next task begins.",
+    "source": "Ma, Le Mare and Gurd, Applied Physiology, Nutrition, and Metabolism (2015)",
+    "visual": "school pupils moving between desks during a short classroom break"
+  },
+  "after": {
+    "title": "Four minutes of movement improved attention in one school study",
+    "body": "A 2015 study tested short classroom activity breaks with children aged 9 to 11. On a measure of selective attention, pupils performed better after four minutes of interval activity than after a sedentary break.",
+    "takeaway": "The comparison was a sitting break, so the study points to the movement itself, not just stopping work, as what helped.",
+    "source": "Ma, Le Mare and Gurd, Applied Physiology, Nutrition, and Metabolism (2015)",
+    "visual": "A bright flat-vector classroom with chairs pushed back, children mid-jump with arms raised beside their desks, open books left behind, sunlight streaming in from a tall window on the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the 2015 school study, how long was the activity break that improved pupils' attention?",
+    "options": [
+      "Four minutes",
+      "Twenty minutes",
+      "One hour"
+    ],
+    "answer": 0
+  },
+  "changes": "I kept the title, body and source because they are accurate and properly qualified. I rewrote the takeaway so it makes a real point from the body, that the comparison was a sitting break, instead of an abstract restatement, and I made the visual a more concrete scene of the burst of movement.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 2475,
+    "cacheRead": 24471,
+    "output": 1897,
+    "searches": 1,
+    "usd": 0.0714
+  }
+}

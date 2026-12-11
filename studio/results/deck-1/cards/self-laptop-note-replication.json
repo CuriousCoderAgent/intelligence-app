@@ -1,0 +1,72 @@
+{
+  "id": "self-laptop-note-replication",
+  "topic": "self",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "A repeat study found no quiz edge for handwritten notes",
+    "body": "In a 2021 study, 142 people watched a lecture. Those using laptops wrote more words and copied more of the lecture verbatim. On an immediate quiz, the researchers found no clear advantage for those who wrote by hand.",
+    "takeaway": "When comparing note-taking methods, check what you can recall afterwards as well as how much you wrote.",
+    "source": "Urry et al., Psychological Science (2021)",
+    "visual": "an open notebook and a laptop with a blank screen side by side on a lecture desk"
+  },
+  "after": {
+    "title": "The famous finding that pen beats laptop for notes failed a direct repeat",
+    "body": "A 2014 study found that students who typed lecture notes on laptops did worse on conceptual questions than those writing by hand. In a 2021 direct repeat, 142 people watched a lecture. Laptop users again wrote more and copied more word for word, but the quiz showed no clear gap.",
+    "takeaway": "The quiz came soon after the lecture with no chance to revise, so whether handwriting helps when students study their notes later is still open.",
+    "source": "Urry et al., Psychological Science (2021); Mueller and Oppenheimer, Psychological Science (2014)",
+    "visual": "a fountain pen and a laptop balanced level on an old brass weighing scale on a lecture desk, warm light from a tall window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2021 repeat of the laptop versus handwriting study, how did the two groups compare on the quiz?",
+    "options": [
+      "No clear difference",
+      "Handwriters scored much higher",
+      "Laptop users scored twice as high"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now names the 2014 handwriting-beats-laptop finding that the 2021 study repeated, which is what makes the result surprising. The title now states that the famous finding failed a direct repeat. The takeaway now explains the study's limit (quiz taken immediately, no revision) and no longer gives the reader advice. The visual shows the two methods balanced evenly.",
+  "evidence": [
+    {
+      "claim": "A 2014 study found that students who typed lecture notes on laptops did worse on conceptual questions than those writing by hand.",
+      "source": "Mueller and Oppenheimer, Psychological Science (2014), abstract via SAGE",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/0956797614524581",
+      "quote": "students who took notes on laptops performed worse on conceptual questions than students who took notes longhand"
+    },
+    {
+      "claim": "In a 2021 direct repeat, 142 people watched a lecture; laptop users again wrote more and copied more word for word.",
+      "source": "Urry et al., Psychological Science (2021), abstract via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/Don%E2%80%99t-Ditch-the-Laptop-Just-Yet:-A-Direct-of-and-1-Urry-Crittle/7523ae3575c71bb46b00a4e126753b4daeb7868a",
+      "quote": "As in the original study, laptop participants took notes containing more words spoken verbatim by the lecturer and more words overall"
+    },
+    {
+      "claim": "The quiz showed no clear gap.",
+      "source": "Urry et al., Psychological Science (2021), abstract via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/Don%E2%80%99t-Ditch-the-Laptop-Just-Yet:-A-Direct-of-and-1-Urry-Crittle/7523ae3575c71bb46b00a4e126753b4daeb7868a",
+      "quote": "Results do not support the idea that longhand note taking improves immediate learning via better encoding of information."
+    },
+    {
+      "claim": "The quiz came soon after the lecture with no chance to revise.",
+      "source": "Urry et al., Psychological Science (2021), abstract via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/Don%E2%80%99t-Ditch-the-Laptop-Just-Yet:-A-Direct-of-and-1-Urry-Crittle/7523ae3575c71bb46b00a4e126753b4daeb7868a",
+      "quote": "After a brief distraction and without the opportunity to study, they took a quiz."
+    },
+    {
+      "claim": "Whether handwriting helps when students study their notes later is still open.",
+      "source": "Association for Psychological Science, Observer",
+      "url": "https://www.psychologicalscience.org/observer/writing-notes",
+      "quote": "typing versus writing notes by hand could influence performance when students have time to study the notes they have taken"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 9295,
+    "cacheRead": 52643,
+    "output": 4235,
+    "searches": 2,
+    "usd": 0.1736
+  }
+}

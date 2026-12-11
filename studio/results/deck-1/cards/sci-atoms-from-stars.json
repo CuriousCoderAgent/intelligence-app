@@ -1,0 +1,41 @@
+{
+  "id": "sci-atoms-from-stars",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Most of your body's mass was made inside stars",
+    "body": "The hydrogen in you dates from the first minutes after the Big Bang. Nearly everything else, including your carbon, oxygen, calcium and iron, was forged by nuclear fusion in stars or in their explosive deaths, then scattered into the gas that formed the Sun and Earth.",
+    "takeaway": "By mass you are mostly oxygen and carbon, so you are mostly star-made, and your parts are billions of years old.",
+    "source": "Burbidge, Burbidge, Fowler & Hoyle, Reviews of Modern Physics (1957)",
+    "visual": "a human silhouette filled with stars and glowing nebula clouds, standing against a dark sky where a star is exploding"
+  },
+  "after": {
+    "title": "Most of your body's mass was made inside stars",
+    "body": "The hydrogen in you dates from the first minutes after the Big Bang. Nearly everything else, including your carbon, oxygen, calcium and iron, was forged by nuclear fusion in stars or in their explosive deaths, then scattered into the gas that formed the Sun and Earth.",
+    "takeaway": "By mass you are mostly oxygen and carbon, so you are mostly star-made, and your parts are billions of years old.",
+    "source": "Burbidge, Burbidge, Fowler & Hoyle, Reviews of Modern Physics (1957)",
+    "visual": "a standing human figure in the centre built from glowing specks of dust, the specks streaming across a deep blue night sky from an exploding star in the upper corner that lights the scene"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Where was most of the mass of your body originally made?",
+    "options": [
+      "Inside stars",
+      "In the first minutes after the Big Bang",
+      "Deep inside the Earth"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text as it was. The title is a true, concrete surprise, and the body gives its origins and names familiar elements. The takeaway supplies the oxygen-and-carbon fact that backs up 'most of your mass'. I only changed the picture brief so that it shows star matter flowing into a person, not just a starry silhouette.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 375,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2683,
+    "searches": 0,
+    "usd": 0.0583
+  }
+}

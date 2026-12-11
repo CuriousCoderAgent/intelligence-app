@@ -11,9 +11,9 @@
     "id": "math-ramsey-party",
     "title": "Among any six people, three all know each other or three are all strangers",
     "body": "It is guaranteed. However the acquaintances fall, a group of six always contains either three mutual friends or three mutual strangers. With only five people it can be avoided. How many people guarantee five mutual friends or five mutual strangers is still unknown: somewhere from 43 to 46.",
-    "takeaway": "Complete disorder is impossible. In any large enough structure, some pattern must appear.",
+    "takeaway": "Paul Erdos joked that if aliens demanded the five-person answer, we should pool every computer to find it. If they asked for six, we should attack.",
     "source": "Frank Ramsey, Proceedings of the London Mathematical Society (1930)",
-    "visual": "six figures standing in a circle joined by lines in two colours, with one triangle of a single colour glowing"
+    "visual": "six figures standing in a circle, every pair joined by a red or blue line, one all-red triangle glowing brightly among the tangle, soft light from above"
   },
   {
     "id": "math-rice-on-chessboard",
@@ -21,7 +21,7 @@
     "body": "A legend tells of an inventor who asked a king for one grain of rice on the first square of a chessboard, two on the second, four on the third and so on. The total for all 64 squares is 18,446,744,073,709,551,615 grains, hundreds of times the rice the world grows in a year.",
     "takeaway": "Doubling looks harmless for a long time. The last square alone holds more than all the others together.",
     "source": "Ibn Khallikan, Biographical Dictionary (1256)",
-    "visual": "a chessboard with rice grains piling higher on each square until the far squares are buried under mountains of rice"
+    "visual": "a chessboard seen from a low angle, single grains and small heaps on the near squares, the far corner square buried under a rice mountain dwarfing the rest of the board, warm light from the left"
   },
   {
     "id": "math-e-compound-interest",
@@ -37,23 +37,23 @@
     "body": "Give a paper strip a half twist and join its ends. You can now draw a line along its whole surface without lifting the pen or crossing an edge. Two German mathematicians, August Möbius and Johann Listing, described it independently in 1858.",
     "takeaway": "Cut it down the middle and it does not fall into two. Some conveyor belts are made this way so that both faces wear evenly.",
     "source": "Clifford Pickover, The Möbius Strip (2006)",
-    "visual": "a twisted loop of pale paper floating in darkness with a small ant walking along its single continuous surface"
+    "visual": "a half-twisted loop of pale paper floating against a deep blue background, lit softly from the upper left, with one unbroken pencil line running round its surface and a small ant following the line"
   },
   {
     "id": "math-largest-known-prime",
     "title": "The largest known prime number has 41 million digits",
-    "body": "In October 2024 Luke Durant, a former chip engineer, found that 2 multiplied by itself 136,279,841 times, minus 1, is prime. Written out, it has 41,024,320 digits. He used thousands of graphics processors in data centres across 17 countries.",
+    "body": "In October 2024 Luke Durant, a former Nvidia engineer, found that 136,279,841 twos multiplied together, minus 1, is prime. Written out, it has 41,024,320 digits. He used thousands of graphics processors in data centres across 17 countries.",
     "takeaway": "Euclid proved over 2,000 years ago that the primes never run out. There is always a larger one to find.",
     "source": "Great Internet Mersenne Prime Search (2024)",
-    "visual": "an endless paper scroll unrolling from a desk out through a window and away to the horizon"
+    "visual": "an endless paper scroll covered in tiny marks unrolling from a desk, out through an open window and away to the horizon, lit by low morning sun"
   },
   {
     "id": "math-pythagoras-before-pythagoras",
-    "title": "Pythagoras' theorem was known long before Pythagoras",
+    "title": "Pythagoras' theorem is over a thousand years older than Pythagoras",
     "body": "A Babylonian clay tablet from about 1800 BCE lists whole-number triangles that obey the rule. In India, the Baudhayana Sulba Sutra of around 800 BCE states it outright, as an instruction for building fire altars. Pythagoras was born about 570 BCE.",
-    "takeaway": "Discoveries are often named for whoever made them famous in one tradition. Ask who else knew.",
+    "takeaway": "In India the rule was a builder's instruction for altars, written down more than two centuries before Pythagoras was born.",
     "source": "Kim Plofker, Mathematics in India (2009); Plimpton 322, Columbia University",
-    "visual": "an ancient clay tablet marked with wedge-shaped signs beside a brick fire altar laid out with ropes and pegs"
+    "visual": "a clay tablet covered in wedge-shaped marks beside a square brick fire altar laid out with taut cords and pegs, warm low sunlight from the left, a small faint Greek column far behind them"
   },
   {
     "id": "math-regression-to-the-mean",

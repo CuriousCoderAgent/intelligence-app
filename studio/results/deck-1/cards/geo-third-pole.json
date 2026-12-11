@@ -1,0 +1,54 @@
+{
+  "id": "geo-third-pole",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The largest store of ice outside the poles is in Asia's mountains",
+    "body": "The Hindu Kush Himalaya region holds more ice and snow than anywhere except the Arctic and Antarctic, which is why it is called the Third Pole. Ten major rivers begin there, including the Ganges, Indus, Brahmaputra, Mekong and Yangtze.",
+    "takeaway": "Nearly 2 billion people downstream rely on that water. A 2019 assessment warned that a third of the ice could be gone by 2100.",
+    "source": "ICIMOD, Hindu Kush Himalaya Assessment (2019)",
+    "visual": "a huge glacier descending between high peaks and feeding a braided river that runs toward distant green plains"
+  },
+  "after": {
+    "title": "The largest store of ice outside the poles is in Asia's mountains",
+    "body": "The Hindu Kush Himalaya region holds more ice and snow than anywhere except the Arctic and Antarctic, which is why it is called the Third Pole. Ten major rivers begin there, including the Ganges, Indus, Brahmaputra, Mekong and Yangtze.",
+    "takeaway": "Its glaciers supply about 1.65 billion people downstream. Even if global warming is held to 1.5 degrees Celsius, a third are likely to vanish by 2100.",
+    "source": "ICIMOD, Hindu Kush Himalaya Assessment (2019)",
+    "visual": "a vast white glacier between snowy peaks, lit by low morning sun from the left, splitting into several silver rivers that wind down to crowded green plains and villages"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Why is the Hindu Kush Himalaya region called the Third Pole?",
+    "options": [
+      "It holds more ice than anywhere but the Arctic and Antarctic",
+      "It sits exactly between the North and South Poles",
+      "It is the coldest inhabited place on Earth"
+    ],
+    "answer": 0
+  },
+  "changes": "Title, body and source kept. The takeaway now uses ICIMOD's figure of about 1.65 billion people downstream instead of the unsupported 'nearly 2 billion', and says a third of the glaciers are likely lost even at 1.5 degrees Celsius of warming, rather than the softer 'could be gone'. The visual now shows one ice mass feeding many rivers.",
+  "evidence": [
+    {
+      "claim": "Its glaciers supply about 1.65 billion people downstream.",
+      "source": "ICIMOD",
+      "url": "https://www.icimod.org/hkhassessment/",
+      "quote": "our glaciers, which are essential water towers for close to 1.65 billion people living downstream"
+    },
+    {
+      "claim": "Even if global warming is held to 1.5 degrees Celsius, a third are likely to vanish by 2100.",
+      "source": "ICIMOD",
+      "url": "https://www.icimod.org/hkhassessment/",
+      "quote": "Even in the most optimistic scenario of +1.5 C globally, we are likely to see a third of the glaciers disappear."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 373,
+    "cacheWrite": 2505,
+    "cacheRead": 24874,
+    "output": 3643,
+    "searches": 2,
+    "usd": 0.1168
+  }
+}

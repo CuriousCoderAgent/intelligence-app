@@ -1,0 +1,78 @@
+{
+  "id": "soc-bangladesh-schools-factory-jobs",
+  "topic": "soc",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Girls near Bangladesh's garment jobs stayed in school longer",
+    "body": "Rachel Heath and Ahmed Mushfiq Mobarak studied villages near garment factories in Bangladesh. They found that girls gained more schooling and married later when factory work became more accessible.",
+    "takeaway": "Job opportunities can change how a family weighs schooling years before a girl enters the workforce.",
+    "source": "Heath and Mobarak, Journal of Development Economics (2015)",
+    "visual": "a girl carrying schoolbooks past a garment factory on a village road"
+  },
+  "after": {
+    "title": "Near Dhaka, garment jobs did more for girls' schooling than a stipend",
+    "body": "Rachel Heath and Ahmed Mushfiq Mobarak surveyed 1,395 households in 60 Bangladeshi villages in 2009. Girls near garment factories, whose better jobs need reading and arithmetic, stayed in school longer and married later, a bigger schooling gain than a government programme paying girls to attend.",
+    "takeaway": "The pull cut both ways: girls aged 17 to 18 near factories were slightly more likely to leave school for a job.",
+    "source": "Heath and Mobarak, Journal of Development Economics (2015); University of Washington (2015)",
+    "visual": "a girl in a school uniform holding an open exercise book on a village path, a large garment factory with lit windows behind her, morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the Bangladesh study, garment jobs raised girls' schooling more than what?",
+    "options": [
+      "A government programme paying girls to attend school",
+      "New schools built by foreign charities",
+      "Laws raising the legal age of marriage"
+    ],
+    "answer": 0
+  },
+  "changes": "The body had no specifics, so I added the study's scale and its most surprising finding: in these villages, access to factory jobs raised girls' schooling more than a government stipend did. The takeaway now gives the study's own caveat about older girls leaving school for work.",
+  "evidence": [
+    {
+      "claim": "The study surveyed 1,395 households in 60 Bangladeshi villages in 2009.",
+      "source": "University of Washington News, 17 February 2015",
+      "url": "https://www.washington.edu/news/2015/02/17/study-manufacturing-growth-can-benefit-bangladeshi-women-workers/",
+      "quote": "1,395 households in 60 Bangladeshi villages in the year 2009"
+    },
+    {
+      "claim": "The villages are near Dhaka.",
+      "source": "Mushfiq Mobarak faculty page, Yale School of Management",
+      "url": "https://faculty.som.yale.edu/mushfiqmobarak/effect-of-export-growth-in-ready-made-garments-and-a-schooling-subsidy-on-women-in-bangladesh/",
+      "quote": "examines 1400 households in the outskirts of Dhaka"
+    },
+    {
+      "claim": "The better garment jobs need reading and arithmetic.",
+      "source": "Heath and Mobarak, Journal of Development Economics (2015), via ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304387815000085",
+      "quote": "attractive manufacturing jobs require basic literacy and numeracy"
+    },
+    {
+      "claim": "In these villages, the factory jobs raised girls' schooling more than a government programme paying girls to attend.",
+      "source": "Mushfiq Mobarak faculty page, Yale School of Management (paper abstract)",
+      "url": "https://faculty.som.yale.edu/mushfiqmobarak/effect-of-export-growth-in-ready-made-garments-and-a-schooling-subsidy-on-women-in-bangladesh/",
+      "quote": "much larger effect on female educational attainment compared to a large-scale government conditional cash transfer program"
+    },
+    {
+      "claim": "The comparison applies to the areas surveyed, and the government programme was the Female Secondary School Assistance Program.",
+      "source": "University of Washington News, 17 February 2015",
+      "url": "https://www.washington.edu/news/2015/02/17/study-manufacturing-growth-can-benefit-bangladeshi-women-workers/",
+      "quote": "in the areas surveyed, the demand for education generated through manufacturing growth"
+    },
+    {
+      "claim": "Girls aged 17 to 18 near factories were slightly more likely to leave school for a job.",
+      "source": "ScienceDaily, reporting University of Washington release, 18 February 2015",
+      "url": "https://www.sciencedaily.com/releases/2015/02/150218123847.htm",
+      "quote": "those who were 17-18 years old were slightly more likely to leave school for factory employment"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 10463,
+    "cacheRead": 77710,
+    "output": 3983,
+    "searches": 2,
+    "usd": 0.1844
+  }
+}

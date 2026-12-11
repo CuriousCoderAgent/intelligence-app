@@ -1,0 +1,60 @@
+{
+  "id": "pol-primary-cooperative-votes",
+  "topic": "pol",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "In a primary cooperative, members have equal votes",
+    "body": "The cooperative principles published by the United Nations give members of a primary cooperative one vote each. Members jointly own the business and take part in making its decisions.",
+    "takeaway": "Equal votes give members a form of control different from voting in proportion to the money they put in.",
+    "source": "United Nations, International Year of Cooperatives (2012)",
+    "visual": "members sitting in a circle to discuss the running of a cooperative"
+  },
+  "after": {
+    "title": "In a primary cooperative, putting in more money buys no extra votes",
+    "body": "The International Cooperative Alliance's Statement on the Cooperative Identity says that in primary cooperatives, members have equal voting rights: one member, one vote. Members jointly own the business and democratically control its capital.",
+    "takeaway": "Surpluses can follow the same logic: they may be paid back to members in proportion to how much business each does with the cooperative.",
+    "source": "International Cooperative Alliance, Statement on the Cooperative Identity",
+    "visual": "a round wooden table where a farmer holding one coin and a merchant beside a tall stack of coins each raise an identical single ballot token, warm light falling from a lamp overhead"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In a primary cooperative, how are votes shared among members?",
+    "options": [
+      "One vote per member",
+      "In proportion to money invested",
+      "Only founding members vote"
+    ],
+    "answer": 0
+  },
+  "changes": "Corrected the body: the principles come from the International Cooperative Alliance, not the United Nations. The title now leads with the surprise that money buys no extra votes, and the takeaway replaces a restatement with a verified second fact about how surpluses are shared.",
+  "evidence": [
+    {
+      "claim": "The one member, one vote rule comes from the International Cooperative Alliance's Statement on the Cooperative Identity, which says members of primary cooperatives have equal voting rights",
+      "source": "International Cooperative Alliance",
+      "url": "https://ica.coop/en/cooperatives/cooperative-identity",
+      "quote": "In primary cooperatives members have equal voting rights (one member, one vote)"
+    },
+    {
+      "claim": "Members democratically control the cooperative's capital",
+      "source": "International Cooperative Alliance",
+      "url": "https://ica.coop/en/cooperatives/cooperative-identity",
+      "quote": "Members contribute equitably to, and democratically control, the capital of their cooperative."
+    },
+    {
+      "claim": "Surpluses may be paid back to members in proportion to how much business each does with the cooperative",
+      "source": "International Cooperative Alliance",
+      "url": "https://ica.coop/en/cooperatives/cooperative-identity",
+      "quote": "benefiting members in proportion to their transactions with the cooperative"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 288,
+    "cacheWrite": 2169,
+    "cacheRead": 24370,
+    "output": 3713,
+    "searches": 1,
+    "usd": 0.106
+  }
+}

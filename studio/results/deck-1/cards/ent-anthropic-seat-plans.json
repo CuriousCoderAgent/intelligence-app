@@ -1,0 +1,41 @@
+{
+  "id": "ent-anthropic-seat-plans",
+  "topic": "ent",
+  "pack": "anthropic.json",
+  "before": {
+    "title": "Claude's workplace plans are sold per seat, the way office software is",
+    "body": "As of December 2026 the Team plan covers 2 to 150 people at $20 per standard seat a month on annual billing, or $100 for a premium seat with five times the usage. Enterprise starts at 20 seats at $20 each, with usage billed on top at API rates, and adds audit logs, role-based access and custom data retention.",
+    "takeaway": "Seats are budgeted by the CIO or IT; usage fees behave like a utility bill. Know which budget a deal draws on.",
+    "source": "Anthropic, Claude pricing page, December 2026",
+    "visual": "rows of identical empty office chairs at long desks in a calm open-plan room at dusk"
+  },
+  "after": {
+    "title": "Claude Enterprise seats cost the same $20 as standard Team seats, plus usage",
+    "body": "As of December 2026 the Team plan covers 2 to 150 people at $20 per standard seat a month on annual billing, or $100 for a premium seat with five times the usage. Enterprise starts at 20 seats at $20 each, with usage billed on top at API rates, and adds audit logs, role-based access and custom data retention.",
+    "takeaway": "So two Enterprise customers with the same headcount can get very different bills: seats are fixed, usage is metered.",
+    "source": "Anthropic, Claude pricing page, December 2026",
+    "visual": "a single empty office chair at a plain desk, a large round utility meter with a blank spinning dial mounted on the wall behind it, soft daylight from a window on the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "On Claude Enterprise, what is billed on top of the $20 seat price?",
+    "options": [
+      "Usage, at API rates",
+      "A fixed fee for audit logs",
+      "Nothing, usage is unlimited"
+    ],
+    "answer": 0
+  },
+  "changes": "I checked the body against Anthropic's pricing page and left it as it was. The new title puts the surprise up front: Enterprise seats cost the same $20 as standard Team seats, with usage metered on top. The old takeaway told readers how to handle a budget, so I replaced it with a consequence that follows from the body.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 383,
+    "cacheWrite": 4879,
+    "cacheRead": 36098,
+    "output": 2646,
+    "searches": 2,
+    "usd": 0.1133
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "self-study-cue-visibility",
+  "topic": "self",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Seeing the answer can make a study cue feel deceptively easy",
+    "body": "In experiments reported in 2005, Asher Koriat and Robert Bjork found that people overestimated their future recall when judging a cue while the answer was visible. At test time, that extra information was gone.",
+    "takeaway": "Estimate what you know from the prompt alone, in the same conditions you will face later.",
+    "source": "Koriat and Bjork, Journal of Experimental Psychology (2005)",
+    "visual": "a hand covering one half of an open page while reviewing"
+  },
+  "after": {
+    "title": "Studying with the answer in view can make you overrate what you will remember",
+    "body": "In a 2005 experiment by Asher Koriat and Robert Bjork, people studied word pairs and predicted whether they would recall the second word from the first. For pairs where the answer brings the cue to mind but not the reverse, such as card-credit, they predicted about 76 per cent recall and managed about 60.",
+    "takeaway": "In a 2006 follow-up by the same pair, taking practice tests shrank this overconfidence more than extra study did.",
+    "source": "Koriat and Bjork, J. Exp. Psychology: Learning, Memory, and Cognition (2005); Memory and Cognition (2006)",
+    "visual": "A student at a desk holding up a flashcard whose answer side glows brightly towards their face, while the card's shadow on the desk is blank and empty; warm light from a desk lamp at upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2005 study, how did predicted recall compare with real recall for pairs like card-credit?",
+    "options": [
+      "Predicted about 76 per cent, recalled about 60",
+      "Predictions and recall almost matched",
+      "People recalled more than they predicted"
+    ],
+    "answer": 0
+  },
+  "changes": "Rebuilt the body around the size of the overconfidence in the 2005 paper (about 76 per cent predicted, about 60 recalled). Replaced the advice-style takeaway with the 2006 follow-up finding that practice tests reduce the bias more than extra study. Card-credit is an English example of the pair type; the original study used Hebrew pairs.",
+  "evidence": [
+    {
+      "claim": "For backward-associated pairs, people predicted about 76 per cent recall and recalled about 60 per cent",
+      "source": "Koriat and Bjork (2005), Journal of Experimental Psychology: Learning, Memory, and Cognition, Experiment 2 (PDF on Bjork lab site)",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Koriat_RBjork_2005.pdf",
+      "quote": "The backward pairs, in contrast, produced inflated JOLs, with mean JOLs (75.7) being substantially higher than mean recall (60.3)"
+    },
+    {
+      "claim": "Card-credit is an example of a backward-associated pair of the kind Koriat and Bjork tested",
+      "source": "Reactivity from judgments of learning is not only due to memory forecasting (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9051498/",
+      "quote": "Koriat and Bjork (2005; Experiment 2) also evaluated the correspondence between JOLs and target recall for pairs associated in the backward direction (e.g., card-credit)."
+    },
+    {
+      "claim": "A 2006 follow-up by Koriat and Bjork found test experience reduced the bias more than study experience",
+      "source": "Koriat and Bjork (2006), Memory and Cognition 34(5), Springer abstract",
+      "url": "https://link.springer.com/article/10.3758/BF03193244",
+      "quote": "foresight bias can be alleviated by study-test experience (Experiment 1), particularly test experience (Experiments 2 and 3)"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 314,
+    "cacheWrite": 10140,
+    "cacheRead": 40811,
+    "output": 4583,
+    "searches": 2,
+    "usd": 0.1799
+  }
+}

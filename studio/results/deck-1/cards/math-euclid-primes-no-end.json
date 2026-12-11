@@ -1,0 +1,41 @@
+{
+  "id": "math-euclid-primes-no-end",
+  "topic": "math",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Any finite list of primes must be incomplete",
+    "body": "Multiply all the primes on a finite list and add one. Dividing the result by any prime on that list leaves a remainder of one, so the new number must have a prime factor that the list missed.",
+    "takeaway": "You can prove there is no largest prime without having to find a particular next prime.",
+    "source": "Euclid, Elements, Book IX, Proposition 20",
+    "visual": "a row of small stone blocks receding into darkness with space for one more"
+  },
+  "after": {
+    "title": "There is no largest prime, and the proof fits in two sentences",
+    "body": "Multiply all the primes on a finite list and add one. Dividing the result by any prime on that list leaves a remainder of one, so the new number must have a prime factor that the list missed.",
+    "takeaway": "The new number need not be prime itself; it only has to have a prime factor that the list left out.",
+    "source": "Euclid, Elements, Book IX, Proposition 20",
+    "visual": "a long row of grey stone blocks receding into darkness, with one extra block glowing at the far end, lit from within"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In Euclid's proof, what do you do after multiplying together all the primes on a list?",
+    "options": [
+      "Add one",
+      "Subtract the largest prime",
+      "Divide by two"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title so it states the headline fact (no largest prime) and the surprise (a two-sentence proof) instead of a lemma. Replaced the takeaway with the common misreading the body corrects: the constructed number need not itself be prime. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 289,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1779,
+    "searches": 0,
+    "usd": 0.0399
+  }
+}

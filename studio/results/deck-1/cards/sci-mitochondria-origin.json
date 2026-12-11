@@ -1,0 +1,41 @@
+{
+  "id": "sci-mitochondria-origin",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Your cells are powered by former bacteria",
+    "body": "Mitochondria, which turn food into usable energy, carry their own small loop of DNA, separate from the rest of yours. They descend from free-living bacteria that were swallowed by another cell more than 1.5 billion years ago and stayed.",
+    "takeaway": "You inherit mitochondrial DNA only from your mother, which lets scientists trace maternal lines back for thousands of generations.",
+    "source": "Lynn Sagan (Margulis), Journal of Theoretical Biology (1967)",
+    "visual": "a large translucent cell gently engulfing a smaller glowing bean-shaped organism in dark water"
+  },
+  "after": {
+    "title": "Your cells are powered by former bacteria",
+    "body": "Mitochondria, which turn food into usable energy, carry their own small loop of DNA, separate from the rest of yours. They descend from free-living bacteria that were swallowed by another cell more than 1.5 billion years ago and stayed.",
+    "takeaway": "You inherit mitochondrial DNA only from your mother, which lets scientists trace maternal lines back for thousands of generations.",
+    "source": "Lynn Sagan (Margulis), Journal of Theoretical Biology (1967)",
+    "visual": "a large pale translucent cell drifting in dark water with a small rod-shaped bacterium inside it, the bacterium glowing warm amber and lighting the whole cell from within"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Where did the mitochondria in your cells originally come from?",
+    "options": [
+      "Bacteria swallowed by another cell",
+      "Viruses that infected early animals",
+      "Pieces broken off the cell nucleus"
+    ],
+    "answer": 0
+  },
+  "changes": "The card was already strong: a concrete, surprising title, specific evidence in the body and a takeaway that adds a second fact, so the text and source are unchanged. I only rewrote the visual so the light comes from the swallowed bacterium, which shows that the cell's power comes from its former guest.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 347,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1612,
+    "searches": 0,
+    "usd": 0.0367
+  }
+}

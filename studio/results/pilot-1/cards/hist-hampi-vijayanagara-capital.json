@@ -1,0 +1,69 @@
+{
+  "id": "hist-hampi-vijayanagara-capital",
+  "topic": "hist",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Travellers described a flourishing Vijayanagara capital at Hampi",
+    "body": "From the 14th to the 16th century, travellers wrote about the temples and palaces of Vijayanagara at what is now Hampi in Karnataka. The city was sacked in 1565 and ceased to be the imperial capital.",
+    "takeaway": "Descriptions made while the city was inhabited help explain ruins whose streets and monuments survive today.",
+    "source": "UNESCO World Heritage Centre, Group of Monuments at Hampi (1986)",
+    "visual": "stone temple columns and ruined streets across Hampi's boulder-strewn landscape"
+  },
+  "after": {
+    "title": "Around 1500, Hampi was one of the largest cities in the world",
+    "body": "Vijayanagara, the imperial capital at what is now Hampi in Karnataka, had an estimated 250,000 people by 1500; some estimates reach 500,000. The Portuguese visitor Domingo Paes wrote that it seemed as large as Rome. In 1565 it was conquered, pillaged for six months and abandoned.",
+    "takeaway": "Its walls held farmland: a Persian envoy in the 1440s counted seven rings of fortifications, with fields, gardens and houses between them.",
+    "source": "UNESCO World Heritage Centre (1986); IGNOU, History of Bharat, Unit 8; accounts of Paes and Abdur Razzaq",
+    "visual": "a vast walled city seen from a granite boulder hilltop, temple towers and market streets ringed by concentric stone walls with green fields between them, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "I replaced the label title and generic body with the city's verified size, Paes's comparison with Rome, and the six months of pillage after 1565. The takeaway now has a new fact: Abdur Razzak's seven rings of walls with farmland inside. The higher 500,000 estimate is presented as an outside figure, and the Paes and Razzak facts rely on Wikipedia, so check them against Sewell's translation if you can.",
+  "evidence": [
+    {
+      "claim": "Vijayanagara at Hampi had an estimated 250,000 people by 1500, making it one of the largest cities in the world",
+      "source": "IGNOU (eGyanKosh), History of Bharat, Unit 8, citing Sinopoli 2000",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/116360/3/Unit-8.pdf",
+      "quote": "By 1500, the estimated population of Hampi, the capital of the Vijayanagara Empire, was 250,000 which made it one of the largest cities in the world"
+    },
+    {
+      "claim": "some estimates reach 500,000",
+      "source": "Wikipedia, Vijayanagara",
+      "url": "https://en.wikipedia.org/wiki/Vijayanagara",
+      "quote": "Memoirs by foreigners estimate the population was about 500,000, but others find this estimate to be either generous or too conservative."
+    },
+    {
+      "claim": "The Portuguese visitor Domingo Paes wrote that it seemed as large as Rome",
+      "source": "Wikipedia, Medieval city of Vijayanagara (quoting Paes)",
+      "url": "https://en.wikipedia.org/wiki/Medieval_City_of_Vijayanagara",
+      "quote": "What I saw seemed as large as Rome and very beautiful to the sight"
+    },
+    {
+      "claim": "In 1565 it was conquered, pillaged for six months and abandoned",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/archives/multimedia/document-1005",
+      "quote": "Conquered by the Deccan Muslim confederacy in 1565, the city was pillaged over a period of six months before being abandoned."
+    },
+    {
+      "claim": "A Persian envoy in the 1440s counted seven rings of fortifications, with fields, gardens and houses between them",
+      "source": "Wikipedia, Medieval city of Vijayanagara",
+      "url": "https://en.wikipedia.org/wiki/Medieval_city_of_Vijayanagara",
+      "quote": "Abdur Razzak, the Persian who visited Vijayanagara in 1440, mention seven fortifications before the gates to the royal palace. The large area between the first and third fortifications contained agricultural fields, gardens and residences."
+    }
+  ],
+  "drawing": {
+    "characters": 11889,
+    "shapes": 148,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 648,
+    "cacheWrite": 12747,
+    "cacheRead": 62245,
+    "output": 27292,
+    "searches": 4,
+    "usd": 0.6771
+  }
+}

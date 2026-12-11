@@ -1,0 +1,63 @@
+{
+  "id": "econ-comparative-advantage",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Trade pays even when one side is better at everything",
+    "body": "David Ricardo showed in 1817 that even if Portugal makes both wine and cloth more efficiently than England, both countries gain when each concentrates on what it gives up least to produce, and they trade. He called it comparative advantage.",
+    "takeaway": "It applies to people too. A surgeon who types faster than her assistant should still leave the typing to the assistant.",
+    "source": "David Ricardo, On the Principles of Political Economy and Taxation (1817)",
+    "visual": "two sailing ships passing each other at sea, one loaded with wine barrels and the other with bolts of cloth"
+  },
+  "after": {
+    "title": "Trade pays even when one side is better at everything",
+    "body": "In David Ricardo's 1817 example, Portugal needs 80 workers for a year to make a set amount of wine and 90 for a set amount of cloth; England needs 120 and 100. Portugal is better at both, yet both gain if Portugal makes wine, England makes cloth, and they trade. The idea became known as comparative advantage.",
+    "takeaway": "It applies to people too. A surgeon who types faster than her assistant should still leave the typing to the assistant.",
+    "source": "David Ricardo, On the Principles of Political Economy and Taxation (1817), chapter 7",
+    "visual": "a large, well-equipped sailing ship and a small, patched one side by side on a calm sea, the big ship passing wine barrels across while the small one hands back bolts of cloth, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "I removed 'He called it comparative advantage' because Ricardo did not give the Portugal example that name (the phrase appears elsewhere in his book, in a different context). I added Ricardo's own 80/90/120/100 figures so the reader can see that Portugal is better at both goods. Title and takeaway are unchanged.",
+  "evidence": [
+    {
+      "claim": "In Ricardo's example, Portugal needs 80 workers for a year for wine and 90 for cloth",
+      "source": "David Ricardo, Principles of Political Economy and Taxation, Chapter 7 (Marxists Internet Archive transcription)",
+      "url": "https://www.marxists.org/reference/subject/economics/ricardo/tax/ch07.htm",
+      "quote": "To produce the wine in Portugal, might require only the labour of 80 men for one year, and to produce the cloth in the same country, might require the labour of 90 men for the same time."
+    },
+    {
+      "claim": "England needs 120 workers for wine and 100 for cloth",
+      "source": "David Ricardo, Principles of Political Economy and Taxation, Chapter 7 (Marxists Internet Archive transcription)",
+      "url": "https://www.marxists.org/reference/subject/economics/ricardo/tax/ch07.htm",
+      "quote": "England may be so circumstanced, that to produce the cloth may require the labour of 100 men for one year; and if she attempted to make the wine, it might require the labour of 120 men for the same time."
+    },
+    {
+      "claim": "Portugal gains by making wine and trading for cloth even though it is better at cloth too",
+      "source": "David Ricardo, Principles of Political Economy and Taxation, Chapter 7 (Marxists Internet Archive transcription)",
+      "url": "https://www.marxists.org/reference/subject/economics/ricardo/tax/ch07.htm",
+      "quote": "it would be advantageous to her rather to employ her capital in the production of wine, for which she would obtain more cloth from England"
+    },
+    {
+      "claim": "The idea became known as comparative advantage (the name was not attached to the chapter 7 example by Ricardo)",
+      "source": "Econlib, Comparative Advantage and the Benefits of Trade",
+      "url": "https://www.econlib.org/library/Topics/College/comparativeadvantage.html",
+      "quote": "David Ricardo's famous paragraph on comparative advantage (before the term was coined)"
+    }
+  ],
+  "drawing": {
+    "characters": 8574,
+    "shapes": 111,
+    "removed": [],
+    "reviewed": "kept after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 14245,
+    "cacheWrite": 20681,
+    "cacheRead": 106842,
+    "output": 19732,
+    "searches": 4,
+    "usd": 0.6378
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "econ-indonesia-1998-contraction",
+  "topic": "econ",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Indonesia's real GDP fell about 13% in 1998",
+    "body": "During the Asian financial crisis, Indonesia's production fell sharply. World Bank data put the 1998 contraction near 13% after adjusting for prices, so the figure describes a fall in output.",
+    "takeaway": "In a crisis, a figure reported in currency can move very differently from the amount of goods and services produced.",
+    "source": "World Bank, Indonesia: Avoiding the Trap",
+    "visual": "rows of closed shutters outside an Indonesian commercial street"
+  },
+  "after": {
+    "title": "Indonesia went from 8% growth in 1996 to a 13% collapse in 1998",
+    "body": "Indonesia's economy grew 8% in 1996. Then the Asian financial crisis hit: the rupiah lost about 85% of its value at its worst point, and in 1998 real GDP, the volume of goods and services produced once price rises are stripped out, fell by about 13%. Estimates range from 13.1% to 13.7%.",
+    "takeaway": "The crisis set off riots that forced President Suharto, in office since 1967, to resign on 21 May 1998.",
+    "source": "World Bank; Bank Indonesia Annual Report 1998/99; BIS Review, 1999; US State Dept; Britannica",
+    "visual": "A half-built glass skyscraper in Jakarta with an idle crane on top, an empty street of closed shop shutters below, low grey morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "By about how much did Indonesia's real GDP fall in 1998?",
+    "options": [
+      "About 13%",
+      "About 3%",
+      "About 40%"
+    ],
+    "answer": 0
+  },
+  "changes": "I kept the central fact, a fall of about 13% in 1998, but the old body mostly defined real GDP and the takeaway was abstract. I added the boom just before it, the rupiah's collapse and the range of estimates, and the takeaway now covers Suharto's forced resignation, all checked against Bank Indonesia, BIS, US government and Britannica sources.",
+  "evidence": [
+    {
+      "claim": "Indonesia's economy grew 8% in 1996",
+      "source": "US Department of State, Indonesia 1999 Country Commercial Guide",
+      "url": "https://1997-2001.state.gov/about_state/business/com_guides/1999/eastasia/indonesia99_02.html",
+      "quote": "1995: 8.2 %, 1996: 8.0 %"
+    },
+    {
+      "claim": "The rupiah lost about 85% of its value at its worst point",
+      "source": "Bank Indonesia statement, BIS Review, 1999",
+      "url": "https://www.bis.org/review/r990329b.pdf",
+      "quote": "17,000 in June 1998. This represents a loss of about 85% of the rupiah's value at its worst point."
+    },
+    {
+      "claim": "Real GDP fell 13.7% in 1998 (upper end of the range)",
+      "source": "Bank Indonesia, Report for the Financial Year 1998/99",
+      "url": "https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=10645&context=ypfs-documents",
+      "quote": "The economy contracted by 13.7% in 1998, as opposed to its 4.9% expansion in 1997"
+    },
+    {
+      "claim": "Real GDP fell 13.1% in 1998 (lower end of the range)",
+      "source": "Wikipedia, Economic history of Indonesia",
+      "url": "https://en.m.wikipedia.org/wiki/Economic_history_of_Indonesia",
+      "quote": "In 1998, real GDP contracted by 13.1%."
+    },
+    {
+      "claim": "Real GDP fell about 13% in 1998 (a figure within the range)",
+      "source": "US Congressional Research Service, RS21753",
+      "url": "https://www.everycrsreport.com/files/20040302_RS21753_1c0cae4b1c40dfcc1d04316f35cd954dce1e079c.html",
+      "quote": "real GDP fell by 13.2 % in 1998"
+    },
+    {
+      "claim": "The crisis led to riots that forced Suharto, president since 1967, to resign on 21 May 1998",
+      "source": "Encyclopaedia Britannica, Suharto",
+      "url": "https://www.britannica.com/biography/Suharto",
+      "quote": "Having lost the support of the military, Suharto was forced to resign on May 21, 1998."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 12364,
+    "cacheRead": 117504,
+    "output": 6785,
+    "searches": 2,
+    "usd": 0.2658
+  }
+}

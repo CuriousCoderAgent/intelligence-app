@@ -1,0 +1,41 @@
+{
+  "id": "geo-river-oxbow-cutoff",
+  "topic": "geo",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "An oxbow lake is a river bend that got left behind",
+    "body": "As a river erodes the outside of a bend, the neck between its two sides can grow narrow. When the river cuts through the neck, sediment can seal off the old loop and leave a curved lake.",
+    "takeaway": "A lake beside a river can mark exactly where the river once ran.",
+    "source": "US Geological Survey, Earthshots: Oxbow Lakes",
+    "visual": "a crescent lake beside a straighter river channel seen from above"
+  },
+  "after": {
+    "title": "A river can cut through its own bend and leave the loop behind as a lake",
+    "body": "As a river erodes the outside of a bend, the neck between its two sides can grow narrow. When the river cuts through the neck, sediment can seal off the old loop and leave a curved lake.",
+    "takeaway": "The curve of a lake beside a river can be a record of where the river itself used to flow.",
+    "source": "US Geological Survey, Earthshots: Oxbow Lakes",
+    "visual": "an aerial view of a river flowing straight across the narrow neck of a tight loop, the abandoned loop becoming a crescent lake sealed by sandbars at both ends, low sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How does an oxbow lake form?",
+    "options": [
+      "A river cuts through the narrow neck of its own bend",
+      "An earthquake splits a river into two channels",
+      "A glacier carves a curved basin beside a river"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a definition, so I rewrote it to lead with the river cutting through its own bend, which the body already says. The takeaway now adds that the lake records the river's old course, and the visual shows the cutoff itself. Body and source are unchanged. My web searches failed, so I added no new facts.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 299,
+    "cacheWrite": 782,
+    "cacheRead": 15602,
+    "output": 1575,
+    "searches": 0,
+    "usd": 0.0428
+  }
+}

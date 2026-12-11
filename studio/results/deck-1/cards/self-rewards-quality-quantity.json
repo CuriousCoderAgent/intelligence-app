@@ -1,0 +1,60 @@
+{
+  "id": "self-rewards-quality-quantity",
+  "topic": "self",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Motivation and incentives predict different parts of performance",
+    "body": "In a 2014 review of studies spanning four decades, intrinsic motivation was a stronger predictor of work quality, while incentives were a better predictor of quantity.",
+    "takeaway": "If you reward the amount produced, check whether the work's quality moves in the same direction.",
+    "source": "Cerasoli, Nicklin and Ford, Psychological Bulletin (2014)",
+    "visual": "a stack of finished clay bowls beside one carefully shaped bowl on a potter's wheel"
+  },
+  "after": {
+    "title": "Incentives track how much work gets done; interest tracks how good it is",
+    "body": "A 2014 review pooled 40 years of studies from schools, workplaces and physical tasks: 183 samples, over 212,000 people. Doing a task for its own sake (intrinsic motivation) better predicted the quality of work; incentives better predicted the quantity.",
+    "takeaway": "When rewards were tied directly to performance, people's own interest in the task mattered less to how well they did.",
+    "source": "Cerasoli, Nicklin and Ford, Psychological Bulletin (2014)",
+    "visual": "A potter's workshop lit from a high window: in the centre one finely shaped glazed bowl on the wheel, beside it a tall pile of plain, lopsided bowls topped with a few coins"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2014 review, what did incentives predict better than intrinsic motivation did?",
+    "options": [
+      "How much work got done",
+      "How good the work was",
+      "How long people stayed in a job"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the quality-versus-quantity split instead of a label. The body adds the review's size and explains intrinsic motivation. The advice in the takeaway is replaced with the paper's 'crowding out' finding. The source is unchanged.",
+  "evidence": [
+    {
+      "claim": "The review pooled studies from schools, workplaces and physical tasks: 183 samples, over 212,000 people.",
+      "source": "Cerasoli, Nicklin and Ford, Psychological Bulletin 140(4), 2014 (abstract via Ovid)",
+      "url": "https://www.ovid.com/00006823-201407000-00003",
+      "quote": "findings from school, work, and physical domains (k = 183, N = 212,468)"
+    },
+    {
+      "claim": "Intrinsic motivation better predicted quality of work; incentives better predicted quantity.",
+      "source": "Cerasoli, Nicklin and Ford, 2014 (abstract via SciSpace)",
+      "url": "https://scispace.com/papers/intrinsic-motivation-and-extrinsic-incentives-jointly-4nilorktqg",
+      "quote": "intrinsic motivation predicted more unique variance in quality of performance, whereas incentives were a better predictor of quantity of performance"
+    },
+    {
+      "claim": "When rewards were tied directly to performance, people's own interest in the task mattered less to how well they did.",
+      "source": "Cerasoli, Nicklin and Ford, 2014 (paper via ResearchGate)",
+      "url": "https://www.researchgate.net/publication/260089258_Intrinsic_Motivation_and_Extrinsic_Incentives_Jointly_Predict_Performance_A_40-Year_Meta-Analysis",
+      "quote": "intrinsic motivation was less important to performance when incentives were directly tied to performance"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 324,
+    "cacheWrite": 6909,
+    "cacheRead": 59678,
+    "output": 3502,
+    "searches": 2,
+    "usd": 0.1498
+  }
+}

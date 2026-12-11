@@ -1,0 +1,41 @@
+{
+  "id": "pol-swiss-referendums",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Swiss citizens vote on national laws about four times a year",
+    "body": "In Switzerland, 50,000 signatures gathered within 100 days force a national vote on a law that parliament has passed. With 100,000 signatures, citizens can propose a change to the constitution themselves. Voters have decided more than 600 national questions since 1848.",
+    "takeaway": "Parliament writes laws knowing that voters can overturn them, which pushes it towards compromise.",
+    "source": "Swiss Federal Chancellery",
+    "visual": "citizens in an alpine town square raising their hands to vote under a clear sky, snowy peaks behind"
+  },
+  "after": {
+    "title": "50,000 signatures can force all of Switzerland to vote on a new law",
+    "body": "In Switzerland, 50,000 signatures gathered within 100 days force a national vote on a law that parliament has passed. With 100,000 signatures, citizens can propose a change to the constitution themselves. Voters have decided more than 600 national questions since 1848.",
+    "takeaway": "Parliament writes laws knowing that voters can overturn them, which pushes it towards compromise.",
+    "source": "Swiss Federal Chancellery",
+    "visual": "A towering stack of signed petition sheets on a handcart at the foot of a domed parliament building's steps, morning sun from the left, snowy peaks behind"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How many signatures can force a Swiss national vote on a law parliament has passed?",
+    "options": [
+      "50,000",
+      "100,000",
+      "500,000"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title around the body's most striking fact (50,000 signatures can force a national vote on a new law). The old title was vague and slightly overstated how often people vote on laws. I also replaced the hand-raising picture, which shows a regional custom rather than national voting by ballot. Body, takeaway and source are unchanged. The web search failed, so it may be worth checking the 'more than 600' figure against the Chancellery's latest total.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 1744,
+    "cacheRead": 24838,
+    "output": 2734,
+    "searches": 3,
+    "usd": 0.1047
+  }
+}

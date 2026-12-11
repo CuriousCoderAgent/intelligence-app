@@ -1,0 +1,75 @@
+{
+  "id": "gk-mudiyettu-floor-image",
+  "topic": "gk",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "A Kerala dance drama begins with a picture made on the floor",
+    "body": "Before Mudiyettu, performers draw a large image of the goddess Kali, called a kalam, on the ground with coloured powders. The image forms part of the preparation for the village's ritual drama.",
+    "takeaway": "An artwork can be part of what a community does before a performance, rather than an object kept afterwards.",
+    "source": "UNESCO Intangible Cultural Heritage, Mudiyettu (2010)",
+    "visual": "a hand sprinkling coloured powder along a large floor design"
+  },
+  "after": {
+    "title": "Before a Kerala ritual drama, a goddess is drawn in powder, then wiped away",
+    "body": "Before Mudiyettu, a village ritual drama in Kerala, a huge image of the goddess Kali, called a kalam, is drawn on the temple floor in rice powder, charcoal, turmeric, powdered leaves and lime. After songs in her praise, the image is wiped away and the powder is given to devotees.",
+    "takeaway": "The drama that follows re-enacts Kali's battle with the demon Darika, and every caste in the village takes part in staging it.",
+    "source": "UNESCO Intangible Cultural Heritage, Mudiyettu (2010); Kerala Tourism, Mudiyettu",
+    "visual": "a large five-coloured powder image of a fierce goddess on a temple floor, one corner already swept into loose drifts of colour, oil lamps around its edge casting warm light from below"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "The old card only said a floor picture is part of the preparation. The new one leads with the surprise that this carefully made image is deliberately wiped away and its powder handed to worshippers. The abstract takeaway is replaced with a concrete second fact about the drama and the whole village's part in it.",
+  "evidence": [
+    {
+      "claim": "The kalam is drawn in rice powder, charcoal, turmeric, powdered leaves and lime",
+      "source": "Kerala Tourism (Government of Kerala), Mudiyettu",
+      "url": "https://www.keralatourism.org/artforms/mudiyettu-ritual-art/5/",
+      "quote": "Bhadrakali kalam is created using natural colours such as rice powder, charcoal, turmeric, leaf powder and limestone."
+    },
+    {
+      "claim": "Lime (with turmeric) is one of the colour sources for the kalam",
+      "source": "Kerala Tourism (Government of Kerala), Kalamezhuthu",
+      "url": "https://www.keralatourism.org/artforms/kalamezhuthu-ritual-art/11/",
+      "quote": "a mixture of lime and turmeric for red, and powdered leaves for green"
+    },
+    {
+      "claim": "After songs in her praise, the image is wiped away and the powder is given to devotees",
+      "source": "Kerala Tourism (Government of Kerala), Mudiyettu",
+      "url": "https://www.keralatourism.org/artforms/mudiyettu-ritual-art/5/",
+      "quote": "After the songs, the Kalam is wiped away, and the powder is distributed to devotees."
+    },
+    {
+      "claim": "The image is huge and drawn on the temple floor",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/archives/multimedia/document-1700",
+      "quote": "draw a huge image of goddess Kali, called as kalam, on the temple floor with coloured powders"
+    },
+    {
+      "claim": "The drama re-enacts Kali's battle with the demon Darika",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/archives/multimedia/document-1700",
+      "quote": "based on the mythological tale of a battle between the goddess Kali and the demon Darika"
+    },
+    {
+      "claim": "Every caste in the village takes part in staging it",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/archives/multimedia/document-1700",
+      "quote": "Mutual cooperation and collective participation of each caste in the ritual"
+    }
+  ],
+  "drawing": {
+    "characters": 8050,
+    "shapes": 95,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 633,
+    "cacheWrite": 14731,
+    "cacheRead": 55670,
+    "output": 13259,
+    "searches": 3,
+    "usd": 0.3936
+  }
+}

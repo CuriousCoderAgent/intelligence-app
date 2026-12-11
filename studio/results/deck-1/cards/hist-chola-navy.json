@@ -1,0 +1,41 @@
+{
+  "id": "hist-chola-navy",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "An Indian king sent a fleet across the Bay of Bengal in 1025",
+    "body": "Rajendra Chola I, ruling from what is now Tamil Nadu, launched a naval expedition against the Srivijaya empire, more than 2,000 km away. His forces raided ports in Sumatra and the Malay Peninsula that controlled the sea trade between India and China.",
+    "takeaway": "Tamil merchant guilds were active across Southeast Asia, and their inscriptions are still found there.",
+    "source": "K. A. Nilakanta Sastri, The Colas (1955)",
+    "visual": "a fleet of medieval South Indian sailing ships with tall prows crossing a stormy sea toward a jungle-fringed coast"
+  },
+  "after": {
+    "title": "In 1025 a Tamil king sent a war fleet more than 2,000 km to raid Sumatra",
+    "body": "Rajendra Chola I, ruling from what is now Tamil Nadu, launched a naval expedition against the Srivijaya empire, more than 2,000 km away. His forces raided ports in Sumatra and the Malay Peninsula that controlled the sea trade between India and China.",
+    "takeaway": "Tamil merchant guilds were active across Southeast Asia, and their inscriptions are still found there.",
+    "source": "K. A. Nilakanta Sastri, The Colas (1955)",
+    "visual": "a small fleet of medieval South Indian ships with tall carved prows and square sails, tiny on a vast calm open sea, a distant palm-fringed harbour on the horizon, dawn light rising ahead of them"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which empire did Rajendra Chola I attack with his naval expedition in 1025?",
+    "options": [
+      "Srivijaya",
+      "The Khmer Empire",
+      "The Mughal Empire"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title uses details already in the body: the attack and the distance of more than 2,000 km. The body, takeaway and source are unchanged. In the visual brief I replaced the unsupported stormy sea with a picture of the long voyage.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 366,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2330,
+    "searches": 0,
+    "usd": 0.0512
+  }
+}

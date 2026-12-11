@@ -1,0 +1,41 @@
+{
+  "id": "self-curse-of-knowledge",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Once you know something, you cannot imagine not knowing it",
+    "body": "In a 1990 experiment, people tapped out well-known songs on a table while listeners tried to name them. The tappers predicted that listeners would get half right. Listeners named 3 songs out of 120. The tappers could hear the tune in their heads.",
+    "takeaway": "When you explain something, assume your listener hears only the tapping. Give the context you think is obvious.",
+    "source": "Elizabeth Newton, Stanford University doctoral dissertation (1990)",
+    "visual": "a hand tapping a rhythm on a wooden table, music visibly swirling in the tapper's head while the listener opposite sees only ripples"
+  },
+  "after": {
+    "title": "Tappers expected listeners to name half their songs. They named 3 in 120",
+    "body": "In a 1990 experiment, people tapped out well-known songs on a table while listeners tried to name them. The tappers predicted that listeners would get half right. Listeners named 3 songs out of 120. The tappers could hear the tune in their heads.",
+    "takeaway": "When you explain something, assume your listener hears only the tapping. Give the context you think is obvious.",
+    "source": "Elizabeth Newton, Stanford University doctoral dissertation (1990)",
+    "visual": "a hand knocking on a wooden table under a warm lamp from the left, a bright swirl of musical notes in a thought bubble above the tapper, the listener opposite seeing only plain grey ripples"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the 1990 tapping study, how many of 120 tapped songs did listeners name correctly?",
+    "options": [
+      "3",
+      "About 60",
+      "About 40"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a broad rule that overstated one experiment and hid its striking result. It now states the 50 per cent prediction against the 3 in 120 outcome, both already in the body. Body, takeaway and source are unchanged; the visual now says where the light comes from and shows the contrast more clearly.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 2583,
+    "cacheRead": 24861,
+    "output": 2172,
+    "searches": 1,
+    "usd": 0.0777
+  }
+}

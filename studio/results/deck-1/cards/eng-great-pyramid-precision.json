@@ -1,0 +1,41 @@
+{
+  "id": "eng-great-pyramid-precision",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Great Pyramid's base is level to within two centimetres",
+    "body": "Built around 2560 BCE from about 2.3 million blocks, the pyramid has a base 230 metres along each side that is flat to within about 2 cm. Its sides face the compass points with an error of roughly a fifteenth of a degree. The builders had copper tools, ropes and wooden sledges.",
+    "takeaway": "It was the tallest structure made by people for about 3,800 years.",
+    "source": "Mark Lehner, The Complete Pyramids (1997); Glen Dash Foundation survey (2015)",
+    "visual": "ancient surveyors using stretched ropes and plumb lines to square the base of an enormous half-built pyramid"
+  },
+  "after": {
+    "title": "The Great Pyramid's base is level to within two centimetres",
+    "body": "Built around 2560 BCE from about 2.3 million blocks, the pyramid has a base 230 metres along each side that is flat to within about 2 cm. Its sides face the compass points with an error of roughly a fifteenth of a degree. The builders had copper tools, ropes and wooden sledges.",
+    "takeaway": "It was the tallest structure made by people for about 3,800 years.",
+    "source": "Mark Lehner, The Complete Pyramids (1997); Glen Dash Foundation survey (2015)",
+    "visual": "an enormous pale limestone pyramid seen low and edge-on at dawn, its long bottom edge ruler-straight along the flat desert, one tiny worker holding a rope at the corner for scale, sun rising on the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Across its 230-metre sides, how level is the base of the Great Pyramid?",
+    "options": [
+      "Within about 2 centimetres",
+      "Within about 2 metres",
+      "Within about 20 centimetres"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the card's text alone because the title, body and takeaway already do their jobs and the figures match the cited sources. I only changed the visual, so it shows the surprise (a vast base with a perfectly straight edge) and not just surveyors at work.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 367,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1670,
+    "searches": 0,
+    "usd": 0.038
+  }
+}

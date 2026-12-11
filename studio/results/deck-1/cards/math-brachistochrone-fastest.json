@@ -1,0 +1,60 @@
+{
+  "id": "math-brachistochrone-fastest",
+  "topic": "math",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "The straight route downhill need not be the quickest",
+    "body": "Johann Bernoulli posed a challenge in 1696. Between two points at different heights, a frictionless bead can arrive sooner along a curved cycloid than along a straight ramp, because it gains speed earlier.",
+    "takeaway": "The shortest route and the quickest route can differ even when gravity is the only thing driving the motion.",
+    "source": "Wolfram MathWorld, Brachistochrone Problem",
+    "visual": "a small bead rolling down a steep curve beside a straight ramp"
+  },
+  "after": {
+    "title": "The quickest slide between two points is a curve, not a straight line",
+    "body": "In 1696 Johann Bernoulli challenged mathematicians to find the curve down which a frictionless bead slides between two points in the least time. The answer is a cycloid, which dips steeply so the bead gains speed early and beats a straight ramp. Newton solved it the day after he was challenged.",
+    "takeaway": "The same curve has a second trick: beads let go from any height on it reach the bottom at the same moment.",
+    "source": "Wolfram MathWorld, Brachistochrone Problem; Mathwords, Tautochrone",
+    "visual": "Two beads racing from the same high point: one on a straight ramp, one on a deep, steeply dipping curved track and clearly ahead, lit from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What shape of track gets a frictionless bead between two points in the least time?",
+    "options": [
+      "A cycloid curve",
+      "A straight ramp",
+      "A shallow curve that bulges upwards"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now says the cycloid is the fastest curve of all, not just faster than a ramp, and adds that Newton solved the problem the next day. The takeaway now gives a second verified fact, the equal-time property, instead of restating the body.",
+  "evidence": [
+    {
+      "claim": "The cycloid is the curve of least time for a frictionless bead between two points",
+      "source": "Wolfram MathWorld, Brachistochrone Problem",
+      "url": "https://mathworld.wolfram.com/BrachistochroneProblem.html",
+      "quote": "the solution, which is a segment of a cycloid, was found by Leibniz, L'Hospital, Newton, and the two Bernoullis"
+    },
+    {
+      "claim": "Newton solved it the day after he was challenged",
+      "source": "Wolfram MathWorld, Brachistochrone Problem",
+      "url": "https://mathworld.wolfram.com/BrachistochroneProblem.html",
+      "quote": "Newton was challenged to solve the problem in 1696, and did so the very next day"
+    },
+    {
+      "claim": "Beads let go from any height on the curve reach the bottom at the same moment",
+      "source": "Mathwords, Brachistochrone",
+      "url": "https://www.mathwords.com/b/brachistochrone.htm",
+      "quote": "the bead will take the same amount of time to reach the bottom no matter how high or low the release point"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 320,
+    "cacheWrite": 7031,
+    "cacheRead": 49439,
+    "output": 3451,
+    "searches": 3,
+    "usd": 0.1552
+  }
+}

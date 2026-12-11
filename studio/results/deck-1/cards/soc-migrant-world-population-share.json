@@ -1,0 +1,41 @@
+{
+  "id": "soc-migrant-world-population-share",
+  "topic": "soc",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "About 3.6% of people lived outside their country of origin in 2020",
+    "body": "The UN estimated 281 million international migrants in 2020, up from 173 million in 2000. As the world population also grew, the migrant share rose from 2.8% to 3.6%.",
+    "takeaway": "A headcount and a share tell different stories about the scale of migration.",
+    "source": "United Nations, International Migration 2020 Highlights",
+    "visual": "travellers with bags waiting in a large railway concourse"
+  },
+  "after": {
+    "title": "In 2020, more than 96 in every 100 people lived in their country of origin",
+    "body": "The UN estimated 281 million international migrants in 2020, up from 173 million in 2000. As the world population also grew, the migrant share rose from 2.8% to 3.6%.",
+    "takeaway": "Migrant numbers rose by 108 million in twenty years, yet their share of humanity grew by less than one percentage point.",
+    "source": "United Nations, International Migration 2020 Highlights",
+    "visual": "a neat grid of 28 small figures standing still in front of their own houses, one figure stepping out of the grid with a suitcase towards a distant road, soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Roughly what share of the world's people lived outside their country of origin in 2020?",
+    "options": [
+      "About 3.6%",
+      "About 15%",
+      "About 30%"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title from the body's own 3.6% figure to show the surprise: more than 96% of people stay in their country of origin. I replaced the abstract takeaway with the contrast found in the body: a rise of 108 million people, but a share that barely moved. Body and source are untouched, and the visual now shows the proportion rather than a generic station.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 290,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1832,
+    "searches": 0,
+    "usd": 0.0409
+  }
+}

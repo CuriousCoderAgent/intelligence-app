@@ -1,0 +1,66 @@
+{
+  "id": "hist-aksum-coronation-city",
+  "topic": "hist",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Aksum kept its coronation role after its political decline",
+    "body": "Aksum was the centre of a powerful kingdom in what is now northern Ethiopia. The city declined politically in the 10th century CE, but Ethiopian emperors continued to be crowned there long afterwards.",
+    "takeaway": "A former capital can keep symbolic authority after the institutions that governed from it have moved on.",
+    "source": "UNESCO World Heritage Centre, Aksum (1980)",
+    "visual": "a tall carved stone stela among the ruins of Aksum"
+  },
+  "after": {
+    "title": "Ethiopian emperors were crowned at Aksum nine centuries after it lost power",
+    "body": "Aksum, in what is now northern Ethiopia, ruled a kingdom UNESCO calls the most powerful state between the Eastern Roman Empire and Persia. It declined politically in the 10th century CE, yet emperors were still crowned there: Zara Yaqob in 1436, Yohannes IV in 1872.",
+    "takeaway": "The crownings took place at its church of St Mary of Zion, and Aksum is still regarded as the holiest city in Ethiopia.",
+    "source": "UNESCO World Heritage Centre, Aksum (1980); Wikipedia and New World Encyclopedia, Axum",
+    "visual": "A jewelled imperial crown resting on a weathered stone throne at the foot of a tall carved stela, scattered ruins behind, low morning sun from the left casting long shadows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How long after Aksum lost political power were Ethiopian emperors still crowned there?",
+    "options": [
+      "About nine centuries",
+      "About fifty years",
+      "Never, coronations moved at once"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the label title and abstract takeaway, and added two dated coronations (1436, 1872) to show how long Aksum kept this role, plus UNESCO's description of the kingdom's power. The two dates and the holiest-city claim rest on Wikipedia, the New World Encyclopedia and a second history site; my search limit ran out before I could check them in Britannica, so please verify before publishing.",
+  "evidence": [
+    {
+      "claim": "Aksum ruled a kingdom UNESCO calls the most powerful state between the Eastern Roman Empire and Persia",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/15/",
+      "quote": "the Kingdom of Aksum was the most powerful state between the Eastern Roman Empire and Persia"
+    },
+    {
+      "claim": "Zara Yaqob was crowned at Aksum in 1436",
+      "source": "Wikipedia, Axum (corroborated by Borders of Time, History of Aksum)",
+      "url": "https://en.wikipedia.org/wiki/Axomis",
+      "quote": "Zara Yaqob underwent his coronation there in 1436"
+    },
+    {
+      "claim": "Yohannes IV was crowned at Aksum in 1872",
+      "source": "Wikipedia, Axum (corroborated by Borders of Time, History of Aksum)",
+      "url": "https://en.wikipedia.org/wiki/Axomis",
+      "quote": "On 12 January 1872, Yohannes IV was crowned Emperor of Ethiopia in the city of Aksum."
+    },
+    {
+      "claim": "The crownings took place at the church of St Mary of Zion, and Aksum is regarded as the holiest city in Ethiopia",
+      "source": "New World Encyclopedia, Axum",
+      "url": "https://www.newworldencyclopedia.org/entry/axum",
+      "quote": "Axum is considered to be the holiest city in Ethiopia and is an important destination of pilgrimages."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 316,
+    "cacheWrite": 9049,
+    "cacheRead": 50876,
+    "output": 4352,
+    "searches": 2,
+    "usd": 0.1739
+  }
+}

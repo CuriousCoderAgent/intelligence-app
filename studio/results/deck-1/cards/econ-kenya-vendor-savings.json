@@ -1,0 +1,60 @@
+{
+  "id": "econ-kenya-vendor-savings",
+  "topic": "econ",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "A savings account helped market vendors invest in one Kenyan trial",
+    "body": "In a study published in 2013, researchers offered some rural Kenyan traders help opening a savings account. Women selling goods at markets used the accounts and invested more in their businesses than comparable women without the offer.",
+    "takeaway": "A place to keep earnings can matter for a small business even when no one supplies a loan.",
+    "source": "Dupas and Robinson, American Economic Journal: Applied Economics (2013)",
+    "visual": "a Kenyan market stall holder counting earnings beside baskets of vegetables"
+  },
+  "after": {
+    "title": "Kenyan market women saved in accounts that paid no interest and charged fees",
+    "body": "In a trial published in 2013, economists offered rural Kenyan traders free bank accounts that paid no interest and charged large withdrawal fees. Market women used them anyway, and after 4 to 6 months were investing 38 to 56 percent more a day in their businesses than women without the offer.",
+    "takeaway": "Male bicycle-taxi drivers offered the same accounts saved no more, so the gain was not universal.",
+    "source": "Dupas and Robinson, American Economic Journal: Applied Economics (2013); J-PAL",
+    "visual": "a Kenyan market woman behind a stall of tomatoes, sliding a small bundle of coins across a village bank counter, morning light falling from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the Kenyan trial, what did the savings accounts offered to market women pay in interest?",
+    "options": [
+      "Nothing, and they charged withdrawal fees",
+      "A high rate to attract savers",
+      "A bonus for every deposit"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title leads with the most surprising fact: the accounts paid no interest and charged fees, yet women still used them. The body now gives the size of the investment effect from the paper, and the takeaway adds that men in the same trial did not benefit.",
+  "evidence": [
+    {
+      "claim": "The accounts paid no interest and charged large withdrawal fees, yet market women used them",
+      "source": "Dupas and Robinson, Savings Constraints and Microenterprise Development (eScholarship, University of California)",
+      "url": "https://escholarship.org/uc/item/01x12117",
+      "quote": "Despite the fact that the savings accounts paid no interest and featured substantial withdrawal fees, take-up and usage was high among women."
+    },
+    {
+      "claim": "After 4 to 6 months market women were investing 38 to 56 percent more a day in their businesses",
+      "source": "Dupas and Robinson, American Economic Journal: Applied Economics (2013)",
+      "url": "http://www.isid.ac.in/~tridip/Teaching/DevelopmentMicroeconomics/Readings/Dupas&Robinson_AEJAppliedEconomics2013.pdf",
+      "quote": "equivalent to a 38-56 percent increase in average daily investment for market women after 4-6 months"
+    },
+    {
+      "claim": "Male bicycle-taxi drivers offered the same accounts saved no more",
+      "source": "J-PAL, Savings Accounts for Village Micro-Entrepreneurs in Kenya",
+      "url": "https://www.povertyactionlab.org/evaluation/savings-accounts-village-micro-entrepreneurs-kenya",
+      "quote": "Access to a bank account significantly increased savings among market women, but not among male bicycle-taxi drivers."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 7556,
+    "cacheRead": 60836,
+    "output": 3545,
+    "searches": 2,
+    "usd": 0.1543
+  }
+}

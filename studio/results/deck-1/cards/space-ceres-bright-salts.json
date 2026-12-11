@@ -1,0 +1,41 @@
+{
+  "id": "space-ceres-bright-salts",
+  "topic": "space",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Ceres has a crater with bright salt deposits",
+    "body": "In 2015 NASA's Dawn spacecraft saw bright patches inside Occator, a crater on the dwarf planet Ceres. Dawn's observations showed that sodium carbonate dominates the light-coloured deposits.",
+    "takeaway": "The reflected light can identify what looks like an anonymous bright patch from a distance.",
+    "source": "NASA Science, Dawn Reveals Recent Changes in Ceres' Surface",
+    "visual": "a dark crater on Ceres with bright deposits on its floor"
+  },
+  "after": {
+    "title": "The bright spots on the dwarf planet Ceres are made mostly of salt",
+    "body": "In 2015 NASA's Dawn spacecraft saw bright patches inside Occator, a crater on the dwarf planet Ceres. Dawn's observations showed that sodium carbonate dominates the light-coloured deposits.",
+    "takeaway": "Salt deposits like these usually form when salty water evaporates, a hint that water once reached the surface of this small world.",
+    "source": "NASA Science, Dawn Reveals Recent Changes in Ceres' Surface",
+    "visual": "A wide dark crater on a grey, pitted dwarf planet, its floor marked by glowing white salt patches, low sunlight from the left casting long shadows, black sky above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did NASA's Dawn spacecraft find mostly makes up the bright patches in Ceres' Occator crater?",
+    "options": [
+      "Sodium carbonate, a salt",
+      "Frozen water ice",
+      "Iron-rich metal"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states what the bright patches are made of, salt, which was in the body but hidden behind a label. The abstract takeaway now links the salt to water. Body and source are unchanged because web search was unavailable, so nothing new could be checked.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 933,
+    "cacheRead": 15602,
+    "output": 1985,
+    "searches": 0,
+    "usd": 0.0519
+  }
+}

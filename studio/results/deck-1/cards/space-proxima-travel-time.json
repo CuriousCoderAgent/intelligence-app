@@ -1,0 +1,54 @@
+{
+  "id": "space-proxima-travel-time",
+  "topic": "space",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The nearest star is 75,000 years away at spacecraft speed",
+    "body": "Proxima Centauri is 4.24 light-years from the Sun, about 40 trillion km. Voyager 1, the fastest object to have left the solar system, covers 17 km every second. At that speed the journey would take roughly 75,000 years.",
+    "takeaway": "Light makes the same trip in just over four years. The gaps between stars are the real barrier to interstellar travel.",
+    "source": "NASA Jet Propulsion Laboratory",
+    "visual": "a tiny spacecraft at the start of a long dotted path stretching across darkness toward one small red star"
+  },
+  "after": {
+    "title": "At Voyager 1's speed, the nearest star is 75,000 years away",
+    "body": "Proxima Centauri is 4.24 light-years from the Sun, about 40 trillion km. Voyager 1, the spacecraft heading out of the solar system fastest, covers about 17 km every second. At that speed the journey would take roughly 75,000 years.",
+    "takeaway": "Light makes the same trip in just over four years, so light moves about 18,000 times faster than our fastest outbound probe.",
+    "source": "NASA Jet Propulsion Laboratory; NASA Astronomy Picture of the Day, 2011",
+    "visual": "a tiny dish-shaped spacecraft at the left edge, lit from behind by a bright yellow Sun, with a long dotted path fading across black space to one faint red star far right"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "At Voyager 1's speed, roughly how long would it take to reach the nearest star?",
+    "options": [
+      "About 75,000 years",
+      "About 750 years",
+      "About 4 years"
+    ],
+    "answer": 0
+  },
+  "changes": "I changed 'the fastest object to have left the solar system' to 'the spacecraft heading out of the solar system fastest', because Voyager 1 is still leaving rather than gone, and 'object' could include natural visitors from other stars. I also named Voyager 1 in the title and replaced the abstract takeaway with a comparison worked out from the card's own numbers.",
+  "evidence": [
+    {
+      "claim": "Voyager 1 is the spacecraft heading out of the solar system fastest, at about 17 km every second",
+      "source": "NASA Astronomy Picture of the Day",
+      "url": "https://science.nasa.gov/image-article/apod-2011-may-6-farther-along/",
+      "quote": "Voyager 1 is moving the fastest, escaping the solar system at about 17 kilometers per second."
+    },
+    {
+      "claim": "Voyager 1 is still leaving the solar system, the fastest object doing so, at about 17 km per second",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/voyager-1-reaches-one-light-day-milestone/",
+      "quote": "(17 kilometers per second), it's also the fastest one currently leaving the solar system"
+    }
+  ],
+  "usage": {
+    "requests": 2,
+    "input": 4916,
+    "cacheWrite": 8114,
+    "cacheRead": 66354,
+    "output": 5313,
+    "searches": 2,
+    "usd": 0.213
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sci-wood-wide-web",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Trees are linked underground by fungi, but how much they share is debated",
+    "body": "A 1997 experiment showed that carbon passed between birch and fir trees through threads of fungus joining their roots. Popular accounts grew into forests where mother trees feed their young. A 2023 review found the evidence for those wider claims thin.",
+    "takeaway": "The fungal networks are real. The story of trees caring for each other ran ahead of the data.",
+    "source": "Simard et al., Nature (1997); Karst et al., Nature Ecology & Evolution (2023)",
+    "visual": "a cross-section of forest floor showing tree roots joined by fine glowing threads of fungus in dark soil"
+  },
+  "after": {
+    "title": "An author of the famous wood-wide web study now doubts its central claim",
+    "body": "In 1997 a Nature paper reported carbon moving between birch and fir trees, credited to fungal threads joining their roots: the wood-wide web. In 2023 one of its authors, Melanie Jones, co-wrote a review finding that even the claim that such networks are widespread in forests is insufficiently supported.",
+    "takeaway": "Jones says the 1997 team did not check whether fungi carried the carbon. Tales of mother trees feeding their young ran ahead of the data.",
+    "source": "Simard et al., Nature (1997); Karst, Jones and Hoeksema, Nature Ecology and Evolution (2023)",
+    "visual": "a cut-away of forest floor, a birch and a young fir side by side, the fungal threads between their roots drawn faint and broken, cool light from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to the card, who co-wrote the 2023 review doubting the wood-wide web?",
+    "options": [
+      "One of the 1997 study's own authors",
+      "The forestry company that funded the study",
+      "A team of physicists with no forest research"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body said the 1997 study showed carbon passing through fungi, and the takeaway said the networks are real. The 2023 review and one of the 1997 authors say neither was established, so I corrected both. The new title leads with that author, Melanie Jones, who co-wrote the 2023 critique.",
+  "evidence": [
+    {
+      "claim": "Melanie Jones was an author of the 1997 Nature paper",
+      "source": "FRAMES resource catalogue, citation of Simard et al. 1997",
+      "url": "https://www.frames.gov/catalog/5163",
+      "quote": "Simard, Suzanne W.; Perry, David A.; Jones, Melanie D.; Myrold, David D.; Durall, Daniel M.; Molina, Randy. 1997."
+    },
+    {
+      "claim": "Jones co-wrote the 2023 review",
+      "source": "Nature Ecology and Evolution",
+      "url": "https://www.nature.com/articles/s41559-023-01986-1",
+      "quote": "Karst, J., Jones, M.D. & Hoeksema, J.D."
+    },
+    {
+      "claim": "The review found that even the claim that such networks are widespread in forests is insufficiently supported",
+      "source": "Nature Ecology and Evolution",
+      "url": "https://www.nature.com/articles/s41559-023-01986-1",
+      "quote": "The claims that CMNs are widespread in forests and that resources are transferred through CMNs ... are insufficiently supported"
+    },
+    {
+      "claim": "The 1997 finding was called the wood-wide web",
+      "source": "Seattle Times (New York Times report)",
+      "url": "https://www.seattletimes.com/nation-world/are-trees-talking-underground-for-scientists-its-in-dispute/?amp=1",
+      "quote": "Nature, which splashed it on the cover and christened the discovery the wood-wide web"
+    },
+    {
+      "claim": "Jones says the 1997 team did not check whether fungi carried the carbon",
+      "source": "Weizmann USA, reproducing New York Times report",
+      "url": "https://weizmann-usa.org/news-media/in-the-news/are-trees-talking-underground-for-scientists-it-s-in-dispute/",
+      "quote": "Jones says, they did not examine whether fungi mediated the carbon flows."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 360,
+    "cacheWrite": 7404,
+    "cacheRead": 64853,
+    "output": 4651,
+    "searches": 3,
+    "usd": 0.1874
+  }
+}

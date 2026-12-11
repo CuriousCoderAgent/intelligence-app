@@ -1,0 +1,41 @@
+{
+  "id": "self-chess-memory-meaning",
+  "topic": "self",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Chess experts remember game positions better than scrambled ones",
+    "body": "In experiments, strong chess players recall more of a briefly shown position than weaker players. Their advantage is greater for positions from games than for randomly placed pieces, where familiar relationships are less common.",
+    "takeaway": "To remember a complex scene, learn the patterns that connect its parts.",
+    "source": "Gobet and Simon, Memory & Cognition (1996)",
+    "visual": "a chessboard with pieces placed in a recognisable midgame formation"
+  },
+  "after": {
+    "title": "A chess expert's memory edge shrinks when the pieces are scrambled",
+    "body": "In experiments, strong chess players recall more of a briefly shown position than weaker players. Their advantage is greater for positions from games than for randomly placed pieces, where familiar relationships are less common.",
+    "takeaway": "Much of what looks like a better memory is knowledge of how pieces usually stand together in real games.",
+    "source": "Gobet and Simon, Memory & Cognition (1996)",
+    "visual": "a single chessboard split down the middle, one half with pieces in tidy, mutually guarding clusters lit warmly, the other half with pieces scattered at odd angles in shadow, lamp light from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "When did strong chess players' memory advantage over weaker players get smaller?",
+    "options": [
+      "When the pieces were placed randomly",
+      "When the positions came from real games",
+      "When the players were tested in pairs"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title so it leads with the surprise the body already holds: the expert's memory edge shrinks when pieces are placed randomly. I replaced the advice-style takeaway with the point it implies, that the edge comes from knowing chess. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 308,
+    "cacheWrite": 4118,
+    "cacheRead": 35900,
+    "output": 2844,
+    "searches": 2,
+    "usd": 0.1131
+  }
+}

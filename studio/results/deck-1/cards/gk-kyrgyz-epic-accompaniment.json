@@ -1,0 +1,60 @@
+{
+  "id": "gk-kyrgyz-epic-accompaniment",
+  "topic": "gk",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Kyrgyz singers tell the Manas epic without a lute",
+    "body": "In the Kyrgyz oral tradition, the long Manas epic is narrated by a solo performer. Shorter epics may be presented with the komuz, a Kyrgyz lute with three strings.",
+    "takeaway": "Within one storytelling tradition, length and genre help determine what the audience hears alongside the words.",
+    "source": "UNESCO Intangible Cultural Heritage, Art of Akyns",
+    "visual": "a storyteller seated on a rug with an unused three-stringed komuz nearby"
+  },
+  "after": {
+    "title": "The Manas epic, 16 times the length of Homer's, is told with no instrument",
+    "body": "UNESCO calls the Kyrgyz Manas trilogy 16 times longer than Homer's Iliad and Odyssey, yet a teller narrates it alone. Most of the more than 40 shorter Kyrgyz epics are sung to the komuz, a three-stringed lute.",
+    "takeaway": "The longest recorded version, written down from the teller Sayakbay Karalaev (1894 to 1971), runs to 500,553 lines.",
+    "source": "UNESCO Intangible Cultural Heritage, Art of Akyns (2008); Silk Road Foundation",
+    "visual": "a lone storyteller on a felt rug inside a yurt, mid-recital with one hand raised, a three-stringed komuz lying untouched beside him, daylight falling through the roof opening"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How is the Kyrgyz Manas epic traditionally narrated?",
+    "options": [
+      "By a solo teller with no instrument",
+      "To the three-stringed komuz",
+      "By a choir with drums"
+    ],
+    "answer": 0
+  },
+  "changes": "The original body stated the solo-versus-komuz contrast without saying why it is remarkable. I added the epic's length from UNESCO's own page and the 500,553-line Karalaev version, so the title now carries the surprise. The core fact and the UNESCO source are kept.",
+  "evidence": [
+    {
+      "claim": "UNESCO calls the Manas trilogy 16 times longer than Homer's Iliad and Odyssey",
+      "source": "UNESCO Intangible Cultural Heritage, Art of Akyns, Kyrgyz epic tellers",
+      "url": "https://ich.unesco.org/en/RL/art-of-akyns-kyrgyz-epic-tellers-00065",
+      "quote": "noteworthy not only for its great length (sixteen times longer than Homer's Iliad and Odyssey)"
+    },
+    {
+      "claim": "More than 40 shorter Kyrgyz epics, usually sung to the komuz",
+      "source": "UNESCO Intangible Cultural Heritage, Art of Akyns, Kyrgyz epic tellers",
+      "url": "https://ich.unesco.org/en/RL/art-of-akyns-kyrgyz-epic-tellers-00065",
+      "quote": "The Kyrgyzs have also preserved over forty smaller epics."
+    },
+    {
+      "claim": "Longest recorded version, from Sayakbay Karalaev (1894 to 1971), runs to 500,553 lines",
+      "source": "Silk Road Foundation, The Kyrgyz Epic Manas",
+      "url": "http://www.silkroadfoundation.org/folklore/manas/manasintro.html",
+      "quote": "Its longest version, consisting of half a million (500553) poetic lines, was written down from one of the last master-manaschi"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 8145,
+    "cacheRead": 48482,
+    "output": 3894,
+    "searches": 3,
+    "usd": 0.1694
+  }
+}

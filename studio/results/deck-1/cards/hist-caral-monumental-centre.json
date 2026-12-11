@@ -1,0 +1,54 @@
+{
+  "id": "hist-caral-monumental-centre",
+  "topic": "hist",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Peru's Caral had six large pyramidal structures 5,000 years ago",
+    "body": "Caral was built on a dry terrace overlooking Peru's Supe valley. The site of roughly 626 hectares contains large stone and earth platforms and sunken circular courts.",
+    "takeaway": "Monumental public spaces give archaeologists clues to how an early city gathered its people.",
+    "source": "UNESCO World Heritage Centre, Sacred City of Caral-Supe (2009)",
+    "visual": "a broad stepped stone mound and round sunken court in a desert valley"
+  },
+  "after": {
+    "title": "The Americas' first known civilisation built pyramids 5,000 years ago",
+    "body": "Caral sits on a dry desert terrace above Peru's Supe valley. Across 626 hectares it holds six large pyramids of stone and earth, along with sunken circular courts. Radiocarbon dating places the city's development between 3000 and 1800 BC.",
+    "takeaway": "Caral was not alone: it was the most complex of the settlements this early civilisation built in the Supe valley.",
+    "source": "UNESCO World Heritage Centre, Sacred City of Caral-Supe (2009); PEACS radiocarbon dating",
+    "visual": "six stepped stone-and-earth pyramids rising from a pale desert terrace above a thin green river valley, a round sunken court in the foreground, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Caral in Peru belongs to the first known civilisation in the Americas. About how old are its pyramids?",
+    "options": [
+      "About 5,000 years old",
+      "About 1,000 years old",
+      "About 500 years old"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title and takeaway around UNESCO's statement that Caral's valley holds the earliest known civilisation in the Americas, and added the radiocarbon date range to the body. All the original facts are kept.",
+  "evidence": [
+    {
+      "claim": "Caral belongs to the earliest known civilisation in the Americas and is its most complex settlement in the Supe valley",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1269/",
+      "quote": "the earliest known manifestation of civilisation in the Americas, Caral is the most highly-developed and complex example of settlement"
+    },
+    {
+      "claim": "Radiocarbon dating places the city's development between 3000 and 1800 BC",
+      "source": "UNESCO World Heritage Centre, citing the Caral-Supe Special Archaeological Project (PEACS)",
+      "url": "https://whc.unesco.org/en/list/1269/",
+      "quote": "the development of the site can be located in time between the years 3000 to 1800 B.C."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 4595,
+    "cacheRead": 48010,
+    "output": 4030,
+    "searches": 2,
+    "usd": 0.1441
+  }
+}

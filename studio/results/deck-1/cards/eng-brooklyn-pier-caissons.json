@@ -1,0 +1,72 @@
+{
+  "id": "eng-brooklyn-pier-caissons",
+  "topic": "eng",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "The Brooklyn Bridge's piers were built over pressurised chambers",
+    "body": "Before the Brooklyn Bridge opened in 1883, workers excavated below the river in chambers called caissons. Compressed air kept water outside while the chamber and the pier above it sank as material was removed.",
+    "takeaway": "Building a pier may require making a temporary dry workplace below the waterline.",
+    "source": "American Society of Civil Engineers, Brooklyn Bridge",
+    "visual": "a cutaway view of a bridge pier under construction above a chamber in the riverbed"
+  },
+  "after": {
+    "title": "Building the Brooklyn Bridge's foundations gave many of its workers the bends",
+    "body": "Before the Brooklyn Bridge opened in 1883, men dug its foundations inside caissons: huge chambers under the river filled with compressed air to hold back the water. The Manhattan one sank to about 24 metres. Leaving the pressure too fast caused caisson disease, now called decompression sickness or the bends.",
+    "takeaway": "Chief engineer Washington Roebling was disabled by it in 1872, so his wife Emily relayed his instructions to the builders.",
+    "source": "Library of Congress, Today in History: June 12; ASCE, Washington Augustus Roebling",
+    "visual": "a cutaway of a riverbed showing a vast timber chamber lit by lamps, small workers digging inside, a stone bridge tower rising above it through dark green water"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What illness did workers in the Brooklyn Bridge's compressed-air caissons suffer?",
+    "options": [
+      "The bends",
+      "Malaria",
+      "Altitude sickness"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a label and the takeaway was abstract, so I researched the caissons and kept their central fact. The card now says what they cost: many workers got the bends, the chief engineer was disabled, and his wife carried on the work.",
+  "evidence": [
+    {
+      "claim": "The Manhattan caisson sank to about 24 metres (78.5 feet).",
+      "source": "Library of Congress",
+      "url": "https://www.loc.gov/item/today-in-history/june-12/",
+      "quote": "eventually sunk to a depth of 44.5 feet on the Brooklyn side and 78.5 feet on the Manhattan side"
+    },
+    {
+      "claim": "Leaving the pressure too fast caused caisson disease, now called decompression sickness or the bends.",
+      "source": "Library of Congress",
+      "url": "https://www.loc.gov/item/today-in-history/june-12/",
+      "quote": "a serious medical condition caused by moving too quickly out of a high-pressure atmosphere"
+    },
+    {
+      "claim": "Many workers got the bends.",
+      "source": "Museum of the City of New York",
+      "url": "https://blog.mcny.org/2012/09/11/the-curse-of-the-roeblings-the-construction-of-the-brooklyn-bridge/",
+      "quote": "over one hundred men contracted and were killed or severely debilitated by caisson disease"
+    },
+    {
+      "claim": "Chief engineer Washington Roebling was disabled by it in 1872.",
+      "source": "American Society of Civil Engineers",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/washington-augustus-roebling",
+      "quote": "One day in 1872, he was brought back to the surface unconscious"
+    },
+    {
+      "claim": "His wife Emily relayed his instructions to the builders.",
+      "source": "Library of Congress",
+      "url": "https://www.loc.gov/item/today-in-history/june-12/",
+      "quote": "carrying messages and instructions back and forth between the bed-ridden chief engineer and his staff"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 332,
+    "cacheWrite": 7272,
+    "cacheRead": 58663,
+    "output": 3725,
+    "searches": 1,
+    "usd": 0.1457
+  }
+}

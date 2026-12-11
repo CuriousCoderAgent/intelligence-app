@@ -1,0 +1,41 @@
+{
+  "id": "geo-atacama-desert",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The driest desert outside the poles lies beside an ocean",
+    "body": "Chile's Atacama Desert averages about 15 mm of rain a year, and the city of Arica less than 1 mm. A cold ocean current and the Andes block moist air from both sides. Some of its soil is so lifeless that NASA tests Mars instruments there.",
+    "takeaway": "Its dry, clear air also makes it home to many of the world's largest telescopes.",
+    "source": "NASA; European Southern Observatory",
+    "visual": "a cracked rust-coloured desert valley under an intensely starry sky, with white telescope domes on a distant ridge"
+  },
+  "after": {
+    "title": "The driest desert outside the poles lies beside an ocean",
+    "body": "Chile's Atacama Desert averages about 15 mm of rain a year, and the city of Arica less than 1 mm. A cold ocean current and the Andes block moist air from both sides. Some of its soil is so lifeless that NASA tests Mars instruments there.",
+    "takeaway": "Its dry, clear air also makes it home to many of the world's largest telescopes.",
+    "source": "NASA; European Southern Observatory",
+    "visual": "a bare rust-coloured desert cliff dropping straight into a cold blue-grey ocean, a low fog bank lying offshore, cloudless sky overhead, late sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What keeps moist air away from Chile's Atacama Desert?",
+    "options": [
+      "A cold ocean current and the Andes",
+      "Its distance from any ocean",
+      "Constant polar winds from Antarctica"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the text alone because the title has a real paradox and the body has numbers that check out. I only changed the visual so it shows the desert meeting the ocean, which is the card's surprise, not the telescopes from the takeaway.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 2854,
+    "cacheRead": 24968,
+    "output": 1969,
+    "searches": 2,
+    "usd": 0.085
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "sci-penicillin-cantaloupe",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The world's penicillin came from one mouldy melon",
+    "body": "Alexander Fleming noticed in 1928 that a mould killed bacteria, but his strain made too little to be useful. In 1943 a lab worker in Peoria, Illinois, brought in a rotting cantaloupe from a market. Its mould produced far more penicillin and became the ancestor of the industrial strains.",
+    "takeaway": "By June 1944 there was enough for every wounded Allied soldier in the Normandy landings.",
+    "source": "American Chemical Society, National Historic Chemical Landmarks",
+    "visual": "a cantaloupe melon with a patch of blue-green mould on a 1940s laboratory bench among glass flasks"
+  },
+  "after": {
+    "title": "Every industrial penicillin mould descends from one rotting melon",
+    "body": "Alexander Fleming noticed in 1928 that a mould killed bacteria, but his strain made too little to be useful. In 1943 a mouldy cantaloupe from a Peoria, Illinois, fruit market, by the usual account found by lab worker Mary Hunt, yielded a strain that made far more. All industrial strains descend from it.",
+    "takeaway": "Its descendants were bred further, starting with X-ray mutants, and beside them the original melon mould is now a weak producer.",
+    "source": "American Chemical Society landmark; Scientific American; ASM and PLOS ONE genome studies",
+    "visual": "a cut-open cantaloupe with a fuzzy blue-green mould patch at the centre of a 1940s lab bench, a row of glass flasks behind it growing the same mould, lit by a window at left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where did the mould that all industrial penicillin strains descend from come from?",
+    "options": [
+      "A cantaloupe from a Peoria market",
+      "A dish in Fleming's London lab",
+      "Soil from a wartime army camp"
+    ],
+    "answer": 0
+  },
+  "changes": "The title claimed all the world's penicillin came from the melon, but the sources show only that every industrial strain descends from it, so the title now says that. The body now says Mary Hunt is credited only 'by the usual account', because one review says a housewife brought the melon in. I replaced the D-Day takeaway because 'enough for every wounded soldier' came only from a newsletter and nothing linked those doses to the melon strain. The new takeaway uses the verified X-ray mutant line.",
+  "evidence": [
+    {
+      "claim": "In 1943 a mouldy cantaloupe from a Peoria, Illinois, fruit market yielded a strain that made far more penicillin",
+      "source": "Böhm et al., peer-reviewed paper in PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314624/",
+      "quote": "strain NRRL 1951 (= CBS 307.48), which was isolated in 1943 from a moldy cantaloupe in Peoria, IL"
+    },
+    {
+      "claim": "The melon came from a Peoria fruit market and gave the most productive strain",
+      "source": "American Chemical Society, International Historic Chemical Landmark",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "quote": "the most productive strain came from a moldy cantaloupe from a Peoria fruit market"
+    },
+    {
+      "claim": "By the usual account the melon was found by lab worker Mary Hunt",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/illinois-announces-official-state-microbe/",
+      "quote": "Mary Hunt found a moldy cantaloupe at a Peoria market and brought it to the lab for analysis"
+    },
+    {
+      "claim": "Other accounts differ about who brought the melon in, hence 'by the usual account'",
+      "source": "Peer-reviewed review in PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8954384/",
+      "quote": "NRRL 1951 was isolated from a cantaloupe \"contributed by a housewife\" in Peoria"
+    },
+    {
+      "claim": "All industrial strains descend from the melon mould",
+      "source": "Microbiology Resource Announcements, American Society for Microbiology",
+      "url": "https://mra.asm.org/content/2/4/e00577-14",
+      "quote": "All industrial strains are descendants of the wild-type strain P. chrysogenum NRRL 1951"
+    },
+    {
+      "claim": "Its descendants were bred further, starting with X-ray mutants",
+      "source": "American Chemical Society, International Historic Chemical Landmark",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "quote": "A more productive mutant of the so-called cantaloupe strain was produced with the use of X-rays at the Carnegie Institution."
+    },
+    {
+      "claim": "Beside its descendants the original melon mould is now a weak producer",
+      "source": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0096784",
+      "quote": "Compared to its improved progeny, NRRL 1951 is a relatively low penicillin producer"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 374,
+    "cacheWrite": 10455,
+    "cacheRead": 50756,
+    "output": 5511,
+    "searches": 3,
+    "usd": 0.2143
+  }
+}

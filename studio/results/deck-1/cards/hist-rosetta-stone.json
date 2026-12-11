@@ -1,0 +1,54 @@
+{
+  "id": "hist-rosetta-stone",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "One stone unlocked 3,000 years of Egyptian writing",
+    "body": "The Rosetta Stone, found by French soldiers in 1799, carries the same decree of 196 BCE in three scripts: hieroglyphs, everyday Egyptian script and ancient Greek. Scholars could read the Greek. Jean-François Champollion used it to decipher hieroglyphs in 1822.",
+    "takeaway": "Before 1822 nobody alive could read what the Egyptians had written about themselves.",
+    "source": "British Museum",
+    "visual": "a dark slab of stone densely carved in three bands of different ancient script, lit by a scholar's candle"
+  },
+  "after": {
+    "title": "One stone unlocked 3,000 years of Egyptian writing",
+    "body": "The Rosetta Stone, found by French soldiers in 1799, carries the same decree of 196 BCE in three scripts: hieroglyphs, everyday Egyptian script and ancient Greek. Scholars could read the Greek. Jean-François Champollion used it to decipher hieroglyphs in 1822.",
+    "takeaway": "The last known hieroglyphs were carved at the temple of Philae in 394 CE, more than 1,400 years before Champollion read them again.",
+    "source": "British Museum",
+    "visual": "a dark grey stone slab carved in three horizontal bands of fine abstract marks, a brass key set into the lowest band, warm lamplight falling from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What made it possible to decipher the hieroglyphs on the Rosetta Stone?",
+    "options": [
+      "The same decree was also written in Greek",
+      "A dictionary was found buried beside it",
+      "French soldiers could still read hieroglyphs"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the title, body and source. Replaced a takeaway that repeated the body and overstated things with a checked second fact: the last hieroglyphs date from 394 CE, so the script had been silent for more than 1,400 years. Reworked the visual so it shows the Greek band as the key without asking for lettering.",
+  "evidence": [
+    {
+      "claim": "The last known hieroglyphs were carved in 394 CE",
+      "source": "EPFL Graph Search, entry on the Graffito of Esmet-Akhom",
+      "url": "https://graphsearch.epfl.ch/en/concept/12083023",
+      "quote": "last known inscription written in Egyptian hieroglyphs, carved on 24 August AD 394"
+    },
+    {
+      "claim": "They were carved at the temple of Philae",
+      "source": "Wikipedia, Graffito of Esmet-Akhom",
+      "url": "https://en.wikipedia.org/wiki/Graffito_of_Esmet-Akhom",
+      "quote": "The inscription, carved in the temple of Philae in southern Egypt"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 347,
+    "cacheWrite": 5292,
+    "cacheRead": 34784,
+    "output": 3721,
+    "searches": 2,
+    "usd": 0.1362
+  }
+}

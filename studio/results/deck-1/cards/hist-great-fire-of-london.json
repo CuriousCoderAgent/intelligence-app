@@ -1,0 +1,41 @@
+{
+  "id": "hist-great-fire-of-london",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The Great Fire of London destroyed 13,200 houses and killed very few",
+    "body": "The fire began in a bakery on Pudding Lane on 2 September 1666 and burned for four days. It consumed most of the medieval city, including St Paul's Cathedral, and left around 70,000 people homeless. Fewer than ten deaths were recorded, though some surely went uncounted.",
+    "takeaway": "London was rebuilt in brick and stone with wider streets, and the first fire insurance companies soon followed.",
+    "source": "Museum of London",
+    "visual": "a seventeenth-century city of timber houses ablaze at night, people fleeing in boats across a dark river"
+  },
+  "after": {
+    "title": "The Great Fire of London burned 13,200 houses; under ten deaths were recorded",
+    "body": "The fire began in a bakery on Pudding Lane on 2 September 1666 and burned for four days. It consumed most of the medieval city, including St Paul's Cathedral, and left around 70,000 people homeless. Fewer than ten deaths were recorded, though some surely went uncounted.",
+    "takeaway": "London was rebuilt in brick and stone with wider streets, and the city's first fire insurance companies soon followed.",
+    "source": "Museum of London",
+    "visual": "a row of crowded wooden boats carrying families safely across a dark river, a seventeenth-century timber city and a burning cathedral tower behind them, orange firelight glowing from the far bank"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Roughly how many deaths were recorded in the Great Fire of London in 1666?",
+    "options": [
+      "Fewer than ten",
+      "About 7,000",
+      "About 70,000"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now says deaths were 'recorded', not that the fire 'killed very few', because the body says the real toll is uncertain. The takeaway now says 'the city's first' fire insurers, not 'the first', and the visual puts the people escaping in front of the blaze. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 345,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2179,
+    "searches": 0,
+    "usd": 0.0481
+  }
+}

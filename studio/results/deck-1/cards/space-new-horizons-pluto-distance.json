@@ -1,0 +1,66 @@
+{
+  "id": "space-new-horizons-pluto-distance",
+  "topic": "space",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "New Horizons passed about 12,500 km above Pluto",
+    "body": "On 14 July 2015, NASA's New Horizons spacecraft flew within about 12,500 km of Pluto. It gathered close-up observations during a flyby and continued beyond the dwarf planet into the Kuiper Belt.",
+    "takeaway": "A brief close pass can collect observations without needing the fuel required to stop and enter orbit.",
+    "source": "NASA Science, New Horizons",
+    "visual": "a small spacecraft passing above the bright heart-shaped region of Pluto"
+  },
+  "after": {
+    "title": "New Horizons saw Pluto in a single pass, then took 15 months to send it home",
+    "body": "On 14 July 2015, NASA's New Horizons flew within about 12,500 km of Pluto at about 14 km per second, recording as it went and flying on into the Kuiper Belt. Its radio link ran at only 1 to 2 kilobits per second, so the last flyby data reached Earth more than 15 months later.",
+    "takeaway": "Signals took about 4 hours 25 minutes to cross the gap, so the spacecraft ran the flyby on its own, with no live commands from Earth.",
+    "source": "NASA Science, New Horizons; New Atlas, July 2015; GeekWire, 2016; PetaPixel, 2025",
+    "visual": "a small spacecraft speeding past the pale heart-shaped plain of Pluto, a thin beam stretching back to a tiny distant Earth, sunlight from the far left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How long did New Horizons take to send all its Pluto flyby data home?",
+    "options": [
+      "More than 15 months",
+      "About 4 hours",
+      "About 2 weeks"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the 12,500 km flyby as the central fact. Added the speed, the 15-month data download and the signal delay. The title now leads with the download time, and the takeaway explains why the spacecraft had to fly itself instead of making the fuel point the card never supported. The evidence comes from news reports rather than NASA pages, so it is worth checking the figures against NASA before publishing.",
+  "evidence": [
+    {
+      "claim": "New Horizons flew past Pluto at about 14 km per second",
+      "source": "New Atlas",
+      "url": "https://newatlas.com/new-horizons-flyby-coverage/38363/",
+      "quote": "closest approach to Pluto at a distance of 12,500 km (7,750 mi) and a speed of 14 km/sec"
+    },
+    {
+      "claim": "Signals took about 4 hours 25 minutes to cross the gap, so the spacecraft ran the flyby on its own",
+      "source": "New Atlas",
+      "url": "https://newatlas.com/new-horizons-flyby-coverage/38363/",
+      "quote": "radio signals will take 4 hours and 25 min to reach the spacecraft. This means that New Horizons must carry out all of its operations autonomously"
+    },
+    {
+      "claim": "Its radio link ran at only 1 to 2 kilobits per second",
+      "source": "PetaPixel",
+      "url": "https://petapixel.com/2025/07/16/this-6-25-gigabyte-photo-of-pluto-took-15-months-to-send/",
+      "quote": "a transmission rate of just 1-2 kilobits per second"
+    },
+    {
+      "claim": "The last flyby data reached Earth more than 15 months later",
+      "source": "GeekWire",
+      "url": "https://www.geekwire.com/2016/new-horizons-probe-finishes-data-pluto/",
+      "quote": "More than 15 months after NASA's New Horizons spacecraft flew past Pluto, the last bit of data captured during the flyby has finally been transmitted back to Earth"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 7371,
+    "cacheRead": 51134,
+    "output": 4491,
+    "searches": 3,
+    "usd": 0.1784
+  }
+}

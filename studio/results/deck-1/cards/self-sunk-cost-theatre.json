@@ -1,0 +1,41 @@
+{
+  "id": "self-sunk-cost-theatre",
+  "topic": "self",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "People use something more when they paid more for it",
+    "body": "A university theatre sold season tickets at random at full price or at a discount. Everyone got the same seats to the same plays. Those who had paid full price came to more of the early performances than those who had paid less.",
+    "takeaway": "Money already spent cannot be recovered. Decide by what the next hour or rupee will bring, not by what is gone.",
+    "source": "Arkes & Blumer, Organizational Behavior and Human Decision Processes (1985)",
+    "visual": "a half-empty theatre at night with one figure sitting stiffly in the stalls, clutching a ticket"
+  },
+  "after": {
+    "title": "Theatregoers given a ticket discount skipped more of the early plays",
+    "body": "A university theatre sold season tickets at random at full price or at a discount. Everyone got the same seats to the same plays. Those who had paid full price came to more of the early performances than those who had paid less.",
+    "takeaway": "The money was spent either way, yet the price still decided how people used their evenings. Psychologists call this the sunk cost effect.",
+    "source": "Arkes & Blumer, Organizational Behavior and Human Decision Processes (1985)",
+    "visual": "two identical red theatre seats side by side under a warm spotlight from the stage, one filled by a figure gripping a whole ticket, the other empty with a ticket clipped short at the corner"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the university theatre study, which season ticket buyers came to more of the early plays?",
+    "options": [
+      "Those who paid full price",
+      "Those who got a discount",
+      "Both groups came equally often"
+    ],
+    "answer": 0
+  },
+  "changes": "Title rewritten so it reports this one experiment rather than claiming a general rule. The takeaway dropped its advice on how to spend money and now names the effect and points out what is odd about it. Body and source unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 3966,
+    "cacheRead": 36144,
+    "output": 3018,
+    "searches": 2,
+    "usd": 0.116
+  }
+}

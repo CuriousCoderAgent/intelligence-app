@@ -1,0 +1,66 @@
+{
+  "id": "econ-mexico-progresa-conditions",
+  "topic": "econ",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Mexico linked household cash transfers to school attendance",
+    "body": "In 1997 Mexico began Progresa, a programme that transferred money to low-income families. One condition on the payments was regular school attendance for children in the household.",
+    "takeaway": "The design addresses both the cost of staying in school and the income a family might give up to keep a child there.",
+    "source": "World Bank, World Development Report 2004",
+    "visual": "a school bag and a pair of small shoes by the door of a home in rural Mexico"
+  },
+  "after": {
+    "title": "Mexico paid poor mothers extra to keep their daughters in secondary school",
+    "body": "In 1997 Mexico began Progresa, which paid grants to mothers in poor rural families if their children in grades 3 to 9 attended 85 percent of school days. Grants rose with each grade and were slightly higher for girls in grades 7 to 9, who tended to drop out earlier.",
+    "takeaway": "The sums were large: a family with a ninth-grade daughter received the equivalent of 44 percent of a typical day labourer's wage.",
+    "source": "T. Paul Schultz, Yale Economic Growth Center (2001); IFPRI Research Report 139; World Bank WDR 2004",
+    "visual": "a teenage girl in a school uniform stepping out of an adobe home towards a distant schoolhouse, her mother in the doorway holding a small purse, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Mexico's Progresa programme, which pupils received slightly larger school grants in grades 7 to 9?",
+    "options": [
+      "Girls",
+      "Boys",
+      "Children living in cities"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only defined Progresa. I researched the programme's design and rewrote the body around three verified details: the grants went to mothers, they required 85 percent attendance, and girls in grades 7 to 9 got slightly more. The new takeaway gives the size of the grant as a share of a labourer's wage, which makes the old point about lost income concrete.",
+  "evidence": [
+    {
+      "claim": "Grants were paid to mothers in poor rural families for children in grades 3 to 9 attending 85 percent of school days",
+      "source": "T. Paul Schultz, School Subsidies for the Poor: Evaluating the Mexican Progresa Poverty Program, Yale Economic Growth Center discussion paper, 2001 (ERIC abstract)",
+      "url": "https://eric.ed.gov/?id=ED459046",
+      "quote": "provided educational grants to poor mothers of children enrolled in grades 3-9 and attending 85 percent of the school days"
+    },
+    {
+      "claim": "Grants rose with each grade and were higher for girls in grades 7 to 9",
+      "source": "T. Paul Schultz, Yale Economic Growth Center, 2001 (ERIC abstract)",
+      "url": "https://eric.ed.gov/?id=ED459046",
+      "quote": "Payments were increased at the higher grades, a premium was paid for girls enrolled in grades 7-9"
+    },
+    {
+      "claim": "The girls' grants were slightly higher because girls tended to drop out earlier",
+      "source": "IFPRI Research Report 139, PROGRESA and Its Impacts on the Welfare of Rural Households in Mexico",
+      "url": "https://ageconsearch.umn.edu/nanna/record/37891/files/rr139.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1",
+      "quote": "The educational grants are slightly higher at the secondary level for girls, given their propensity to drop out at earlier ages."
+    },
+    {
+      "claim": "A family with a ninth-grade daughter received the equivalent of 44 percent of a typical day labourer's wage",
+      "source": "T. Paul Schultz, Yale Economic Growth Center, 2001 (ERIC abstract)",
+      "url": "https://eric.ed.gov/?id=ED459046",
+      "quote": "a family with a ninth-grade daughter received an amount equal to 44 percent of a typical day-laborer's wage"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 302,
+    "cacheWrite": 5988,
+    "cacheRead": 56777,
+    "output": 3858,
+    "searches": 1,
+    "usd": 0.141
+  }
+}

@@ -107,6 +107,7 @@ Optional. A card without a picture shows generated line art.
 | `npm run list [-- topic]` | Shows what is already in the deck. |
 | `npm run qc` | Scans the deck for likely duplicates, misfiled cards and style slips. Writes `qc/report.md`. |
 | `npm run images` | Optimises pictures from `image-inbox/`. |
+| `node scripts/studio/run.mjs` | Sends the cards named in `studio/job.json` to the Claude API to be edited and illustrated. Costs money; see below. |
 | `npm run dev` | Runs the app locally. Content edits reload the page. |
 | `npm run build` | Check, type-check and production build. This is what the host runs. |
 | `npm run build:native` | Builds the web app into one file for the iOS and Android app (`mobile/web/bundle.json`). |
@@ -114,6 +115,15 @@ Optional. A card without a picture shows generated line art.
 ## Quality control
 
 A scheduled session checks the deck every night, following `qc/NIGHTLY.md`. It rules on likely duplicates, reads new cards closely, verifies their facts, corrects or retires what fails, and records what it did in `qc/LOG.md`. Run `npm run qc` yourself before submitting a batch: it will tell you if a new card looks like an existing one.
+
+## The card studio
+
+`scripts/studio/` sends cards to the Claude API: an editor pass that sharpens a card, and researches it on the web when its fact is thin, and an illustrator pass that draws its picture as SVG. `studio/job.json` names the cards, the steps and the most the run may spend. Pushing a change to that file starts the "Card studio" workflow, which uses the repository secret `ANTHROPIC_API_KEY`.
+
+- A run never touches `content/`. It hands over `studio-out/`: each card before and after, the editor's reasons, a web page and quote for every new fact, and the pictures.
+- Read the results before applying any of them with `node scripts/studio/apply.mjs`. Check every new fact against its evidence, and every title for literal truth: a sharper title is the easiest place for a false claim to slip in.
+- The two briefs are in `scripts/studio/prompts.mjs`. The rules for cards above apply to what the studio writes, and the briefs repeat them.
+- Drawings are model output: `scripts/studio/svg.mjs` strips everything that is not a shape, gradient or filter before rendering. Keep that step.
 
 ## How the app uses content
 

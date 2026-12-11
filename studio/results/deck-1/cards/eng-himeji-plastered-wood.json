@@ -1,0 +1,54 @@
+{
+  "id": "eng-himeji-plastered-wood",
+  "topic": "eng",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "A wooden Japanese castle wears an outer coat of white plaster",
+    "body": "Himeji Castle's surviving complex includes 83 buildings from the early 17th century. Its main buildings use wooden construction with white plastered earthen walls that give them a shared exterior.",
+    "takeaway": "The material that gives a building its appearance can differ from the one that carries its weight.",
+    "source": "UNESCO World Heritage Centre, Himeji-jo (1993)",
+    "visual": "layered roofs and white plaster walls of Himeji Castle at twilight"
+  },
+  "after": {
+    "title": "Himeji's wooden castle wears white plaster to resist fire",
+    "body": "Himeji Castle's surviving complex includes 83 buildings from the early 17th century. Their frames are wood, but the walls are coated in white lime-based plaster, which resists fire, the greatest threat to a timber fortress.",
+    "takeaway": "In 1945 air raids heavily damaged the city of Himeji, yet the castle survived with little damage.",
+    "source": "UNESCO World Heritage Centre, Himeji-jo (1993); Himeji Castle official site",
+    "visual": "A white-plastered wooden castle keep with layered curving roofs on a stone base, standing intact against a dark sky while an orange glow from a burning city rises behind it."
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why are the walls of Himeji Castle's wooden buildings coated in white lime plaster?",
+    "options": [
+      "It resists fire",
+      "It keeps out earthquakes",
+      "It hides steel beams"
+    ],
+    "answer": 0
+  },
+  "changes": "I explained why the castle is white: the lime plaster resists fire, which matters for a building made of wood. I also replaced the abstract takeaway with a verified fact: the castle survived the 1945 air raids that heavily damaged the city. The 83 buildings and the early 17th century date are unchanged.",
+  "evidence": [
+    {
+      "claim": "The walls are coated in white lime-based plaster, which resists fire.",
+      "source": "Himeji Castle official site, History",
+      "url": "https://www.himejicastle.jp/en/guide/history/",
+      "quote": "The lime-based white plaster on Himeji's walls is not only fire resistant"
+    },
+    {
+      "claim": "In 1945 air raids heavily damaged the city of Himeji, yet the castle survived with little damage.",
+      "source": "Himeji Castle official site, History",
+      "url": "https://www.himejicastle.jp/en/guide/history/",
+      "quote": "The city of Himeji was heavily damaged by air raids in 1945, but the castle survived with little damage."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 322,
+    "cacheWrite": 8563,
+    "cacheRead": 43169,
+    "output": 3219,
+    "searches": 1,
+    "usd": 0.1358
+  }
+}

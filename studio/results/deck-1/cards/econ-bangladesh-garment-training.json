@@ -1,0 +1,66 @@
+{
+  "id": "econ-bangladesh-garment-training",
+  "topic": "econ",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "A Korean factory trained 130 workers for a Bangladeshi exporter",
+    "body": "In 1979, 130 employees from Bangladesh's Desh Garments went to South Korea to train with Daewoo. Desh began production in 1980 and exported 43,000 shirts that year.",
+    "takeaway": "A factory needs know-how about making and selling its products as well as machines to make them.",
+    "source": "World Bank, Tales from the Development Frontier (2013)",
+    "visual": "rows of sewing machines in an early Bangladeshi garment workshop with a shirt under the nearest needle"
+  },
+  "after": {
+    "title": "Of 130 Bangladeshis trained by Daewoo in 1979, 115 left for new garment firms",
+    "body": "In 1979, 130 employees of Bangladesh's Desh Garments, none with any garment experience, trained at Daewoo's plant in Busan, South Korea. Desh began production in 1980. Later, 115 of the 130 left to set up their own export firms or join new local ones, carrying what they learnt across the industry.",
+    "takeaway": "Bangladesh is now the world's second-largest clothing exporter after China, with about 38 billion US dollars of garments sold abroad in 2024.",
+    "source": "World Bank (1990, 2013); WTO data for 2024 via Asia News Network",
+    "visual": "a single shirt pattern in the centre branching outward like a tree into many small garment workshops, each lit by its own window, warm morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many of the 130 Desh Garments workers trained in Korea later left for new garment firms?",
+    "options": [
+      "115",
+      "15",
+      "None"
+    ],
+    "answer": 0
+  },
+  "changes": "Built the card around the famous spillover: 115 of the 130 trainees left to set up or join other garment firms. The new takeaway gives Bangladesh's current rank among clothing exporters. Sources disagree on when the trainees left (from 1981 to the mid-1980s), so the card gives no date for it.",
+  "evidence": [
+    {
+      "claim": "115 of the 130 trainees left to set up their own firms or join new local garment firms",
+      "source": "IDE-JETRO, Chapter 6: The Garment Industry in Bangladesh (2011)",
+      "url": "https://www.ide.go.jp/library/Japanese/Publish/Reports/InterimReport/2011/pdf/410_ch6.pdf",
+      "quote": "Eventually 115 of Desh's 130 initial workers left to set up their own firms or to join newly set-up local garment firms"
+    },
+    {
+      "claim": "The leavers carried know-how across the industry",
+      "source": "Springer, Industrial Development and Transformation (case 3.3)",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-16-9748-7_3",
+      "quote": "proved a very powerful medium for transferring knowhow throughout the whole garment sector"
+    },
+    {
+      "claim": "The trainees had no garment experience; training was at Daewoo's Busan (Pusan) plant",
+      "source": "World Bank Discussion Paper 72, Export Catalysts in Low-Income Countries (1990)",
+      "url": "https://documents1.worldbank.org/curated/en/474231468740371757/pdf/multi-page.pdf",
+      "quote": "The 130 trainees had no previous experience with garment manufacturing."
+    },
+    {
+      "claim": "Bangladesh is the world's second-largest clothing exporter after China, with about 38 billion US dollars of garment exports in 2024",
+      "source": "Asia News Network, citing WTO data",
+      "url": "https://asianews.network/bangladesh-retains-second-largest-apparel-exporter-spot-in-2024/",
+      "quote": "world's second largest apparel exporter in 2024, behind only China ... exported garments worth $38.48 billion"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 10755,
+    "cacheRead": 68339,
+    "output": 4557,
+    "searches": 3,
+    "usd": 0.2036
+  }
+}

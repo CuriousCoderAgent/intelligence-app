@@ -1,0 +1,66 @@
+{
+  "id": "pol-lords-money-bill-month",
+  "topic": "pol",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "The House of Lords can delay certain money bills by only a month",
+    "body": "Under the UK's Parliament Act 1911, the Speaker can certify a bill as a money bill. If the House of Lords fails to pass it unamended within a month, it can generally proceed to royal assent without the Lords' agreement.",
+    "takeaway": "A two-chamber parliament can give the chambers different powers over public money.",
+    "source": "UK House of Commons Library, The Parliament Acts",
+    "visual": "a closed document folder on the red benches of a parliamentary chamber"
+  },
+  "after": {
+    "title": "Blocking a 1909 budget cost the House of Lords its veto over money bills",
+    "body": "In 1909 the House of Lords rejected the Finance Bill carrying Lloyd George's People's Budget. The Parliament Act 1911 followed: if the Speaker certifies a bill as a money bill and the Lords do not pass it unamended within a month, it can generally go for royal assent without them.",
+    "takeaway": "Most other Commons bills can be held up for about a year, and a bill to extend a Parliament beyond five years still needs the Lords' consent.",
+    "source": "UK House of Commons Library, The Parliament Acts; House of Lords Constitution Committee, 2005-06",
+    "visual": "a budget folder sliding past empty red leather benches towards a throne, a snapped gold padlock on the floor beside it, warm light from a tall gothic window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How long can the House of Lords delay a certified money bill?",
+    "options": [
+      "One month",
+      "One year",
+      "Five years"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the origin story, the 1909 rejection of the People's Budget, instead of a label. The body adds that verified history and keeps the one-month rule with its qualifiers. The abstract takeaway is replaced with the one-year delay for other bills and the five-year-Parliament exception.",
+  "evidence": [
+    {
+      "claim": "In 1909 the House of Lords rejected the Finance Bill carrying Lloyd George's People's Budget",
+      "source": "House of Lords Select Committee on the Constitution, Seventh Report 2005-06",
+      "url": "https://publications.parliament.uk/pa/ld200506/ldselect/ldconst/141/14104.htm",
+      "quote": "in 1909, in its greatest act of defiance, the Lords rejected the Finance Bill which embodied Lloyd George's \"People's Budget\""
+    },
+    {
+      "claim": "The Parliament Act 1911 followed, limiting the Lords to a one-month delay on money bills",
+      "source": "House of Lords Select Committee on the Constitution, Seventh Report 2005-06",
+      "url": "https://publications.parliament.uk/pa/ld200506/ldselect/ldconst/141/14104.htm",
+      "quote": "it is not passed by the Lords without amendment within one month after it is sent up, the bill shall ... be presented for Royal Assent"
+    },
+    {
+      "claim": "Most other Commons bills can be held up for about a year",
+      "source": "UK House of Commons Library, The Parliament Acts",
+      "url": "https://researchbriefings.parliament.uk/ResearchBriefing/Summary/SN00675",
+      "quote": "with at least one year between the first Commons second reading and the Commons third reading in the second session"
+    },
+    {
+      "claim": "A bill to extend a Parliament beyond five years still needs the Lords' consent",
+      "source": "UK House of Commons Library, The Parliament Acts",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/sn00675/",
+      "quote": "The only exception covers bills to extend the life of a Parliament beyond five years."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 318,
+    "cacheWrite": 7416,
+    "cacheRead": 48173,
+    "output": 3900,
+    "searches": 2,
+    "usd": 0.1556
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "hist-salt-march",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Gandhi walked about 390 km to pick up a handful of salt",
+    "body": "In March 1930 Mohandas Gandhi and 78 followers set out from Sabarmati Ashram. After 24 days they reached the sea at Dandi, where he gathered salt in defiance of a British law that taxed it and banned Indians from making their own. Over 60,000 people were jailed in the protests that followed.",
+    "takeaway": "Salt was chosen because everyone, rich or poor, needed it. A simple, universal symbol made the cause easy to join.",
+    "source": "Gandhi Heritage Portal; Encyclopaedia Britannica",
+    "visual": "a long line of marchers in white homespun walking a dusty coastal road toward the sea at dawn, seen from behind"
+  },
+  "after": {
+    "title": "Gandhi walked about 390 km to pick up a handful of salt",
+    "body": "In March 1930 Mohandas Gandhi and 78 followers set out from Sabarmati Ashram. After 24 days they reached the sea at Dandi, where he gathered salt in defiance of a British law that taxed it and banned Indians from making their own. Over 60,000 people were jailed in the protests that followed.",
+    "takeaway": "Salt was chosen because everyone, rich or poor, needed it. A simple, universal symbol made the cause easy to join.",
+    "source": "Gandhi Heritage Portal; Encyclopaedia Britannica",
+    "visual": "a cupped hand holding a small heap of white salt crystals above wet sand at the shoreline, a long line of marchers in white homespun winding back along the coast behind, low morning sun over the sea"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What did Gandhi pick up at Dandi after his 24-day march from Sabarmati Ashram?",
+    "options": [
+      "A handful of salt",
+      "A bale of homespun cotton",
+      "A jar of seawater"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card's text alone: it is concrete and accurate, and the distance, 78 marchers, 24 days and 60,000 arrests all check out against Britannica and other sources. Only the visual changed, so it now shows the handful of salt, which is the surprise, instead of just the march.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 383,
+    "cacheWrite": 3721,
+    "cacheRead": 34291,
+    "output": 2414,
+    "searches": 2,
+    "usd": 0.1021
+  }
+}

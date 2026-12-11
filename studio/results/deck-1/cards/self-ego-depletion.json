@@ -1,0 +1,60 @@
+{
+  "id": "self-ego-depletion",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The idea that willpower drains like a battery did not hold up",
+    "body": "A famous 1998 experiment suggested that resisting temptation uses up a limited store of willpower. In 2016, 23 laboratories repeated a standard version of the test with more than 2,000 people and found an effect close to zero.",
+    "takeaway": "Be wary of tidy stories about willpower as a fuel tank. Removing temptation from your surroundings is a safer bet.",
+    "source": "Hagger et al., Perspectives on Psychological Science (2016)",
+    "visual": "a glowing battery-shaped lantern on a table that turns out to be an ordinary glass jar with a candle inside"
+  },
+  "after": {
+    "title": "The idea that willpower drains like a battery did not hold up",
+    "body": "In a famous 1998 experiment, students who made themselves eat radishes beside fresh chocolate chip cookies gave up sooner on unsolvable puzzles. In 2016, 23 laboratories tested the idea with a standard reaction-time task and more than 2,000 people, and found an effect close to zero.",
+    "takeaway": "A second test in 2021, across 36 laboratories and more than 3,500 people, also found no evidence of willpower running down.",
+    "source": "Baumeister et al. (1998); Hagger et al. (2016); Vohs et al., Psychological Science (2021)",
+    "visual": "a fully charged, brightly glowing battery standing on a laboratory bench between a plate of fresh cookies and a small bowl of radishes, warm light from an oven on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "When 23 laboratories retested the willpower-as-battery idea in 2016, what did they find?",
+    "options": [
+      "An effect close to zero",
+      "Willpower ran out twice as fast",
+      "A strong effect, but only in students"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the advice-giving takeaway with a verified 2021 study of 36 labs that also found no effect. The body now describes the radish-and-cookie experiment and no longer suggests the 2016 labs repeated it exactly.",
+  "evidence": [
+    {
+      "claim": "In the 1998 experiment, participants ate radishes instead of fresh chocolate chip cookies, and how long they kept trying unsolvable puzzles was the measure.",
+      "source": "Baumeister, Bratslavsky, Muraven and Tice (1998), Journal of Personality and Social Psychology",
+      "url": "https://faculty.washington.edu/jdb/345/345%20Articles/Baumeister%20et%20al.%20(1998).pdf",
+      "quote": "wanting chocolate but eating radishes instead ... we measured frustration tolerance using the same task that we used in Experiment 1, namely persistence at unsolvable puzzles."
+    },
+    {
+      "claim": "In 2016, 23 laboratories with more than 2,000 people used a standard protocol measured by reaction time.",
+      "source": "Hagger et al. (2016), Perspectives on Psychological Science",
+      "url": "https://www.psychologicalscience.org/redesign/wp-content/uploads/2016/03/Sripada_Ego_RRR_Hagger_FINAL_MANUSCRIPT_Mar19_2016-002.pdf",
+      "quote": "Multiple laboratories (k = 23, total N = 2141) conducted replications of a standardized ego-depletion protocol ... reaction time variability (RTV)"
+    },
+    {
+      "claim": "A 2021 test across 36 laboratories and more than 3,500 people found no evidence of a depletion effect.",
+      "source": "Vohs et al. (2021), Psychological Science",
+      "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2026-01/vohs-et-al-2021-psci-ego-depletion.pdf",
+      "quote": "We conducted a preregistered multilaboratory project (k = 36; N = 3,531) ... preregistered analyses did not find evidence for a depletion effect."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 354,
+    "cacheWrite": 8373,
+    "cacheRead": 52712,
+    "output": 4758,
+    "searches": 3,
+    "usd": 0.1895
+  }
+}

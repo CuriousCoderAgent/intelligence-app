@@ -1,0 +1,41 @@
+{
+  "id": "tech-deep-blue-match",
+  "topic": "tech",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "Deep Blue lost its first match against Garry Kasparov",
+    "body": "IBM's chess computer lost a six-game series to reigning world champion Garry Kasparov in 1996. It returned for another six-game match in May 1997 and won the series, becoming the first computer to defeat a reigning champion in a match.",
+    "takeaway": "A single game and a full match tell different stories. Deep Blue had already won a game in the series it lost.",
+    "source": "IBM, Deep Blue",
+    "visual": "a chessboard midgame with a dark computer cabinet beyond it"
+  },
+  "after": {
+    "title": "The computer that beat Kasparov had lost to him the year before",
+    "body": "IBM's chess computer lost a six-game series to reigning world champion Garry Kasparov in 1996. It returned for another six-game match in May 1997 and won the series, becoming the first computer to defeat a reigning champion in a match.",
+    "takeaway": "Even the 1996 match it lost was not a whitewash: Deep Blue won one of the six games.",
+    "source": "IBM, Deep Blue",
+    "visual": "a toppled king lying on a chessboard in front of a tall dark computer cabinet, with a single spotlight shining down from above onto the board"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What happened the first time Deep Blue played a six-game match against Garry Kasparov, in 1996?",
+    "options": [
+      "It lost the series",
+      "It won the series",
+      "The match was abandoned"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title states the comeback instead of a plain label, and the takeaway drops its general opening line but keeps the original card's concrete fact that Deep Blue won a game even in the match it lost. The body and source are unchanged, and the visual now shows the result rather than just a game in progress.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 313,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1693,
+    "searches": 0,
+    "usd": 0.0382
+  }
+}

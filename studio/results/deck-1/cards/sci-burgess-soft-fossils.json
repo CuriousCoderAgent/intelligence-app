@@ -1,0 +1,66 @@
+{
+  "id": "sci-burgess-soft-fossils",
+  "topic": "sci",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "The Burgess Shale preserves parts that usually decay",
+    "body": "The Burgess Shale in the Canadian Rockies is known for fossils of soft-bodied marine animals. Impressions preserve details that a record made only of shells and bones would leave out.",
+    "takeaway": "What survives as a fossil can determine which creatures we even know existed.",
+    "source": "UNESCO World Heritage Centre, Canadian Rocky Mountain Parks",
+    "visual": "a soft-bodied marine fossil picked out by light on a dark shale slab"
+  },
+  "after": {
+    "title": "Some 500-million-year-old fossils in Canada still show guts and brains",
+    "body": "The Burgess Shale, high in Yoho National Park in the Canadian Rockies, holds fossils of soft-bodied sea animals more than 500 million years old, far older than the dinosaurs. Some still show eyes, guts and even brains, parts that usually rot away before they can fossilise.",
+    "takeaway": "Many of these animals are among the oldest known members of animal groups that are still alive today.",
+    "source": "Parks Canada; Royal Ontario Museum; UNESCO World Heritage Centre",
+    "visual": "a dark shale slab lit from the upper left, with a flattened prehistoric sea creature at its centre whose gut and tiny eyes glow faintly through the stone"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which soft body parts can still be seen in some Burgess Shale fossils?",
+    "options": [
+      "Eyes, guts and even brains",
+      "Only shells and teeth",
+      "Feathers and fur"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only said the site has soft-bodied fossils, so I rebuilt it around facts I checked with Parks Canada: the fossils are over 500 million years old and some preserve eyes, guts and brains. The title now states that surprise, and the takeaway adds a new fact from the Royal Ontario Museum instead of an abstraction.",
+  "evidence": [
+    {
+      "claim": "The fossils are more than 500 million years old, far older than the dinosaurs.",
+      "source": "Parks Canada, Burgess Shale fossil hikes, Yoho National Park",
+      "url": "https://parks.canada.ca/pn-np/bc/yoho/activ/burgess",
+      "quote": "Over 500 million years old, much older than dinosaurs."
+    },
+    {
+      "claim": "Some still show eyes, guts and even brains.",
+      "source": "Parks Canada, Burgess Shale fossil hikes, Yoho National Park",
+      "url": "https://parks.canada.ca/pn-np/bc/yoho/activ/burgess",
+      "quote": "Fossils show details of soft tissues, including eyes, guts, and even brains."
+    },
+    {
+      "claim": "The Burgess Shale is in Yoho National Park in the Canadian Rockies.",
+      "source": "Royal Ontario Museum, The Burgess Shale: Introduction",
+      "url": "https://burgess-shale.rom.on.ca/introduction/",
+      "quote": "High on a mountain ridge in Canada's spectacular Yoho National Park in British Columbia"
+    },
+    {
+      "claim": "Many of these animals are among the oldest known members of animal groups still alive today.",
+      "source": "Royal Ontario Museum, The Burgess Shale: Introduction",
+      "url": "https://burgess-shale.rom.on.ca/introduction/",
+      "quote": "These exceptional fossils include some of the oldest members of many animal groups still alive today."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 323,
+    "cacheWrite": 6355,
+    "cacheRead": 78266,
+    "output": 3573,
+    "searches": 1,
+    "usd": 0.1458
+  }
+}

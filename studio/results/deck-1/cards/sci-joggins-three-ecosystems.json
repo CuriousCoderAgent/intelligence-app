@@ -1,0 +1,66 @@
+{
+  "id": "sci-joggins-three-ecosystems",
+  "topic": "sci",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "One coast preserves a coal-age forest and its neighbours",
+    "body": "The Joggins cliffs in Nova Scotia contain fossils from about 318 to 303 million years ago. Layers preserve traces of an estuarine bay, a floodplain rainforest and a fire-prone plain with freshwater pools.",
+    "takeaway": "Fossils can show how habitats were arranged near each other, rather than merely which species lived at the time.",
+    "source": "UNESCO World Heritage Centre, Joggins Fossil Cliffs (2008)",
+    "visual": "a fossil tree trunk embedded upright in layered coastal cliffs"
+  },
+  "after": {
+    "title": "Coal-age trees still stand upright in the sea cliffs of Nova Scotia",
+    "body": "At Joggins, Nova Scotia, upright fossil trees are preserved at a series of levels in cliffs dating from about 318 to 303 million years ago. Around them lie traces of three neighbouring ecosystems: an estuarine bay, a floodplain rainforest and a fire-prone plain with freshwater pools.",
+    "takeaway": "Inside hollow fossil stumps there lay Hylonomus lyelli, a small animal long cited as the earliest known reptile.",
+    "source": "UNESCO World Heritage Centre, Joggins Fossil Cliffs (2008); IUGS Geoheritage",
+    "visual": "a petrified tree stump standing upright inside striped sandstone cliff layers, a tiny lizard-like skeleton curled in its hollow base, low sunlight from the sea side"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What is unusual about the fossil trees in the Joggins cliffs?",
+    "options": [
+      "They are still standing upright",
+      "They are made of pure coal",
+      "They are under the seabed"
+    ],
+    "answer": 0
+  },
+  "changes": "The title and takeaway were too abstract to stop on, so I added the site's two best verified facts: the fossil trees still stand upright where they grew, and stumps there held the animal long cited as the earliest reptile. I kept the three-ecosystem fact and dates, and hedged the reptile claim because its status is debated.",
+  "evidence": [
+    {
+      "claim": "Upright fossil trees are preserved at a series of levels in the Joggins cliffs",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1285/",
+      "quote": "Upright fossil trees are preserved at a series of levels in the cliffs"
+    },
+    {
+      "claim": "The cliffs preserve three ecosystems: estuarine bay, floodplain rainforest and fire-prone plain with freshwater pools",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/archives/multimedia/document-769",
+      "quote": "remains of three ecosystems: estuarine bay, floodplain rainforest and fire prone forested alluvial plain with freshwater pools"
+    },
+    {
+      "claim": "Hylonomus lyelli, long cited as the earliest known reptile, was found inside hollow fossil stumps at Joggins",
+      "source": "IUGS Geoheritage, Coal Age Joggins Fossil Cliffs",
+      "url": "https://iugs-geoheritage.org/geoheritage_sites/coal-age-joggins-fossil-cliffs/",
+      "quote": "standing fossil trees ... in which are found fossils of the world's earliest reptiles. These fossils include ... Hylonomus lyelli"
+    },
+    {
+      "claim": "Hylonomus was found in a hollowed tree stump",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/oldest-reptile-fossil-returns-to-n-s-1.1062189",
+      "quote": "was discovered in a petrified tree stump near Joggins"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 351,
+    "cacheWrite": 8843,
+    "cacheRead": 63797,
+    "output": 4154,
+    "searches": 2,
+    "usd": 0.1742
+  }
+}

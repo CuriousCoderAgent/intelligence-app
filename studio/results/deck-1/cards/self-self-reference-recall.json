@@ -1,0 +1,72 @@
+{
+  "id": "self-self-reference-recall",
+  "topic": "self",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Relating an item to yourself can help you remember it",
+    "body": "A 1997 review found that people remembered items better after judging how the items related to themselves. In many of the experiments, people thought about whether a word described them or simply processed its meaning.",
+    "takeaway": "For a new idea, think of a situation in your own life that would illustrate it.",
+    "source": "Symons and Johnson, Psychological Bulletin (1997)",
+    "visual": "a person reviewing a small stack of photographs at a writing desk"
+  },
+  "after": {
+    "title": "Asking whether a word describes you makes it easier to remember",
+    "body": "A 1997 review pooling 129 published studies found that people recalled words better after judging whether each word described them than after thinking about its meaning or about another person. Psychologists call this the self-reference effect.",
+    "takeaway": "The edge is much smaller when that other person is someone close, such as a parent, rather than someone familiar but not close.",
+    "source": "Symons and Johnson, Psychological Bulletin (1997)",
+    "visual": "a blank word card held up to a round hand mirror on a desk, the reflected card glowing brighter than the real one, warm lamp light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 1997 review, which way of thinking about a word made people remember it best?",
+    "options": [
+      "Judging whether it described them",
+      "Thinking about its meaning",
+      "Judging whether it described another person"
+    ],
+    "answer": 0
+  },
+  "changes": "Sharpened the title into the concrete finding, and rebuilt the body around the size of the review (129 studies) and both comparisons it made (meaning and another person). Replaced the study-tip takeaway with a verified detail from the same review: the advantage shrinks sharply when the comparison person is someone close.",
+  "evidence": [
+    {
+      "claim": "The 1997 review pooled 129 published studies.",
+      "source": "PLOS ONE, An online paradigm for exploring the self-reference effect",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0176611",
+      "quote": "Symons and Johnson (1997) conducted a large-scale meta-analysis of 129 published studies using the self-reference paradigm"
+    },
+    {
+      "claim": "Self-judging beat both thinking about meaning and thinking about another person.",
+      "source": "Symons and Johnson, Psychological Bulletin 1997, abstract (UConn Digital Commons)",
+      "url": "https://digitalcommons.lib.uconn.edu/cgi/viewcontent.cgi?article=1008&context=chip_docs",
+      "quote": "self-referent encoding strategies yielding superior memory relative to both semantic and other-referent encoding strategies"
+    },
+    {
+      "claim": "Psychologists call this the self-reference effect.",
+      "source": "Symons and Johnson, Psychological Bulletin 1997, abstract (UConn Digital Commons)",
+      "url": "https://digitalcommons.lib.uconn.edu/cgi/viewcontent.cgi?article=1008&context=chip_docs",
+      "quote": "A meta-analysis confirms the expected self-reference effect (SRE) in memory"
+    },
+    {
+      "claim": "The edge is much smaller when the other person is someone close rather than someone familiar but not close.",
+      "source": "Social Cognitive and Affective Neuroscience, Medial prefrontal activity differentiates self from close others (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2555408/",
+      "quote": "the effect size was much smaller than when a familiar, but non-close, other was used for the comparison"
+    },
+    {
+      "claim": "A parent is an example of a close other in these studies.",
+      "source": "Houghton University, Self-Schematicity and the Self-Reference Effect",
+      "url": "https://dspace.houghton.edu/server/api/core/bitstreams/dd530c74-cdc5-4178-bd55-628e4bd0a509/content",
+      "quote": "Intimate OR (Mother), this is a common finding (Symons & Johnson, 1997)."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 295,
+    "cacheWrite": 8104,
+    "cacheRead": 39396,
+    "output": 3376,
+    "searches": 2,
+    "usd": 0.145
+  }
+}

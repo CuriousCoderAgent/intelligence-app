@@ -1,0 +1,38 @@
+{
+  "id": "tech-first-barcode-scan",
+  "topic": "tech",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The first barcode ever scanned was on a pack of chewing gum",
+    "body": "On 26 June 1974, at a supermarket in Troy, Ohio, a cashier scanned a ten-pack of Wrigley's Juicy Fruit gum for 67 cents. The inventor, Norman Woodland, had first drawn the idea in beach sand in 1949, stretching the dots and dashes of Morse code into lines.",
+    "takeaway": "It took 25 years, and cheap lasers and computers, for the idea to become practical.",
+    "source": "Smithsonian National Museum of American History; GS1",
+    "visual": "a 1970s supermarket checkout with a red scanner beam crossing a small pack of gum on the counter"
+  },
+  "after": {
+    "title": "The first barcode scanned at a shop checkout was on a pack of chewing gum",
+    "body": "On 26 June 1974, at a supermarket in Troy, Ohio, a cashier scanned a ten-pack of Wrigley's Juicy Fruit gum for 67 cents. The inventor, Norman Woodland, had first drawn the idea in beach sand in 1949, stretching the dots and dashes of Morse code into lines.",
+    "takeaway": "It took 25 years, and cheap lasers and computers, for the idea to become practical.",
+    "source": "Smithsonian National Museum of American History; GS1",
+    "visual": "A small plain yellow pack of chewing gum in the centre of a 1970s supermarket checkout counter, a thin red laser beam rising from a glass scanner window across its black stripes, warm light from overhead"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "changes": "The old title said this was the first barcode ever scanned, which is false: KarTrak barcodes were being scanned on railway cars from the 1960s. The gum was the first UPC barcode scanned at a shop checkout, so the title now says that. Body, takeaway and source are unchanged, and the visual now shows the tiny pack under the first checkout laser, with no brand logo.",
+  "evidence": [],
+  "drawing": {
+    "characters": 7027,
+    "shapes": 95,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 7977,
+    "cacheWrite": 8273,
+    "cacheRead": 42090,
+    "output": 14408,
+    "searches": 4,
+    "usd": 0.4183
+  }
+}

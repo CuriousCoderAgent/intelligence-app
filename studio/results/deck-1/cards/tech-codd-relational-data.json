@@ -1,0 +1,72 @@
+{
+  "id": "tech-codd-relational-data",
+  "topic": "tech",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "A proposal in 1970 freed database users from the storage layout",
+    "body": "Edgar F. Codd proposed the relational model at IBM in 1970. It represents data through relations, commonly shown as tables. A user can ask for rows meeting a condition without knowing where those records sit on a disk.",
+    "takeaway": "A database can change how it stores information while leaving the same questions available to users.",
+    "source": "Edgar F. Codd, A Relational Model of Data for Large Shared Data Banks (1970)",
+    "visual": "two grids of wooden tiles connected by matching coloured pieces"
+  },
+  "after": {
+    "title": "IBM published the relational database idea, and Oracle sold it before IBM did",
+    "body": "In 1970 IBM researcher Edgar F. Codd proposed keeping data in tables, so users could ask for records meeting a condition without knowing where they sit on disk. IBM built a prototype, but a small firm later renamed Oracle released a commercial relational database, Oracle Version 2, in 1979, before IBM's own DB2.",
+    "takeaway": "Codd's idea still earned him the Turing Award from the Association for Computing Machinery in 1981.",
+    "source": "E. F. Codd (1970); IBM, The relational database; Oracle, 50 years of the relational database",
+    "visual": "A large blue mainframe cabinet in shadow on the left, a small bright workshop on the right shipping a crate of glowing table grids, lit from the workshop window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Whose product based on Codd's relational model reached customers before IBM's DB2?",
+    "options": [
+      "Oracle",
+      "Microsoft",
+      "Apple"
+    ],
+    "answer": 0
+  },
+  "changes": "The original body only explained what a relational database is. I kept Codd's 1970 idea and added that Oracle sold a product based on it in 1979, before IBM's DB2, plus his 1981 Turing Award. The card does not repeat Oracle's disputed claim to be the very first.",
+  "evidence": [
+    {
+      "claim": "IBM tested the idea first, and DB2 was among the IBM products that followed",
+      "source": "IBM",
+      "url": "https://www.ibm.com/history/relational-database",
+      "quote": "The successful effort led to a host of IBM products, including the IBM DB2 database management system."
+    },
+    {
+      "claim": "Oracle released Oracle Version 2, a commercial relational database, in 1979",
+      "source": "Oracle",
+      "url": "https://www.oracle.com/database/50-years-relational-database/",
+      "quote": "Oracle's introduction of the industry's first commercial relational database management system (DBMS), Oracle Version 2, in 1979"
+    },
+    {
+      "claim": "The firm was later renamed Oracle",
+      "source": "IBM",
+      "url": "https://www.ibm.com/history/relational-database",
+      "quote": "Larry Ellison's company Relational Software, later renamed Oracle"
+    },
+    {
+      "claim": "Oracle's product was on sale before IBM's DB2",
+      "source": "DataGeek blog",
+      "url": "https://datageek.blog/2012/02/02/the-early-history-of-databases-and-db2/",
+      "quote": "Oracle was \"commercially available\" as a relational database before DB2 in June of 1979"
+    },
+    {
+      "claim": "Codd received the Turing Award from the ACM in 1981",
+      "source": "IBM",
+      "url": "https://www.ibm.com/history/relational-database",
+      "quote": "received the Turing Award from the Association of Computing Machinery in 1981"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 5752,
+    "cacheRead": 54734,
+    "output": 4015,
+    "searches": 1,
+    "usd": 0.1423
+  }
+}

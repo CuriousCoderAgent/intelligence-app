@@ -1,0 +1,41 @@
+{
+  "id": "eng-rani-ki-vav",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A stepwell in Gujarat is built like a temple turned upside down",
+    "body": "Rani ki Vav at Patan was built in the 11th century in memory of a king. Seven levels of stairs descend 27 metres towards the water, past more than 500 major sculptures. It lay buried in river silt for centuries, which preserved the carving.",
+    "takeaway": "Stepwells stored monsoon water for the dry months and gave people a cool place to gather. This one is on the 100 rupee note.",
+    "source": "UNESCO World Heritage Centre; Archaeological Survey of India",
+    "visual": "a deep stone stepwell with tiers of richly carved pillars and stairs descending into shade, sunlight falling from above"
+  },
+  "after": {
+    "title": "A stepwell in Gujarat is built like a temple turned upside down",
+    "body": "Rani ki Vav at Patan was built in the 11th century in memory of a king. Seven levels of stairs descend 27 metres towards the water, past more than 500 major sculptures. It lay buried in river silt for centuries, which preserved the carving.",
+    "takeaway": "Stepwells stored monsoon water for the dry months and gave people a cool place to gather. This one is on the 100 rupee note.",
+    "source": "UNESCO World Heritage Centre; Archaeological Survey of India",
+    "visual": "a carved stone stepwell seen from its rim, tiers of pillared temple pavilions stacked downward into the earth like a sunken temple, ending at a small square of dark water, sunlight slanting in from above"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Rani ki Vav, the stepwell at Patan in Gujarat, is designed to resemble what?",
+    "options": [
+      "A temple turned upside down",
+      "A royal palace",
+      "A ship's hull"
+    ],
+    "answer": 0
+  },
+  "changes": "Every fact checks out against UNESCO-based, district government and Reserve Bank of India statements, and the title already states the surprise, so the text is unchanged. I rewrote only the visual so the picture shows the upside-down temple, not just a generic stepwell.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 371,
+    "cacheWrite": 4770,
+    "cacheRead": 34975,
+    "output": 2484,
+    "searches": 3,
+    "usd": 0.119
+  }
+}

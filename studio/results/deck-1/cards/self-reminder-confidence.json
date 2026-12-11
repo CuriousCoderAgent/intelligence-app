@@ -1,0 +1,66 @@
+{
+  "id": "self-reminder-confidence",
+  "topic": "self",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "People's confidence can change when they set reminders",
+    "body": "In a 2015 experiment, participants could move objects on a screen to remind themselves of later actions. The less confident they were about remembering, the more they used reminders, even after the researchers accounted for memory ability.",
+    "takeaway": "When a missed task would matter, set a reminder based on the consequence as well as how sure you feel.",
+    "source": "Sam Gilbert, Consciousness and Cognition (2015)",
+    "visual": "a person placing a small object beside a front door as a reminder"
+  },
+  "after": {
+    "title": "People who doubt their memory set more reminders, however good it really is",
+    "body": "In a 2015 experiment, participants could drag objects on a screen to remind themselves of later actions, and the reminders improved their performance. The less confident they felt about remembering, the more reminders they set, even after accounting for their actual memory ability.",
+    "takeaway": "Even doubt about an unrelated task counted: people less sure of their judgements in a perception test also set more reminders.",
+    "source": "Sam Gilbert, UCL, Consciousness and Cognition (2015)",
+    "visual": "A person tying bright string reminders around every finger while a glowing, perfectly intact brain shape floats above their head, lit warmly by a desk lamp from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2015 reminder experiment, which people set more reminders, even after accounting for actual memory?",
+    "options": [
+      "Those less confident about remembering",
+      "Those with the best memory scores",
+      "Those most sure of their perception"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title got the finding backwards and the takeaway gave advice the study does not support. I rewrote the title around the real finding, added to the body that reminders improved performance, and replaced the takeaway with the paper's verified second finding about perception confidence.",
+  "evidence": [
+    {
+      "claim": "The reminders improved their performance.",
+      "source": "UCL Discovery record of Gilbert (2015), Consciousness and Cognition 33, 245-260",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1460526/",
+      "quote": "Use of reminders improved performance, explaining significant variance in intention fulfilment even after controlling for unaided ability."
+    },
+    {
+      "claim": "People less sure of their judgements in a perception test also set more reminders.",
+      "source": "UCL Discovery record of Gilbert (2015), Consciousness and Cognition 33, 245-260",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1460526/",
+      "quote": "Participants with lower confidence in their perceptual judgments set more reminders in the delayed-intention task, even though confidence was unrelated to objective accuracy."
+    },
+    {
+      "claim": "Doubters set more reminders however good their memory really is.",
+      "source": "Excessive use of reminders, Consciousness and Cognition (ScienceDirect), summarising Gilbert 2015",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1053810020300179",
+      "quote": "Participants who had lower confidence in their memory abilities were more likely to set reminders, regardless of their objective memory ability."
+    },
+    {
+      "claim": "Source line: Sam Gilbert, UCL.",
+      "source": "UCL Discovery (University College London repository)",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1460526/",
+      "quote": "Gilbert, SJ; (2015) Strategic use of reminders"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 311,
+    "cacheWrite": 6632,
+    "cacheRead": 47845,
+    "output": 4095,
+    "searches": 2,
+    "usd": 0.1554
+  }
+}

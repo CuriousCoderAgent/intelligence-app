@@ -1,0 +1,54 @@
+{
+  "id": "soc-half-world-23-languages",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Half of humanity speaks just 23 languages",
+    "body": "There are more than 7,000 living languages. Only 23 of them are the mother tongues of over half the world's people. At the other end, thousands of languages have fewer than 1,000 speakers each.",
+    "takeaway": "Several of the 23 are Indian, among them Hindi, Bengali, Marathi, Telugu and Tamil.",
+    "source": "Ethnologue: Languages of the World (2024)",
+    "visual": "a huge crowd seen from above in which a few broad bands of colour dominate and many tiny patches of other colours dot the edges"
+  },
+  "after": {
+    "title": "Half of humanity speaks just 23 languages",
+    "body": "There are more than 7,000 living languages. Only 23 of them are the mother tongues of over half the world's people. At the other end, 1,431 languages have fewer than 1,000 first-language speakers, and 110 have fewer than 10.",
+    "takeaway": "Several of the 23 are Indian, among them Hindi, Bengali, Marathi, Telugu and Tamil.",
+    "source": "Ethnologue: Languages of the World (2024)",
+    "visual": "a vast crowd seen from directly above in soft morning light, filled by a few broad rivers of colour, with hundreds of tiny single-coloured specks scattered around the edges"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many languages are the mother tongues of over half the world's people?",
+    "options": [
+      "23",
+      "230",
+      "2,300"
+    ],
+    "answer": 0
+  },
+  "changes": "The body said 'thousands' of languages have fewer than 1,000 speakers, but Ethnologue counts 1,431. I replaced it with the exact figure and added Ethnologue's count of 110 languages with fewer than 10 speakers. The title, takeaway and source are unchanged.",
+  "evidence": [
+    {
+      "claim": "1,431 languages have fewer than 1,000 first-language speakers",
+      "source": "Ethnologue (SIL International), FAQ",
+      "url": "https://www.ethnologue.com/faq/languages-less-than-speakers/",
+      "quote": "There are 1,431 languages with fewer than 1,000 first-language speakers."
+    },
+    {
+      "claim": "110 languages have fewer than 10 speakers",
+      "source": "Ethnologue (SIL International), FAQ",
+      "url": "https://www.ethnologue.com/faq/languages-less-than-speakers/",
+      "quote": "There are 463 with fewer than 100 speakers, and 110 with fewer than 10 speakers."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 7780,
+    "cacheRead": 39610,
+    "output": 2813,
+    "searches": 2,
+    "usd": 0.1323
+  }
+}

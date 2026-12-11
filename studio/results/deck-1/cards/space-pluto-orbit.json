@@ -1,0 +1,41 @@
+{
+  "id": "space-pluto-orbit",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Pluto has not completed one orbit since it was discovered",
+    "body": "Clyde Tombaugh found Pluto in February 1930. It takes 248 Earth years to circle the Sun, so its first full lap since discovery will end in 2178. At 2,377 km across it is smaller than our Moon.",
+    "takeaway": "In 2006 it was reclassified as a dwarf planet, because it shares its region of space with many similar icy bodies.",
+    "source": "NASA New Horizons mission; International Astronomical Union",
+    "visual": "a small pale world with a heart-shaped plain of ice on its surface, the distant Sun no more than a bright star"
+  },
+  "after": {
+    "title": "Pluto has not completed one orbit since it was discovered",
+    "body": "Clyde Tombaugh found Pluto in February 1930. It takes 248 Earth years to circle the Sun, so its first full lap since discovery will end in 2178. At 2,377 km across it is smaller than our Moon.",
+    "takeaway": "It counted as a planet for only 76 years, under a third of one Pluto year, before being reclassified as a dwarf planet in 2006.",
+    "source": "NASA New Horizons mission; International Astronomical Union",
+    "visual": "a small pale world with a heart-shaped plain of ice, a long faint dotted oval path trailing behind it and curving off into the dark, lit from one side by a distant Sun no bigger than a bright star"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In what year will Pluto complete its first full orbit since it was discovered?",
+    "options": [
+      "2178",
+      "2030",
+      "2306"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title, body and source as they were. I rewrote the takeaway to link Pluto's dwarf planet reclassification to the card's orbit idea, using dates already on the card: 76 years as a planet is under a third of one orbit. I also changed the visual to show the long, unfinished orbit.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1701,
+    "searches": 0,
+    "usd": 0.0385
+  }
+}

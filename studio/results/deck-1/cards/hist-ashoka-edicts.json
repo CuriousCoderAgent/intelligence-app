@@ -1,0 +1,41 @@
+{
+  "id": "hist-ashoka-edicts",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "An emperor's regret is carved on rocks across the subcontinent",
+    "body": "After conquering Kalinga around 261 BCE, the Mauryan emperor Ashoka had messages cut into rocks and pillars from Afghanistan to Karnataka. One records his remorse at the deaths the war caused. Nobody could read them until James Prinsep deciphered the Brahmi script in 1837.",
+    "takeaway": "The four-lion capital of his pillar at Sarnath is now the national emblem of India.",
+    "source": "Romila Thapar, Asoka and the Decline of the Mauryas (1961)",
+    "visual": "a tall polished sandstone pillar topped with four lions standing in a quiet grove, ancient script carved around its shaft"
+  },
+  "after": {
+    "title": "An emperor's regret is carved on rocks across the subcontinent",
+    "body": "After conquering Kalinga around 261 BCE, the Mauryan emperor Ashoka had messages cut into rocks and pillars from Afghanistan to Karnataka. One records his remorse at the deaths the war caused. Nobody could read them until James Prinsep deciphered the Brahmi script in 1837.",
+    "takeaway": "The four-lion capital of his pillar at Sarnath is now the national emblem of India.",
+    "source": "Romila Thapar, Asoka and the Decline of the Mauryas (1961)",
+    "visual": "a lone weathered granite boulder on a dry scrub hillside, its face covered in rows of worn chiselled grooves, a broken spear and dented shield lying at its foot, low evening sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What does one of Ashoka's rock inscriptions record about his war on Kalinga?",
+    "options": [
+      "His remorse at the deaths it caused",
+      "A boast about the size of his army",
+      "A list of new taxes on Kalinga"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title, body, takeaway and source unchanged because they are accurate, specific and already strong. I changed only the visual. The old one asked for carved script, which counts as text, and it showed the lion pillar instead of the card's real surprise, an emperor's regret after his war.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 373,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2109,
+    "searches": 0,
+    "usd": 0.0468
+  }
+}

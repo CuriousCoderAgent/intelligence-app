@@ -1,0 +1,41 @@
+{
+  "id": "hist-black-death-wages",
+  "topic": "hist",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "After the Black Death, workers' wages rose",
+    "body": "The plague of 1347 to 1351 killed an estimated third to half of Europe's people. With so few labourers left, survivors could demand more. In England real wages roughly doubled over the following century, despite laws that tried to hold pay down.",
+    "takeaway": "Scarcity shifts bargaining power. Some historians link the labour shortage to the decline of serfdom in western Europe.",
+    "source": "Gregory Clark, Economic History Review (2007)",
+    "visual": "a few medieval farm workers harvesting a wide golden field with many abandoned cottages in the background"
+  },
+  "after": {
+    "title": "English wages bought about twice as much a century after the Black Death",
+    "body": "The plague of 1347 to 1351 killed an estimated third to half of Europe's people. With so few labourers left, survivors could demand more. In England real wages roughly doubled over the following century, despite laws that tried to hold pay down.",
+    "takeaway": "Some historians link the same labour shortage to the decline of serfdom in western Europe.",
+    "source": "Gregory Clark, Economic History Review (2007)",
+    "visual": "a lone medieval reaper holding out an open palm full of coins in a vast golden wheat field, empty roofless cottages behind him, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What happened to English real wages in the century after the Black Death?",
+    "options": [
+      "They roughly doubled",
+      "They fell by about half",
+      "Laws kept them flat"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title states the body's own doubling fact in place of the vague 'wages rose', and uses 'bought about twice as much' to keep the real-wage qualifier. The takeaway drops its abstract opening line and keeps the serfdom link. The visual now shows the surprise: a scarce worker being paid well. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1533,
+    "searches": 0,
+    "usd": 0.0351
+  }
+}

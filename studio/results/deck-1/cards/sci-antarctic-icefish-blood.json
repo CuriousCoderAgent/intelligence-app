@@ -1,0 +1,66 @@
+{
+  "id": "sci-antarctic-icefish-blood",
+  "topic": "sci",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "Antarctic icefish have no red blood cells",
+    "body": "Adult Antarctic icefish lack haemoglobin, the protein that carries most oxygen in the blood of other vertebrates. In the blackfin icefish, oxygen dissolved directly in the blood amounts to less than a tenth of what an equal volume of a related red-blooded fish's blood can carry.",
+    "takeaway": "These fish show how a familiar job, moving oxygen around the body, can be done without its usual carrier.",
+    "source": "Kim et al., Nature Ecology & Evolution (2019)",
+    "visual": "an Antarctic blackfin icefish hovering just above the dark seabed"
+  },
+  "after": {
+    "title": "Antarctic icefish have colourless blood with no red blood cells",
+    "body": "Adult Antarctic icefish lack red blood cells and haemoglobin, the protein that carries most oxygen in other vertebrates' blood, so their blood is colourless. In the blackfin icefish, oxygen dissolved directly in the blood is less than a tenth of what an equal volume of a related red-blooded fish's blood can carry.",
+    "takeaway": "They survive with hearts much larger than those of red-blooded fish, about four times the blood volume, and cold Antarctic water rich in oxygen.",
+    "source": "Kim et al., Nature Ecology & Evolution (2019); BBC Science Focus; The Blood Project",
+    "visual": "a pale, almost translucent blackfin icefish with creamy white gills, hovering over the dark seabed beside a red-gilled relative, cold blue light filtering down from sea ice above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What is missing from the blood of adult Antarctic icefish?",
+    "options": [
+      "Red blood cells and haemoglobin",
+      "Plasma",
+      "White blood cells"
+    ],
+    "answer": 0
+  },
+  "changes": "The title's red-blood-cell claim now appears in the body, along with the colourless blood. The vague takeaway now says how the fish survive: big hearts, about four times the blood volume, and oxygen-rich cold water. The visual now contrasts white gills with a red-gilled relative.",
+  "evidence": [
+    {
+      "claim": "Antarctic icefish have colourless blood with no red blood cells and no haemoglobin",
+      "source": "BBC Science Focus Magazine",
+      "url": "https://www.sciencefocus.com/nature/why-do-some-fish-have-colourless-blood",
+      "quote": "Antarctic icefish have colourless blood with no red blood cells and no haemoglobin, the oxygen-carrying pigment."
+    },
+    {
+      "claim": "They survive with hearts much larger than those of red-blooded fish and cold Antarctic water rich in oxygen",
+      "source": "BBC Science Focus Magazine",
+      "url": "https://www.sciencefocus.com/nature/why-do-some-fish-have-colourless-blood",
+      "quote": "They survive partly because frigid Antarctic waters are oxygen-rich. Icefish also have enormous hearts that pump huge volumes of blood"
+    },
+    {
+      "claim": "about four times the blood volume",
+      "source": "The Blood Project",
+      "url": "https://www.thebloodproject.com/did-you-know-12/",
+      "quote": "Blood volume is 4x greater than that of red-blooded fishes"
+    },
+    {
+      "claim": "Visual: blackfin icefish gills are creamy white",
+      "source": "Science Friday",
+      "url": "https://www.sciencefriday.com/segments/this-antarctic-fish-has-blood-as-white-as-snow/",
+      "quote": "the gills of the blackfin icefish are creamy white because red blood cells and hemoglobin are absent"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 363,
+    "cacheWrite": 7310,
+    "cacheRead": 68935,
+    "output": 5124,
+    "searches": 1,
+    "usd": 0.1781
+  }
+}

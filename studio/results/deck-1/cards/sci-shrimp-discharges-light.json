@@ -1,0 +1,66 @@
+{
+  "id": "sci-shrimp-discharges-light",
+  "topic": "sci",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "A deep-sea shrimp can release a cloud of light",
+    "body": "NOAA has documented the deep-sea shrimp Heterocarpus ensifer emitting luminous material from glands near its mouth. A chemical reaction produces the light in the surrounding water.",
+    "takeaway": "Bioluminescence can move away from an animal, unlike colouring that stays on its body.",
+    "source": "NOAA Ocean Exploration, What Is Bioluminescence?",
+    "visual": "a deep-sea shrimp releasing a small glowing cloud into dark water"
+  },
+  "after": {
+    "title": "A deep-sea shrimp spews a cloud of light from beside its mouth",
+    "body": "Heterocarpus ensifer, a shrimp of the deep Atlantic and Caribbean, can spew glowing material from glands near its mouth. The chemical reaction that makes the light happens outside its body, in the water. Scientists think the bright cloud distracts predators while the shrimp gets away.",
+    "takeaway": "It has plenty of company: NOAA says 80 percent of animals living 200 to 1,000 metres down make their own light.",
+    "source": "NOAA Ocean Exploration, What Is Bioluminescence? and Bioluminescence Fact Sheet",
+    "visual": "a small red shrimp darting away through black water as a blue-green glowing cloud blooms from beside its mouth, a shadowy fish jaw behind it, the only light coming from the cloud"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What do scientists think the deep-sea shrimp's glowing cloud is for?",
+    "options": [
+      "Distracting predators so it can escape",
+      "Attracting a mate",
+      "Lighting the way to food"
+    ],
+    "answer": 0
+  },
+  "changes": "The body now says what is remarkable: the light is made outside the shrimp's body, and NOAA thinks the cloud distracts predators so the shrimp can escape. I kept the hedge. The abstract takeaway is replaced with a verified second fact, and the visual now shows the escape.",
+  "evidence": [
+    {
+      "claim": "Heterocarpus ensifer lives in the Atlantic and Caribbean",
+      "source": "NOAA Ocean Exploration, Bioluminescent Creatures",
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/bioluminescent-creatures.pdf",
+      "quote": "is found in the Atlantic Ocean and Caribbean Sea, with subspecies found in the Pacific"
+    },
+    {
+      "claim": "The light-making reaction happens outside its body, in the water",
+      "source": "NOAA Ocean Exploration, Bioluminescence Fact Sheet",
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/bioluminescence-fact-sheet.pdf",
+      "quote": "In bioluminescent shrimp that spew light, the reaction happens outside the organism."
+    },
+    {
+      "claim": "Scientists think the bright cloud distracts predators while the shrimp gets away",
+      "source": "NOAA Ocean Exploration, Bioluminescence Fact Sheet",
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/bioluminescence-fact-sheet.pdf",
+      "quote": "This is thought to distract predators and allow the shrimp a quick getaway."
+    },
+    {
+      "claim": "80 percent of animals living 200 to 1,000 metres down make their own light",
+      "source": "NOAA Ocean Exploration, What Is Bioluminescence?",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/bioluminescence/",
+      "quote": "where 80 percent of the animals that live between 200 and 1,000 meters (656 and 3,280 feet) depth are bi[oluminescent]"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 322,
+    "cacheWrite": 7694,
+    "cacheRead": 47795,
+    "output": 3362,
+    "searches": 2,
+    "usd": 0.1461
+  }
+}

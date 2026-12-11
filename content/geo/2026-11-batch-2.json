@@ -19,9 +19,9 @@
     "id": "geo-australia-wider-than-moon",
     "title": "Australia is wider than the Moon",
     "body": "Australia measures about 4,000 km from east to west. The Moon's diameter is 3,474 km. The Moon has far more surface, because it is a sphere, but if you could set it down on Australia it would not reach both coasts.",
-    "takeaway": "The Moon is smaller than it looks in photographs. Its entire surface is a little less than the area of Asia.",
+    "takeaway": "Even so, the Moon is a small world: its entire surface is smaller than the continent of Asia.",
     "source": "Geoscience Australia; NASA",
-    "visual": "the full Moon resting gently on a red desert continent seen from high above, the coastline visible on both sides of it"
+    "visual": "a pale grey full Moon drawn to scale lying across the widest part of a red-ochre Australia seen from high above, a strip of desert and blue sea showing beyond it at each side, sunlight from the upper left"
   },
   {
     "id": "geo-amazon-no-bridges",
@@ -45,15 +45,15 @@
     "body": "Iceland sits on the Mid-Atlantic Ridge, where the North American and Eurasian plates are moving away from each other. At Thingvellir you can walk through the rift valley between them. Lava from the island's volcanoes fills the gap with new rock.",
     "takeaway": "It is one of the few places where a mid-ocean ridge rises above the sea and can be explored on foot.",
     "source": "Icelandic Meteorological Office; US Geological Survey",
-    "visual": "a deep rocky fissure splitting a mossy lava plain in two, a tiny hiker standing at its edge under a wide northern sky"
+    "visual": "a tiny hiker walking along the floor of a long straight rift between two tall dark rock walls leaning apart, mossy lava plain beyond, low golden sunlight from one side"
   },
   {
     "id": "geo-green-sahara",
     "title": "The Sahara was green 8,000 years ago",
     "body": "Between about 11,000 and 5,000 years ago a slow wobble in Earth's orbit strengthened the African monsoon. The Sahara had lakes, grassland, hippos and crocodiles, and people who painted swimmers on rocks that now stand in open desert.",
-    "takeaway": "Climate can transform a region within a few centuries. This cycle returns roughly every 21,000 years.",
+    "takeaway": "The return to desert took only a few centuries, and the orbital wobble behind it comes round roughly every 21,000 years.",
     "source": "deMenocal et al., Quaternary Science Reviews (2000)",
-    "visual": "a desert rock face with ancient paintings of swimmers and giraffes, and behind it a faint mirage of lakes and grassland"
+    "visual": "a sunlit sandstone rock face painted with small swimming figures and a hippo, standing alone in bare dunes, with a pale ghost of a blue lake and green grassland behind it"
   },
   {
     "id": "geo-caspian-sea",
@@ -61,15 +61,15 @@
     "body": "The Caspian Sea covers about 371,000 square km, larger than Germany, and has no outlet to the ocean. Whether it is legally a lake or a sea mattered for decades, because the answer decides how five countries share the oil and gas beneath it.",
     "takeaway": "In 2018 the five countries agreed to give it a special legal status that is neither.",
     "source": "Convention on the Legal Status of the Caspian Sea (2018)",
-    "visual": "a vast inland sea seen from orbit ringed by desert and mountains, with tiny oil platforms dotted near one shore"
+    "visual": "a vast landlocked sea seen from orbit, wholly enclosed by tan desert and dark mountains with no channel to any ocean, tiny oil platforms near one shore, sunlight falling from the west"
   },
   {
     "id": "geo-indonesia-islands",
-    "title": "Indonesia has more than 17,000 islands",
+    "title": "Indonesia has 17,000 islands, but more than half its people live on one",
     "body": "The country stretches about 5,100 km from west to east, wider than the continental United States. Only around 6,000 of its islands are inhabited, and more than half of its 280 million people live on just one of them, Java.",
     "takeaway": "Java is about the size of England and is home to more people than Russia.",
     "source": "Statistics Indonesia (BPS)",
-    "visual": "a chain of green volcanic islands curving across a turquoise sea into the distance, one of them densely lit with city lights"
+    "visual": "a long scatter of small dark green islands across a night-time turquoise sea, with one larger central island glowing densely with warm city lights under a soft moon from above"
   },
   {
     "id": "geo-atacama-desert",

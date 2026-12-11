@@ -1,0 +1,60 @@
+{
+  "id": "hist-pattadakal-temple-commission",
+  "topic": "hist",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Queen Lokamahadevi commissioned Pattadakal's Virupaksha Temple",
+    "body": "The Virupaksha Temple at Pattadakal in Karnataka dates to about 740 CE. Queen Lokamahadevi had it built to commemorate a victory of her husband, a ruler of the Chalukya dynasty.",
+    "takeaway": "A temple can record a royal commission and how its patron wanted a victory remembered.",
+    "source": "UNESCO World Heritage Centre, Group of Monuments at Pattadakal (1987)",
+    "visual": "the stone tower of the Virupaksha Temple at Pattadakal in low light"
+  },
+  "after": {
+    "title": "An Indian queen marked a victory with a temple inspired by the enemy's own",
+    "body": "The Virupaksha Temple at Pattadakal in Karnataka dates to about 740 CE. Inscriptions record that Queen Lokamahadevi built it to celebrate her husband Vikramaditya II's victories over the Pallavas, rivals from the south. Its design was inspired by the Pallavas' own Kailasanatha Temple at Kanchipuram.",
+    "takeaway": "The borrowing carried on: the Virupaksha in turn became the model for the famous Kailasanatha temple at Ellora.",
+    "source": "UNESCO World Heritage Centre; Ministry of Culture, India (NVLI): Group of Monuments at Pattadakal",
+    "visual": "A tiered sandstone temple tower at Pattadakal lit by low evening sun from the left, with the pale silhouette of a near-identical southern temple tower rising behind it like an echo"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Queen Lokamahadevi's temple at Pattadakal was inspired by a temple built by whom?",
+    "options": [
+      "The Pallavas, the rivals her husband defeated",
+      "Her husband's own ancestors",
+      "Traders from distant Rome"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the queen, the date and the commemorated victory, and added verified detail: the defeated rivals were the Pallavas, and the temple's design was inspired by their own Kailasanatha Temple at Kanchipuram. The new takeaway adds that this temple in turn became the model for Ellora; the source line now names the Ministry of Culture page alongside UNESCO.",
+  "evidence": [
+    {
+      "claim": "Inscriptions record that Lokamahadevi built it to celebrate her husband Vikramaditya II's victories over the Pallavas",
+      "source": "Ministry of Culture, India, National Virtual Library of India: Group of Monuments at Pattadakal",
+      "url": "https://apitesting.nvli.in/unesco/heritage-sites/group-monuments-pattadakal",
+      "quote": "Temple epigraphs reveal that the principal queen of Vikramaditya II (733-46), Lokamahadevi, had built it in 740 CE, to celebrate her husband's three victories over the Pallavas of south India."
+    },
+    {
+      "claim": "The victory was over rivals from the south, about 740",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://www.unesco.org/archives/multimedia/document-1015",
+      "quote": "the Temple of Virupaksha, built c. 740 by Queen Lokamahadevi to commemorate her husband's victory over the kings from the South."
+    },
+    {
+      "claim": "Its design was inspired by the Pallavas' Kailasanatha Temple at Kanchipuram, and it became the model for the Kailasanatha temple at Ellora",
+      "source": "Ministry of Culture, India, National Virtual Library of India: Group of Monuments at Pattadakal",
+      "url": "https://apitesting.nvli.in/unesco/heritage-sites/group-monuments-pattadakal",
+      "quote": "The Virupaksha temple, inspired by the Kailashnath temple of Kanchipuram, is the model on which the Kailasnatha temple at Ellora was built."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 358,
+    "cacheWrite": 13641,
+    "cacheRead": 79730,
+    "output": 5005,
+    "searches": 2,
+    "usd": 0.2216
+  }
+}

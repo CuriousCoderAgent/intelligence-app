@@ -1,11 +1,11 @@
 [
   {
     "id": "tech-laser-printer-copier",
-    "title": "The first laser printer grew out of a photocopier",
+    "title": "The first laser printer was a modified office copier",
     "body": "In 1971 Gary Starkweather modified an office copier at Xerox's research centre in Palo Alto. A laser drew the image inside the machine, allowing it to print a page from computer data without a paper original.",
-    "takeaway": "An invention can come from changing how an existing machine gets its instructions.",
+    "takeaway": "The copier kept its own printing machinery. Only the source of the image changed, from a sheet of paper to a laser fed by computer data.",
     "source": "Computer History Museum, Gary Starkweather prototype (1971)",
-    "visual": "an open early office copier with a thin beam of light directed towards its cylindrical drum"
+    "visual": "an early office copier with its lid open and the glass empty, a thin red laser beam inside drawing a glowing line across its cylindrical drum, lit from within"
   },
   {
     "id": "tech-pong-tavern-test",
@@ -25,10 +25,10 @@
   },
   {
     "id": "tech-deep-blue-match",
-    "title": "Deep Blue lost its first match against Garry Kasparov",
+    "title": "The computer that beat Kasparov had lost to him the year before",
     "body": "IBM's chess computer lost a six-game series to reigning world champion Garry Kasparov in 1996. It returned for another six-game match in May 1997 and won the series, becoming the first computer to defeat a reigning champion in a match.",
-    "takeaway": "A single game and a full match tell different stories. Deep Blue had already won a game in the series it lost.",
+    "takeaway": "Even the 1996 match it lost was not a whitewash: Deep Blue won one of the six games.",
     "source": "IBM, Deep Blue",
-    "visual": "a chessboard midgame with a dark computer cabinet beyond it"
+    "visual": "a toppled king lying on a chessboard in front of a tall dark computer cabinet, with a single spotlight shining down from above onto the board"
   }
 ]

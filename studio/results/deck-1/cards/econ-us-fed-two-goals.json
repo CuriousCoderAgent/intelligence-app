@@ -1,0 +1,60 @@
+{
+  "id": "econ-us-fed-two-goals",
+  "topic": "econ",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "The US central bank has an employment goal as well as a price goal",
+    "body": "The 1977 amendment to the Federal Reserve Act directs the US central bank to promote maximum employment, stable prices and moderate long-term interest rates. The first two goals are commonly called the dual mandate.",
+    "takeaway": "Policy can face a trade-off when measures aimed at one goal make the other harder to reach in the short run.",
+    "source": "U.S. Federal Reserve, Remarks on the Dual Mandate (2024)",
+    "visual": "two pans of a scale beside the columns of a central bank building"
+  },
+  "after": {
+    "title": "The US Federal Reserve's dual mandate is three goals in the law",
+    "body": "A 1977 amendment to the Federal Reserve Act tells the US central bank to promote maximum employment, stable prices and moderate long-term interest rates. Only the first two are called the dual mandate: Fed officials treat the third as a by-product, as long-term rates stay moderate only in a stable economy.",
+    "takeaway": "Congress wrote these goals after the 1970s, when the US suffered high unemployment and high inflation at the same time.",
+    "source": "Federal Reserve, Governor Lisa Cook speech (2024); Federal Reserve History, Reform Act of 1977",
+    "visual": "A classical central bank facade with three tall columns, two lit brightly by morning sun from the left, the third standing half hidden in shadow"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many goals does the 1977 law give the US Federal Reserve?",
+    "options": [
+      "Three",
+      "Two",
+      "One"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title leads with the surprise the body already had: the 'dual' mandate is three goals in law. The body now says why the third goal is set aside, and the takeaway says what happened before Congress wrote the law. Both are sourced to the Fed and Federal Reserve History.",
+  "evidence": [
+    {
+      "claim": "Fed officials treat the third goal as a by-product, as long-term rates stay moderate only in a stable economy",
+      "source": "Federal Reserve History, Federal Reserve Reform Act of 1977",
+      "url": "https://www.federalreservehistory.org/essays/fed-reform-act-of-1977",
+      "quote": "long-term interest rates can remain low only in a stable macroeconomic environment"
+    },
+    {
+      "claim": "The third goal is generally not treated as a separate policy goal",
+      "source": "Federal Reserve Board, FEDS working paper 2024-041",
+      "url": "https://www.federalreserve.gov/econres/feds/files/2024041pap.pdf",
+      "quote": "has not been considered a separate policy goal, as longer-term price stability is seen as securing moderate long-term interest rates"
+    },
+    {
+      "claim": "Congress wrote these goals after the 1970s, when the US suffered high unemployment and high inflation at the same time",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/how-keeping-down-borrowing-costs-for-mortgages-and-other-loans-is-built-into-the-feds-dual-mandate-268052",
+      "quote": "Following the macroeconomic instability of the 1970s with high unemployment and high inflation, Congress enacted the Federal Reserve Reform Act of 1977"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 9970,
+    "cacheRead": 51189,
+    "output": 3357,
+    "searches": 2,
+    "usd": 0.1588
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "hist-borobudur-perforated-stupas",
+  "topic": "hist",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Borobudur has 72 openwork stupas around its upper levels",
+    "body": "Borobudur was built in central Java in the eighth and ninth centuries. Its upper terraces are circular and carry 72 perforated stone stupas, each containing a statue of the Buddha.",
+    "takeaway": "The shift from square terraces below to circles above shapes the experience of walking up the monument.",
+    "source": "UNESCO World Heritage Centre, Borobudur Temple Compounds (1991)",
+    "visual": "perforated bell-shaped stone stupas across a circular terrace at dawn"
+  },
+  "after": {
+    "title": "Borobudur's top terraces hide 72 Buddhas inside perforated stone stupas",
+    "body": "Borobudur was built in central Java in the eighth and ninth centuries. Its upper terraces are circular and carry 72 perforated stone stupas, each containing a statue of the Buddha.",
+    "takeaway": "Each Buddha is enclosed in stone, so people on the terraces see it only through the openings in its stupa.",
+    "source": "UNESCO World Heritage Centre, Borobudur Temple Compounds (1991)",
+    "visual": "one bell-shaped stone stupa with lattice openings in the centre, a seated Buddha visible through the gaps, more stupas curving away around a circular terrace, low dawn light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What is inside each of the perforated stone stupas on Borobudur's upper terraces?",
+    "options": [
+      "A statue of the Buddha",
+      "A bronze temple bell",
+      "Nothing, they are hollow"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label, so it now leads with the surprise the body already holds: a Buddha inside each of the 72 stupas. The takeaway now says how those Buddhas are seen instead of an abstract line about walking up. I left out the three-realms meaning of the terraces because I could only find weak sources for it and one called it debated.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 332,
+    "cacheWrite": 7141,
+    "cacheRead": 62798,
+    "output": 3216,
+    "searches": 2,
+    "usd": 0.1465
+  }
+}

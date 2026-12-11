@@ -1,0 +1,66 @@
+{
+  "id": "math-perfect-number-divisors",
+  "topic": "math",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Twenty-eight equals the sum of all its smaller divisors",
+    "body": "The positive whole numbers smaller than 28 that divide it evenly are 1, 2, 4, 7 and 14. They add to 28, making it a perfect number. The smallest example is 6.",
+    "takeaway": "Whether a number is perfect depends on how its factors add up, not on how large it is.",
+    "source": "Wolfram MathWorld, Perfect Number",
+    "visual": "five small groups of identical pebbles arranged around a larger pile"
+  },
+  "after": {
+    "title": "Twenty-eight is a perfect number, and no odd one has ever been found",
+    "body": "The numbers smaller than 28 that divide it evenly are 1, 2, 4, 7 and 14, and they add to 28, making it a perfect number. The smallest is 6. Euclid gave a recipe for building them in about 300 BC, and every perfect number found since has been even.",
+    "takeaway": "Whether an odd perfect number can exist is still unsolved, probably the oldest open question in mathematics.",
+    "source": "Britannica, Perfect number; D. E. Joyce, Clark University, notes on Euclid's Elements; Wolfram MathWorld",
+    "visual": "a level balance scale in the centre, one pan holding a single large stone block, the other five smaller blocks of shrinking sizes, warm light from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which kind of perfect number has never been found?",
+    "options": [
+      "An odd perfect number",
+      "An even perfect number",
+      "A perfect number bigger than 6"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the 28 example. The new title and takeaway are about the unsolved question of whether an odd perfect number exists, and the body now includes Euclid's recipe from about 300 BC, all checked against Britannica, MathWorld and Clark University's notes on Euclid. The old takeaway only said in general terms what the body already said.",
+  "evidence": [
+    {
+      "claim": "Euclid gave a recipe for building perfect numbers in about 300 BC",
+      "source": "Encyclopaedia Britannica, Perfect number",
+      "url": "https://www.britannica.com/science/perfect-number",
+      "quote": "The earliest extant mathematical result concerning perfect numbers occurs in Euclid's Elements (c. 300 bce)"
+    },
+    {
+      "claim": "Every perfect number found has been even; no odd perfect number is known",
+      "source": "Wolfram MathWorld, Perfect Number",
+      "url": "https://mathworld.wolfram.com/PerfectNumber.html",
+      "quote": "It is not known if any odd perfect numbers exist."
+    },
+    {
+      "claim": "Euclid's recipe only gives even perfect numbers; whether odd ones exist is unknown",
+      "source": "Encyclopaedia Britannica, Perfect number",
+      "url": "https://www.britannica.com/science/perfect-number",
+      "quote": "Euclid's formula forces any perfect number obtained from it to be even"
+    },
+    {
+      "claim": "Whether an odd perfect number can exist is probably the oldest open question in mathematics",
+      "source": "D. E. Joyce, Clark University, Euclid's Elements Book VII Definition 22",
+      "url": "http://aleph0.clarku.edu/~djoyce/elements/bookVII/defVII22.html",
+      "quote": "Probably the oldest open conjecture in mathematics is that there are no odd perfect numbers."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 313,
+    "cacheWrite": 10005,
+    "cacheRead": 80680,
+    "output": 4124,
+    "searches": 3,
+    "usd": 0.196
+  }
+}

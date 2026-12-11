@@ -1,0 +1,78 @@
+{
+  "id": "ent-airwallex-austrac-audit",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Australia's financial-crime regulator ordered an audit of Airwallex in 2026",
+    "body": "In January 2026 AUSTRAC, Australia's anti-money-laundering regulator, ordered Airwallex to appoint an external auditor to review its controls from January 2024 onward, citing suspected compliance failures. Airwallex said it would cooperate. KYC, or know your customer, is the identity checking behind such controls.",
+    "takeaway": "In payments, compliance is both a selling point and a risk. Expect a finance buyer to raise this, and answer with the facts.",
+    "source": "AUSTRAC media release, January 2026; Airwallex statement, January 2026",
+    "visual": "a magnifying glass resting on a thick bound ledger under a green desk lamp in an empty office"
+  },
+  "after": {
+    "title": "Australia's money-laundering watchdog made Airwallex pay for its own audit",
+    "body": "On 22 January 2026 AUSTRAC, Australia's anti-money-laundering regulator, ordered payments firm Airwallex to appoint an external auditor over suspected failures from January 2024 onward, including in transaction monitoring. AUSTRAC sets the scope, Airwallex pays, and the auditor reports within 180 days.",
+    "takeaway": "Nothing is proven yet. Airwallex says an independent auditor validated its Australian programme in 2025; the findings decide if AUSTRAC acts further.",
+    "source": "AUSTRAC media release, 22 January 2026; Airwallex statement, January 2026; The Paypers, January 2026",
+    "visual": "a hand sliding a small stack of coins towards a magnifying glass resting on a thick open ledger, under a green desk lamp in an empty office at night"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Who pays for the external audit that AUSTRAC ordered into Airwallex?",
+    "options": [
+      "Airwallex itself",
+      "AUSTRAC",
+      "The Australian Treasury"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the surprising detail, that the firm under suspicion pays for its own audit. The body swaps the off-topic KYC definition for the verified scope, cost and 180-day deadline. The takeaway was sales advice and now says the audit's outcome is still open, using Airwallex's side of the story.",
+  "evidence": [
+    {
+      "claim": "AUSTRAC ordered the audit on 22 January 2026",
+      "source": "AUSTRAC",
+      "url": "https://www.austrac.gov.au/new-and-media/news/austrac-orders-audit-airwallex-suspected-amlctf-compliance-failures",
+      "quote": "Published date 22 January 2026. AUSTRAC has ordered the appointment of an external auditor"
+    },
+    {
+      "claim": "AUSTRAC sets the scope and Airwallex pays",
+      "source": "AUSTRAC",
+      "url": "https://www.austrac.gov.au/new-and-media/news/austrac-orders-audit-airwallex-suspected-amlctf-compliance-failures",
+      "quote": "The scope of the audit is determined by AUSTRAC and will be conducted at Airwallex DBG's expense."
+    },
+    {
+      "claim": "The auditor reports within 180 days",
+      "source": "AUSTRAC",
+      "url": "https://www.austrac.gov.au/new-and-media/news/austrac-orders-audit-airwallex-suspected-amlctf-compliance-failures",
+      "quote": "The auditor must report their findings to AUSTRAC within 180 days of appointment."
+    },
+    {
+      "claim": "The suspected failures cover January 2024 onward and include transaction monitoring",
+      "source": "The Paypers",
+      "url": "https://thepaypers.com/fraud-and-fincrime/news/airwallex-faces-austrac-ordered-compliance-audit",
+      "quote": "did not appropriately monitor transactions, identify customers, report suspicious activity... from January 2024 until January 2026"
+    },
+    {
+      "claim": "Airwallex says an independent auditor validated its Australian programme in 2025",
+      "source": "Airwallex",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-affirms-commitment-to-a-robust-and-market-leading-financial-crime",
+      "quote": "our program in Australia was validated by an external and independent auditor in 2025"
+    },
+    {
+      "claim": "The findings decide whether AUSTRAC takes further action",
+      "source": "AUSTRAC",
+      "url": "https://www.austrac.gov.au/new-and-media/news/austrac-orders-audit-airwallex-suspected-amlctf-compliance-failures",
+      "quote": "inform AUSTRAC whether any further regulatory action is required"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 404,
+    "cacheWrite": 12536,
+    "cacheRead": 54784,
+    "output": 3985,
+    "searches": 2,
+    "usd": 0.1859
+  }
+}

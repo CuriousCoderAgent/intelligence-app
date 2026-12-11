@@ -1,0 +1,41 @@
+{
+  "id": "hist-tulip-mania",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Tulip mania did not ruin the Dutch economy",
+    "body": "In early 1637 the price of rare tulip bulbs in Holland soared and then collapsed within weeks. The popular story has fortunes destroyed and merchants drowning themselves. A historian who searched the archives found almost nobody bankrupted and no wider economic damage.",
+    "takeaway": "The lurid version comes from pamphlets written to mock the traders, repeated in a best-selling book in 1841.",
+    "source": "Anne Goldgar, Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (2007)",
+    "visual": "a single streaked red and white tulip in a vase on a table surrounded by Dutch merchants in dark coats leaning in to bid"
+  },
+  "after": {
+    "title": "Tulip mania bankrupted almost nobody",
+    "body": "In early 1637 the price of rare tulip bulbs in Holland soared and then collapsed within weeks. The popular story has fortunes destroyed and merchants drowning themselves. A historian who searched the archives found almost nobody bankrupted and no wider economic damage.",
+    "takeaway": "The lurid version comes from pamphlets written to mock the traders, repeated in a best-selling book in 1841.",
+    "source": "Anne Goldgar, Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (2007)",
+    "visual": "a streaked red and white tulip in a vase on a wooden table, a calm Dutch merchant in a dark coat shrugging beside it, a crumpled pamphlet of a weeping man at his feet, window light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did a historian find in the archives about the 1637 tulip price collapse?",
+    "options": [
+      "Almost nobody was bankrupted",
+      "Hundreds of merchants were ruined",
+      "It caused a long Dutch depression"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title was a negation about the abstract economy, so I rewrote it to state the body's most concrete finding: almost nobody was bankrupted. The picture now shows the calm reality next to the dramatic legend instead of only the bidding. Body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 2,
+    "input": 2552,
+    "cacheWrite": 0,
+    "cacheRead": 15602,
+    "output": 2381,
+    "searches": 0,
+    "usd": 0.0641
+  }
+}

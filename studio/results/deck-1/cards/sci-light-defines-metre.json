@@ -1,0 +1,41 @@
+{
+  "id": "sci-light-defines-metre",
+  "topic": "sci",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "The metre is defined by how far light travels",
+    "body": "Since 1983 the metre has been tied to light's speed in a vacuum, set exactly at 299,792,458 metres per second. A metre is the distance light travels in one of that many equal slices of a second.",
+    "takeaway": "Any laboratory that can reproduce the second can, in principle, realise the same unit of length.",
+    "source": "US National Institute of Standards and Technology, Defining the International System of Units",
+    "visual": "a narrow beam crossing a dark optical bench between two mirrors"
+  },
+  "after": {
+    "title": "A metre is how far light travels in a 299,792,458th of a second",
+    "body": "Since 1983 the metre has been tied to light's speed in a vacuum, set exactly at 299,792,458 metres per second. A metre is the distance light travels in one of that many equal slices of a second.",
+    "takeaway": "So light's speed is exact by definition: no experiment can revise it; better measurements only sharpen how precisely labs mark out a metre.",
+    "source": "US National Institute of Standards and Technology, Defining the International System of Units",
+    "visual": "a single glowing pulse of light frozen mid-flight just past the end of a plain wooden metre rule on a dark bench, a numberless clock face behind, the pulse itself the only light source"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Since 1983, what has the metre been defined by?",
+    "options": [
+      "How far light travels in a set fraction of a second",
+      "The length of a metal bar kept in a vault",
+      "A fraction of the distance around the Earth"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the concrete definition, which the body already gives, instead of naming the topic. The takeaway now gives the consequence that light's speed is exact by definition, replacing a more abstract point. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 304,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1789,
+    "searches": 0,
+    "usd": 0.0401
+  }
+}

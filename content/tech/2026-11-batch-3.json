@@ -5,7 +5,7 @@
     "body": "In 1942 the film actress Hedy Lamarr and the composer George Antheil patented a way to stop radio-guided torpedoes being jammed. The signal hopped rapidly between 88 frequencies, as many as the keys on a piano. The US Navy ignored it for years.",
     "takeaway": "Frequency hopping is now one of the ideas that let many wireless devices share the air without drowning each other out.",
     "source": "US Patent 2,292,387 (1942); National Inventors Hall of Fame",
-    "visual": "a 1940s woman sketching a technical diagram at a desk, a strip of punched piano roll paper curling across it"
+    "visual": "a 1940s film star in a glamorous evening gown bent over a drafting table sketching a torpedo and zigzag radio waves, a punched piano roll curling off the edge, lit by a warm lamp from the left"
   },
   {
     "id": "tech-alphago-move-37",
@@ -21,7 +21,7 @@
     "body": "In 1991 Linus Torvalds, a 21-year-old student in Helsinki, posted that he was writing a free operating system, just a hobby that would not be big and professional. Linux has run all 500 of the world's fastest supercomputers since November 2017, and it is the core of Android.",
     "takeaway": "Giving software away and letting anyone improve it built something no single company matched.",
     "source": "TOP500 project; Linus Torvalds, comp.os.minix (25 August 1991)",
-    "visual": "a student at a cluttered desk with an early 1990s computer, behind him a faint vision of endless rows of server racks"
+    "visual": "a generic young student at a small cluttered desk with a beige early 1990s computer, lit by a warm desk lamp, behind him a vast faint hall of endless server racks glowing cool blue"
   },
   {
     "id": "tech-arpanet-first-message",
@@ -29,39 +29,39 @@
     "body": "On 29 October 1969 a student at the University of California, Los Angeles, tried to log in to a computer at Stanford Research Institute over the new ARPANET. He typed L, then O, and the system crashed. The full word LOGIN went through about an hour later.",
     "takeaway": "The network had two machines that night. By the end of 1969 it had four.",
     "source": "Leonard Kleinrock, UCLA; Internet Society",
-    "visual": "a young man at a 1960s computer terminal beside a refrigerator-sized grey cabinet with blinking lights"
+    "visual": "two refrigerator-sized grey 1960s computer cabinets far apart, joined by a long cable that sparks and breaks halfway across, lit by a warm glow from a terminal on the left"
   },
   {
     "id": "tech-usb-ajay-bhatt",
-    "title": "USB was made free so that everyone would use it",
+    "title": "USB spread to billions of devices partly because it carried no royalties",
     "body": "In the early 1990s every printer, mouse and keyboard needed its own kind of port. Ajay Bhatt, an engineer born in India working at Intel, led the team that designed one plug for everything. USB appeared in 1996, and Intel charged no royalties for it.",
-    "takeaway": "A standard is worth more the more people adopt it. Billions of USB devices are now sold every year.",
+    "takeaway": "Every maker that added a USB port made the plug more useful for everyone else, and billions of USB devices now sell each year.",
     "source": "Intel Corporation; USB Implementers Forum",
-    "visual": "a tangle of many different old computer cables on a desk with a single small rectangular plug resting on top"
+    "visual": "a single small rectangular plug glowing at the centre of a desk, surrounded by a tangle of chunky old printer, mouse and keyboard cables fading into shadow, soft light falling from above"
   },
   {
     "id": "tech-first-barcode-scan",
-    "title": "The first barcode ever scanned was on a pack of chewing gum",
+    "title": "The first barcode scanned at a shop checkout was on a pack of chewing gum",
     "body": "On 26 June 1974, at a supermarket in Troy, Ohio, a cashier scanned a ten-pack of Wrigley's Juicy Fruit gum for 67 cents. The inventor, Norman Woodland, had first drawn the idea in beach sand in 1949, stretching the dots and dashes of Morse code into lines.",
     "takeaway": "It took 25 years, and cheap lasers and computers, for the idea to become practical.",
     "source": "Smithsonian National Museum of American History; GS1",
-    "visual": "a 1970s supermarket checkout with a red scanner beam crossing a small pack of gum on the counter"
+    "visual": "A small plain yellow pack of chewing gum in the centre of a 1970s supermarket checkout counter, a thin red laser beam rising from a glass scanner window across its black stripes, warm light from overhead"
   },
   {
     "id": "tech-kodak-digital-camera",
-    "title": "Kodak invented the digital camera and put it on a shelf",
-    "body": "In 1975 Kodak engineer Steven Sasson built a camera that stored pictures electronically. It weighed 3.6 kg, took 23 seconds to record one black-and-white image of 0.01 megapixels, and saved it to a cassette tape. Managers feared it would threaten film sales.",
-    "takeaway": "Kodak filed for bankruptcy in 2012. Protecting the product you have can cost you the next one.",
-    "source": "Eastman Kodak Company; Steven Sasson, US Patent 4,131,919",
-    "visual": "a bulky box-shaped prototype camera with a lens and a cassette tape slot on a 1970s workbench"
+    "title": "Kodak built the first handheld digital camera, then kept it out of sight",
+    "body": "In 1975 Kodak engineer Steven Sasson built a camera that stored pictures electronically. It weighed 3.6 kg, took 23 seconds to record one black-and-white image of 0.01 megapixels, and saved it to a cassette tape. Managers feared it would threaten film sales, and Kodak first showed it in public in 2000.",
+    "takeaway": "Sasson recalled management's verdict: cute, but do not tell anyone about it. Kodak filed for bankruptcy in 2012.",
+    "source": "Eastman Kodak Company; Steven Sasson and Gareth Lloyd, US Patent 4,131,919; Sasson to the New York Times",
+    "visual": "a bulky toaster-sized prototype camera with a cassette tape deck, pushed to the back of a high storeroom shelf among dusty boxes, lit by one bare bulb from above"
   },
   {
     "id": "tech-eliza",
-    "title": "People confided in a chatbot in 1966",
-    "body": "Joseph Weizenbaum at MIT wrote ELIZA, a program that imitated a therapist by turning a user's statements back into questions. It understood nothing. Yet his own secretary, who knew how it worked, asked him to leave the room so she could talk to it privately.",
-    "takeaway": "People readily credit machines with understanding. Weizenbaum spent the rest of his career warning about that.",
-    "source": "Joseph Weizenbaum, Communications of the ACM (1966)",
-    "visual": "a woman typing intently at a 1960s teletype machine in an office, the room empty behind her"
+    "title": "In 1966 a secretary asked her boss to leave so she could talk to a chatbot",
+    "body": "Joseph Weizenbaum at MIT wrote ELIZA, a program that imitated a therapist by turning a user's statements back into questions. It understood nothing. Yet his secretary, who had watched him work on it for months, asked him to leave the room after a few exchanges so she could talk to it privately.",
+    "takeaway": "Crediting machines with understanding is now called the ELIZA effect. Weizenbaum spent the rest of his career warning about it.",
+    "source": "Joseph Weizenbaum, Communications of the ACM (1966) and Computer Power and Human Reason (1976)",
+    "visual": "a woman leaning towards a 1960s teletype machine in a small office, a man's silhouette stepping out through the open doorway behind her, daylight from a side window"
   },
   {
     "id": "tech-nokia-1100",

@@ -1,0 +1,41 @@
+{
+  "id": "ent-anthropic-no-own-cloud",
+  "topic": "ent",
+  "pack": "anthropic.json",
+  "before": {
+    "title": "Anthropic owns no public cloud and rents capacity from its own rivals",
+    "body": "Google builds its own AI chips and data centres and sells its Gemini models through Google Cloud. Anthropic rents instead: its October 2026 filing lists commitments of more than $100 billion each to Amazon and to Google for capacity on their chips, after a $30 billion Microsoft Azure deal in November 2025.",
+    "takeaway": "Google can bundle chips, cloud and model. Anthropic's counter is being available wherever the customer's data already sits.",
+    "source": "Anthropic S-1, October 2026, via CNBC; Anthropic and Microsoft announcement, November 2025",
+    "visual": "a traveller's single suitcase standing between three enormous warehouse buildings on a flat plain at dawn"
+  },
+  "after": {
+    "title": "Anthropic has committed over $100 billion to Google, which sells a rival AI",
+    "body": "Google builds its own AI chips and data centres and sells its Gemini models through Google Cloud. Anthropic rents instead: its October 2026 filing lists commitments of more than $100 billion each to Amazon and to Google for capacity on their chips, after a $30 billion Microsoft Azure deal in November 2025.",
+    "takeaway": "Google can bundle chips, cloud and model. Anthropic's counter is being available wherever the customer's data already sits.",
+    "source": "Anthropic S-1, October 2026, via CNBC; Anthropic and Microsoft announcement, November 2025",
+    "visual": "a single small suitcase standing on a flat plain at dawn, dwarfed by three enormous windowless data-centre buildings around it, low sunlight from the left casting long shadows across the ground"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which two companies does Anthropic's filing commit more than $100 billion each to for chip capacity?",
+    "options": [
+      "Amazon and Google",
+      "Microsoft and Nvidia",
+      "Apple and Meta"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title leads with the body's most surprising fact, that Anthropic has committed over $100 billion to a company selling a rival AI. The old title said what Anthropic lacks and called Amazon a rival, which the body doesn't show. Body, source and takeaway are unchanged; the visual now has a light source and clearer buildings.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 411,
+    "cacheWrite": 5545,
+    "cacheRead": 42799,
+    "output": 3405,
+    "searches": 1,
+    "usd": 0.1246
+  }
+}

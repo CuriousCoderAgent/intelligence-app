@@ -1,0 +1,66 @@
+{
+  "id": "eng-shirakawa-silkworm-houses",
+  "topic": "eng",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Silkworm farming once occupied the attics of Japanese houses",
+    "body": "In the mountain villages of Shirakawa-go and Gokayama, large houses were built with steep thatched gables. The communities raised silkworms, using the space beneath the roofs for production.",
+    "takeaway": "Roof space can be a workplace as well as protection from the weather.",
+    "source": "UNESCO World Heritage Centre, Shirakawa-go and Gokayama",
+    "visual": "a steep thatched roof sheltering a broad timber attic"
+  },
+  "after": {
+    "title": "Silkworms helped shape the roofs of Japan's thatched farmhouses",
+    "body": "In Shirakawa-go and Gokayama, farmers raised silkworms in the attics of houses built from the 17th to early 20th centuries. Needing room to work up there, they used a simple gabled roof, unusual for thatch, up to 15 metres tall with the attic split into four or five floors.",
+    "takeaway": "The ground-floor ceiling was mostly spaced wooden slats, so heat from the family hearth rose to warm the silkworms above.",
+    "source": "Gassho-Style Villages of Central Japan, Nanto city tourism guide; UNESCO World Heritage Centre",
+    "visual": "Cutaway of a tall, steep thatched farmhouse in snow, its attic stacked with four floors of silkworm trays, warm orange light rising from a hearth below through slatted floors"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the thatched farmhouses of Shirakawa-go and Gokayama, what helped shape the tall gabled roofs?",
+    "options": [
+      "The need for attic space to raise silkworms",
+      "The need to store rice harvests away from floods",
+      "A law requiring every house to look the same"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only said silkworms were kept under the roofs, so I researched it and rebuilt the card around a stronger version of the same fact: the need for attic workspace helped give these roofs their unusual gabled shape, up to 15 metres tall with four or five floors. The vague takeaway is replaced with the slatted ceiling that let hearth heat warm the silkworms.",
+  "evidence": [
+    {
+      "claim": "Silkworm farming helped shape the roof: the need for room to work in the attic produced a simple gabled roof, unusual for thatch",
+      "source": "Gassho-Style Villages of Central Japan (Nanto city tourism guide)",
+      "url": "https://www.tabi-nanto.jp/gassho/en/about.html",
+      "quote": "sericulture in particular left its mark on the shape of the gassho-style roof. The need for working space in the attic resulted in a simple, gabled structure unusual among thatched roof designs."
+    },
+    {
+      "claim": "Roofs up to 15 metres tall with the attic split into four or five floors",
+      "source": "Gassho-Style Villages of Central Japan (Nanto city tourism guide)",
+      "url": "https://www.tabi-nanto.jp/gassho/en/about.html",
+      "quote": "The tallest of these roofs can reach 15 meters (49 feet) in height, with the attic divided into four or five floors"
+    },
+    {
+      "claim": "Houses built from the 17th to early 20th centuries",
+      "source": "Gassho-Style Villages of Central Japan (Nanto city tourism guide)",
+      "url": "https://www.tabi-nanto.jp/gassho/en/about.html",
+      "quote": "traditional homes built from the 17th to early 20th centuries"
+    },
+    {
+      "claim": "The ground-floor ceiling was mostly spaced wooden slats, so hearth heat rose to warm the silkworms",
+      "source": "Gassho-Style Villages of Central Japan (Nanto city tourism guide)",
+      "url": "https://www.tabi-nanto.jp/gassho/en/about.html",
+      "quote": "The first-floor ceiling of a gassho-style home consists almost entirely of spaced wooden slats. In the past, this feature allowed heat from the hearth to rise into the attic and warm the silk worms"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 317,
+    "cacheWrite": 11678,
+    "cacheRead": 60520,
+    "output": 3952,
+    "searches": 3,
+    "usd": 0.1929
+  }
+}

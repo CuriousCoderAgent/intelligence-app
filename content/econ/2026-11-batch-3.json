@@ -1,11 +1,11 @@
 [
   {
     "id": "econ-cost-of-light",
-    "title": "Light is about 3,000 times cheaper than it was in 1800",
+    "title": "Light in Britain got about 3,000 times cheaper between 1800 and 2000",
     "body": "Two economists traced the cost of lighting in Britain across seven centuries, from tallow candles through gas and paraffin lamps to electric bulbs. By 2000 a given amount of light cost roughly one three-thousandth of what it had in 1800, after allowing for inflation.",
     "takeaway": "Reading after dark was once a luxury. Some of the largest gains in living standards never show up as a pay rise.",
     "source": "Fouquet & Pearson, The Energy Journal (2006)",
-    "visual": "a single candle on a dark table in the foreground and a brilliantly lit modern city at night through the window behind"
+    "visual": "a single guttering candle on a dark wooden table in the foreground, its small warm glow lighting only the tabletop, and a brilliantly lit modern city at night filling the window behind"
   },
   {
     "id": "econ-opportunity-cost-neglect",
@@ -17,19 +17,19 @@
   },
   {
     "id": "econ-prisoners-dilemma",
-    "title": "Two people acting sensibly can both end up worse off",
+    "title": "Two suspects who each make the smart choice both get longer sentences",
     "body": "Two suspects are questioned apart. If both stay silent each gets a short sentence. If one talks he goes free and the other gets a long one. If both talk both get medium sentences. Talking is the best move whatever the other does, so both talk, and both lose.",
-    "takeaway": "Devised in 1950, it explains arms races, price wars and overfishing. Trust and repeated dealings are the way out.",
+    "takeaway": "Devised at RAND in 1950, it is used to explain arms races, price wars and overfishing. When the same players meet repeatedly, cooperating can pay.",
     "source": "Merrill Flood & Melvin Dresher, RAND Corporation (1950)",
-    "visual": "two figures in separate bare cells divided by a wall, each glancing toward a door standing slightly open"
+    "visual": "two figures in separate cells either side of a thick wall, each leaning to whisper to a guard at the bars, one bare bulb hanging above the wall lighting both cells"
   },
   {
     "id": "econ-two-percent-inflation-target",
-    "title": "The 2% inflation target began in New Zealand, almost by chance",
+    "title": "The 2% inflation target began with an offhand remark on New Zealand TV",
     "body": "In 1990 New Zealand became the first country to give its central bank a public inflation target, of 0 to 2%. Officials later admitted that the figure owed much to an offhand remark by a minister on television. Dozens of central banks now aim for about 2%.",
-    "takeaway": "The number mattered less than announcing one. A public target shapes what people expect prices to do.",
+    "takeaway": "A figure first floated casually in a TV interview now steers monetary policy in dozens of countries.",
     "source": "Reserve Bank of New Zealand",
-    "visual": "a central bank building with a single small target hanging above its entrance, an arrow resting just inside the ring"
+    "visual": "a boxy late-1980s television glowing in a dim living room, a small archery target on its screen, pale blue light spilling from the screen across an empty armchair"
   },
   {
     "id": "econ-remittances-india",
@@ -49,11 +49,11 @@
   },
   {
     "id": "econ-green-revolution",
-    "title": "India went from importing grain to feeding itself in under a decade",
+    "title": "Mexican seed lifted India's wheat harvest by two thirds in five years",
     "body": "In 1966 India depended on shiploads of foreign wheat. That year it imported 18,000 tonnes of high-yielding dwarf wheat seed developed in Mexico by Norman Borlaug. With irrigation and fertiliser, the wheat harvest rose from about 12 million tonnes in 1965 to 20 million by 1970.",
-    "takeaway": "It ended the threat of famine. It also drained groundwater in Punjab, a cost India is still managing.",
+    "takeaway": "The thirsty irrigated wheat came at a price: it drew down Punjab's groundwater, a cost India is still managing.",
     "source": "M. S. Swaminathan Research Foundation; Food and Agriculture Organization",
-    "visual": "golden fields of short sturdy wheat stretching across the Punjab plain, a farmer holding up a heavy sheaf"
+    "visual": "an open sack of wheat seed in the foreground spilling grain onto flat Punjab soil, short dense golden wheat rising behind it to the horizon, low morning sun from the right"
   },
   {
     "id": "econ-shipping-container",
@@ -65,18 +65,18 @@
   },
   {
     "id": "econ-ikea-effect",
-    "title": "People value things more when they have built them",
+    "title": "Volunteers bid 63% more for a storage box they built themselves",
     "body": "Volunteers assembled plain storage boxes from a kit, then bid for them. They offered 63% more for a box they had built than others offered for an identical box built by someone else. The effect disappeared if they were not allowed to finish.",
-    "takeaway": "Effort creates attachment. It also means we overvalue our own work when judging it against other people's.",
+    "takeaway": "The same pull can make people rate their own work above equally good work done by others.",
     "source": "Norton, Mochon & Ariely, Journal of Consumer Psychology (2012)",
-    "visual": "a person proudly holding a slightly crooked self-assembled wooden box, flat-pack parts and a small tool on the floor"
+    "visual": "a person hugging a slightly crooked self-built storage box while an identical neat box sits ignored on a shelf behind, flat-pack offcuts and a small screwdriver at their feet, warm window light from the left"
   },
   {
     "id": "econ-barter-myth",
-    "title": "There is no evidence that barter came before money",
+    "title": "Anthropologists have never found the barter economy that textbooks describe",
     "body": "Textbooks often say people first swapped goods directly and invented money to make it easier. Anthropologists have looked for such a society and not found one. In communities without money, people mostly relied on gifts, sharing and remembered debts.",
     "takeaway": "Credit seems to be older than coins. Barter mainly appears where people who are used to money have run out of it.",
     "source": "Caroline Humphrey, Man (1985); David Graeber, Debt: The First 5,000 Years (2011)",
-    "visual": "villagers sharing baskets of grain and fish around a fire while an elder keeps a tally with notches on a stick"
+    "visual": "a villager handing a basket of fish to a neighbour who gives nothing back, while an elder beside them cuts a notch into a wooden tally stick, lit by firelight from the left"
   }
 ]

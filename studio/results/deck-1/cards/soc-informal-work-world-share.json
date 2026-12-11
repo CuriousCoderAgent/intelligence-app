@@ -1,0 +1,66 @@
+{
+  "id": "soc-informal-work-world-share",
+  "topic": "soc",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "The ILO estimated that more than half of workers were informal",
+    "body": "The International Labour Organization estimated in 2018 that about 2 billion people worked informally, around 61% of the world's employed population. That includes jobs without some of the arrangements typical of formal employment.",
+    "takeaway": "A census of registered firms alone can miss a large share of how people make a living.",
+    "source": "International Labour Organization, Women and Men in the Informal Economy (2018)",
+    "visual": "a group of informal repair and produce stalls on a village street"
+  },
+  "after": {
+    "title": "Six in ten of the world's workers earn their living informally",
+    "body": "The International Labour Organization estimated in 2018 that about 2 billion people worked informally, around 61% of the world's employed population. The share ranged from 85.8% of jobs in Africa to just over 25% in Europe and Central Asia.",
+    "takeaway": "Globally, informal work was a slightly bigger source of jobs for men, at 63%, than for women, at 58.1%.",
+    "source": "International Labour Organization, Women and Men in the Informal Economy (2018); UN News (2018)",
+    "visual": "a row of ten workers side by side, six at makeshift street stalls (a fruit seller, a cobbler, a tailor at a sewing machine), four seated at office desks, warm morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the ILO's 2018 estimate, about what share of the world's employed people worked informally?",
+    "options": [
+      "About 61%",
+      "About 25%",
+      "About 90%"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title to lead with the six-in-ten figure instead of naming the ILO, and replaced the vague second sentence of the body with the verified regional range. The takeaway now adds the verified gender difference instead of a general remark about censuses.",
+  "evidence": [
+    {
+      "claim": "The share ranged from 85.8% of jobs in Africa",
+      "source": "UN News, reporting the ILO's Women and Men in the Informal Economy (2018)",
+      "url": "https://news.un.org/en/story/2018/04/1008562",
+      "quote": "In Africa, 85.8 per cent of employment is informal."
+    },
+    {
+      "claim": "to just over 25% in Europe and Central Asia",
+      "source": "UN News, reporting the ILO's Women and Men in the Informal Economy (2018)",
+      "url": "https://news.un.org/en/story/2018/04/1008562",
+      "quote": "40 per cent in the Americas, and just over 25 per cent in Europe and Central Asia."
+    },
+    {
+      "claim": "Globally, informal work was a slightly bigger source of jobs for men, at 63%, than for women, at 58.1%.",
+      "source": "UN News, reporting the ILO's Women and Men in the Informal Economy (2018)",
+      "url": "https://news.un.org/en/story/2018/04/1008562",
+      "quote": "informal employment is a greater source of jobs for men (63 per cent) than for women (58.1 per cent)."
+    },
+    {
+      "claim": "Six in ten of the world's workers earn their living informally (61.2 per cent)",
+      "source": "International Labour Organization, Women and men in the informal economy: A statistical picture, third edition (2018)",
+      "url": "https://www.ilo.org/sites/default/files/2024-04/Women_men_informal_economy_statistical_picture.pdf",
+      "quote": "Two billion of the world's employed population aged 15 and over work informally, representing 61.2 per cent of global employment"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 304,
+    "cacheWrite": 3654,
+    "cacheRead": 24775,
+    "output": 3404,
+    "searches": 2,
+    "usd": 0.1175
+  }
+}

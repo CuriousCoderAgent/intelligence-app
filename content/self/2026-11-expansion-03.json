@@ -1,11 +1,11 @@
 [
   {
     "id": "self-reading-words-aloud",
-    "title": "Reading selected words aloud made them easier to recognise",
-    "body": "In eight experiments published in 2010, people read some words aloud and others silently. On later recognition tests, the words they had said aloud were more likely to stand out.",
-    "takeaway": "Say a few key terms aloud during a quiet review to give them a distinctive cue.",
-    "source": "MacLeod et al., Journal of Experimental Psychology: Learning, Memory, and Cognition (2010)",
-    "visual": "a person reading softly beside an open notebook at a desk"
+    "title": "Saying words aloud helps memory most when other words stay silent",
+    "body": "In eight experiments published in 2010, people read some words aloud and others silently. On later recognition tests, they picked out the spoken words more reliably. The benefit appeared only when spoken and silent words were mixed in the same list.",
+    "takeaway": "Speaking seems to make a word distinctive, which needs contrast. Later studies found all-aloud lists give a smaller, less reliable gain.",
+    "source": "MacLeod et al., Journal of Experimental Psychology: Learning, Memory, and Cognition (2010), and later studies",
+    "visual": "A desk with a row of blank grey cards under a lamp from the left, one card in the middle glowing warm yellow as a speech bubble rises from it"
   },
   {
     "id": "self-high-confidence-correction",

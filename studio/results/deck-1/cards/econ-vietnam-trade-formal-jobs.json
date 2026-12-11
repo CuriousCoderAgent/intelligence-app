@@ -1,0 +1,72 @@
+{
+  "id": "econ-vietnam-trade-formal-jobs",
+  "topic": "econ",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Lower US tariffs shifted Vietnamese workers towards formal factories",
+    "body": "The US-Vietnam trade agreement cut US tariffs on Vietnamese goods. Brian McCaig and Nina Pavcnik found that Vietnamese industries facing larger tariff cuts had larger shifts from informal to formal manufacturing work.",
+    "takeaway": "A trade agreement can change what kind of firms hire workers within an exporting country.",
+    "source": "McCaig and Pavcnik, American Economic Review (2018)",
+    "visual": "workers entering a factory building beside a row of parked bicycles in Vietnam"
+  },
+  "after": {
+    "title": "A US tariff cut shifted 1 in 20 Vietnamese manufacturing jobs into formal firms",
+    "body": "In December 2001 a trade agreement cut US tariffs on Vietnamese goods from over 30 percent to about 3 percent. Brian McCaig and Nina Pavcnik found that the share of Vietnam's manufacturing workers employed by formal firms, rather than informal household-run businesses, rose by 5 percentage points in response.",
+    "takeaway": "Few workers ever switched sectors themselves; the shift was strongest among younger workers, and in provinces more open to trade.",
+    "source": "McCaig and Pavcnik, American Economic Review (2018); NBER working paper 29830",
+    "visual": "a small dim family workshop with one sewing machine on the left, a large bright factory floor full of young workers on the right, sunlight pouring through tall factory windows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "After the 2001 US tariff cut, how much did the share of Vietnamese manufacturing workers in formal firms change?",
+    "options": [
+      "It rose by about 5 percentage points",
+      "It fell by about 5 percentage points",
+      "It rose by about 30 percentage points"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the size of the tariff cut (over 30 percent to about 3), the 5-percentage-point result and an explanation of 'informal', all checked against the paper's abstract and related papers. The title now gives the result as a number, and the takeaway adds the finding about younger workers and few people switching instead of repeating the body.",
+  "evidence": [
+    {
+      "claim": "In December 2001 a trade agreement cut US tariffs on Vietnamese goods from over 30 percent to about 3 percent",
+      "source": "NBER working paper 29830, Evidence from the U.S.-Vietnam Bilateral Trade Agreement",
+      "url": "https://www.nber.org/system/files/working_papers/w29830/w29830.pdf",
+      "quote": "tariffs applied to Vietnamese products fell from over 30 percent to 3 percent"
+    },
+    {
+      "claim": "The share of Vietnam's manufacturing workers in formal firms rose by 5 percentage points in response (1 in 20 jobs)",
+      "source": "American Economic Association, McCaig and Pavcnik (2018) abstract",
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20141096",
+      "quote": "the share of manufacturing workers in Vietnam in the formal sector increased by 5 percentage points in response to the US tariff reductions"
+    },
+    {
+      "claim": "Informal work means household-run businesses",
+      "source": "McCaig and Pavcnik, WTO workshop paper",
+      "url": "https://www.wto.org/english/res_e/reser_e/gtdw_e/wkshop14_e/nina_pavcnik_e.pdf",
+      "quote": "informal, household-run businesses, which are known to be substantially less productive than their formal-sector counterparts"
+    },
+    {
+      "claim": "The shift was strongest among younger workers and in provinces more open to trade",
+      "source": "American Economic Association, McCaig and Pavcnik (2018) abstract",
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20141096",
+      "quote": "The reallocation was greater for workers in more internationally integrated provinces and for younger cohorts."
+    },
+    {
+      "claim": "Few workers ever switched sectors themselves",
+      "source": "Brian McCaig, G24 presentation on trade and informality in Vietnam",
+      "url": "https://g24.org/wp-content/uploads/2024/07/Brian-McCaig_G24Presentation_Trade-informality-and-employment-in-LIC_Vietnam.pdf",
+      "quote": "Very few workers make the switch from the informal sector to the formal"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 354,
+    "cacheWrite": 7325,
+    "cacheRead": 62685,
+    "output": 4946,
+    "searches": 2,
+    "usd": 0.182
+  }
+}

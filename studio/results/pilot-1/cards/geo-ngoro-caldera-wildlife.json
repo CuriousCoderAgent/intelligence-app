@@ -1,0 +1,69 @@
+{
+  "id": "geo-ngoro-caldera-wildlife",
+  "topic": "geo",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Tanzania's Ngorongoro Crater is a vast volcanic caldera",
+    "body": "Ngorongoro Crater lies within a conservation area established in 1959. A caldera is a broad depression made when part of a volcano collapses, leaving a basin surrounded by raised walls.",
+    "takeaway": "A geological collapse can create a distinctive habitat long after the volcano that shaped it has changed.",
+    "source": "UNESCO World Heritage Centre, Ngorongoro Conservation Area",
+    "visual": "the steep grassy rim and wide floor of Ngorongoro Crater"
+  },
+  "after": {
+    "title": "Ngorongoro Crater was once a volcano that may have rivalled Kilimanjaro",
+    "body": "Ngorongoro is a caldera, the bowl left when a volcano's top collapsed. Geologists estimate the volcano may have stood over 5,000 metres high first. UNESCO calls it the world's largest unbroken caldera: larger ones have broken rims or are flooded into lakes.",
+    "takeaway": "Its lions live largely cut off: a recent genome study found them about 1.6 times as inbred as lions on the neighbouring Serengeti.",
+    "source": "UNESCO World Heritage Centre; IUGS Geoheritage Sites; Ngorongoro lion genome study, 2025",
+    "visual": "A vast green bowl seen from its forested rim, the pale ghost outline of a towering volcanic cone drawn in the sky above it, tiny zebra on the floor, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "The body only defined 'caldera', so I rebuilt the card around three checked facts: the volcano's estimated height before it collapsed, why the crater counts as the largest unbroken caldera, and a genome study showing its lions are isolated. Figures that appear only on travel sites (610 m deep, 260 km2 floor, 25,000 animals) are left out because I could not confirm them.",
+  "evidence": [
+    {
+      "claim": "Geologists estimate the volcano may have stood over 5,000 metres high before collapsing, rivalling Kilimanjaro",
+      "source": "IUGS Geoheritage Sites, Ngorongoro Crater",
+      "url": "https://iugs-geoheritage.org/geoheritage_sites/ngorongoro-crater/",
+      "quote": "Prior to collapse, the volcano may have attained an elevation that exceeded 5,000 meters, thus rivaling Kilimanjaro."
+    },
+    {
+      "claim": "UNESCO calls it the world's largest unbroken caldera",
+      "source": "UNESCO World Heritage Centre, Ngorongoro Conservation Area",
+      "url": "https://whc.unesco.org/en/list/39/",
+      "quote": "Ngorongoro crater is the largest unbroken caldera in the world."
+    },
+    {
+      "claim": "Larger calderas have broken rims or are flooded into lakes",
+      "source": "IUGS Geoheritage Sites, Ngorongoro Crater",
+      "url": "https://iugs-geoheritage.org/geoheritage_sites/ngorongoro-crater/",
+      "quote": "in contrast with many other larger calderas which are either have broken rims or are flooded to form lakes"
+    },
+    {
+      "claim": "A genome study found Crater lions about 1.6 times as inbred as neighbouring Serengeti lions",
+      "source": "Constraints to gene flow increase the risk of genome erosion in the Ngorongoro Crater lion population (Nature Portfolio, 2025)",
+      "url": "https://www.nature.com/articles/s42003-025-07986-0",
+      "quote": "the Crater population has the lowest amount of variation and is ~1.6 times as inbred compared to the larger neighbouring Serengeti and Selous populations"
+    },
+    {
+      "claim": "The Crater lions live largely cut off",
+      "source": "Packer and Pusey, Conservation Biology (1991)",
+      "url": "https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/j.1523-1739.1991.tb00127.x",
+      "quote": "Lions in the Ngorongoro Crater, Tanzania, form a small and naturally isolated population."
+    }
+  ],
+  "drawing": {
+    "characters": 6738,
+    "shapes": 67,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 640,
+    "cacheWrite": 25056,
+    "cacheRead": 72225,
+    "output": 13357,
+    "searches": 4,
+    "usd": 0.4639
+  }
+}

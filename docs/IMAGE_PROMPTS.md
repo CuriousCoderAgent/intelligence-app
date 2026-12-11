@@ -23,12 +23,12 @@ Illustration of a bridge woven from living tree roots spanning a misty jungle st
 
 ## Space
 
-### space-ceres-bright-salts · Ceres has a crater with bright salt deposits
+### space-ceres-bright-salts · The bright spots on the dwarf planet Ceres are made mostly of salt
 
 Save as `space-ceres-bright-salts.png`
 
 ```text
-Illustration of a dark crater on Ceres with bright deposits on its floor. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A wide dark crater on a grey, pitted dwarf planet, its floor marked by glowing white salt patches, low sunlight from the left casting long shadows, black sky above. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### space-51-pegasi-short-year · The first confirmed planet around a Sun-like star had a 4-day year
@@ -36,7 +36,7 @@ Illustration of a dark crater on Ceres with bright deposits on its floor. Colour
 Save as `space-51-pegasi-short-year.png`
 
 ```text
-Illustration of a giant planet passing very close to a glowing star. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A swollen orange gas giant almost touching a huge blazing yellow star, on a tight circular orbit path drawn around it, with a tiny rocky planet far off in the dark for scale, light pouring from the star.. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### space-bennu-sample-mass · NASA brought back 121.6 grams of asteroid Bennu
@@ -47,12 +47,12 @@ Save as `space-bennu-sample-mass.png`
 Illustration of a tray of small dark asteroid fragments under a laboratory lamp. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### space-parker-enters-corona · Parker Solar Probe crossed into the Sun's atmosphere in 2021
+### space-parker-enters-corona · In 2021 a spacecraft flew inside the Sun's atmosphere for the first time
 
 Save as `space-parker-enters-corona.png`
 
 ```text
-Illustration of a small shielded spacecraft approaching bright loops in the Sun's outer atmosphere. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a small spacecraft behind a white heat shield dipping beneath the rippled, wavy edge of the Sun's glowing outer atmosphere, light blazing from the Sun at the left. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### space-apollo-visit-surveyor · Apollo 12 astronauts visited a robot already on the Moon
@@ -63,12 +63,12 @@ Save as `space-apollo-visit-surveyor.png`
 Illustration of a lunar astronaut beside a small uncrewed lander in a shallow crater. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### space-viking-first-surface-photo · Viking 1 photographed its own footpad on Mars
+### space-viking-first-surface-photo · The first photo taken on Mars shows the lander's own foot
 
 Save as `space-viking-first-surface-photo.png`
 
 ```text
-Illustration of a lander's low metal foot against a field of small Martian rocks. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a broad round metal lander footpad dusted with fine sand, resting on pale rocky ground strewn with small stones, low sun from the left casting a long soft shadow beside it. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### space-philae-three-touchdowns · A comet lander bounced twice before coming to rest
@@ -79,12 +79,12 @@ Save as `space-philae-three-touchdowns.png`
 Illustration of a small lander floating just above the rough dark surface of a comet. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### space-trappist-seven-planets · A small star called TRAPPIST-1 has seven Earth-sized planets
+### space-trappist-seven-planets · Seven Earth-sized planets circle TRAPPIST-1 closer than Mercury circles the Sun
 
 Save as `space-trappist-seven-planets.png`
 
 ```text
-Illustration of a compact family of small rocky planets around a dim red star. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A small dim red star at the centre with seven rocky planets crowded into tight, nested orbits around it, lit only by the star's warm red glow against black space. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### space-new-horizons-pluto-distance · New Horizons passed about 12,500 km above Pluto
@@ -127,12 +127,12 @@ Save as `space-pluto-nitrogen-ice.png`
 Illustration of a broad pale ice plain with polygonal patches surrounded by dark hills on Pluto. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### space-ingenuity-mars-flights · A helicopter made 72 flights on Mars
+### space-ingenuity-mars-flights · A Mars helicopter built for five flights made 72
 
 Save as `space-ingenuity-mars-flights.png`
 
 ```text
-Illustration of a small helicopter airborne above a rocky Martian plain. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a small four-legged helicopter with twin stacked rotors hovering over a rust-red rocky plain, a long trail of many tiny landing marks stretching behind it to the horizon, low sun from the left. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### space-hubble-correcting-optics · Astronauts corrected Hubble's vision without replacing its mirror
@@ -143,12 +143,12 @@ Save as `space-hubble-correcting-optics.png`
 Illustration of an astronaut working beside the open instrument bay of a space telescope. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### space-webb-segments-fold · Webb's primary mirror was folded for launch
+### space-webb-segments-fold · Webb's 6.5-metre mirror flew into space folded like a drop-leaf table
 
 Save as `space-webb-segments-fold.png`
 
 ```text
-Illustration of gold mirror segments opening on the wing of a space telescope. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A golden honeycomb mirror of hexagons in the centre, its two side wings swinging open like the leaves of a table, against black space, lit from the left by a distant sun. Colour palette: midnight indigo with pale gold starlight, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### space-gaia-three-trillion-observations · Gaia recorded more than three trillion observations
@@ -249,12 +249,12 @@ Illustration of a road that bends straight up from a night city into a thin glow
 
 ## Politics
 
-### pol-magna-carta · Only a few lines of Magna Carta are still law
+### pol-magna-carta · Only three clauses of Magna Carta are still law
 
 Save as `pol-magna-carta.png`
 
 ```text
-Illustration of a medieval parchment with a heavy wax seal on a wooden table, armoured barons standing in shadow around a seated king. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a long medieval parchment with a red wax seal on a wooden table, almost all of its surface faded to pale blank, three short bands of dark ink still sharp, lit by a candle from the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-constitution-lifespan · The typical national constitution lasts about 19 years
@@ -270,15 +270,15 @@ Illustration of a row of stone tablets stretching into the distance, most cracke
 Save as `pol-india-first-election.png`
 
 ```text
-Illustration of a 1950s Indian village polling station with a row of steel ballot boxes each painted with a simple picture symbol. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a village woman in a sari dropping a paper ballot into one of a row of steel boxes, each painted with a plain picture such as a lamp, a tree or a wheel, morning sun through a schoolroom doorway. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-secret-ballot · The secret ballot was once called the Australian ballot
+### pol-secret-ballot · The modern secret ballot began in Australia in 1856
 
 Save as `pol-secret-ballot.png`
 
 ```text
-Illustration of a nineteenth-century wooden voting booth with a curtain, a single hand slipping a folded paper into a box. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a nineteenth-century voter behind a half-drawn curtain in a wooden booth, marking a paper hidden from a crowd of craning onlookers outside, warm lamplight falling from above. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-swiss-referendums · Swiss citizens vote on national laws about four times a year
@@ -297,20 +297,20 @@ Save as `pol-athens-lottery.png`
 Illustration of an ancient Greek marble slab with rows of slots holding bronze tokens, robed citizens gathered around it in a sunlit agora. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-austria-voting-age · In Austria you can vote at 16
+### pol-austria-voting-age · Austria was the first EU country to let 16-year-olds vote in every election
 
 Save as `pol-austria-voting-age.png`
 
 ```text
-Illustration of a teenager with a school backpack dropping a ballot into a box in a bright polling room, older voters queuing behind. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a teenager with a school backpack slipping a ballot into a box in the centre of a bright polling room, a grey-haired voter waiting behind, daylight from tall windows on the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-third-world-origin · The Third World originally had nothing to do with poverty
+### pol-third-world-origin · The Third World was named after the French Revolution's Third Estate
 
 Save as `pol-third-world-origin.png`
 
 ```text
-Illustration of a globe on a desk divided into three softly coloured regions, with two large chess pieces looming on either side of it. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a plain globe on a wooden stool pushing upward against a gilded crown and a bishop's mitre pressing down from above, warm light from a low window on the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-condorcet-paradox · A majority can prefer A to B, B to C and C to A
@@ -321,7 +321,7 @@ Save as `pol-condorcet-paradox.png`
 Illustration of three figures seated in a triangle, each pointing at the next, joined by a loop of glowing arrows of light on the floor. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-panchayat-women · India has more than a million elected women in local government
+### pol-panchayat-women · About 1.4 million women hold elected seats on India's rural councils
 
 Save as `pol-panchayat-women.png`
 
@@ -329,12 +329,12 @@ Save as `pol-panchayat-women.png`
 Illustration of a woman in a sari chairing a village council meeting under a large banyan tree, villagers seated in a circle. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-finland-women-mps · The world's first women members of parliament were elected in Finland
+### pol-finland-women-mps · In 1907 Finland elected 19 women to parliament, the first anywhere
 
 Save as `pol-finland-women-mps.png`
 
 ```text
-Illustration of a group of women in early 1900s dress walking up the steps of a grand northern parliament building in winter light. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a cluster of women in long early 1900s dresses standing together among rows of seated men in dark suits inside a tall parliament chamber, pale northern daylight from high windows. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-un-veto · Five countries can each block the UN Security Council alone
@@ -342,7 +342,7 @@ Illustration of a group of women in early 1900s dress walking up the steps of a 
 Save as `pol-un-veto.png`
 
 ```text
-Illustration of a large circular council table with fifteen chairs, five of them taller and casting long shadows across it. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a round council table seen from above with fifteen chairs, five of them taller; fourteen hands raised and one tall chair's hand held flat, its long shadow cast across the table by a single overhead lamp. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-nota-india · Indian voters can reject every candidate, but it changes nothing
@@ -358,15 +358,15 @@ Illustration of a finger with an ink mark hovering over the last button of a vot
 Save as `pol-iceland-althing.png`
 
 ```text
-Illustration of Norse settlers gathered on a grassy plain beside a dark rocky cliff, one man standing on a rock addressing the crowd. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A lone cloaked man standing on a rock ledge reciting to a semicircle of Norse settlers on a grassy plain, a dark basalt cliff behind him, low summer sun from the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-san-marino-captains · One country has two heads of state, and replaces them every six months
+### pol-san-marino-captains · San Marino has two heads of state, and replaces both every six months
 
 Save as `pol-san-marino-captains.png`
 
 ```text
-Illustration of two figures in ceremonial black robes standing side by side on the battlements of a hilltop fortress at sunrise. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of two figures in black ceremonial robes placing a gold chain collar on an incoming pair, on the battlements of a hilltop fortress, morning sun low from the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-indelible-ink · The ink on every Indian voter's finger comes from one factory
@@ -374,7 +374,7 @@ Illustration of two figures in ceremonial black robes standing side by side on t
 Save as `pol-indelible-ink.png`
 
 ```text
-Illustration of a row of raised index fingers each marked with a dark purple line across the nail, a polling booth blurred behind. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single small factory with one chimney in the centre, a long winding queue of raised index fingers with purple-marked nails stretching from its door to the horizon, warm morning light from the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-human-rights-declaration · An Indian delegate changed the first line of the Universal Declaration
@@ -390,15 +390,15 @@ Illustration of a woman in a sari speaking at a long conference table in the 194
 Save as `pol-first-information-law.png`
 
 ```text
-Illustration of a heavy archive door standing open with light falling onto shelves of old bound ledgers, a citizen reading one at a desk. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an eighteenth-century clerk in a powdered wig handing an open ledger across a wooden counter to a townsman in a tricorn hat, shelves of bound records behind, warm candlelight from the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-federal-countries · Only about 25 countries are federal, but they hold 40% of humanity
+### pol-federal-countries · Only about 25 countries are federal, but they hold about 40 per cent of humanity
 
 Save as `pol-federal-countries.png`
 
 ```text
-Illustration of a mosaic map made of many differently patterned tiles fitting together inside one frame. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a globe lit from the upper left, with a few large regions built from interlocking patterned tiles and crowded with tiny figures, while the rest of the globe stays plain and sparse. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-south-africa-three-capitals · South Africa has three official capitals
@@ -406,7 +406,7 @@ Illustration of a mosaic map made of many differently patterned tiles fitting to
 Save as `pol-south-africa-three-capitals.png`
 
 ```text
-Illustration of the columned facade of South Africa's Parliament in Cape Town, with Table Mountain behind it. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Three government buildings spaced far apart across a wide sunlit landscape: twin-towered sandstone offices, a columned parliament beneath a flat-topped mountain, and a courthouse between them, morning light from the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-new-zealand-women-candidates · New Zealand women waited 26 years to stand for Parliament
@@ -465,12 +465,12 @@ Save as `pol-general-assembly-one-vote.png`
 Illustration of an arc of equally spaced empty desks in a large assembly hall. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-maori-electorates · New Zealand created four Maori electorates in 1867
+### pol-maori-electorates · All Maori men could vote in New Zealand 12 years before all European men
 
 Save as `pol-maori-electorates.png`
 
 ```text
-Illustration of a map of New Zealand in shallow relief beside a plain ballot box. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A Maori man in a feathered cloak dropping a paper into a wooden ballot box, European men in top hats waiting behind a closed gate, light from the left. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-lords-money-bill-month · The House of Lords can delay certain money bills by only a month
@@ -521,12 +521,12 @@ Save as `pol-cambodia-un-election.png`
 Illustration of plain ballot boxes being prepared in a Cambodian schoolhall. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-primary-cooperative-votes · In a primary cooperative, members have equal votes
+### pol-primary-cooperative-votes · In a primary cooperative, putting in more money buys no extra votes
 
 Save as `pol-primary-cooperative-votes.png`
 
 ```text
-Illustration of members sitting in a circle to discuss the running of a cooperative. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a round wooden table where a farmer holding one coin and a merchant beside a tall stack of coins each raise an identical single ballot token, warm light falling from a lamp overhead. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-rajya-sabha-staggered-terms · India's Rajya Sabha is renewed in parts
@@ -545,28 +545,28 @@ Save as `pol-first-direct-european-election.png`
 Illustration of an empty ballot box in front of a row of polling booths. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-speaker-tie-convention · The Commons Speaker can break a tied vote
+### pol-speaker-tie-convention · The Speaker breaks Commons ties by rule, not by personal opinion
 
 Save as `pol-speaker-tie-convention.png`
 
 ```text
-Illustration of an empty Speaker's chair overlooking two facing rows of benches. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A tall green Speaker's chair at the head of two facing rows of green benches, a perfectly level brass balance scale resting on its seat, soft light falling from high windows above. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-un-namibia-election · The UN supervised Namibia's independence election in 1989
+### pol-un-namibia-election · Namibia's UN-supervised founding election drew 97 per cent of registered voters
 
 Save as `pol-un-namibia-election.png`
 
 ```text
-Illustration of a line of voters outside a simple Namibian polling station. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a long line of voters stretching across dry red earth to a small whitewashed polling hut flying a plain pale blue flag, low morning sun from the left casting long shadows. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-black-rod-door · The Commons shuts its door on Black Rod at State Opening
+### pol-black-rod-door · The Commons slams its door on the monarch's messenger at every State Opening
 
 Save as `pol-black-rod-door.png`
 
 ```text
-Illustration of a ceremonial rod held before a tall closed door in Parliament. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a black ceremonial rod raised to knock on a tall carved oak door slammed shut, light spilling only through the gap beneath it, red-robed figures waiting in a dim stone corridor. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-canada-chief-electoral-officer · Canada created a chief election officer in 1920
@@ -577,20 +577,20 @@ Save as `pol-canada-chief-electoral-officer.png`
 Illustration of rows of empty polling booths waiting to open in a community hall. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-commons-walk-to-vote · British MPs can cast a vote by walking down a corridor
+### pol-commons-walk-to-vote · British MPs vote by walking, and the lobby doors lock after eight minutes
 
 Save as `pol-commons-walk-to-vote.png`
 
 ```text
-Illustration of a parliamentary corridor opening into two separate passages. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Two tall wooden doorways side by side at the end of a stone corridor, a doorkeeper swinging one shut as a hurrying figure in a suit runs towards it, warm lamplight spilling from within. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-council-europe-founders · Ten countries founded the Council of Europe in 1949
+### pol-council-europe-founders · People in 46 countries can take their own state to a court in Strasbourg
 
 Save as `pol-council-europe-founders.png`
 
 ```text
-Illustration of a closed treaty folder on a meeting table in a post-war conference room. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a lone citizen holding a thin folder before a long curved judges' bench of dozens of empty high-backed chairs, pale morning light falling from tall windows behind. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-icj-two-election-bodies · Two UN bodies elect the same international judges
@@ -617,12 +617,12 @@ Save as `pol-oau-1963-founders.png`
 Illustration of delegates around a conference table in a mid-century hall in Addis Ababa. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### pol-us-senators-direct-election · US senators were once chosen by state legislatures
+### pol-us-senators-direct-election · Until 1913, state legislatures chose US senators, and could leave seats empty
 
 Save as `pol-us-senators-direct-election.png`
 
 ```text
-Illustration of a small ballot box on the table of an early twentieth-century polling place. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an empty wooden desk and chair in a grand senate chamber, the neighbouring desks in shadow, pale light from a tall window falling on the vacant seat. Colour palette: deep crimson, oxblood and rose, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### pol-01 · "Left" and "right" began as a seating plan
@@ -728,15 +728,15 @@ Illustration of an early 1990s video camera on a tripod pointed at a glass coffe
 Save as `tech-wifi-name.png`
 
 ```text
-Illustration of concentric arcs of soft light radiating from a small box on a shelf through the rooms of a house at night. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a vintage hi-fi record player in the centre of a dark living room, with curved Wi-Fi arcs rising from its speaker in place of sound, lit warmly by a lamp on the left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-ada-lovelace · The first computer program was published in 1843
+### tech-ada-lovelace · A computer program was published in 1843, for a machine never built
 
 Save as `tech-ada-lovelace.png`
 
 ```text
-Illustration of a Victorian woman writing at a desk by lamplight beside an intricate brass machine of gears and columns. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a Victorian woman writing at a lamplit desk, warm light from the left, while behind her a large machine of gears and columns appears only as a faint unfinished outline drawn in pale lines. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-spam-origin · Junk email is named after a comedy sketch about tinned meat
@@ -744,7 +744,7 @@ Illustration of a Victorian woman writing at a desk by lamplight beside an intri
 Save as `tech-spam-origin.png`
 
 ```text
-Illustration of an overflowing letterbox bursting with identical envelopes that pile up and bury a single handwritten letter. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a red front-door letterbox overflowing with identical blue tins of pork instead of post, the tins piling up and burying one small handwritten envelope, warm light from the upper left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-battery-cost · Lithium-ion batteries are 97% cheaper than in 1991
@@ -752,7 +752,7 @@ Illustration of an overflowing letterbox bursting with identical envelopes that 
 Save as `tech-battery-cost.png`
 
 ```text
-Illustration of a row of battery cells shrinking in size from a bulky early pack to a slim modern cell, with a steep descending slope behind. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of two identical battery cells side by side, one beside a towering stack of gold coins, the other beside a small handful, soft light from the upper left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-first-mouse · The first computer mouse was a block of wood
@@ -760,7 +760,7 @@ Illustration of a row of battery cells shrinking in size from a bulky early pack
 Save as `tech-first-mouse.png`
 
 ```text
-Illustration of a small carved wooden box with a single red button and a trailing cord resting on a 1960s desk beside a round screen. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a small hand-carved wooden box with visible wood grain, one red button on top and two metal wheels peeking underneath, its cord curling like a tail across a 1960s desk, lit by the glow of a round green screen. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-qr-code · The QR code was invented to track car parts
@@ -768,7 +768,7 @@ Illustration of a small carved wooden box with a single red button and a trailin
 Save as `tech-qr-code.png`
 
 ```text
-Illustration of a factory conveyor of car components each tagged with a small square mosaic label, a scanner beam sweeping over them. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single car gear on a factory conveyor in the centre, tagged with a square mosaic label with three corner squares, more parts receding behind, a red scanner beam falling on it from above. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-year-2038 · Some computers will run out of time on 19 January 2038
@@ -784,7 +784,7 @@ Illustration of an old mechanical counter with its wheels about to roll over fro
 Save as `tech-euv-lithography.png`
 
 ```text
-Illustration of a laser beam striking a tiny falling droplet of molten metal inside a vacuum chamber, producing a violet flash. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single falling droplet of molten tin bursting into a small white-hot plasma glow as a red laser beam strikes it, inside a dark vacuum chamber, with a large curved mirror behind it catching the light. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-hedy-lamarr · A Hollywood star patented a forerunner of Wi-Fi and Bluetooth
@@ -792,7 +792,7 @@ Illustration of a laser beam striking a tiny falling droplet of molten metal ins
 Save as `tech-hedy-lamarr.png`
 
 ```text
-Illustration of a 1940s woman sketching a technical diagram at a desk, a strip of punched piano roll paper curling across it. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a 1940s film star in a glamorous evening gown bent over a drafting table sketching a torpedo and zigzag radio waves, a punched piano roll curling off the edge, lit by a warm lamp from the left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-linux-supercomputers · A student's hobby project runs every top supercomputer
@@ -800,7 +800,7 @@ Illustration of a 1940s woman sketching a technical diagram at a desk, a strip o
 Save as `tech-linux-supercomputers.png`
 
 ```text
-Illustration of a student at a cluttered desk with an early 1990s computer, behind him a faint vision of endless rows of server racks. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a generic young student at a small cluttered desk with a beige early 1990s computer, lit by a warm desk lamp, behind him a vast faint hall of endless server racks glowing cool blue. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-arpanet-first-message · The first message sent over the internet's ancestor was LO
@@ -808,39 +808,39 @@ Illustration of a student at a cluttered desk with an early 1990s computer, behi
 Save as `tech-arpanet-first-message.png`
 
 ```text
-Illustration of a young man at a 1960s computer terminal beside a refrigerator-sized grey cabinet with blinking lights. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of two refrigerator-sized grey 1960s computer cabinets far apart, joined by a long cable that sparks and breaks halfway across, lit by a warm glow from a terminal on the left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-usb-ajay-bhatt · USB was made free so that everyone would use it
+### tech-usb-ajay-bhatt · USB spread to billions of devices partly because it carried no royalties
 
 Save as `tech-usb-ajay-bhatt.png`
 
 ```text
-Illustration of a tangle of many different old computer cables on a desk with a single small rectangular plug resting on top. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single small rectangular plug glowing at the centre of a desk, surrounded by a tangle of chunky old printer, mouse and keyboard cables fading into shadow, soft light falling from above. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-first-barcode-scan · The first barcode ever scanned was on a pack of chewing gum
+### tech-first-barcode-scan · The first barcode scanned at a shop checkout was on a pack of chewing gum
 
 Save as `tech-first-barcode-scan.png`
 
 ```text
-Illustration of a 1970s supermarket checkout with a red scanner beam crossing a small pack of gum on the counter. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A small plain yellow pack of chewing gum in the centre of a 1970s supermarket checkout counter, a thin red laser beam rising from a glass scanner window across its black stripes, warm light from overhead. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-kodak-digital-camera · Kodak invented the digital camera and put it on a shelf
+### tech-kodak-digital-camera · Kodak built the first handheld digital camera, then kept it out of sight
 
 Save as `tech-kodak-digital-camera.png`
 
 ```text
-Illustration of a bulky box-shaped prototype camera with a lens and a cassette tape slot on a 1970s workbench. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a bulky toaster-sized prototype camera with a cassette tape deck, pushed to the back of a high storeroom shelf among dusty boxes, lit by one bare bulb from above. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-eliza · People confided in a chatbot in 1966
+### tech-eliza · In 1966 a secretary asked her boss to leave so she could talk to a chatbot
 
 Save as `tech-eliza.png`
 
 ```text
-Illustration of a woman typing intently at a 1960s teletype machine in an office, the room empty behind her. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a woman leaning towards a 1960s teletype machine in a small office, a man's silhouette stepping out through the open doorway behind her, daylight from a side window. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-nokia-1100 · The best-selling phone in history could only call and text
@@ -859,12 +859,12 @@ Save as `tech-solar-cost.png`
 Illustration of rows of solar panels stretching across a sunlit plain toward the horizon, a steeply falling slope of hills behind. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-laser-printer-copier · The first laser printer grew out of a photocopier
+### tech-laser-printer-copier · The first laser printer was a modified office copier
 
 Save as `tech-laser-printer-copier.png`
 
 ```text
-Illustration of an open early office copier with a thin beam of light directed towards its cylindrical drum. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an early office copier with its lid open and the glass empty, a thin red laser beam inside drawing a glowing line across its cylindrical drum, lit from within. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-pong-tavern-test · An early Pong arcade machine was tested in a tavern
@@ -883,12 +883,12 @@ Save as `tech-ibm-first-floppy.png`
 Illustration of a large unmarked floppy disk propped beside a tall stack of punched cards. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-deep-blue-match · Deep Blue lost its first match against Garry Kasparov
+### tech-deep-blue-match · The computer that beat Kasparov had lost to him the year before
 
 Save as `tech-deep-blue-match.png`
 
 ```text
-Illustration of a chessboard midgame with a dark computer cabinet beyond it. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a toppled king lying on a chessboard in front of a tall dark computer cabinet, with a single spotlight shining down from above onto the board. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-magnetic-stripe-card · A swipe card stores data in a strip of magnetic tape
@@ -899,20 +899,20 @@ Save as `tech-magnetic-stripe-card.png`
 Illustration of a plain plastic card with a dark magnetic strip passing through a reader slot. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-jacquard-loom-cards · Punched paper cards once controlled woven patterns
+### tech-jacquard-loom-cards · One woven silk portrait of Jacquard needed about 24,000 punched cards
 
 Save as `tech-jacquard-loom-cards.png`
 
 ```text
-Illustration of a chain of punched loom cards curling above taut threads. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a silk portrait of a seated man emerging on a wooden loom, a towering chain of punched cards looping down beside it, warm light from a workshop window on the left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-sketchpad-light-pen · A 1963 computer let its user draw directly on screen
+### tech-sketchpad-light-pen · A 1963 drawing program already knew which lines had to stay parallel
 
 Save as `tech-sketchpad-light-pen.png`
 
 ```text
-Illustration of a light pen touching a simple geometric outline on an early computer display. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a glowing round-cornered screen in a dark room showing two straight lines held parallel as one is dragged, a pen-shaped light pen touching one line, faint copies of a hexagon beside them, light from the screen. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-game-boy-small-screen · The original Game Boy played cartridges on a 6.6 cm screen
@@ -931,20 +931,20 @@ Save as `tech-transatlantic-cable-voices.png`
 Illustration of a thick undersea cable curving from a cable ship into dark water. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-whirlwind-core-memory · Whirlwind stored its working memory in tiny magnetic rings
+### tech-whirlwind-core-memory · Tiny magnetic rings doubled the speed of MIT's Whirlwind computer in 1953
 
 Save as `tech-whirlwind-core-memory.png`
 
 ```text
-Illustration of a close view of a grid of tiny dark magnetic rings threaded with copper wires. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a glowing grid of tiny dark magnetic rings strung on crossing copper wires, a burnt-out glass storage tube lying discarded beside it, warm light from the upper left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-simula-software-objects · A Norwegian simulation language helped introduce software objects
+### tech-simula-software-objects · The class at the heart of C++ came from a 1960s Norwegian simulation language
 
 Save as `tech-simula-software-objects.png`
 
 ```text
-Illustration of a vintage computer console beside a small physical model of a factory. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single small wooden model ship at the centre of a 1960s computer room, with thin branching lines spreading from it to many modern screens around it, lit by a warm lamp from the left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-ascii-seven-bits · Standard ASCII fits its entire alphabet into seven bits
@@ -955,36 +955,36 @@ Save as `tech-ascii-seven-bits.png`
 Illustration of a vintage computer terminal connected to an early printer. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-odyssey-no-software · A 1972 home games console ran without stored software
+### tech-odyssey-no-software · A 1972 games console with no software got its scenery from plastic on the TV
 
 Save as `tech-odyssey-no-software.png`
 
 ```text
-Illustration of an unbranded early games console next to a television with simple dots of light. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a 1970s television whose dark screen shows three small white squares and a line, half covered by a peeling sheet of coloured plastic showing a spooky house, lamp glow from the left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-altair-switches · The basic Altair computer took input through toggle switches
+### tech-altair-switches · The 1975 Altair computer was programmed by flipping switches, one byte at a time
 
 Save as `tech-altair-switches.png`
 
 ```text
-Illustration of a vintage computer front panel with a row of small switches and lamps. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a grey computer front panel with long rows of tiny toggle switches and red lamps, one finger flipping a single switch, warm desk-lamp light from the left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-xerox-alto-full-page-display · The Xerox Alto put a page-shaped display on a desk
+### tech-xerox-alto-full-page-display · The Xerox Alto's paper-shaped screen showed pages as they would print
 
 Save as `tech-xerox-alto-full-page-display.png`
 
 ```text
-Illustration of an early desktop computer with a tall blank monochrome display and a wired mouse. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a tall monochrome screen on a desk showing a page of grey lines and a small picture, an identical printed sheet beside it, a wired mouse in front, daylight from a window at left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-encyclopedia-cd-rom · An early CD-ROM product was an encyclopedia
+### tech-encyclopedia-cd-rom · The full text of a 21-volume encyclopedia filled an eighth of one 1985 CD-ROM
 
 Save as `tech-encyclopedia-cd-rom.png`
 
 ```text
-Illustration of a reflective compact disc beside a closed reference book with a blank spine. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single compact disc lying flat in the centre with one thin wedge of its surface glowing and the rest dark and empty, beside a tall stack of twenty-one plain-spined books, lit from the upper left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-ethernet-original-memo · Ethernet began as a way to connect nearby computers
@@ -1003,12 +1003,12 @@ Save as `tech-unix-c-rewrite.png`
 Illustration of two differently shaped early computers linked by an unmarked reel of tape. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-germanium-point-contact · The first transistor used two contacts on a sliver of germanium
+### tech-germanium-point-contact · The first transistor's two contacts were gold foil slit with a razor blade
 
 Save as `tech-germanium-point-contact.png`
 
 ```text
-Illustration of two fine metal contacts touching a tiny piece of germanium on a laboratory bench. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a small plastic triangle wrapped in shining gold foil, split at its tip, pressing down on a grey germanium slab on a lab bench, a razor blade lying beside it, lamp light from the left. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-daguerreotype-no-negative · A daguerreotype is a photograph with no original negative
@@ -1019,12 +1019,12 @@ Save as `tech-daguerreotype-no-negative.png`
 Illustration of a reflective photographic plate inside the open case of an early camera. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-hopper-a-zero · Grace Hopper's A-0 helped replace numeric instructions with words
+### tech-hopper-a-zero · In 1952 Grace Hopper made a computer stitch together its own programs
 
 Save as `tech-hopper-a-zero.png`
 
 ```text
-Illustration of a programmer's hand beside an early mainframe tape drive. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a reel of magnetic tape at the centre, short strips of code peeling off it and clicking together into one long ribbon, lit from the side by the glow of a mainframe console. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-datar-bowling-trackball · An early trackball used a Canadian bowling ball
@@ -1035,12 +1035,12 @@ Save as `tech-datar-bowling-trackball.png`
 Illustration of a smooth bowling ball cradled in a steel console beside the glow of a round radar display. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### tech-dartmouth-basic-sharing · BASIC let beginners share a computer through terminals
+### tech-dartmouth-basic-sharing · In 1964, Dartmouth students shared one computer yet each felt it was theirs
 
 Save as `tech-dartmouth-basic-sharing.png`
 
 ```text
-Illustration of several early typing terminals along one classroom wall. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of one large cabinet computer in the centre of a dark room, thin lines running out to a ring of typing terminals, each student lit by a separate spotlight from above as if alone. Colour palette: deep violet and electric lavender, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### tech-apple-one-single-board · The original Apple computer was sold as a board
@@ -1170,7 +1170,7 @@ Illustration of a koala's paw gripping a eucalyptus branch in close view, the fi
 Save as `gk-checkmate-origin.png`
 
 ```text
-Illustration of an ancient carved game board with pieces shaped as elephants, chariots, horses and foot soldiers, lit by an oil lamp. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a carved wooden king piece hemmed into the corner of an ancient board by a small elephant, a chariot and a horse, lit from one side by a flickering oil lamp. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-shortest-flight · The world's shortest scheduled flight lasts about 90 seconds
@@ -1186,7 +1186,7 @@ Illustration of a tiny propeller plane crossing a narrow strip of grey sea betwe
 Save as `gk-no-maths-nobel.png`
 
 ```text
-Illustration of a row of five gleaming gold medals on dark velvet with one empty space at the end. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a row of five gleaming gold medals resting in hollows on dark velvet, lit from above, with a sixth hollow at the end of the row left conspicuously empty and in shadow. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-statue-of-liberty-colour · The Statue of Liberty used to be brown
@@ -1202,7 +1202,7 @@ Illustration of a colossal torch-bearing statue shown half in gleaming copper br
 Save as `gk-ketchup-origin.png`
 
 ```text
-Illustration of clay jars of dark sauce on the deck of an old sailing ship in a southern Chinese harbour, a few ripe tomatoes beside them. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a glazed clay jar of dark fermented fish sauce in the centre, a small silver fish curled against its base and one ripe red tomato at the edge, warm lantern light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-olympic-oddities · Tug of war and poetry were once Olympic events
@@ -1210,7 +1210,7 @@ Illustration of clay jars of dark sauce on the deck of an old sailing ship in a 
 Save as `gk-olympic-oddities.png`
 
 ```text
-Illustration of two early 1900s teams in long shorts straining at a thick rope on a grass field, a sculptor working at an easel nearby. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an Olympic gold medal resting on an open book of poems, a thick coiled tug-of-war rope beside it on stadium grass, warm low sunlight from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-penny-black · British stamps are the only ones without a country's name
@@ -1218,23 +1218,23 @@ Illustration of two early 1900s teams in long shorts straining at a thick rope o
 Save as `gk-penny-black.png`
 
 ```text
-Illustration of a small black Victorian postage stamp with a queen's profile on an old handwritten envelope sealed with red wax. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a small black Victorian postage stamp bearing nothing but a young queen's profile, on an old folded letter sealed with red wax, lit by warm lamplight from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-png-languages · One country has about 840 living languages
+### gk-png-languages · Papua New Guinea has about 840 languages, more than any other country
 
 Save as `gk-png-languages.png`
 
 ```text
-Illustration of a mountainous tropical island with dozens of separate villages in deep valleys, each sending up its own thread of smoke. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a steep green tropical island at dawn, light from the left, with dozens of small villages each cut off in its own deep valley by sharp forested ridges, each village sending up a single thread of smoke. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-lego-tyres · The world's biggest tyre maker is a toy company
+### gk-lego-tyres · LEGO makes more tyres each year than any car tyre company
 
 Save as `gk-lego-tyres.png`
 
 ```text
-Illustration of a mountain of tiny black toy tyres pouring from a factory chute, one full-size car tyre standing beside it for scale. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a towering heap of tiny black toy tyres spilling from a factory chute, a single full-size car tyre standing small beside it, warm light falling from a high factory window on the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-hindi-loanwords · Shampoo, jungle, bungalow and loot are all Indian words
@@ -1242,7 +1242,7 @@ Illustration of a mountain of tiny black toy tyres pouring from a factory chute,
 Save as `gk-hindi-loanwords.png`
 
 ```text
-Illustration of a colonial-era bungalow with a wide veranda at the edge of a dense jungle, a ship's trunk open on the steps. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single-storey Bengal-style house with a low curved thatched roof and a wide shaded veranda, banana palms on either side, warm low sunlight from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-orange-carrots · Carrots were purple before they were orange
@@ -1250,7 +1250,7 @@ Illustration of a colonial-era bungalow with a wide veranda at the edge of a den
 Save as `gk-orange-carrots.png`
 
 ```text
-Illustration of a bunch of carrots in deep purple, pale yellow, white and orange lying on a rough wooden market table. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a row of deep purple and pale yellow carrots freshly pulled from dark soil, with a single bright orange carrot at the far end, lit by low morning sun from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-snakes-and-ladders · Snakes and ladders began as an Indian lesson in morality
@@ -1258,7 +1258,7 @@ Illustration of a bunch of carrots in deep purple, pale yellow, white and orange
 Save as `gk-snakes-and-ladders.png`
 
 ```text
-Illustration of an antique painted cloth game board with a grid of squares, long coiling snakes and slender ladders, cowrie shells beside it. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an antique painted Indian cloth game board seen from above, crowded with many long coiling snakes and only a few slender golden ladders, a glowing lotus at the top square, warm lamplight from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-badminton-poona · Badminton took shape in Pune
@@ -1277,20 +1277,20 @@ Save as `gk-marathon-distance.png`
 Illustration of an exhausted runner in 1908 kit entering a packed stadium, a canopied royal box overlooking the finish line. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-pencil-graphite · There has never been lead in a pencil
+### gk-pencil-graphite · Pencil lead has never been made of lead
 
 Save as `gk-pencil-graphite.png`
 
 ```text
-Illustration of a rough lump of shiny grey graphite beside a row of hand-cut wooden pencils on an old workbench. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a shepherd's hand drawing a dark grey streak on a white sheep's fleece with a shiny lump of graphite, green fells behind, soft morning light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-tyrian-purple · Purple was royal because it took 10,000 snails to make a gram
+### gk-tyrian-purple · The purple of Roman emperors took about 10,000 sea snails per gram
 
 Save as `gk-tyrian-purple.png`
 
 ```text
-Illustration of a heap of spiny sea snail shells beside a clay vat of deep purple dye and a length of rich purple cloth. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a towering mountain of small spiny sea snail shells dwarfing one tiny glass dish holding a single pinch of glowing purple dye, warm light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-denim-and-jeans · Denim and jeans are named after two European cities
@@ -1306,7 +1306,7 @@ Illustration of a pair of worn blue work trousers with copper rivets draped over
 Save as `gk-saffron.png`
 
 ```text
-Illustration of hands gently pulling three red threads from a purple crocus flower, a field of the flowers stretching behind. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a small pinch of red saffron threads resting on an open palm at the centre, a large heap of picked purple crocus flowers piled all around it, soft low autumn morning light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-tokyo-olympic-pictograms · Tokyo 1964 gave Olympic sports a shared visual language
@@ -1317,12 +1317,12 @@ Save as `gk-tokyo-olympic-pictograms.png`
 Illustration of a silhouetted runner clearing a hurdle against an empty stadium backdrop. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-la-gomera-whistling · On La Gomera, people can whistle Spanish sentences
+### gk-la-gomera-whistling · On La Gomera, whistling Spanish is a school subject
 
 Save as `gk-la-gomera-whistling.png`
 
 ```text
-Illustration of a distant figure signalling from a ridge above a deep ravine on La Gomera. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a schoolchild on a terraced hillside on La Gomera, fingers at the lips, whistling across a deep ravine to a small figure on the far ridge, late afternoon sun from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-world-cup-football-panels · The 1970 World Cup ball used 12 pentagons and 20 hexagons
@@ -1333,12 +1333,12 @@ Save as `gk-world-cup-football-panels.png`
 Illustration of an unmarked stitched football on a dark patch of grass. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-indonesian-batik-wax · Indonesian batik uses wax to keep dye out
+### gk-indonesian-batik-wax · Hand-drawn batik is waxed on both sides so the pattern shows on the back
 
 Save as `gk-indonesian-batik-wax.png`
 
 ```text
-Illustration of a copper wax pen poised above a partly dyed patterned cloth. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a length of patterned cloth draped over a wooden frame and lit from behind by a window, the same flower pattern showing equally sharp on both faces, a copper wax pen resting on the frame. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-kumbh-mela-cities · The Kumbh Mela rotates among four cities
@@ -1357,12 +1357,12 @@ Save as `gk-korean-kimjang-sharing.png`
 Illustration of a close view of hands seasoning napa cabbage over a large earthenware bowl. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-mauritian-bhojpuri-songs · Bhojpuri wedding songs have a home in Mauritius
+### gk-mauritian-bhojpuri-songs · Songs brought by Indian indentured labourers still open Mauritian weddings
 
 Save as `gk-mauritian-bhojpuri-songs.png`
 
 ```text
-Illustration of a group of women singing together around a small drum before a Mauritian wedding. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Women in bright saris seated in a half circle singing around a two-headed dholak drum, an old wooden sailing ship on the sea behind them, warm evening light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-georgian-buried-qvevri · Georgian winemakers ferment grapes in buried clay vessels
@@ -1381,12 +1381,12 @@ Save as `gk-mexican-nixtamalisation.png`
 Illustration of hands shaping maize dough beside a grinding stone. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-turkish-coffee-foam · Traditional Turkish coffee is brewed slowly to build foam
+### gk-turkish-coffee-foam · Turkish coffee is ground finer than espresso and served unfiltered
 
 Save as `gk-turkish-coffee-foam.png`
 
 ```text
-Illustration of a small copper coffee pot beside a cup crowned with foam. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a long-handled copper pot over a low blue flame, thick foam swelling to its brim, a small cup and a glass of water beside it, warm light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-arabic-coffee-refill · A shake of the cup can decline more Arabic coffee
@@ -1394,7 +1394,7 @@ Illustration of a small copper coffee pot beside a cup crowned with foam. Colour
 Save as `gk-arabic-coffee-refill.png`
 
 ```text
-Illustration of a guest gently tilting a small handleless coffee cup beside a brass pot. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a guest's hand gently shaking a small handleless coffee cup side to side, short motion lines around it, a host's long-spouted brass pot held poised to pour, warm lamplight from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-chhau-mask-styles · Two of the three main Chhau styles use masks
@@ -1405,20 +1405,20 @@ Save as `gk-chhau-mask-styles.png`
 Illustration of a brightly painted Chhau mask resting on a wooden stand. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-mudiyettu-floor-image · A Kerala dance drama begins with a picture made on the floor
+### gk-mudiyettu-floor-image · Before a Kerala ritual drama, a goddess is drawn in powder, then wiped away
 
 Save as `gk-mudiyettu-floor-image.png`
 
 ```text
-Illustration of a hand sprinkling coloured powder along a large floor design. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a large five-coloured powder image of a fierce goddess on a temple floor, one corner already swept into loose drifts of colour, oil lamps around its edge casting warm light from below. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-mariachi-regional-languages · Mariachi songs carry local history in several languages
+### gk-mariachi-regional-languages · Mariachi songs pass on local history in Indigenous languages, not only Spanish
 
 Save as `gk-mariachi-regional-languages.png`
 
 ```text
-Illustration of a small group of musicians with trumpets and string instruments in a Mexican courtyard. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an older man and a boy in charro dress playing a violin and a small guitar by ear in a sunlit Mexican courtyard, a trumpet resting unused on a bench, warm afternoon light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-senufo-balafon-gourds · A Senufo balafon amplifies its notes with gourds
@@ -1437,60 +1437,60 @@ Save as `gk-washi-paper-mulberry.png`
 Illustration of a papermaker lifting a wet sheet on a screen above a wooden vat. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-garba-lamp-centre · Garba dancers can circle a lamp inside a clay pot
+### gk-garba-lamp-centre · Garba can be danced anticlockwise around a lamp in a pierced clay pot
 
 Save as `gk-garba-lamp-centre.png`
 
 ```text
-Illustration of an overhead view of a circle of dancers around a lit clay pot. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Overhead night view of a ring of dancers in swirling skirts moving round a pierced clay pot, dots of lamplight spilling from its holes across the dark floor, the pot the only light source. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-kalbelia-serpent-dance · Rajasthan's Kalbelia dance evokes the movements of snakes
+### gk-kalbelia-serpent-dance · Rajasthan's Kalbelia women dance like the snakes their people once handled
 
 Save as `gk-kalbelia-serpent-dance.png`
 
 ```text
-Illustration of a dancer in a flowing dark skirt turning beside seated musicians. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a woman in a swirling black skirt bending sideways like a rising cobra, a seated man playing a gourd wind instrument before her, an empty snake basket at his feet, warm desert light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-couscous-shared-tradition · Four countries jointly nominated the tradition of making couscous
+### gk-couscous-shared-tradition · Four North African countries share one UNESCO listing for couscous
 
 Save as `gk-couscous-shared-tradition.png`
 
 ```text
-Illustration of hands rolling semolina into grains over a wide shallow platter. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of two pairs of hands reaching from opposite sides of one wide shallow platter, rolling semolina into tiny grains, a steaming clay couscous pot behind, warm light from a window on the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-ebru-water-marbling · In Turkish ebru, a pattern is painted on water first
+### gk-ebru-water-marbling · In Turkish ebru, the painting is made on water, then lifted onto paper
 
 Save as `gk-ebru-water-marbling.png`
 
 ```text
-Illustration of swirled pigment floating in a shallow tray with paper poised above it. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a sheet of paper being peeled up from a shallow tray of water, its underside carrying swirled colour while the water below lies almost bare, soft light from above. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-chinese-tea-six-categories · Chinese tea makers distinguish six broad categories of tea
+### gk-chinese-tea-six-categories · China's tea makers turn out more than 2,000 different teas
 
 Save as `gk-chinese-tea-six-categories.png`
 
 ```text
-Illustration of small piles of differently prepared tea leaves in a row on a dark wooden table. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A long curving row of dozens of small white porcelain cups on a dark wooden table, each holding tea of a slightly different shade from pale green to deep black-brown, lit by soft window light from the left. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-ladakh-buddhist-chanting · Ladakh's monasteries preserve sacred texts through chanting
+### gk-ladakh-buddhist-chanting · Ladakh's young monks learn sacred texts by chanting them until memorised
 
 Save as `gk-ladakh-buddhist-chanting.png`
 
 ```text
-Illustration of a group of robed monks seated in a Ladakhi monastery hall. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a young novice monk in maroon robes chanting from memory with eyes closed, a senior monk beside him holding a hand drum, butter lamps glowing in a dim monastery hall, light from a high window. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-angklung-single-pitch · An angklung melody is often split among several players
+### gk-angklung-single-pitch · A melody angklung plays just one note, so a tune takes a whole team
 
 Save as `gk-angklung-single-pitch.png`
 
 ```text
-Illustration of hands shaking a bamboo angklung within a group of musicians. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of One bamboo angklung held up mid-shake in the foreground, behind it a vast stadium crowd each holding an identical angklung, evening floodlights shining down from above. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-panama-pintao-fibres · Panama's pintao hat combines several fibre-working techniques
@@ -1501,12 +1501,12 @@ Save as `gk-panama-pintao-fibres.png`
 Illustration of a striped woven Panamanian hat beside loose plant fibres. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### gk-uzbek-palov-gathering · Uzbek palov is cooked for gatherings as well as daily meals
+### gk-uzbek-palov-gathering · An Uzbek saying holds that guests may leave only once palov has been offered
 
 Save as `gk-uzbek-palov-gathering.png`
 
 ```text
-Illustration of a large cooking pot of rice and vegetables being served onto a platter. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a host in a lit doorway holding out a steaming platter of golden rice palov to a departing guest in a coat, warm lamplight spilling from the house behind into the dusk. Colour palette: dark olive and mustard yellow, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### gk-kyrgyz-epic-accompaniment · Kyrgyz singers tell the Manas epic without a lute
@@ -1623,20 +1623,20 @@ Save as `hist-vikings-1021.png`
 Illustration of a Viking longship beached on a rocky northern shore beside turf-roofed huts, a man splitting timber with an iron axe. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-chola-navy · An Indian king sent a fleet across the Bay of Bengal in 1025
+### hist-chola-navy · In 1025 a Tamil king sent a war fleet more than 2,000 km to raid Sumatra
 
 Save as `hist-chola-navy.png`
 
 ```text
-Illustration of a fleet of medieval South Indian sailing ships with tall prows crossing a stormy sea toward a jungle-fringed coast. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a small fleet of medieval South Indian ships with tall carved prows and square sails, tiny on a vast calm open sea, a distant palm-fringed harbour on the horizon, dawn light rising ahead of them. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-antikythera-mechanism · A 2,000-year-old Greek device modelled the heavens with gears
+### hist-antikythera-mechanism · Ancient Greeks built a geared machine that predicted eclipses
 
 Save as `hist-antikythera-mechanism.png`
 
 ```text
-Illustration of a corroded bronze device of interlocking gears resting on the seabed among amphorae, shafts of light from above. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a corroded bronze gear wheel on a dark seabed, its pointer aimed at a small golden Sun disc half covered by a dark Moon disc, shafts of light falling from above. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-mongol-relay-post · The Mongols ran a relay post across Asia
@@ -1660,15 +1660,15 @@ Illustration of a dark slab of stone densely carved in three bands of different 
 Save as `hist-zheng-he.png`
 
 ```text
-Illustration of an enormous many-masted Chinese treasure ship with red sails towering over smaller vessels on a calm tropical sea. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a towering many-masted Chinese treasure ship with red sails anchored off a palm-lined East African shore, small wooden dhows beside it, low morning sun from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-black-death-wages · After the Black Death, workers' wages rose
+### hist-black-death-wages · English wages bought about twice as much a century after the Black Death
 
 Save as `hist-black-death-wages.png`
 
 ```text
-Illustration of a few medieval farm workers harvesting a wide golden field with many abandoned cottages in the background. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a lone medieval reaper holding out an open palm full of coins in a vast golden wheat field, empty roofless cottages behind him, low morning sun from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-salt-march · Gandhi walked about 390 km to pick up a handful of salt
@@ -1679,12 +1679,12 @@ Save as `hist-salt-march.png`
 Illustration of a long line of marchers in white homespun walking a dusty coastal road toward the sea at dawn, seen from behind. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-railway-time · Railways are the reason clocks agree
+### hist-railway-time · Until trains came, Bristol's clocks ran ten minutes behind London's
 
 Save as `hist-railway-time.png`
 
 ```text
-Illustration of a Victorian railway station with a steam train at the platform beneath a large clock, a stationmaster checking a pocket watch. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a weathered stone clock face with no numerals and two minute hands set a few minutes apart, one black and one red, above a steam train pulling out below, lit by low morning sun from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-hammurabi-code · A king had 282 laws carved in stone 3,700 years ago
@@ -1692,7 +1692,7 @@ Illustration of a Victorian railway station with a steam train at the platform b
 Save as `hist-hammurabi-code.png`
 
 ```text
-Illustration of a tall polished black stone pillar covered in fine wedge-shaped carving, a king and a seated god carved at its top. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a tall black stone pillar standing alone in a pale museum hall, a standing king facing a seated god carved at its top, its sides covered in dense fine carved texture, warm light from a high window on the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-great-fire-of-london · The Great Fire of London destroyed 13,200 houses and killed very few
@@ -1703,12 +1703,12 @@ Save as `hist-great-fire-of-london.png`
 Illustration of a seventeenth-century city of timber houses ablaze at night, people fleeing in boats across a dark river. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-library-of-alexandria · The Library of Alexandria was not lost in a single fire
+### hist-library-of-alexandria · The Library of Alexandria outlived Caesar's fire by about three centuries
 
 Save as `hist-library-of-alexandria.png`
 
 ```text
-Illustration of a grand columned hall of scroll shelves with dust and cobwebs gathering, a few scholars leaving through a distant doorway. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a vast columned hall of scroll shelves, one corner lightly scorched and the rest intact but half empty and dusty, warm light slanting in from high windows on the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-dancing-plague · In 1518 hundreds of people danced for days and could not stop
@@ -1716,15 +1716,15 @@ Illustration of a grand columned hall of scroll shelves with dust and cobwebs ga
 Save as `hist-dancing-plague.png`
 
 ```text
-Illustration of a crowd of exhausted people in sixteenth-century dress dancing wildly in a town square while onlookers stare in alarm. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of hired musicians with drums and pipes on a wooden stage in a sixteenth-century town square, exhausted dancers whirling below, some collapsed on the cobbles, low evening sun from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-tulip-mania · Tulip mania did not ruin the Dutch economy
+### hist-tulip-mania · Tulip mania bankrupted almost nobody
 
 Save as `hist-tulip-mania.png`
 
 ```text
-Illustration of a single streaked red and white tulip in a vase on a table surrounded by Dutch merchants in dark coats leaning in to bid. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a streaked red and white tulip in a vase on a wooden table, a calm Dutch merchant in a dark coat shrugging beside it, a crumpled pamphlet of a weeping man at his feet, window light from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-ashoka-edicts · An emperor's regret is carved on rocks across the subcontinent
@@ -1732,7 +1732,7 @@ Illustration of a single streaked red and white tulip in a vase on a table surro
 Save as `hist-ashoka-edicts.png`
 
 ```text
-Illustration of a tall polished sandstone pillar topped with four lions standing in a quiet grove, ancient script carved around its shaft. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a lone weathered granite boulder on a dry scrub hillside, its face covered in rows of worn chiselled grooves, a broken spear and dented shield lying at its foot, low evening sun from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-terracotta-army · Farmers digging a well found an army of 8,000 clay soldiers
@@ -1743,12 +1743,12 @@ Save as `hist-terracotta-army.png`
 Illustration of long ranks of life-size clay warriors standing in earthen trenches, each face different, lit by shafts of light. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-gobekli-tepe · A stone monument is 6,000 years older than Stonehenge
+### hist-gobekli-tepe · Hunter-gatherers raised giant stone rings 6,000 years before Stonehenge
 
 Save as `hist-gobekli-tepe.png`
 
 ```text
-Illustration of a circle of massive T-shaped stone pillars carved with animals on a bare hilltop under a star-filled sky. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a ring of towering T-shaped stone pillars carved with a fox, a snake and a vulture on a bare hilltop, two small figures in animal skins at their base for scale, low dawn sun from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-first-indian-train · India's first passenger train ran 34 km in 1853
@@ -1764,15 +1764,15 @@ Illustration of a steam locomotive pulling wooden carriages out of a nineteenth-
 Save as `hist-berlin-wall-press-conference.png`
 
 ```text
-Illustration of a crowd pressing against a floodlit border checkpoint at night, a barrier pole lifting as guards stand aside. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a dense crowd pressing towards a border checkpoint at night, a striped barrier pole in the centre lifting as guards step aside, white floodlights shining down from tall masts overhead. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-magellan-survivors · Of the 270 men who set out to sail round the world, 18 came home
+### hist-magellan-survivors · Of about 270 men with Magellan, 18 came home on the one ship that made it
 
 Save as `hist-magellan-survivors.png`
 
 ```text
-Illustration of a single battered sixteenth-century sailing ship with torn sails limping into a harbour at dawn. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single battered sixteenth-century ship with torn sails entering a harbour at dawn, a handful of gaunt sailors at its rail, four faint ghostly ship outlines fading into the mist behind it, low sun from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-sutton-hoo-ship-imprint · A buried ship survived as a 27-metre imprint
@@ -1780,7 +1780,7 @@ Illustration of a single battered sixteenth-century sailing ship with torn sails
 Save as `hist-sutton-hoo-ship-imprint.png`
 
 ```text
-Illustration of a long ship-shaped hollow in an archaeological trench with rows of rivets visible in the soil. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A long ship-shaped hollow in a sandy trench, its hull traced only by neat rows of rust-brown iron rivets with no wood left, low sun from the left casting soft shadows along the ribbed outline. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-rapa-nui-quarry · Rapa Nui's quarry still holds unfinished statues
@@ -1815,20 +1815,20 @@ Save as `hist-ajanta-two-phases.png`
 Illustration of carved cave entrances following the curve of a cliff above a wooded ravine. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-lalibela-churches · Eleven churches at Lalibela were cut from living rock
+### hist-lalibela-churches · Eleven Ethiopian churches were carved whole from rock below ground
 
 Save as `hist-lalibela-churches.png`
 
 ```text
-Illustration of a cross-shaped stone church seen from above inside a deep square trench. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a cross-shaped stone church roof seen from above, sunk in a deep square trench cut into red rock, tiny white-robed pilgrims at the rim, low morning light from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-kilwa-indian-ocean-trade · Kilwa's merchants connected East Africa to Asia
+### hist-kilwa-indian-ocean-trade · A Swahili island port minted coins that turned up in Oman
 
 Save as `hist-kilwa-indian-ocean-trade.png`
 
 ```text
-Illustration of a dhow near the stone waterfront of a medieval Swahili trading port. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a small copper coin glinting in the open hold of a wooden dhow as it sails away from a coral-stone island port, low evening sun behind the triangular sail. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-bagan-merit-landscape · Bagan's monuments record centuries of Buddhist giving
@@ -1855,20 +1855,20 @@ Save as `hist-benin-palace-plaques.png`
 Illustration of a relief plaque of a court figure attached to a dark wooden pillar. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-eniac-programming-team · Six women programmed the original ENIAC
+### hist-eniac-programming-team · The six women who programmed ENIAC were not introduced at its unveiling
 
 Save as `hist-eniac-programming-team.png`
 
 ```text
-Illustration of an early computer room with hands connecting a cable between tall panels. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of tall glowing computer panels in a room lit by press flashbulbs, cameras aimed at the machine, while two women holding patch cables stand in the shadow behind it. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-haeinsa-woodblocks · Korea's Tripitaka Koreana was carved into about 80,000 blocks
+### hist-haeinsa-woodblocks · Self-ventilating halls have kept 80,000 Korean woodblocks safe for 500 years
 
 Save as `hist-haeinsa-woodblocks.png`
 
 ```text
-Illustration of rows of stacked wooden printing blocks viewed from their uncarved edges. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of long rows of dark wooden printing blocks on open shelves inside a timber hall, cool air and soft daylight streaming in through slatted windows on both sides. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-aksum-coronation-city · Aksum kept its coronation role after its political decline
@@ -1895,12 +1895,12 @@ Save as `hist-poverty-point-ridges.png`
 Illustration of an elevated view of broad curved earthen ridges around an open grassy space. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-djenne-flood-mounds · Djenne's traditional houses stand on small hills above floods
+### hist-djenne-flood-mounds · Each flood season, the Malian town of Djenne becomes an island
 
 Save as `hist-djenne-flood-mounds.png`
 
 ```text
-Illustration of earthen houses clustered on raised ground above a flooded plain. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a tight cluster of earthen mud-brick houses on a low rounded hill, surrounded on every side by wide still floodwater, low evening sun from the left reflecting off the water. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-angkor-capitals · Angkor preserves several Khmer capitals in one landscape
@@ -1911,28 +1911,28 @@ Save as `hist-angkor-capitals.png`
 Illustration of the stone face towers of the Bayon rising from forest. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-borobudur-perforated-stupas · Borobudur has 72 openwork stupas around its upper levels
+### hist-borobudur-perforated-stupas · Borobudur's top terraces hide 72 Buddhas inside perforated stone stupas
 
 Save as `hist-borobudur-perforated-stupas.png`
 
 ```text
-Illustration of perforated bell-shaped stone stupas across a circular terrace at dawn. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of one bell-shaped stone stupa with lattice openings in the centre, a seated Buddha visible through the gaps, more stupas curving away around a circular terrace, low dawn light from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-pattadakal-temple-commission · Queen Lokamahadevi commissioned Pattadakal's Virupaksha Temple
+### hist-pattadakal-temple-commission · An Indian queen marked a victory with a temple inspired by the enemy's own
 
 Save as `hist-pattadakal-temple-commission.png`
 
 ```text
-Illustration of the stone tower of the Virupaksha Temple at Pattadakal in low light. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A tiered sandstone temple tower at Pattadakal lit by low evening sun from the left, with the pale silhouette of a near-identical southern temple tower rising behind it like an echo. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-caral-monumental-centre · Peru's Caral had six large pyramidal structures 5,000 years ago
+### hist-caral-monumental-centre · The Americas' first known civilisation built pyramids 5,000 years ago
 
 Save as `hist-caral-monumental-centre.png`
 
 ```text
-Illustration of a broad stepped stone mound and round sunken court in a desert valley. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of six stepped stone-and-earth pyramids rising from a pale desert terrace above a thin green river valley, a round sunken court in the foreground, low morning sun from the left. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-merv-oasis-millennia · An oasis on the Silk Road preserves 4,000 years of history
@@ -1959,12 +1959,12 @@ Save as `hist-mahabalipuram-outdoor-relief.png`
 Illustration of a broad rock face carved with an elephant and small figures on the Coromandel coast. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### hist-tiwanaku-andean-capital · Tiwanaku was the capital of an Andean power before the Inca
+### hist-tiwanaku-andean-capital · Tiwanaku ruled an Andean empire from 3,850 metres up, centuries before the Inca
 
 Save as `hist-tiwanaku-andean-capital.png`
 
 ```text
-Illustration of large fitted stone blocks and a weathered gateway on the Bolivian altiplano. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A weathered stone gateway standing alone on a flat, treeless high plain, a pale lake and snow-capped peaks behind it, harsh low sunlight from the left casting a long shadow. Colour palette: sepia, umber and antique gold, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### hist-fray-bentos-meat-exports · Uruguay's Fray Bentos exported preserved meat to Europe
@@ -2070,7 +2070,7 @@ Illustration of two identical paper forms side by side on a desk, one with an em
 Save as `soc-explanatory-depth.png`
 
 ```text
-Illustration of a giant zip half open, revealing behind its teeth a bewildering maze of tiny gears and levers. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A large jacket zip held up under a warm desk lamp shining from the left, above a sheet of paper that holds only a faint, unfinished sketch trailing off into a loose scribble. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-pluralistic-ignorance · A whole group can follow a norm that most of them dislike
@@ -2081,20 +2081,20 @@ Save as `soc-pluralistic-ignorance.png`
 Illustration of a crowd of people all wearing the same smiling mask, each privately holding a small worried face behind it. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-stanford-prison · The Stanford prison experiment was not what it seemed
+### soc-stanford-prison · The Stanford prison guards were coached to be tough
 
 Save as `soc-stanford-prison.png`
 
 ```text
-Illustration of a mock prison corridor in a university basement, a director's chair and clipboard visible in the shadows behind the guards. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a researcher in a lab coat leaning in to give instructions to a young guard in mirrored sunglasses holding a baton, in a basement corridor of barred doors lit by one bare overhead bulb. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-milgram-obedience · Two thirds of people obeyed orders to give a severe shock
+### soc-milgram-obedience · Two peers refusing cut full obedience in Milgram's study from 26 of 40 to 4
 
 Save as `soc-milgram-obedience.png`
 
 ```text
-Illustration of a 1960s laboratory desk with a large panel of switches, a hesitant hand hovering over it and a man in a grey coat standing behind. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a 1960s laboratory shock panel at the centre, two figures in shirtsleeves walking away from it, a third person lifting a hand off the switches, a man in a grey coat behind, window light from the left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-fertility-decline · The world's birth rate has more than halved since 1950
@@ -2142,7 +2142,7 @@ Illustration of a grandmother, mother and child walking hand in hand along a ris
 Save as `soc-half-world-23-languages.png`
 
 ```text
-Illustration of a huge crowd seen from above in which a few broad bands of colour dominate and many tiny patches of other colours dot the edges. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a vast crowd seen from directly above in soft morning light, filled by a few broad rivers of colour, with hundreds of tiny single-coloured specks scattered around the edges. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-literacy-rise · In 1820 one person in eight could read. Now seven in eight can.
@@ -2169,12 +2169,12 @@ Save as `soc-tipping-point-25-percent.png`
 Illustration of a large flock of birds flying one way with a smaller tight group turning, and the rest beginning to follow. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-kitty-genovese · The murder story behind the bystander effect was exaggerated
+### soc-kitty-genovese · The 38 witnesses who ignored Kitty Genovese's murder were largely a myth
 
 Save as `soc-kitty-genovese.png`
 
 ```text
-Illustration of a 1960s apartment block at night with a few lit windows, an old newspaper lying on the wet pavement below. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of the foot of a dim 1960s apartment stairwell at night, a neighbour kneeling and cradling a fallen woman, warm light spilling from one open doorway above them, dark windows all around. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-india-median-age · Half of India is under 29
@@ -2182,7 +2182,7 @@ Illustration of a 1960s apartment block at night with a few lit windows, an old 
 Save as `soc-india-median-age.png`
 
 ```text
-Illustration of a crowded Indian college courtyard full of students with backpacks and bicycles in morning light. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a packed Indian railway platform where nearly every figure is a teenager or young adult, one grey-haired man standing out in the middle, warm morning sun slanting in from the left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-wisdom-of-crowds · A crowd guessed the weight of an ox almost exactly
@@ -2193,28 +2193,28 @@ Save as `soc-wisdom-of-crowds.png`
 Illustration of an Edwardian country fair with a crowd gathered around a large ox in a pen, people writing on slips of paper. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-social-loafing · People pull less hard when others pull with them
+### soc-social-loafing · Eight men on one rope each pulled about half as hard as they did alone
 
 Save as `soc-social-loafing.png`
 
 ```text
-Illustration of a team of men hauling on a long thick rope, those at the front straining hard and those at the back barely gripping it. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of eight men in a line gripping one long rope tied to a spring gauge on a wooden post, the lone front man straining hard while the seven behind lean back loosely, warm light from the left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-minimal-groups · People favour their own group even when the group means nothing
+### soc-minimal-groups · A random label was enough to make boys favour their own group, even at a cost
 
 Save as `soc-minimal-groups.png`
 
 ```text
-Illustration of two groups of schoolboys wearing badges of two different colours eyeing each other across a classroom. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A coin spinning in mid-air above a school desk, two small groups of boys in contrasting colours on either side each guarding a pile of coins, light falling from a high classroom window. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-india-housework-time · India's 2019 survey found a threefold gap in housework time
+### soc-india-housework-time · Indian women doing housework spent about five hours a day on it, men 97 minutes
 
 Save as `soc-india-housework-time.png`
 
 ```text
-Illustration of a kitchen worktop at dusk with a stack of washing and a metal pot catching the light. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of two hourglasses on a kitchen worktop beside a steel pot and a folded stack of washing, one three times taller than the other, warm lamp light from the left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-jeju-haenyeo-divers · Some of Jeju's free divers work into their eighties
@@ -2233,36 +2233,36 @@ Save as `soc-close-friend-contact.png`
 Illustration of a person at a kitchen table speaking into a phone at dusk. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-criminal-record-audit · A record halved callbacks in one Milwaukee hiring test
+### soc-criminal-record-audit · In a Milwaukee test, white applicants with records rivalled Black ones without
 
 Save as `soc-criminal-record-audit.png`
 
 ```text
-Illustration of a pair of plain application folders on a hiring desk. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Two identical application folders on a set of balance scales on a hiring desk, one marked with a dark stamp yet hanging level with the plain one, lit by side light from a window. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-exposure-and-friendship · Sharing a school does not guarantee cross-income friendships
+### soc-exposure-and-friendship · Only half the rich-poor friendship gap in America is about who people meet
 
 Save as `soc-exposure-and-friendship.png`
 
 ```text
-Illustration of a school courtyard with small groups sitting separately on long benches. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single long school dining table under tall windows lit from the left, every seat filled, students clustered in two separate knots with an empty gap of tabletop between them. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-resume-name-callbacks · Changing a name changed interview callbacks in a 2004 study
+### soc-resume-name-callbacks · Swapping a Black-sounding name for a white one raised callbacks by about 50%
 
 Save as `soc-resume-name-callbacks.png`
 
 ```text
-Illustration of a pile of face-down application sheets beside a desk phone. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of two identical blank application sheets side by side on a desk, a telephone ringing beside only one of them, warm lamp light falling from the left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-census-mother-tongue-returns · India's 2011 census recorded 19,569 mother-tongue labels
+### soc-census-mother-tongue-returns · India's 2011 census logged 19,569 mother-tongue names and listed 121 languages
 
 Save as `soc-census-mother-tongue-returns.png`
 
 ```text
-Illustration of a census worker's closed notebook on a table between two people in conversation. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a wide funnel in the centre with hundreds of tiny speech bubbles in many colours pouring in at the top and a short neat row of larger bubbles dropping out below, soft light from the upper left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-older-adults-children-projection · The UN projects more older adults than children by 2080
@@ -2281,20 +2281,20 @@ Save as `soc-migrant-world-population-share.png`
 Illustration of travellers with bags waiting in a large railway concourse. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-global-household-by-person · The size of the home you experience is weighted by its residents
+### soc-global-household-by-person · The average household has 3.9 people, but the average person's has 4.9
 
 Save as `soc-global-household-by-person.png`
 
 ```text
-Illustration of a cross-section of two homes, one with a family dining together and one with a lone resident. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of One large house with nine small figures in its lit windows beside a tiny cottage holding a single figure, warm lamplight glowing from the crowded house at dusk. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-aapravasi-indentured-migration · Nearly half a million Indian workers passed through one Mauritius site
+### soc-aapravasi-indentured-migration · Almost half a million indentured workers landed at one Mauritius depot
 
 Save as `soc-aapravasi-indentured-migration.png`
 
 ```text
-Illustration of worn stone steps rising from the waterfront at an old immigration depot. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of worn stone steps rising from a harbour to an old stone depot gateway, a crowd of small travellers with bundles climbing them, morning sun from the sea behind. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-informal-work-world-share · The ILO estimated that more than half of workers were informal
@@ -2329,28 +2329,28 @@ Save as `soc-koutammakou-tower-houses.png`
 Illustration of an earthen tower house beside a small cluster of cylindrical granaries. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-chile-pampinos-culture · Mining brought workers from three countries into Chile's desert towns
+### soc-chile-pampinos-culture · Desert saltpetre workers from three countries helped shape Chile's labour laws
 
 Save as `soc-chile-pampinos-culture.png`
 
 ```text
-Illustration of small workers' homes lining a dusty street in the Atacama. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a crowd of miners from different lands standing shoulder to shoulder in a bare desert company-town square, rusting saltpetre works behind them, low hard sunlight from the side. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-newlywed-intermarriage-us · US intermarriage rose from about 3% to 17% of newlyweds
+### soc-newlywed-intermarriage-us · About one in six US newlyweds in 2015 married across race or ethnicity
 
 Save as `soc-newlywed-intermarriage-us.png`
 
 ```text
-Illustration of a small wedding gathering under trees seen from a distance. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Two hands of different skin tones exchanging rings at the centre of a small outdoor wedding, a bouquet beside them, warm afternoon light from the left through trees, guests softly blurred behind. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-young-adults-parents-2020 · In July 2020, most US adults aged 18 to 29 lived with a parent
+### soc-young-adults-parents-2020 · A bigger share of young Americans lived with parents in 2020 than in 1940
 
 Save as `soc-young-adults-parents-2020.png`
 
 ```text
-Illustration of a young adult carrying a suitcase through the doorway of a family home. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A warm family dinner table under a hanging lamp, grown children in modern hoodies crowding the seats, a vintage 1940s radio glowing on the sideboard behind them, dusk light from a side window. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-south-africa-pension-households · Who got a pension mattered for children in one South African study
@@ -2361,12 +2361,12 @@ Save as `soc-south-africa-pension-households.png`
 Illustration of an older woman and a young girl preparing a meal in a South African home. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-bangladesh-schools-factory-jobs · Girls near Bangladesh's garment jobs stayed in school longer
+### soc-bangladesh-schools-factory-jobs · Near Dhaka, garment jobs did more for girls' schooling than a stipend
 
 Save as `soc-bangladesh-schools-factory-jobs.png`
 
 ```text
-Illustration of a girl carrying schoolbooks past a garment factory on a village road. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a girl in a school uniform holding an open exercise book on a village path, a large garment factory with lit windows behind her, morning sun from the left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-sukur-work-and-belief · A Nigerian landscape preserves ironworking alongside sacred fields
@@ -2377,28 +2377,28 @@ Save as `soc-sukur-work-and-belief.png`
 Illustration of stone field terraces below a hilltop palace amid Nigerian mountains. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-us-one-person-households · The share of US households with one person doubled after 1960
+### soc-us-one-person-households · By 2020 over one US household in four was one person, twice the 1960 share
 
 Save as `soc-us-one-person-households.png`
 
 ```text
-Illustration of a lit window showing a small table set for one. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A night-time apartment block seen head-on, a grid of warm lit windows, about one in every four showing a single chair at a small table set for one, light glowing from inside. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-ilo-youth-neet-2023 · About one in five young people were out of work and education in 2023
+### soc-ilo-youth-neet-2023 · One in five young people worldwide were neither working nor studying in 2023
 
 Save as `soc-ilo-youth-neet-2023.png`
 
 ```text
-Illustration of a young person waiting outside an empty classroom after hours. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of young people streaming through a sunlit gateway towards a school and a workshop, one young woman left sitting alone on the steps in the shade, low morning sun from behind the gate. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-summer-jobs-chicago · A Chicago summer jobs offer cut violent-crime arrests in a trial
+### soc-summer-jobs-chicago · A summer job offer cut violent-crime arrests in Chicago by a third or more
 
 Save as `soc-summer-jobs-chicago.png`
 
 ```text
-Illustration of young people arriving for a summer work programme at a Chicago community centre. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A teenager in a work vest planting flowers in a raised bed on a Chicago street corner, brick flats behind, warm late-summer sun from the left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-bali-subak-water-temples · Balinese water temples help organise a shared irrigation system
@@ -2417,12 +2417,12 @@ Save as `soc-world-megacity-growth.png`
 Illustration of an immense city skyline extending across a broad plain. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### soc-rural-urban-hourly-pay · Rural workers earned less per hour in a study of 58 countries
+### soc-rural-urban-hourly-pay · Across 58 countries, half the rural pay gap is unexplained by skills or job
 
 Save as `soc-rural-urban-hourly-pay.png`
 
 ```text
-Illustration of a rural workshop at the edge of a road leading towards a distant city. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Two identical carpenters at matching workbenches split down the middle, one backed by fields and one by tower blocks, the city side's stack of coins clearly taller, soft morning light from the left. Colour palette: deep plum and magenta, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### soc-01 · You can keep up about 150 relationships
@@ -2512,15 +2512,15 @@ Illustration of a long dinner table of friends of all ages laughing together in 
 Save as `math-gods-number.png`
 
 ```text
-Illustration of a scrambled colourful puzzle cube floating in darkness with faint glowing paths of rotation tracing around it. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a scrambled colourful puzzle cube floating in darkness, one short bright path of rotation arcs leading straight to a solved cube, lit from above. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-konigsberg-bridges · A puzzle about seven bridges created a new branch of maths
+### math-konigsberg-bridges · Proving a walk over seven bridges impossible began graph theory
 
 Save as `math-konigsberg-bridges.png`
 
 ```text
-Illustration of an eighteenth-century river city with two islands linked to the banks by seven stone bridges, seen from above. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an eighteenth-century river city seen from above, two islands joined to the banks by seven stone bridges, a dotted walking trail that stops at the water's edge before the last bridge, light from the left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-fermat-last-theorem · A note in a margin took 358 years to prove
@@ -2536,7 +2536,7 @@ Illustration of an old open book with a handwritten note squeezed into its narro
 Save as `math-sizes-of-infinity.png`
 
 ```text
-Illustration of two endless staircases rising into the clouds side by side, one visibly wider and denser than the other. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a row of separate glowing beads, each tied by a thread to a partner bead below, beside a solid unbroken golden bar whose countless loose threads hang unmatched, lit softly from the left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-fibonacci-india · Fibonacci numbers were described in India centuries before Fibonacci
@@ -2547,20 +2547,20 @@ Save as `math-fibonacci-india.png`
 Illustration of a sunflower head in close view with its seeds forming two sets of interlocking spirals, beside a palm-leaf manuscript. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-simpsons-paradox · A trend can reverse when you combine the groups
+### math-simpsons-paradox · Berkeley admitted men more often overall, but not department by department
 
 Save as `math-simpsons-paradox.png`
 
 ```text
-Illustration of several small balance scales each tipping one way, and a single large scale above them tipping the opposite way. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A row of small brass balance scales on a dark wooden desk, each tipping gently to the left, beneath one large balance scale tipping firmly to the right, lit by a single lamp from above. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-gamblers-fallacy · The roulette wheel does not remember
+### math-gamblers-fallacy · A roulette ball once landed on black 26 times in a row
 
 Save as `math-gamblers-fallacy.png`
 
 ```text
-Illustration of an ornate casino roulette wheel in motion with a crowd in evening dress leaning in around the table. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a roulette wheel seen from above with the ball dropping into a black pocket, a towering stack of chips on the red square beside it, crowd in evening dress leaning in, warm chandelier light from above. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-false-positives · A 99% accurate test can be wrong most of the time
@@ -2571,12 +2571,12 @@ Save as `math-false-positives.png`
 Illustration of a vast crowd of grey figures with a scattering of highlighted ones, only a few of the highlighted figures glowing red. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-a4-paper · A4 paper is built on the square root of 2
+### math-a4-paper · Cut A4 paper in half and you get two sheets of the same shape
 
 Save as `math-a4-paper.png`
 
 ```text
-Illustration of a large sheet of paper folded in half again and again into a neat spiral of smaller sheets of identical shape. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a large pale sheet of paper on a dark blue desk, split by crease lines into ever smaller nested halves, each rectangle the same shape as the whole, spiralling into one corner, soft light from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-kaprekar-6174 · Almost any four-digit number leads to 6174
@@ -2592,7 +2592,7 @@ Illustration of many winding paths across a dark landscape all converging on a s
 Save as `math-ramsey-party.png`
 
 ```text
-Illustration of six figures standing in a circle joined by lines in two colours, with one triangle of a single colour glowing. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of six figures standing in a circle, every pair joined by a red or blue line, one all-red triangle glowing brightly among the tangle, soft light from above. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-rice-on-chessboard · Doubling a grain of rice 63 times outgrows the world's harvest
@@ -2600,7 +2600,7 @@ Illustration of six figures standing in a circle joined by lines in two colours,
 Save as `math-rice-on-chessboard.png`
 
 ```text
-Illustration of a chessboard with rice grains piling higher on each square until the far squares are buried under mountains of rice. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a chessboard seen from a low angle, single grains and small heaps on the near squares, the far corner square buried under a rice mountain dwarfing the rest of the board, warm light from the left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-e-compound-interest · The number e was discovered through a question about interest
@@ -2616,7 +2616,7 @@ Illustration of a stack of gold coins growing along a smooth upward curve that l
 Save as `math-mobius-strip.png`
 
 ```text
-Illustration of a twisted loop of pale paper floating in darkness with a small ant walking along its single continuous surface. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a half-twisted loop of pale paper floating against a deep blue background, lit softly from the upper left, with one unbroken pencil line running round its surface and a small ant following the line. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-largest-known-prime · The largest known prime number has 41 million digits
@@ -2624,15 +2624,15 @@ Illustration of a twisted loop of pale paper floating in darkness with a small a
 Save as `math-largest-known-prime.png`
 
 ```text
-Illustration of an endless paper scroll unrolling from a desk out through a window and away to the horizon. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an endless paper scroll covered in tiny marks unrolling from a desk, out through an open window and away to the horizon, lit by low morning sun. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-pythagoras-before-pythagoras · Pythagoras' theorem was known long before Pythagoras
+### math-pythagoras-before-pythagoras · Pythagoras' theorem is over a thousand years older than Pythagoras
 
 Save as `math-pythagoras-before-pythagoras.png`
 
 ```text
-Illustration of an ancient clay tablet marked with wedge-shaped signs beside a brick fire altar laid out with ropes and pegs. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a clay tablet covered in wedge-shaped marks beside a square brick fire altar laid out with taut cords and pegs, warm low sunlight from the left, a small faint Greek column far behind them. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-regression-to-the-mean · An exceptional result is usually followed by a more ordinary one
@@ -2664,7 +2664,7 @@ Illustration of two hands riffling a deck of cards together in mid-air, the card
 Save as `math-penrose-nonrepeating-tiles.png`
 
 ```text
-Illustration of a patch of interlocking kite and dart tiles forming star shapes on a dark surface. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a wide floor of interlocking kite and dart tiles in two colours, five-pointed stars scattered unevenly across it with no two neighbourhoods alike, soft light falling from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-buffon-needle-pi · Dropping a needle on parallel lines can estimate pi
@@ -2672,7 +2672,7 @@ Illustration of a patch of interlocking kite and dart tiles forming star shapes 
 Save as `math-buffon-needle-pi.png`
 
 ```text
-Illustration of a slender needle resting diagonally across a groove on a surface with evenly spaced parallel grooves. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of dozens of slim silver needles scattered at random angles across pale wooden floorboards with evenly spaced dark seams, some needles crossing a seam and some not, soft light from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-picks-area · Grid dots can reveal a polygon's area
@@ -2699,36 +2699,36 @@ Save as `math-convex-polyhedra-euler.png`
 Illustration of a wireframe cube beside a small wireframe tetrahedron on a plain surface. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-euclid-primes-no-end · Any finite list of primes must be incomplete
+### math-euclid-primes-no-end · There is no largest prime, and the proof fits in two sentences
 
 Save as `math-euclid-primes-no-end.png`
 
 ```text
-Illustration of a row of small stone blocks receding into darkness with space for one more. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a long row of grey stone blocks receding into darkness, with one extra block glowing at the far end, lit from within. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-mersenne-prime-exponents · A prime exponent does not guarantee a Mersenne prime
+### math-mersenne-prime-exponents · The prime-making pattern that works for 2, 3, 5 and 7 fails at 11
 
 Save as `math-mersenne-prime-exponents.png`
 
 ```text
-Illustration of a formation of small tiles divided into a neat rectangular array. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a staircase of four glowing stone blocks rising left to right, the fifth and highest block split cleanly in two, soft light falling from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-gabriel-horn-area · A mathematical horn has finite volume and infinite area
+### math-gabriel-horn-area · Gabriel's horn holds pi cubic units yet has infinite surface area
 
 Save as `math-gabriel-horn-area.png`
 
 ```text
-Illustration of a wide horn that tapers into a very fine tip receding into darkness. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a trumpet-shaped horn lying on its side, its wide mouth brimming with bright blue paint, its narrowing tail stretching on forever into darkness, lit softly from the left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-handshake-odd-count · The number of guests with odd handshake counts is always even
+### math-handshake-odd-count · At any party, an even number of guests have shaken an odd number of hands
 
 Save as `math-handshake-odd-count.png`
 
 ```text
-Illustration of several hands meeting in pairs around the edge of a dark table. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a ring of six party guests seen from above, curved lines joining pairs who shook hands, two guests glowing amber among the rest, warm light from a lamp hanging overhead. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-borromean-rings · Three rings can be linked with no two linked on their own
@@ -2736,7 +2736,7 @@ Illustration of several hands meeting in pairs around the edge of a dark table. 
 Save as `math-borromean-rings.png`
 
 ```text
-Illustration of three flexible wire rings interlaced into a single small cluster. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of three oval rings in red, blue and gold woven into one tight cluster floating at the centre, a small pair of open scissors beside the gold ring, soft light from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-hanoi-doubling-moves · One extra Hanoi disc more than doubles the work
@@ -2747,28 +2747,28 @@ Save as `math-hanoi-doubling-moves.png`
 Illustration of a short stack of graduated wooden discs on one of three pegs. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-pascal-sierpinski · Odd numbers in Pascal's triangle form a fractal
+### math-pascal-sierpinski · Shading the odd numbers in Pascal's triangle draws a fractal
 
 Save as `math-pascal-sierpinski.png`
 
 ```text
-Illustration of a triangular arrangement of alternating light and dark pebbles with gaps repeating at several scales. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a large triangle built from small round tiles, dark tiles marking the odd entries, with empty upside-down triangles nested inside at three sizes, soft light falling from the apex. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-potato-water-paradox · Going from 99% to 98% water can halve a potato pile's mass
+### math-potato-water-paradox · Drying potatoes from 99% to 98% water halves their weight
 
 Save as `math-potato-water-paradox.png`
 
 ```text
-Illustration of a heap of potatoes on a rustic balance scale. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an old brass balance scale in the centre, one low pan piled high with plump potatoes, the raised pan holding a heap half the size and barely wrinkled, faint vapour curling up in warm light from the left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-brachistochrone-fastest · The straight route downhill need not be the quickest
+### math-brachistochrone-fastest · The quickest slide between two points is a curve, not a straight line
 
 Save as `math-brachistochrone-fastest.png`
 
 ```text
-Illustration of a small bead rolling down a steep curve beside a straight ramp. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Two beads racing from the same high point: one on a straight ramp, one on a deep, steeply dipping curved track and clearly ahead, lit from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-monsky-square-dissection · A square cannot be cut into an odd number of equal-area triangles
@@ -2776,7 +2776,7 @@ Illustration of a small bead rolling down a steep curve beside a straight ramp. 
 Save as `math-monsky-square-dissection.png`
 
 ```text
-Illustration of a square of dark card cut into matching triangular pieces. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A square of dark card on a pale table, neatly cut into four equal triangles that fit together, with one extra triangle lying apart beside it with no place to fit, lit from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-dominoes-chessboard-corners · Dominoes cannot tile a chessboard missing opposite corners
@@ -2784,7 +2784,7 @@ Illustration of a square of dark card cut into matching triangular pieces. Colou
 Save as `math-dominoes-chessboard-corners.png`
 
 ```text
-Illustration of a checkerboard with opposite corners missing and dominoes resting beside it. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a chessboard with two opposite corner squares missing, dominoes laid across nearly all of it, two leftover squares of the same colour lit up, soft light from the top left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-twelve-coins-balance · Three weighings can find an odd coin among twelve
@@ -2803,12 +2803,12 @@ Save as `math-bertrand-prime-interval.png`
 Illustration of a row of evenly spaced counters with one contrasting counter inside a marked interval. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-efron-dice-cycle · Four dice can each be favoured against one of the others
+### math-efron-dice-cycle · Four dice where each usually beats the next, and the last beats the first
 
 Save as `math-efron-dice-cycle.png`
 
 ```text
-Illustration of four different-coloured dice arranged in a loose circle. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Four dice in four colours set in a ring on green felt, each one tipping into the next clockwise so the last knocks the first, closing the loop, lit by a single lamp from above. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-random-chord-bertrand · A random line across a circle can have more than one right probability
@@ -2824,7 +2824,7 @@ Illustration of a circular ring crossed by several fine straight threads. Colour
 Save as `math-hilbert-hotel-one-more.png`
 
 ```text
-Illustration of a hotel corridor with identical unnumbered doors stretching into darkness. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an endless hotel corridor of identical unnumbered doors fading into the distance, every guest stepping one door along, a newcomer with a suitcase at the empty first doorway, warm light spilling from it. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-square-triangular-36 · Thirty-six dots can make a square or a solid triangle
@@ -2835,44 +2835,44 @@ Save as `math-square-triangular-36.png`
 Illustration of two arrangements of small stones, one in a square and one in a filled triangle. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-cassini-fibonacci-identity · A Fibonacci middle square differs from the outer product by one
+### math-cassini-fibonacci-identity · 8 times 8 is 64, 5 times 13 is 65, and Fibonacci numbers always do this
 
 Save as `math-cassini-fibonacci-identity.png`
 
 ```text
-Illustration of three piles of counters of increasing size beside a square array. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a chequered square cut into two triangles and two trapezoids, the pieces sliding apart into a longer rectangle with a hairline sliver of gap along its diagonal, lit from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-banach-tarski-ideal-ball · An ideal ball can be rearranged into two of the same size
+### math-banach-tarski-ideal-ball · A mathematical ball can be cut into five pieces that form two copies of itself
 
 Save as `math-banach-tarski-ideal-ball.png`
 
 ```text
-Illustration of an abstract sphere made of scattered points beside two equal point-filled spheres. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of one sphere of scattered dots in the centre breaking into five swirling dot clouds that settle into two identical dot spheres, lit softly from above. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-billiard-corner-bounces · A rectangle's side lengths can predict a billiard ball's bounces
+### math-billiard-corner-bounces · A 45-degree corner shot on a 3 by 5 billiard table bounces exactly six times
 
 Save as `math-billiard-corner-bounces.png`
 
 ```text
-Illustration of a billiard ball on a simple rectangular table with faint reflected tables around it. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single straight dotted ball path running diagonally across a grid of mirrored pale green rectangular tables, the one real table drawn bolder in the lower left corner, soft light from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-wilson-prime-factorial · Multiplying smaller numbers gives a test for primality
+### math-wilson-prime-factorial · Above one, only primes divide one plus the product of all smaller numbers
 
 Save as `math-wilson-prime-factorial.png`
 
 ```text
-Illustration of a set of small counters arranged in a square with one separate bead. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a pile of 24 small grey blocks with one golden block added, all settling into five equal columns of five, lit softly from the upper left on a plain pale background. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### math-perfect-number-divisors · Twenty-eight equals the sum of all its smaller divisors
+### math-perfect-number-divisors · Twenty-eight is a perfect number, and no odd one has ever been found
 
 Save as `math-perfect-number-divisors.png`
 
 ```text
-Illustration of five small groups of identical pebbles arranged around a larger pile. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a level balance scale in the centre, one pan holding a single large stone block, the other five smaller blocks of shrinking sizes, warm light from the upper left. Colour palette: dark moss green and lime, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### math-01 · In a room of 23 people, two probably share a birthday
@@ -2970,7 +2970,7 @@ Illustration of a giant triangular stone ramp casting a sharp shadow onto a curv
 Save as `eng-channel-tunnel-meeting.png`
 
 ```text
-Illustration of two tunnel boring crews in hard hats shaking hands through a freshly broken opening in a chalk tunnel wall. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of two round tunnel ends in grey chalk rock meeting almost perfectly in line, one thin red laser beam running straight through both, lit by work lamps glowing from either side. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-lhc-colder-than-space · The Large Hadron Collider is colder than outer space
@@ -2989,20 +2989,20 @@ Save as `eng-hoover-dam-cooling.png`
 Illustration of a colossal curved concrete dam under construction in a desert canyon, built from stepped rectangular blocks. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-otis-safety-brake · Skyscrapers exist because of a brake
+### eng-otis-safety-brake · To sell his lift, Elisha Otis had its rope cut while he stood on it
 
 Save as `eng-otis-safety-brake.png`
 
 ```text
-Illustration of a man in a top hat standing calmly on an open hoist platform high inside an exhibition hall, a cut rope dangling above him. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a man in a top hat standing calmly on an open wooden hoist platform high in a glass exhibition hall, a severed rope whipping above him, iron catches biting the guide rails, daylight pouring through the glass roof. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-space-station · The most expensive thing ever built orbits overhead
+### eng-space-station · A 420-tonne space station was assembled in orbit over 40 flights
 
 Save as `eng-space-station.png`
 
 ```text
-Illustration of a sprawling space station with long golden solar panels crossing above the blue curve of the Earth at sunrise. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a half-finished space station above the blue curve of the Earth, a robotic arm swinging a new cylindrical module into place, sunlight striking from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-rani-ki-vav · A stepwell in Gujarat is built like a temple turned upside down
@@ -3010,7 +3010,7 @@ Illustration of a sprawling space station with long golden solar panels crossing
 Save as `eng-rani-ki-vav.png`
 
 ```text
-Illustration of a deep stone stepwell with tiers of richly carved pillars and stairs descending into shade, sunlight falling from above. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a carved stone stepwell seen from its rim, tiers of pillared temple pavilions stacked downward into the earth like a sunken temple, ending at a small square of dark water, sunlight slanting in from above. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-falkirk-wheel · A boat lift in Scotland turns on the power of eight kettles
@@ -3018,7 +3018,7 @@ Illustration of a deep stone stepwell with tiers of richly carved pillars and st
 Save as `eng-falkirk-wheel.png`
 
 ```text
-Illustration of a huge rotating steel wheel with two curved arms carrying canal boats in water-filled tubs between an upper and lower canal. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of the Falkirk Wheel mid-turn, a narrowboat level in each water-filled gondola, one high and one low, with a row of eight small steaming kettles on the canal bank below, low sun from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-taipei-101-damper · A 660-tonne steel ball keeps a skyscraper steady
@@ -3026,7 +3026,7 @@ Illustration of a huge rotating steel wheel with two curved arms carrying canal 
 Save as `eng-taipei-101-damper.png`
 
 ```text
-Illustration of an enormous golden steel sphere hanging from cables inside the upper floors of a skyscraper, tiny visitors on a walkway beside it. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an enormous golden steel sphere on thick cables swinging sideways inside a skyscraper's upper floors, rain-streaked windows behind it, grey storm light from the left, tiny visitors on a walkway. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-kailasa-temple · A temple at Ellora was carved downward from a single rock
@@ -3034,7 +3034,7 @@ Illustration of an enormous golden steel sphere hanging from cables inside the u
 Save as `eng-kailasa-temple.png`
 
 ```text
-Illustration of a monumental rock-cut temple with carved towers and elephants standing in a pit hewn out of a dark basalt cliff. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of view from the rim of a dark basalt cliff looking down into a deep rectangular pit, where a towered temple with carved elephants stands free, still joined to the rock at its base, low morning sun from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-great-pyramid-precision · The Great Pyramid's base is level to within two centimetres
@@ -3042,7 +3042,7 @@ Illustration of a monumental rock-cut temple with carved towers and elephants st
 Save as `eng-great-pyramid-precision.png`
 
 ```text
-Illustration of ancient surveyors using stretched ropes and plumb lines to square the base of an enormous half-built pyramid. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an enormous pale limestone pyramid seen low and edge-on at dawn, its long bottom edge ruler-straight along the flat desert, one tiny worker holding a rope at the corner for scale, sun rising on the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-velcro · Velcro was copied from seeds stuck in a dog's fur
@@ -3050,7 +3050,7 @@ Illustration of ancient surveyors using stretched ropes and plumb lines to squar
 Save as `eng-velcro.png`
 
 ```text
-Illustration of a spiky round seed burr caught in a dog's fur, shown large enough to see the tiny hooks at the tip of each spine. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a close-up of one spiky round burr caught in a dog's curly fur, its hooked spine tips gripping loops of hair, lit from the upper left like a microscope lamp. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-gotthard-base-tunnel · The world's longest railway tunnel runs 57 km under the Alps
@@ -3058,15 +3058,15 @@ Illustration of a spiky round seed burr caught in a dog's fur, shown large enoug
 Save as `eng-gotthard-base-tunnel.png`
 
 ```text
-Illustration of a gigantic tunnel boring machine with a toothed circular cutting face breaking through rock deep inside a mountain. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a cut-away view of a towering snow-capped mountain with a tiny lit train on a thin straight tunnel near its base, warm orange glow in the rock around the tunnel, pale sky above. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-three-gorges-dam · A dam holds enough water to slow the Earth's spin
+### eng-three-gorges-dam · China's Three Gorges Dam holds enough water to lengthen Earth's day
 
 Save as `eng-three-gorges-dam.png`
 
 ```text
-Illustration of an immense concrete dam spanning a misty river gorge with white water pouring from its spillways. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a vast concrete dam holding back a deep green reservoir in a river gorge, set on the curve of a slowly turning Earth seen from space, with sunlight coming from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-suez-canal · One stuck ship held up a tenth of world trade for six days
@@ -3074,7 +3074,7 @@ Illustration of an immense concrete dam spanning a misty river gorge with white 
 Save as `eng-suez-canal.png`
 
 ```text
-Illustration of a colossal container ship jammed diagonally across a narrow desert canal, a tiny excavator digging at its bow. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a colossal container ship jammed diagonally across a narrow desert canal, a tiny excavator digging at its bow, a full moon low over the water lighting the scene from behind. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-konkan-railway · The Konkan Railway crosses about 2,000 bridges and 90 tunnels
@@ -3082,7 +3082,7 @@ Illustration of a colossal container ship jammed diagonally across a narrow dese
 Save as `eng-konkan-railway.png`
 
 ```text
-Illustration of a train crossing a tall viaduct between two tunnel mouths in lush green hills during the monsoon. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a short train coming out of one tunnel mouth onto a tall slender viaduct that leads straight into a second tunnel in a steep green hillside, a river far below, monsoon clouds with light breaking through from above. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-kallanai-dam · A dam built about 2,000 years ago still waters Tamil Nadu's fields
@@ -3090,7 +3090,7 @@ Illustration of a train crossing a tall viaduct between two tunnel mouths in lus
 Save as `eng-kallanai-dam.png`
 
 ```text
-Illustration of a long low ancient stone dam across a wide river in South India, green rice fields spreading beyond it. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a long, low weir of rough, moss-darkened boulders across a broad river, water spilling through it into a canal that runs to bright green rice paddies, low morning sun from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-wright-first-flight · The first powered flight was shorter than a jumbo jet's wingspan
@@ -3101,12 +3101,12 @@ Save as `eng-wright-first-flight.png`
 Illustration of a fragile wood-and-fabric biplane lifting a few feet off a sandy beach, one man running alongside it. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-sydney-opera-house · The Sydney Opera House took ten years longer and cost 14 times more than planned
+### eng-sydney-opera-house · The Sydney Opera House took ten years longer and cost over 14 times its budget
 
 Save as `eng-sydney-opera-house.png`
 
 ```text
-Illustration of white sail-like concrete shells under construction on a harbour headland, cranes and scaffolding around them. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of half-built white concrete shells on a harbour headland, ribs exposed like an unfinished skeleton, tall cranes leaning over them, late afternoon sun from the left casting long shadows across the water. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-abu-simbel-relocation · Egypt moved the temples of Abu Simbel out of the Nile's reach
@@ -3122,7 +3122,7 @@ Illustration of a colossal seated stone figure at Abu Simbel framed by a sandsto
 Save as `eng-great-zimbabwe-dry-stone.png`
 
 ```text
-Illustration of the curved outer wall of the Great Enclosure at Great Zimbabwe with shallow light catching the granite courses. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A towering curved wall of neatly stacked grey granite blocks with clean empty seams between them, a tiny figure at its base for scale, low morning sun from the left raking across the courses. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-lake-nyos-degassing · A pipe lets Lake Nyos release gas a little at a time
@@ -3181,44 +3181,44 @@ Save as `eng-china-grand-canal-network.png`
 Illustration of a freight barge on the Grand Canal between long stone embankments. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-shushtar-watermills · An Iranian canal drove mills through rock-cut tunnels
+### eng-shushtar-watermills · An ancient Iranian canal still supplies a city through tunnels that ran mills
 
 Save as `eng-shushtar-watermills.png`
 
 ```text
-Illustration of water pouring from tunnel mouths into a stone basin at Shushtar. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A sandstone cliff face pierced by dark tunnel mouths, water spilling from each in white falls past small mill houses into a wide pool below, late sun lighting the falls from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-lamu-coral-stone · Lamu's old houses were built with coral stone and mangrove wood
+### eng-lamu-coral-stone · In Lamu, the length of a mangrove pole set the width of a room
 
 Save as `eng-lamu-coral-stone.png`
 
 ```text
-Illustration of a carved wooden door set in a coral-stone wall on a narrow lane in Lamu. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a cutaway of a long, narrow coral-stone room in Lamu, its thick pale ceiling resting on a row of dark mangrove poles laid wall to wall, sunlight entering from a courtyard doorway at one end. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-ramappa-light-bricks · Telangana's Ramappa Temple used light bricks to ease its roof load
+### eng-ramappa-light-bricks · The tower of Telangana's Ramappa Temple is built of bricks that float
 
 Save as `eng-ramappa-light-bricks.png`
 
 ```text
-Illustration of the stepped brick tower of Ramappa Temple rising above dark stone pillars. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A single pale brick bobbing on the surface of still blue water, with the dark stepped tower of a stone temple reflected behind it, lit by low morning sun from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-vizcaya-suspended-gondola · Spain's Vizcaya Bridge carries traffic in a suspended gondola
+### eng-vizcaya-suspended-gondola · Near Bilbao, cars cross the river in a gondola hanging from a bridge
 
 Save as `eng-vizcaya-suspended-gondola.png`
 
 ```text
-Illustration of a passenger platform hanging from cables below the tall Vizcaya Bridge. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a flat gondola carrying small cars and people, hung on long cables from a tall steel girder bridge high above, gliding just over blue water, a tall sailing ship nearby, morning light from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-sewell-central-staircase · A Chilean mining town used a staircase as its main route
+### eng-sewell-central-staircase · Up to 15,000 people lived in a Chilean town whose main street was a staircase
 
 Save as `eng-sewell-central-staircase.png`
 
 ```text
-Illustration of a long staircase climbing between bright wooden houses in the Andes. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a steep wooden staircase climbing the middle of a snowy Andean slope, brightly painted houses stacked on both sides, a small train at its foot, low sunlight from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-albula-railway-structures · A 67 km Alpine railway needed 42 tunnels and galleries
@@ -3229,12 +3229,12 @@ Save as `eng-albula-railway-structures.png`
 Illustration of a mountain railway on a curved stone viaduct above a wooded gorge. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-shirakawa-silkworm-houses · Silkworm farming once occupied the attics of Japanese houses
+### eng-shirakawa-silkworm-houses · Silkworms helped shape the roofs of Japan's thatched farmhouses
 
 Save as `eng-shirakawa-silkworm-houses.png`
 
 ```text
-Illustration of a steep thatched roof sheltering a broad timber attic. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Cutaway of a tall, steep thatched farmhouse in snow, its attic stacked with four floors of silkworm trays, warm orange light rising from a hearth below through slatted floors. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-semmering-mountain-railway · An 1850s railway crossed 41 km of Austrian mountain terrain
@@ -3245,20 +3245,20 @@ Save as `eng-semmering-mountain-railway.png`
 Illustration of an old railway curving across a two-storey stone viaduct in the mountains. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-hwaseong-four-gates · Suwon's fortress wall still stretches for nearly 6 km
+### eng-hwaseong-four-gates · Suwon's war-damaged fortress was restored from a record published in 1801
 
 Save as `eng-hwaseong-four-gates.png`
 
 ```text
-Illustration of a stone fortress wall curving past a tiled gate tower in Suwon. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an open book of ink building drawings in the foreground with a stone fortress wall and tiled gate tower rising from its pages, soft morning light from the left. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### eng-himeji-plastered-wood · A wooden Japanese castle wears an outer coat of white plaster
+### eng-himeji-plastered-wood · Himeji's wooden castle wears white plaster to resist fire
 
 Save as `eng-himeji-plastered-wood.png`
 
 ```text
-Illustration of layered roofs and white plaster walls of Himeji Castle at twilight. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A white-plastered wooden castle keep with layered curving roofs on a stone base, standing intact against a dark sky while an orange glow from a burning city rises behind it.. Colour palette: blueprint blue and pale steel, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### eng-india-tsunami-warning-network · India built a tsunami warning centre after the 2004 Indian Ocean disaster
@@ -3412,7 +3412,7 @@ Illustration of a tall dark iron pillar standing in a sandstone courtyard among 
 Save as `econ-comparative-advantage.png`
 
 ```text
-Illustration of two sailing ships passing each other at sea, one loaded with wine barrels and the other with bolts of cloth. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a large, well-equipped sailing ship and a small, patched one side by side on a calm sea, the big ship passing wine barrels across while the small one hands back bolts of cloth, low sun from the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-jevons-paradox · More efficient engines made Britain burn more coal
@@ -3431,12 +3431,12 @@ Save as `econ-anchoring.png`
 Illustration of a heavy ship's anchor resting on the seabed with a small boat above it tugged off course by the chain. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-endowment-effect · Owning something makes you value it about twice as much
+### econ-endowment-effect · Students given a free mug asked more than twice what others would pay
 
 Save as `econ-endowment-effect.png`
 
 ```text
-Illustration of two hands across a table, one clutching a plain coffee mug protectively and the other offering a few coins for it. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of Two identical plain coffee mugs on a wooden table, one held close by a protective hand beside a tall stack of coins, the other beside a short stack, warm window light from the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-ultimatum-game · People will pay to punish an unfair offer
@@ -3452,15 +3452,15 @@ Illustration of a pile of coins on a table divided into one large heap and one t
 Save as `econ-gdp-warning.png`
 
 ```text
-Illustration of a tall stack of ledgers and an adding machine on a 1930s desk, and outside the window a family in a garden unnoticed. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a 1930s desk piled with ledgers and an adding machine under a cold green lamp, and through the window behind it a family tending a garden in warm afternoon sunlight, unseen. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-first-public-shares · The first company to sell shares to the public began in 1602
+### econ-first-public-shares · Amsterdam servants and craftsmen were buying company shares in 1602
 
 Save as `econ-first-public-shares.png`
 
 ```text
-Illustration of merchants in dark seventeenth-century dress trading papers in a crowded Amsterdam courtyard, tall ships visible beyond. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a young servant woman in a plain apron holding a blank share paper among dark-clad merchants in a crowded Amsterdam courtyard, tall ships beyond, low afternoon light from the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-india-gdp-share · India once produced about a quarter of the world's output
@@ -3479,20 +3479,20 @@ Save as `econ-big-mac-index.png`
 Illustration of a single hamburger on a plate surrounded by small stacks of coins and banknotes from many different countries. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-microfinance-evidence · Small loans to the poor helped less than hoped
+### econ-microfinance-evidence · Nobel-winning microcredit did not raise average incomes in six trials
 
 Save as `econ-microfinance-evidence.png`
 
 ```text
-Illustration of a woman at a small market stall counting a few banknotes beside a sewing machine, other stalls stretching behind her. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a woman at a small market stall holding a few banknotes beside a sewing machine, a large golden prize medal hanging above the stall, its long shadow falling across her table, morning light from the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-cost-of-light · Light is about 3,000 times cheaper than it was in 1800
+### econ-cost-of-light · Light in Britain got about 3,000 times cheaper between 1800 and 2000
 
 Save as `econ-cost-of-light.png`
 
 ```text
-Illustration of a single candle on a dark table in the foreground and a brilliantly lit modern city at night through the window behind. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a single guttering candle on a dark wooden table in the foreground, its small warm glow lighting only the tabletop, and a brilliantly lit modern city at night filling the window behind. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-opportunity-cost-neglect · People forget that money spent here cannot be spent elsewhere
@@ -3503,20 +3503,20 @@ Save as `econ-opportunity-cost-neglect.png`
 Illustration of a hand holding a banknote between two shop windows, one showing a single item and the other a row of different ones. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-prisoners-dilemma · Two people acting sensibly can both end up worse off
+### econ-prisoners-dilemma · Two suspects who each make the smart choice both get longer sentences
 
 Save as `econ-prisoners-dilemma.png`
 
 ```text
-Illustration of two figures in separate bare cells divided by a wall, each glancing toward a door standing slightly open. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of two figures in separate cells either side of a thick wall, each leaning to whisper to a guard at the bars, one bare bulb hanging above the wall lighting both cells. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-two-percent-inflation-target · The 2% inflation target began in New Zealand, almost by chance
+### econ-two-percent-inflation-target · The 2% inflation target began with an offhand remark on New Zealand TV
 
 Save as `econ-two-percent-inflation-target.png`
 
 ```text
-Illustration of a central bank building with a single small target hanging above its entrance, an arrow resting just inside the ring. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a boxy late-1980s television glowing in a dim living room, a small archery target on its screen, pale blue light spilling from the screen across an empty armchair. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-remittances-india · Indians abroad send home more money than any other diaspora
@@ -3535,12 +3535,12 @@ Save as `econ-market-for-lemons.png`
 Illustration of a used-car lot at dusk with rows of similar-looking cars, one shining and one quietly leaking oil. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-green-revolution · India went from importing grain to feeding itself in under a decade
+### econ-green-revolution · Mexican seed lifted India's wheat harvest by two thirds in five years
 
 Save as `econ-green-revolution.png`
 
 ```text
-Illustration of golden fields of short sturdy wheat stretching across the Punjab plain, a farmer holding up a heavy sheaf. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of an open sack of wheat seed in the foreground spilling grain onto flat Punjab soil, short dense golden wheat rising behind it to the horizon, low morning sun from the right. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-shipping-container · A steel box cut the cost of loading a ship by 97%
@@ -3551,20 +3551,20 @@ Save as `econ-shipping-container.png`
 Illustration of a crane lowering a steel container onto the deck of a 1950s cargo ship, dockworkers watching from the quay. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-ikea-effect · People value things more when they have built them
+### econ-ikea-effect · Volunteers bid 63% more for a storage box they built themselves
 
 Save as `econ-ikea-effect.png`
 
 ```text
-Illustration of a person proudly holding a slightly crooked self-assembled wooden box, flat-pack parts and a small tool on the floor. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a person hugging a slightly crooked self-built storage box while an identical neat box sits ignored on a shelf behind, flat-pack offcuts and a small screwdriver at their feet, warm window light from the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-barter-myth · There is no evidence that barter came before money
+### econ-barter-myth · Anthropologists have never found the barter economy that textbooks describe
 
 Save as `econ-barter-myth.png`
 
 ```text
-Illustration of villagers sharing baskets of grain and fish around a fire while an elder keeps a tally with notches on a stick. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a villager handing a basket of fish to a neighbour who gives nothing back, while an elder beside them cuts a notch into a wooden tally stick, lit by firelight from the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-kenya-mpesa-poverty · A study linked mobile money to lower poverty in Kenya
@@ -3591,12 +3591,12 @@ Save as `econ-indonesia-school-building.png`
 Illustration of a modest primary school beside a dirt road in a rural Indonesian village. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-imf-reserve-basket · An IMF reserve asset is valued against five currencies
+### econ-imf-reserve-basket · In 2021 the IMF gave countries new reserves worth about 650 billion US dollars
 
 Save as `econ-imf-reserve-basket.png`
 
 ```text
-Illustration of a balance holding a small stack of plain coins beside an open ledger. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a central bank vault door swung open, a tall glowing stack of plain blank tokens inside resting on five differently coloured coin piles, light pouring in from above. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-new-jersey-fast-food-wage · A 1992 wage rise did not cut jobs in one fast-food study
@@ -3607,20 +3607,20 @@ Save as `econ-new-jersey-fast-food-wage.png`
 Illustration of the counter of a modest early nineties fast-food restaurant. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-kenya-textbook-trial · A Kenyan textbook trial found gains concentrated at the top
+### econ-kenya-textbook-trial · Textbooks in rural Kenya raised scores only for the strongest pupils
 
 Save as `econ-kenya-textbook-trial.png`
 
 ```text
-Illustration of an open textbook on a simple wooden school desk in western Kenya. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A crowded rural Kenyan classroom seen from the back, one pupil in the front row bent over an open textbook in a shaft of window light, the rows behind holding identical books closed, sun from the left.. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-pratham-remedial-learning · Basic lessons raised scores in two Indian school trials
+### econ-pratham-remedial-learning · Tutors paid 10 to 15 dollars a month lifted lagging pupils in India
 
 Save as `econ-pratham-remedial-learning.png`
 
 ```text
-Illustration of a tutor helping children arrange counting stones on a classroom mat. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a young tutor on a classroom floor mat with four children arranging counting stones, a small cloth purse holding a few coins beside her, warm morning light from a side window. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-mexico-progresa-conditions · Mexico linked household cash transfers to school attendance
@@ -3639,20 +3639,20 @@ Save as `econ-findex-account-gap.png`
 Illustration of two plain bank passbooks resting next to a counter window. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-raj-railways-price-gaps · India's early railways narrowed price gaps between regions
+### econ-raj-railways-price-gaps · Colonial India's salt prices show how railways shrank trade costs
 
 Save as `econ-raj-railways-price-gaps.png`
 
 ```text
-Illustration of a freight train beside sacks of produce at a colonial-era Indian station. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A steam train crossing a dry plain between two identical white salt mounds, one at a salt works and one at a distant market stall, under a low morning sun from the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-kenya-vendor-savings · A savings account helped market vendors invest in one Kenyan trial
+### econ-kenya-vendor-savings · Kenyan market women saved in accounts that paid no interest and charged fees
 
 Save as `econ-kenya-vendor-savings.png`
 
 ```text
-Illustration of a Kenyan market stall holder counting earnings beside baskets of vegetables. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a Kenyan market woman behind a stall of tomatoes, sliding a small bundle of coins across a village bank counter, morning light falling from a window on the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-rural-roads-job-shifts · New roads shifted work out of farming in one Indian study
@@ -3695,12 +3695,12 @@ Save as `econ-gini-endpoints.png`
 Illustration of unequal stacks of plain coins on a dark table. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-cambodia-garment-monitoring · A trade deal tied garment export quotas to working conditions
+### econ-cambodia-garment-monitoring · The US let Cambodia export more clothes if its factories treated workers better
 
 Save as `econ-cambodia-garment-monitoring.png`
 
 ```text
-Illustration of fabric rolls beside an inspection table in a Cambodian garment factory. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A garment factory floor with rows of sewing machines, an inspector with a clipboard in front, beside her a pallet of folded shirts stacked high for export, morning light through tall windows. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-kenya-grid-connection-demand · Power lines nearby did not guarantee connections in a Kenyan trial
@@ -3743,12 +3743,12 @@ Save as `econ-botswana-diamond-equity.png`
 Illustration of an uncut diamond resting on dark ore under a small examination lamp. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-world-bank-poverty-line-update · The World Bank recalibrated its global poverty line in 2025
+### econ-world-bank-poverty-line-update · A new yardstick in 2025 counted 125 million more people as extremely poor
 
 Save as `econ-world-bank-poverty-line-update.png`
 
 ```text
-Illustration of a small basket of daily necessities on a market counter. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of a crowd of small figures beside a tall measuring post whose marker has just slid upward, leaving more of the crowd beneath it, soft morning light from the left. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-chained-cpi-substitution · An inflation index can account for shoppers switching products
@@ -3759,12 +3759,12 @@ Save as `econ-chained-cpi-substitution.png`
 Illustration of two kinds of fruit in nearby market bins with different amounts remaining. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
-### econ-us-fed-two-goals · The US central bank has an employment goal as well as a price goal
+### econ-us-fed-two-goals · The US Federal Reserve's dual mandate is three goals in the law
 
 Save as `econ-us-fed-two-goals.png`
 
 ```text
-Illustration of two pans of a scale beside the columns of a central bank building. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
+Illustration of A classical central bank facade with three tall columns, two lit brightly by morning sun from the left, the third standing half hidden in shadow. Colour palette: dark emerald and mint green, on a dark background. Style: rich editorial illustration, painterly digital art with bold simplified shapes, dramatic cinematic lighting and a subtle film grain. No text, letters, numbers, logos, borders or watermarks anywhere in the image. Format: vertical 2:3 portrait, 1024 x 1536 pixels. Centre the main subject and place it about one third of the way down. Leave a little plain background above it. Keep the bottom 40% of the image dark, simple and free of detail, because it fades into a text panel.
 ```
 
 ### econ-one-rupee-government-note · India's one-rupee note returned as a government issue in 1940

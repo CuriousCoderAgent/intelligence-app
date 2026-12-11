@@ -1,0 +1,60 @@
+{
+  "id": "self-unfinished-goal-plans",
+  "topic": "self",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Making a plan quieted thoughts of unfinished tasks",
+    "body": "In 2011 E. J. Masicampo and Roy Baumeister found that unfinished goals intruded during an unrelated reading task. Making a specific plan for the goal reduced the intrusions in their experiments.",
+    "takeaway": "Write the next action and when you will do it before switching to another task.",
+    "source": "Masicampo and Baumeister, Journal of Personality and Social Psychology (2011)",
+    "visual": "a closed task notebook beside an open book under a desk lamp"
+  },
+  "after": {
+    "title": "In experiments, a plan quieted thoughts of a task still undone",
+    "body": "In 2011 E. J. Masicampo and Roy Baumeister found that unfinished goals intruded on people's thoughts during an unrelated reading task. Making a specific plan, without doing the task, reduced the intrusions; in their first study, planners reported no more task thoughts than a control group.",
+    "takeaway": "In a study about exercise goals, both the nagging thoughts and the effect of the plan appeared only in people who cared a lot about the goal.",
+    "source": "Masicampo and Baumeister, Journal of Personality and Social Psychology (2011)",
+    "visual": "an untouched stack of paperwork on a desk with a small blank note pinned on top, beside it a person reading calmly in an armchair, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Masicampo and Baumeister's experiments, what quieted thoughts of an unfinished task?",
+    "options": [
+      "Making a specific plan for it",
+      "Finishing a different task first",
+      "Trying hard not to think of it"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the instruction-style takeaway with a second finding from the same paper: the effect depended on how much the goal mattered. I also sharpened the body and title around the surprise that the task stayed undone yet the planners matched the control group. I could not check whether others have independently replicated the plan effect, so it may be worth checking before publishing.",
+  "evidence": [
+    {
+      "claim": "In their first study, planners reported no more task thoughts than a control group.",
+      "source": "Masicampo and Baumeister, Journal of Personality and Social Psychology (2011), author-hosted PDF",
+      "url": "https://users.wfu.edu/masicaej/MasicampoBaumeister2011JPSP.pdf",
+      "quote": "There was no difference between those in the plan group and those in the control group"
+    },
+    {
+      "claim": "Making a specific plan, without doing the task, reduced the intrusions.",
+      "source": "American Psychological Association, PsycNet record of the paper",
+      "url": "https://psycnet.apa.org/doiLanding?doi=10.1037%2Fa0024192",
+      "quote": "Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals."
+    },
+    {
+      "claim": "In a study about exercise goals, both the nagging thoughts and the effect of the plan appeared only in people who cared a lot about the goal.",
+      "source": "Masicampo and Baumeister (2011), figure caption reproduced on ResearchGate",
+      "url": "https://www.researchgate.net/figure/The-Zeigarnik-effect-was-replicated-among-participants-in-the-goal-condition-and-reduced_fig2_51234294",
+      "quote": "these effects occurred only for participants for whom the goal to exercise had high personal importance"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 322,
+    "cacheWrite": 8189,
+    "cacheRead": 49169,
+    "output": 4851,
+    "searches": 3,
+    "usd": 0.1889
+  }
+}

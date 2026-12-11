@@ -1,0 +1,72 @@
+{
+  "id": "sci-obsidian-rapid-cooling",
+  "topic": "sci",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Obsidian is glass made by a volcano",
+    "body": "Obsidian forms when lava cools before crystals can grow. The resulting rock is usually dark and has a glassy texture, even though it formed as part of a lava flow.",
+    "takeaway": "How fast rock cools can change its texture even when its chemistry stays the same.",
+    "source": "US Geological Survey, Volcano Hazards Program Glossary, Obsidian",
+    "visual": "a shiny black piece of obsidian with a curved fracture surface"
+  },
+  "after": {
+    "title": "Volcanic glass can break to an edge sharper than a steel scalpel",
+    "body": "Obsidian forms when lava cools so fast that crystals have no time to grow. Glass has no regular structure, so it breaks in smooth, curved surfaces, and where two of them meet the edge can be sharper than the finest steel blades. Many cultures made arrowheads and knives from it.",
+    "takeaway": "A 1993 study in rats found obsidian cuts left narrower scars than steel ones at two weeks, though by three weeks there was no difference.",
+    "source": "US Geological Survey, Volcano Hazards Program glossary; Disa et al., Plastic and Reconstructive Surgery, 1993",
+    "visual": "a lump of black obsidian in the centre with a curved, shell-like fracture rising to a thin gleaming edge, a plain steel scalpel lying beside it, light from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why does obsidian have no crystals in it?",
+    "options": [
+      "The lava cooled too fast for crystals to grow",
+      "Its crystals were worn away by rain over time",
+      "It formed from melted beach sand"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the rapid-cooling fact but built the card around its consequence, verified on the USGS's own page: obsidian breaks into edges sharper than the finest steel blades. The takeaway is a 1993 rat study with its time limit included. A 2026 paper titled 'Obsidian forms by slow cooling' is cited by a hobby website but I could not verify it; check it before publishing, as it may require a qualifier on the cooling sentence.",
+  "evidence": [
+    {
+      "claim": "Glass has no regular structure, so it breaks in smooth, curved surfaces",
+      "source": "US Geological Survey, Volcano Hazards Program photo glossary, Obsidian",
+      "url": "https://volcanoes.usgs.gov/images/pglossary/obsidian.php",
+      "quote": "Glass, unlike crystals, has no regular structure and therefore fractures in smooth conchoidal (curved) shapes."
+    },
+    {
+      "claim": "where two of them meet the edge can be sharper than the finest steel blades",
+      "source": "US Geological Survey, Volcano Hazards Program photo glossary, Obsidian",
+      "url": "https://volcanoes.usgs.gov/images/pglossary/obsidian.php",
+      "quote": "The intersections of these fractures can form edges sharper than the finest steel blades."
+    },
+    {
+      "claim": "Many cultures made arrowheads and knives from it",
+      "source": "US Geological Survey, Volcano Hazards Program photo glossary, Obsidian",
+      "url": "https://volcanoes.usgs.gov/images/pglossary/obsidian.php",
+      "quote": "obsidian was used by many native cultures to make arrowheads and blades."
+    },
+    {
+      "claim": "A 1993 study in rats found obsidian cuts left narrower scars than steel ones at two weeks",
+      "source": "Disa, Vossoughi and Goldberg, Plastic and Reconstructive Surgery 92(5), 1993, via Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/A-comparison-of-obsidian-and-surgical-steel-scalpel-Disa-Vossoughi/b58e0641560d2fd36d27de775b5f38253ebe3d11",
+      "quote": "Scar width, however, was significantly less in the obsidian wounds at 7, 10, and 14 days (p < 0.005)."
+    },
+    {
+      "claim": "though by three weeks there was no difference",
+      "source": "Disa, Vossoughi and Goldberg, Plastic and Reconstructive Surgery 92(5), 1993, via PubMed listing",
+      "url": "https://www.unboundmedicine.com/medline/citation/8415970/A_comparison_of_obsidian_and_surgical_steel_scalpel_wound_healing_in_rats_",
+      "quote": "At 21 days, scar width was not different in the two groups."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 311,
+    "cacheWrite": 11346,
+    "cacheRead": 77055,
+    "output": 5265,
+    "searches": 3,
+    "usd": 0.2241
+  }
+}

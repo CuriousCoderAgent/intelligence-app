@@ -1,0 +1,41 @@
+{
+  "id": "sci-smallpox-eradicated",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Only one human disease has ever been wiped out",
+    "body": "Smallpox killed an estimated 300 million people in the twentieth century alone. After a worldwide vaccination campaign, the last natural case was recorded in Somalia in 1977, and the World Health Organization declared the disease eradicated in 1980.",
+    "takeaway": "India, once home to most of the world's cases, recorded its last one in 1975.",
+    "source": "World Health Organization",
+    "visual": "a health worker with a vaccination kit walking a dusty village path, children gathered ahead under a tree"
+  },
+  "after": {
+    "title": "Only one human disease has ever been wiped out",
+    "body": "Smallpox killed an estimated 300 million people in the twentieth century alone. After a worldwide vaccination campaign, the last natural case was recorded in Somalia in 1977, and the World Health Organization declared the disease eradicated in 1980.",
+    "takeaway": "India, once home to most of the world's cases, recorded its last one in 1975.",
+    "source": "World Health Organization",
+    "visual": "a single forked vaccination needle resting in an open tin on a village doorstep, a dusty path and a banyan tree behind, warm morning sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Where was the last natural case of smallpox recorded, in 1977?",
+    "options": [
+      "Somalia",
+      "India",
+      "England"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged: the title is a true, surprising claim and the body and takeaway check out. Only the visual is new, so it shows the disease being gone rather than just a vaccination scene. The word natural in the body must stay because a laboratory-acquired case killed someone in England in 1978.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 322,
+    "cacheWrite": 6054,
+    "cacheRead": 55563,
+    "output": 2851,
+    "searches": 2,
+    "usd": 0.1308
+  }
+}

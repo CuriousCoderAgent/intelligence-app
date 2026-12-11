@@ -1,0 +1,78 @@
+{
+  "id": "hist-qhapaq-nan",
+  "topic": "hist",
+  "pack": "2026-11-andean-roads.json",
+  "before": {
+    "title": "The Inca road network stretched over 30,000 km",
+    "body": "The Qhapaq Nan, the Inca road network, reached its peak in the 15th century CE. It linked communities across the Andes, with roadside buildings where travellers could stay and supplies could be stored.",
+    "takeaway": "Preserving the network now takes cooperation across six South American countries.",
+    "source": "UNESCO World Heritage Committee, Qhapaq Nan inscription (2014)",
+    "visual": "a stone-paved Inca road winding across a steep Andean mountainside towards a distant mountain pass"
+  },
+  "after": {
+    "title": "The Inca moved an empire along more than 30,000 km of roads, without wheels",
+    "body": "UNESCO counts more than 30,000 km in the Qhapaq Nan, the Inca road network, which peaked in the 15th century CE and now crosses six countries. Messengers, armies, caravans and groups of up to 40,000 people moved along it, all without wheeled transport.",
+    "takeaway": "News travelled by relay runners called chasquis, who swapped at stations about 2.5 km apart, covering an estimated 240 to 300 km a day.",
+    "source": "UNESCO World Heritage Committee, Qhapaq Nan inscription (2014); Wikipedia, Inca road system and Chasqui",
+    "visual": "a relay runner holding a bundle of knotted cords handing off to a fresh runner beside a small stone hut on a paved Andean mountain road, peaks behind, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did news travel along the Inca road network?",
+    "options": [
+      "Relay runners swapping at stations",
+      "Wheeled carts pulled by llamas",
+      "Mounted riders on horseback"
+    ],
+    "answer": 0
+  },
+  "changes": "The title promised 30,000 km but the body never said it. I rebuilt the body around UNESCO's figures and the fact that nothing on the roads moved on wheels, and replaced the takeaway with the chasqui relay runners. The no-wheels and chasqui facts come only from Wikipedia and should be checked against a stronger source before publishing.",
+  "evidence": [
+    {
+      "claim": "Messengers, armies, caravans and groups of up to 40,000 people moved along it",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1459/",
+      "quote": "used over several centuries by caravans, travellers, messengers, armies and whole population groups amounting up to 40,000 people"
+    },
+    {
+      "claim": "The network now crosses six countries",
+      "source": "UNESCO World Heritage Committee, Decision 38 COM 8B.43 (2014)",
+      "url": "https://whc.unesco.org/en/decisions/6129/",
+      "quote": "Inscribes the Qhapaq Nan, Andean Road System, Argentina, Bolivia, Chile, Colombia, Ecuador and Peru"
+    },
+    {
+      "claim": "All without wheeled transport",
+      "source": "Wikipedia, Inca road system",
+      "url": "https://en.wikipedia.org/wiki/Inca_road_system",
+      "quote": "The road system allowed for the transfer of information, goods, soldiers and persons, without the use of wheels"
+    },
+    {
+      "claim": "Relay runners called chasquis swapped at stations about 2.5 km apart",
+      "source": "Wikipedia, Chasqui",
+      "url": "https://en.wikipedia.org/wiki/Chasqui",
+      "quote": "relay stations called chaskiwasi (house of chasqui), placed at about 2.5 kilometres (1.6 mi) from each other"
+    },
+    {
+      "claim": "Covering an estimated 240 to 300 km a day (upper estimate)",
+      "source": "Wikipedia, Chasqui",
+      "url": "https://en.wikipedia.org/wiki/Chasqui",
+      "quote": "The chasqui system could deliver a message or a gift along a distance of up to 300 kilometres (190 mi) per day."
+    },
+    {
+      "claim": "Covering an estimated 240 to 300 km a day (lower estimate)",
+      "source": "Ancient Origins",
+      "url": "https://www.ancient-origins.net/weird-facts/chasqui-0020074",
+      "quote": "It is believed that 25 runners could cover 240 kilometers (150 miles) in a day."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 11612,
+    "cacheRead": 86494,
+    "output": 5545,
+    "searches": 3,
+    "usd": 0.2349
+  }
+}

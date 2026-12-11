@@ -1,0 +1,41 @@
+{
+  "id": "econ-ikea-effect",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "People value things more when they have built them",
+    "body": "Volunteers assembled plain storage boxes from a kit, then bid for them. They offered 63% more for a box they had built than others offered for an identical box built by someone else. The effect disappeared if they were not allowed to finish.",
+    "takeaway": "Effort creates attachment. It also means we overvalue our own work when judging it against other people's.",
+    "source": "Norton, Mochon & Ariely, Journal of Consumer Psychology (2012)",
+    "visual": "a person proudly holding a slightly crooked self-assembled wooden box, flat-pack parts and a small tool on the floor"
+  },
+  "after": {
+    "title": "Volunteers bid 63% more for a storage box they built themselves",
+    "body": "Volunteers assembled plain storage boxes from a kit, then bid for them. They offered 63% more for a box they had built than others offered for an identical box built by someone else. The effect disappeared if they were not allowed to finish.",
+    "takeaway": "The same pull can make people rate their own work above equally good work done by others.",
+    "source": "Norton, Mochon & Ariely, Journal of Consumer Psychology (2012)",
+    "visual": "a person hugging a slightly crooked self-built storage box while an identical neat box sits ignored on a shelf behind, flat-pack offcuts and a small screwdriver at their feet, warm window light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the study, how did volunteers value a storage box they had built themselves?",
+    "options": [
+      "About 63% more than an identical box built by someone else",
+      "About the same as an identical ready-built box",
+      "Less, because their own box looked homemade"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the 63% finding instead of a general statement. The takeaway drops the abstract 'effort creates attachment' and hedges the overvaluation point. The picture now shows the homemade box preferred over an identical neat one. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 2393,
+    "cacheRead": 25467,
+    "output": 3210,
+    "searches": 2,
+    "usd": 0.1077
+  }
+}

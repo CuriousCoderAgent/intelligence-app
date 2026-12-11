@@ -1,0 +1,41 @@
+{
+  "id": "tech-hedy-lamarr",
+  "topic": "tech",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A Hollywood star patented a forerunner of Wi-Fi and Bluetooth",
+    "body": "In 1942 the film actress Hedy Lamarr and the composer George Antheil patented a way to stop radio-guided torpedoes being jammed. The signal hopped rapidly between 88 frequencies, as many as the keys on a piano. The US Navy ignored it for years.",
+    "takeaway": "Frequency hopping is now one of the ideas that let many wireless devices share the air without drowning each other out.",
+    "source": "US Patent 2,292,387 (1942); National Inventors Hall of Fame",
+    "visual": "a 1940s woman sketching a technical diagram at a desk, a strip of punched piano roll paper curling across it"
+  },
+  "after": {
+    "title": "A Hollywood star patented a forerunner of Wi-Fi and Bluetooth",
+    "body": "In 1942 the film actress Hedy Lamarr and the composer George Antheil patented a way to stop radio-guided torpedoes being jammed. The signal hopped rapidly between 88 frequencies, as many as the keys on a piano. The US Navy ignored it for years.",
+    "takeaway": "Frequency hopping is now one of the ideas that let many wireless devices share the air without drowning each other out.",
+    "source": "US Patent 2,292,387 (1942); National Inventors Hall of Fame",
+    "visual": "a 1940s film star in a glamorous evening gown bent over a drafting table sketching a torpedo and zigzag radio waves, a punched piano roll curling off the edge, lit by a warm lamp from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Hedy Lamarr's anti-jamming idea hopped between how many frequencies, matching the keys on a piano?",
+    "options": [
+      "88",
+      "12",
+      "256"
+    ],
+    "answer": 0
+  },
+  "changes": "The card was already strong, accurate and well hedged, so I left the text unchanged. I only rewrote the visual brief so the picture shows the surprise, a film star doing engineering, and not just the topic.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 373,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1555,
+    "searches": 0,
+    "usd": 0.0357
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "soc-pew-india-same-religion-spouses",
+  "topic": "soc",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Most married Indians in one survey shared a spouse's religion",
+    "body": "In a 2021 Pew report based on interviews in India, 99% of married respondents said their spouse shared their religion. The figure came from people's own accounts of their marriage.",
+    "takeaway": "A country can be religiously diverse at the national scale while most households are formed within a faith group.",
+    "source": "Pew Research Center, Religion in India: Tolerance and Segregation (2021)",
+    "visual": "two adults sitting across from one another on a shaded veranda"
+  },
+  "after": {
+    "title": "99% of married Indians in a Pew survey had a spouse of the same religion",
+    "body": "A Pew Research Center survey of 29,999 Indian adults, interviewed face to face in 17 languages in late 2019 and early 2020, found 99% of married people said their spouse shared their religion. It held across faiths: Hindus 99%, Muslims 98%, Christians 95%, Sikhs and Buddhists 97%.",
+    "takeaway": "Most want it kept so: two-thirds of Hindus and 80% of Muslims called stopping women of their faith marrying outside it very important.",
+    "source": "Pew Research Center, Religion in India: Tolerance and Segregation (June 2021)",
+    "visual": "Rows of seated couples in a wide courtyard seen from above, each pair dressed in one shared colour that differs from its neighbours, warm morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Pew's India survey, what share of married people said their spouse shared their religion?",
+    "options": [
+      "99%",
+      "75%",
+      "52%"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now gives the 99% figure instead of 'most'. The body adds the survey size, method and the figure for each faith. The takeaway swaps a general statement for a second Pew finding: most people also say it is very important to prevent marriage outside the faith. The subject, central fact and source are unchanged.",
+  "evidence": [
+    {
+      "claim": "Survey of 29,999 Indian adults, face to face, late 2019 and early 2020",
+      "source": "IDR, summarising Pew Research Center",
+      "url": "https://idronline.org/article/diversity-inclusion/how-india-thinks-about-religious-tolerance-and-diversity-pew/",
+      "quote": "based on a face-to-face survey of 29,999 Indian adults fielded between late 2019 and early 2020"
+    },
+    {
+      "claim": "Interviews conducted in 17 languages",
+      "source": "Pew Research Center",
+      "url": "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/",
+      "quote": "nearly 30,000 face-to-face interviews of adults conducted in 17 languages"
+    },
+    {
+      "claim": "Hindus 99%, Muslims 98%, Christians 95%, Sikhs and Buddhists 97% report a spouse of the same religion",
+      "source": "Pew Research Center",
+      "url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+      "quote": "Hindus (99%), Muslims (98%), Christians (95%), Sikhs and Buddhists (97% each)"
+    },
+    {
+      "claim": "Two-thirds of Hindus say stopping Hindu women marrying outside the religion is very important",
+      "source": "IDR, summarising Pew Research Center",
+      "url": "https://idronline.org/article/diversity-inclusion/how-india-thinks-about-religious-tolerance-and-diversity-pew/",
+      "quote": "roughly two-thirds of Hindus say it is very important to stop Hindu women (67%)"
+    },
+    {
+      "claim": "80% of Muslims say stopping Muslim women marrying outside the religion is very important",
+      "source": "Pew Research Center",
+      "url": "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/",
+      "quote": "80% say it is very important to stop Muslim women from marrying outside their religion"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 315,
+    "cacheWrite": 5287,
+    "cacheRead": 46431,
+    "output": 3587,
+    "searches": 2,
+    "usd": 0.138
+  }
+}

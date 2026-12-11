@@ -1,0 +1,41 @@
+{
+  "id": "ent-airwallex-licences",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Airwallex holds its own payment licences in each of its main markets",
+    "body": "A payments firm needs a licence wherever it holds or moves money. Airwallex lists an electronic money institution licence from the UK's FCA, a major payment institution licence from Singapore's MAS, an Australian financial services licence and US state money transmitter licences. It counted over 85 in June 2026.",
+    "takeaway": "Each licence takes years to win. Ask any payments vendor where it is licensed directly and where it relies on a partner.",
+    "source": "Airwallex Help Centre, How is Airwallex licensed and regulated, 2026; Airwallex newsroom, June 2026",
+    "visual": "a wall of brass keys hanging on plain hooks in an old porter's lodge, each key a different shape"
+  },
+  "after": {
+    "title": "Airwallex holds over 85 licences to move money around the world",
+    "body": "A payments firm needs a licence wherever it holds or moves money. Airwallex lists an electronic money institution licence from the UK's FCA, a major payment institution licence from Singapore's MAS, an Australian financial services licence and US state money transmitter licences. It counted over 85 in June 2026.",
+    "takeaway": "A licence in its own name lets a firm hold and move money in that market without borrowing a partner bank's permission.",
+    "source": "Airwallex Help Centre, How is Airwallex licensed and regulated, 2026; Airwallex newsroom, June 2026",
+    "visual": "a single heavy iron ring crowded with dozens of brass keys of every shape and size, held up in the centre against a plain deep blue background, lit warmly from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how many licences did Airwallex count in June 2026?",
+    "options": [
+      "Over 85",
+      "About 12",
+      "Over 400"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title leads with the over-85 count that the body already states, instead of just labelling the topic. I replaced the takeaway because it made an unsupported claim (licences take years to win) and gave the reader advice. The new one explains what holding licences directly means. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 394,
+    "cacheWrite": 2490,
+    "cacheRead": 24606,
+    "output": 2288,
+    "searches": 2,
+    "usd": 0.0896
+  }
+}

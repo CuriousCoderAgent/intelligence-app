@@ -1,0 +1,66 @@
+{
+  "id": "sci-mendeleev-prediction",
+  "topic": "sci",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Mendeleev described an element before anyone had found it",
+    "body": "In 1871 Dmitri Mendeleev left gaps in his periodic table and predicted the properties of the missing elements. One, he said, would have an atomic weight near 68 and a density of about 5.9. Gallium was discovered in 1875 and matched almost exactly.",
+    "takeaway": "A good theory does more than organise what is known. It tells you what you have not found yet.",
+    "source": "Royal Society of Chemistry",
+    "visual": "a bearded nineteenth-century chemist studying a wall chart of element cards with one conspicuous glowing gap"
+  },
+  "after": {
+    "title": "Mendeleev predicted gallium's density, then corrected the man who found it",
+    "body": "In 1871 Dmitri Mendeleev left gaps in his periodic table and predicted one missing element would have an atomic weight near 68 and a density of 5.9 grams per cubic centimetre. Gallium was found in 1875, but its discoverer measured 4.7. Mendeleev wrote suggesting he measure again. The corrected figure was 5.9.",
+    "takeaway": "Gallium's close match to the forecast did much to win chemists over to the periodic table.",
+    "source": "Royal Society of Chemistry; LibreTexts Chemistry; Transactions of Tianjin University, 2023",
+    "visual": "a single silver bead of gallium on a brass balance pan, the scale tipping toward a glowing empty square in a wall of blank element tiles, warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "When gallium's discoverer first measured its density as 4.7, what did Mendeleev do?",
+    "options": [
+      "Suggested he measure it again",
+      "Changed his prediction to 4.7",
+      "Removed gallium from his table"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the prediction as the central fact but added the verified correction story: the discoverer first measured 4.7, Mendeleev suggested a remeasurement, and the corrected value was 5.9. Replaced the abstract takeaway with a concrete consequence, and redrew the visual around the surprise.",
+  "evidence": [
+    {
+      "claim": "Mendeleev predicted an atomic weight near 68 and a density of 5.9 grams per cubic centimetre; gallium was isolated in 1875",
+      "source": "Royal Society of Chemistry, Periodic Table: Gallium",
+      "url": "https://periodic-table.rsc.org/element/31/gallium",
+      "quote": "He forecast that the missing element's atomic weight would be around 68 and its density would be 5.9 g/cm3"
+    },
+    {
+      "claim": "The discoverer first measured a density of 4.7, and the corrected value was 5.9",
+      "source": "Transactions of Tianjin University (Springer), 2023, Thermal and Electrical Properties of Liquid Metal Gallium During Phase Transition",
+      "url": "https://link.springer.com/article/10.1007/s12209-023-00357-y",
+      "quote": "after calibration, the correct density value was determined to be 5.9 g/cm^3"
+    },
+    {
+      "claim": "Mendeleev wrote to the discoverer suggesting he measure the density again",
+      "source": "LibreTexts Chemistry, Chemistry of the Main Group Elements (Barron), 6.11",
+      "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Chemistry_of_the_Main_Group_Elements_(Barron)/06:_Group_13/6.11:_Properties_of_Gallium_Arsenide",
+      "quote": "Mendeleev wrote to him suggesting that he redetermine the value"
+    },
+    {
+      "claim": "Gallium's match to the prediction did much to win acceptance for the periodic table",
+      "source": "LibreTexts Chemistry, Chemistry of the Main Group Elements (Barron), 6.11",
+      "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Chemistry_of_the_Main_Group_Elements_(Barron)/06:_Group_13/6.11:_Properties_of_Gallium_Arsenide",
+      "quote": "did much to establish the general acceptance of the periodic Law"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 12161,
+    "cacheRead": 76492,
+    "output": 5424,
+    "searches": 3,
+    "usd": 0.2313
+  }
+}

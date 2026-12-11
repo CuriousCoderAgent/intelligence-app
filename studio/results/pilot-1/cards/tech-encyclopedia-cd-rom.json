@@ -1,0 +1,75 @@
+{
+  "id": "tech-encyclopedia-cd-rom",
+  "topic": "tech",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "An early CD-ROM product was an encyclopedia",
+    "body": "Philips and Sony announced the CD-ROM format in 1984. A disc could hold about 550 megabytes of prerecorded data, and in 1985 Grolier released an electronic encyclopedia on the format.",
+    "takeaway": "A format designed around reading a disc with a laser could distribute reference material as well as music.",
+    "source": "Computer History Museum, Timeline of Computer History, Memory and Storage",
+    "visual": "a reflective compact disc beside a closed reference book with a blank spine"
+  },
+  "after": {
+    "title": "The full text of a 21-volume encyclopedia filled an eighth of one 1985 CD-ROM",
+    "body": "In 1985, a year after Philips and Sony announced the CD-ROM format, Grolier put the Academic American Encyclopedia on a single disc. Its 21 printed volumes held 9 million words, text only with no pictures, and they took up just 12 percent of a disc that could store about 550 megabytes.",
+    "takeaway": "Its search index needed another 50 megabytes, almost as much as the text itself, and about four-fifths of the disc still sat empty.",
+    "source": "Computer History Museum, Memory and Storage timeline; US Defense Technical Information Center CD-ROM report",
+    "visual": "a single compact disc lying flat in the centre with one thin wedge of its surface glowing and the rest dark and empty, beside a tall stack of twenty-one plain-spined books, lit from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "The title was just a label, so I rebuilt the card around a verified surprise: a 21-volume encyclopedia's text used only 12 percent of the disc. The takeaway now adds a second fact (the index was nearly as big as the text and most of the disc was still empty) and the source line names the Defense Technical Information Center (DTIC) report as well.",
+  "evidence": [
+    {
+      "claim": "The encyclopedia's 9 million words took up just 12 percent of the disc",
+      "source": "Computer History Museum, Timeline of Computer History, Memory and Storage",
+      "url": "https://www.computerhistory.org/timeline/memory-storage/",
+      "quote": "The 9 million words in the encyclopedia only took up 12 percent of the available space."
+    },
+    {
+      "claim": "Grolier's 1985 disc was the Academic American Encyclopedia, a year after Philips and Sony announced the CD-ROM format",
+      "source": "Computer History Museum, Timeline of Computer History, Memory and Storage",
+      "url": "https://www.computerhistory.org/timeline/memory-storage/",
+      "quote": "Philips and Sony announced the CD-ROM format in 1984 was Grolier's Electronic Encyclopedia, which came out in 1985"
+    },
+    {
+      "claim": "The printed set had 21 volumes and the whole set went on a single disc",
+      "source": "Christian Science Monitor, 31 December 1985",
+      "url": "https://www.csmonitor.com/1985/1231/discs-f1.html",
+      "quote": "a single disk that contains the entire 21-volume set of Grolier's Academic American Encyclopedia"
+    },
+    {
+      "claim": "Text only, no pictures; 9 million words",
+      "source": "Wikipedia, Academic American Encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Academic_American_Encyclopedia",
+      "quote": "Grolier published the text-only 1985 CD-ROM The Electronic Encyclopedia from Grolier ... 30,000 entries and 9 million words"
+    },
+    {
+      "claim": "The search index needed another 50 megabytes, almost as much as the 60 megabytes of text",
+      "source": "US Defense Technical Information Center, report ADA184111 on CD-ROM technology",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA184111.pdf",
+      "quote": "requires 60 MB to accommodate the actual text of the encyclopedia and 50 MB to accommodate the sophisticated index"
+    },
+    {
+      "claim": "About four-fifths of the disc still sat empty (110 MB used of 540 MB available)",
+      "source": "US Defense Technical Information Center, report ADA184111; Christian Science Monitor, 1985",
+      "url": "https://www.csmonitor.com/1985/1231/discs-f1.html",
+      "quote": "the whole encyclopedia takes only 20 percent of the space on one CDROM disk"
+    }
+  ],
+  "drawing": {
+    "characters": 8491,
+    "shapes": 113,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 638,
+    "cacheWrite": 17024,
+    "cacheRead": 98925,
+    "output": 13403,
+    "searches": 4,
+    "usd": 0.4353
+  }
+}

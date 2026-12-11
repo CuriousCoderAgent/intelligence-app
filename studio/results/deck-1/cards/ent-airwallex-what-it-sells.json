@@ -1,0 +1,72 @@
+{
+  "id": "ent-airwallex-what-it-sells",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Airwallex gives businesses bank-like accounts in many currencies",
+    "body": "Airwallex, founded in Melbourne in 2015, lets a company open accounts with local bank details in other countries, hold more than 20 currencies, convert between them, pay suppliers abroad, issue staff cards and accept customer payments. It works under payment licences, and is run from Singapore and San Francisco.",
+    "takeaway": "The plain pitch: one account that replaces a string of foreign bank accounts. The buyer is the CFO or finance lead.",
+    "source": "Airwallex newsroom, June 2026; Airwallex pricing page, December 2026",
+    "visual": "a leather wallet lying open on a desk with banknotes of many colours fanned out from its compartments"
+  },
+  "after": {
+    "title": "Airwallex grew out of a Melbourne coffee shop's costly foreign payments",
+    "body": "In 2015 Jack Zhang and fellow founders ran a Melbourne coffee shop buying beans from Brazil, Indonesia and Kenya and packaging from China, and paid heavy foreign exchange fees doing it. Their fix, Airwallex, gives firms local bank details in other countries and accounts that hold more than 20 currencies.",
+    "takeaway": "By 2025 more than 200,000 businesses used it, and a funding round valued the company at 8 billion US dollars.",
+    "source": "Airwallex Who We Are page and newsroom, December 2025; Jack Zhang interview, Tatler Asia",
+    "visual": "a small coffee shop counter with a burlap sack of coffee beans and a stack of paper cups, coins of many colours trickling out of a cracked tip jar beside them, warm morning light from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What business were Airwallex's founders running when they ran into the problem it solves?",
+    "options": [
+      "A coffee shop in Melbourne",
+      "A bank branch in Singapore",
+      "A clothing shop in Sydney"
+    ],
+    "answer": 0
+  },
+  "changes": "The original was a product description with a label title and a sales-pitch takeaway. I kept what Airwallex sells, but built the card around the verified founding story: a Melbourne coffee shop hit by foreign exchange fees on imported beans and packaging. The takeaway now gives the company's scale. Please check the original source dates (June and December 2026); they may be wrong, and I replaced them with the pages I checked.",
+  "evidence": [
+    {
+      "claim": "In 2015 Jack Zhang and fellow founders ran a Melbourne coffee shop and met high costs sourcing from overseas, which led to Airwallex",
+      "source": "Airwallex, Who We Are",
+      "url": "https://www.airwallex.com/en-us/who-we-are",
+      "quote": "In 2015, our CEO Jack Zhang and a few fellow entrepreneurs launched a coffee shop in Melbourne."
+    },
+    {
+      "claim": "The coffee shop bought beans from Brazil, Indonesia and Kenya and packaging from China",
+      "source": "Tatler Asia, interview with Jack Zhang",
+      "url": "https://www.tatlerasia.com/power-purpose/wealth/jack-zhang-airwallex-interview",
+      "quote": "buying coffee beans from around the world: Brazil, Indonesia and Kenya; and buying packaging from China"
+    },
+    {
+      "claim": "The founders paid heavy foreign exchange fees",
+      "source": "Tatler Asia, interview with Jack Zhang",
+      "url": "https://www.tatlerasia.com/power-purpose/wealth/jack-zhang-airwallex-interview",
+      "quote": "launched by Jack Zhang and his four friends after paying exorbitant foreign exchange fees for online purchases"
+    },
+    {
+      "claim": "By 2025 more than 200,000 businesses used Airwallex and a funding round valued it at 8 billion US dollars",
+      "source": "Airwallex, Who We Are",
+      "url": "https://www.airwallex.com/en-us/who-we-are",
+      "quote": "A Series G fundraise lifted the company's valuation to US$8 billion, while more than 200,000 businesses relied on Airwallex"
+    },
+    {
+      "claim": "The 8 billion US dollar valuation came from a funding round announced in December 2025",
+      "source": "Airwallex newsroom, 8 December 2025",
+      "url": "https://www.airwallex.com/global/newsroom/awx-raises-usd330m-series-g-at-usd8b-valuation-establishes-sf-as-dual-global-hq",
+      "quote": "Airwallex raises $330M Series G at $8B valuation, establishes San Francisco as dual global headquarters 8 December 2025"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 395,
+    "cacheWrite": 11600,
+    "cacheRead": 69284,
+    "output": 4359,
+    "searches": 3,
+    "usd": 0.2045
+  }
+}

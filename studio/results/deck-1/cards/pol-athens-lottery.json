@@ -1,0 +1,66 @@
+{
+  "id": "pol-athens-lottery",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Ancient Athens chose most officials by lottery",
+    "body": "Athenians thought elections favoured the rich and famous. So most public offices and all juries were filled by drawing lots among citizens, using a stone slotted device called a kleroterion. Elections were kept for a few posts, such as generals.",
+    "takeaway": "The idea is back: Ireland used assemblies of randomly chosen citizens to prepare its 2015 and 2018 referendums.",
+    "source": "Aristotle, Constitution of the Athenians; Citizens' Assembly of Ireland",
+    "visual": "an ancient Greek marble slab with rows of slots holding bronze tokens, robed citizens gathered around it in a sunlit agora"
+  },
+  "after": {
+    "title": "Ancient Athens drew most officials by lot, fearing elections favoured the rich",
+    "body": "Every year Athens filled about 1,100 posts by drawing lots among citizens, including all 500 seats on its governing Council, and picked jurors the same way with a slotted stone device called a kleroterion. Elections were kept for a few posts, such as army generals.",
+    "takeaway": "Ireland revived the idea: randomly chosen citizens sat on the assemblies behind its 2015 same-sex marriage and 2018 abortion referendums.",
+    "source": "Aristotle, Constitution of the Athenians; M. H. Hansen (1991); Citizens' Assembly of Ireland",
+    "visual": "a tall flat marble slab pierced with rows of slots holding small bronze tokens, a robed hand dropping a black or white ball down a tube at its side, morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Why did ancient Athenians fill most public offices by lottery?",
+    "options": [
+      "They thought elections favoured the rich",
+      "Their gods forbade voting",
+      "Too few citizens could read ballots"
+    ],
+    "answer": 0
+  },
+  "changes": "I moved the reason for the lottery (elections favoured the rich) into the title and replaced 'most offices' with Hansen's figure of about 1,100 posts a year, including the 500-seat Council. I also corrected the takeaway, because the 2015 Irish body included politicians as well as random citizens, and it now names what each referendum was about.",
+  "evidence": [
+    {
+      "claim": "Every year Athens filled about 1,100 posts by lot, including all 500 seats on its Council",
+      "source": "Cambridge University Press, Political Lotteries and Democracy (Element), citing Hansen 1991",
+      "url": "https://www.cambridge.org/core/elements/political-lotteries-and-democracy/9130715E636DB75989350B02835CE018",
+      "quote": "Every year the Athenians appointed by lot about 1,100 officers, including the 500 members of the Council"
+    },
+    {
+      "claim": "Randomly chosen citizens sat on the assembly behind Ireland's 2015 same-sex marriage referendum",
+      "source": "Citizens' Assembly of Ireland",
+      "url": "https://citizensassembly.ie/overview-previous-assemblies/2013-2014-convention-on-the-constitution/",
+      "quote": "66 randomly-selected citizens, 33 politicians"
+    },
+    {
+      "claim": "The 2015 referendum was on same-sex marriage and the 2018 referendum on abortion",
+      "source": "Frontiers in Political Science (2020)",
+      "url": "https://public-pages-files-2025.frontiersin.org/journals/political-science/articles/10.3389/fpos.2020.591983/xml/nlm",
+      "quote": "the 2015 referendum on marriage equality changed the Constitution and legalized same-sex marriage"
+    },
+    {
+      "claim": "The 2018 assembly was made up of randomly selected citizens",
+      "source": "Citizens' Assembly, First Report on the Eighth Amendment",
+      "url": "https://citizensassembly.ie/wp-content/uploads/2023/02/FirstReport_EIGHTAMENDMENT.pdf",
+      "quote": "99 citizens entitled to vote at a referendum, randomly selected"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 367,
+    "cacheWrite": 6563,
+    "cacheRead": 38085,
+    "output": 4288,
+    "searches": 3,
+    "usd": 0.1653
+  }
+}

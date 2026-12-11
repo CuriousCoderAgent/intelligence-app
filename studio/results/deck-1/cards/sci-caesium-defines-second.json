@@ -1,0 +1,41 @@
+{
+  "id": "sci-caesium-defines-second",
+  "topic": "sci",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "A second is defined using 9,192,631,770 cycles",
+    "body": "The international second is defined by setting the frequency of a particular transition in a caesium-133 atom to exactly 9,192,631,770 cycles per second. Atomic clocks tune a signal to match that transition.",
+    "takeaway": "A unit of time can be reproduced with the same kind of atom in laboratories far apart.",
+    "source": "US National Institute of Standards and Technology, Meet the Constants",
+    "visual": "a caesium atomic clock with a softly lit vacuum chamber"
+  },
+  "after": {
+    "title": "A second is exactly 9,192,631,770 cycles of a caesium atom",
+    "body": "The international second is defined by setting the frequency of a particular transition in a caesium-133 atom to exactly 9,192,631,770 cycles per second. Atomic clocks tune a signal to match that transition.",
+    "takeaway": "Because the second rests on an atom rather than an object, any well-equipped laboratory can build it from caesium itself.",
+    "source": "US National Institute of Standards and Technology, Meet the Constants",
+    "visual": "A single glowing caesium atom at the centre, wrapped in a tight spiral of fine wave crests that flow outward into a plain clock face without numerals, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which atom is used to define the international second?",
+    "options": [
+      "Caesium-133",
+      "Hydrogen-1",
+      "Carbon-12"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now names the caesium atom and the word 'exactly' from the body, so it states the surprise rather than a label. The takeaway now gives a consequence instead of an abstraction, and the visual now shows the atom setting the clock. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2027,
+    "searches": 0,
+    "usd": 0.0449
+  }
+}

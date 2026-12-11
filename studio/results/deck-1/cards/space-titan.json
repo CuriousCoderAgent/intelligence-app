@@ -1,0 +1,41 @@
+{
+  "id": "space-titan",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Saturn's moon Titan has rain, rivers and seas, but not of water",
+    "body": "Titan is the only moon with a thick atmosphere, and its surface is about minus 180 degrees Celsius. There, methane and ethane are liquid. They fall as rain and fill lakes and seas. The Huygens probe landed there in 2005, the most distant landing ever made.",
+    "takeaway": "Titan is the only other world known to have liquid on its surface. NASA plans to send a drone, Dragonfly, to fly there.",
+    "source": "NASA and ESA Cassini-Huygens mission",
+    "visual": "an orange hazy landscape with a dark still lake and rounded pebbles on the shore, a ringed planet dim in the sky"
+  },
+  "after": {
+    "title": "Saturn's moon Titan has rain, rivers and seas, but not of water",
+    "body": "Titan is the only moon with a thick atmosphere, and its surface is about minus 180 degrees Celsius. There, methane and ethane are liquid. They fall as rain and fill lakes and seas. The Huygens probe landed there in 2005, the most distant landing ever made.",
+    "takeaway": "Titan is the only other world known to have liquid on its surface. NASA plans to send a drone, Dragonfly, to fly there.",
+    "source": "NASA and ESA Cassini-Huygens mission",
+    "visual": "a dark still methane lake under thick orange haze, fine rain dimpling its surface, rounded icy pebbles on the near shore, soft diffuse light from a sun hidden behind the haze"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What falls as rain and fills the lakes on Saturn's moon Titan?",
+    "options": [
+      "Liquid methane and ethane",
+      "Liquid water",
+      "Molten sulphur"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged: the title is concrete, the facts check against NASA, and the takeaway adds the Dragonfly mission. Only the visual changed: it drops Saturn from the sky and shows rain falling on a lake.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 368,
+    "cacheWrite": 2841,
+    "cacheRead": 24961,
+    "output": 2084,
+    "searches": 2,
+    "usd": 0.0873
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "geo-amazon-no-bridges",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "No bridge crosses the Amazon River",
+    "body": "The Amazon runs about 6,400 km through Peru, Colombia and Brazil, and not one bridge spans its main channel. Much of it flows through thinly populated forest, its banks are soft, and in the wet season the river can widen by many kilometres.",
+    "takeaway": "Where there are few roads there is little reason to build a bridge. People cross by ferry and boat.",
+    "source": "Encyclopaedia Britannica; ETH Zurich Institute of Structural Engineering",
+    "visual": "an immense brown river winding through unbroken rainforest to the horizon, a single small ferry crossing it"
+  },
+  "after": {
+    "title": "No bridge crosses the Amazon River",
+    "body": "The Amazon runs about 6,400 km through Peru, Colombia and Brazil, and not one bridge spans its main channel. Much of it flows through thinly populated forest, its banks are soft, and in the wet season the river can widen by many kilometres.",
+    "takeaway": "Where there are few roads there is little reason to build a bridge. People cross by ferry and boat.",
+    "source": "Encyclopaedia Britannica; ETH Zurich Institute of Structural Engineering",
+    "visual": "an immense brown river winding through unbroken rainforest to the horizon, a single small ferry crossing it"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "How do people usually get across the main channel of the Amazon River?",
+    "options": [
+      "By ferry and boat",
+      "By one long road bridge",
+      "Through a tunnel under the riverbed"
+    ],
+    "answer": 0
+  },
+  "changes": "Left unchanged: the title is concrete and surprising, and the facts check out (Britannica gives at least 6,400 km; an ETH Zurich bridge engineer explains the lack of bridges by low need and soft, shifting banks). The body's wording 'main channel' is important, because headwater rivers in Peru that count towards the length do have bridges.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 351,
+    "cacheWrite": 8260,
+    "cacheRead": 34653,
+    "output": 2400,
+    "searches": 2,
+    "usd": 0.1246
+  }
+}

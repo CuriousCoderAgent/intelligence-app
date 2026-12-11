@@ -1,0 +1,41 @@
+{
+  "id": "soc-india-median-age",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Half of India is under 29",
+    "body": "India became the world's most populous country in 2023, and its median age is about 28. China's is about 40 and Japan's about 49. Around two thirds of Indians are under 35.",
+    "takeaway": "A young population can power decades of growth, but only if there are enough schools, skills and jobs for it.",
+    "source": "UN World Population Prospects (2024)",
+    "visual": "a crowded Indian college courtyard full of students with backpacks and bicycles in morning light"
+  },
+  "after": {
+    "title": "Half of India is under 29",
+    "body": "India became the world's most populous country in 2023, and its median age is about 28. China's is about 40 and Japan's about 49. Around two thirds of Indians are under 35.",
+    "takeaway": "A young population can power decades of growth, but only if there are enough schools, skills and jobs for it.",
+    "source": "UN World Population Prospects (2024)",
+    "visual": "a packed Indian railway platform where nearly every figure is a teenager or young adult, one grey-haired man standing out in the middle, warm morning sun slanting in from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "According to the card, what is India's median age, roughly?",
+    "options": [
+      "About 28",
+      "About 40",
+      "About 49"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text alone: the title is concrete, the figures match UN data on Our World in Data (India 28.1, China 39.1, Japan 49), and the China and Japan contrast is the part people will repeat. I only redrew the visual so it shows a crowd that is almost all young, not just a generic campus.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 293,
+    "cacheWrite": 6331,
+    "cacheRead": 33761,
+    "output": 2850,
+    "searches": 3,
+    "usd": 0.1333
+  }
+}

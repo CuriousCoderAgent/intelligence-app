@@ -1,0 +1,60 @@
+{
+  "id": "geo-lake-malawi-endemic-fish",
+  "topic": "geo",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Many of Lake Malawi's cichlids live only in that lake",
+    "body": "UNESCO reports that hundreds of cichlid fish species inhabit Lake Malawi and that nearly all of those in its national park are endemic to the lake. Many are known locally as mbuna.",
+    "takeaway": "A lake can act like an island for freshwater species when there is no easy route to other waters.",
+    "source": "UNESCO World Heritage Centre, Lake Malawi National Park",
+    "visual": "a group of bright cichlids among submerged rocks in Lake Malawi"
+  },
+  "after": {
+    "title": "Of over 350 rockfish species in Lake Malawi, all but five live nowhere else",
+    "body": "UNESCO counts more than 350 species of mbuna, the small, brightly coloured cichlid fish of Lake Malawi's rocky shores, and all but five are found only in this lake. They are part of many hundreds of cichlid species in its national park.",
+    "takeaway": "UNESCO says these fish matter to science as much as Darwin's Galapagos finches for showing how new species arise.",
+    "source": "UNESCO World Heritage Centre, Lake Malawi National Park",
+    "visual": "a cluster of vividly coloured small cichlids, each a different pattern, darting around a single sunlit boulder on a clear lake floor, light falling from the surface above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Of Lake Malawi's more than 350 mbuna fish species, how many are also found outside the lake?",
+    "options": [
+      "Only five",
+      "About half",
+      "More than 300"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the vague 'nearly all' with UNESCO's exact figure (over 350 mbuna species, all but five endemic) and put it in the title. Swapped the abstract takeaway for UNESCO's comparison with Darwin's finches. The source stays the same because both facts come from the same UNESCO page.",
+  "evidence": [
+    {
+      "claim": "More than 350 species of mbuna, small brightly coloured rocky-shore cichlids, and all but five are found only in Lake Malawi",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/289/",
+      "quote": "All but five of over 350 species of mbuna are endemic to Lake Malawi and represented in the park."
+    },
+    {
+      "claim": "Mbuna are small, brightly coloured cichlids of the rocky shores",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/289/",
+      "quote": "the small brightly coloured rocky-shore tilapiine cichlids (rockfish), known locally as mbuna"
+    },
+    {
+      "claim": "These fish matter to science as much as Darwin's Galapagos finches for showing how new species arise",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/289/",
+      "quote": "Lake Malawi's cichlids are considered of equal value to science as the finches of the Galapagos Islands remarked on by Charles Darwin"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 325,
+    "cacheWrite": 3205,
+    "cacheRead": 34698,
+    "output": 2857,
+    "searches": 2,
+    "usd": 0.1083
+  }
+}

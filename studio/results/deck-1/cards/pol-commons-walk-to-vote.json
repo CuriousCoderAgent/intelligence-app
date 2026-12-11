@@ -1,0 +1,72 @@
+{
+  "id": "pol-commons-walk-to-vote",
+  "topic": "pol",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "British MPs can cast a vote by walking down a corridor",
+    "body": "For a formal vote in the House of Commons, MPs enter either the Aye or the No lobby beside the chamber. Tellers count people as they pass through, and the published division list records how each MP voted.",
+    "takeaway": "A recorded division lets a voter see how their own representative stood on an individual question.",
+    "source": "UK Parliament, Divisions and Aye and No Lobbies",
+    "visual": "a parliamentary corridor opening into two separate passages"
+  },
+  "after": {
+    "title": "British MPs vote by walking, and the lobby doors lock after eight minutes",
+    "body": "For a formal vote, called a division, MPs walk through either the Aye or the No lobby beside the Commons chamber, where clerks record their names and tellers count them. Members get eight minutes to arrive; then the Speaker says \"Lock the doors\" and doorkeepers lock the lobby entrances.",
+    "takeaway": "The time allowed was once just two minutes; it was later raised to six, then to the eight used today.",
+    "source": "House of Commons Library, Divisions in the House of Commons; Commons Standing Orders",
+    "visual": "Two tall wooden doorways side by side at the end of a stone corridor, a doorkeeper swinging one shut as a hurrying figure in a suit runs towards it, warm lamplight spilling from within"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How long do British MPs have to reach a division lobby before the doors are locked?",
+    "options": [
+      "Eight minutes",
+      "Three minutes",
+      "Twenty minutes"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the walk-through-the-lobbies fact but added the verified eight-minute deadline before the doors are locked, and replaced the abstract takeaway with the history of the limit rising from two minutes to eight. Source updated to the Commons Library briefing and Standing Orders.",
+  "evidence": [
+    {
+      "claim": "Members get eight minutes to reach the lobbies",
+      "source": "House of Commons Library, Divisions in the House of Commons",
+      "url": "https://researchbriefings.files.parliament.uk/documents/SN06401/SN06401.pdf",
+      "quote": "Eight minutes are allowed for Members to reach the division lobbies."
+    },
+    {
+      "claim": "The Speaker says Lock the doors and doorkeepers lock the lobby entrances",
+      "source": "House of Commons Library, Divisions in the House of Commons",
+      "url": "https://researchbriefings.files.parliament.uk/documents/SN06401/SN06401.pdf",
+      "quote": "the Speaker says, \"Lock the doors\", and the doorkeepers lock the three entrances to each lobby"
+    },
+    {
+      "claim": "Doors are locked after at least eight minutes under the rules",
+      "source": "UK Parliament, Standing Orders of the House of Commons, SO 38",
+      "url": "https://publications.parliament.uk/pa/cm200203/cmstords/175/17513.htm",
+      "quote": "After the lapse of at least eight minutes from the direction to clear the lobby he shall direct that the doors giving access to the division lobbies be locked."
+    },
+    {
+      "claim": "Clerks record MPs' names as they walk through",
+      "source": "House of Commons Library, Divisions in the House of Commons",
+      "url": "https://researchbriefings.files.parliament.uk/documents/SN06401/SN06401.pdf",
+      "quote": "walk through the Aye or No lobby, Parliamentary clerks record their"
+    },
+    {
+      "claim": "The time allowed was once two minutes, later raised to six, then eight",
+      "source": "House of Commons Library, Divisions in the House of Commons",
+      "url": "https://researchbriefings.files.parliament.uk/documents/SN06401/SN06401.pdf",
+      "quote": "The time allowed used to be two minutes ... This was increased to six, and then to eight minutes"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 310,
+    "cacheWrite": 4519,
+    "cacheRead": 55744,
+    "output": 4026,
+    "searches": 1,
+    "usd": 0.1367
+  }
+}

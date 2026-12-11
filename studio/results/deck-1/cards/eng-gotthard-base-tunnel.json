@@ -1,0 +1,41 @@
+{
+  "id": "eng-gotthard-base-tunnel",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The world's longest railway tunnel runs 57 km under the Alps",
+    "body": "The Gotthard Base Tunnel in Switzerland opened in 2016 after 17 years of work. At its deepest point there are 2,300 metres of mountain above the track, and the rock there reaches about 45 degrees Celsius. Crews removed 28 million tonnes of rock.",
+    "takeaway": "Because the route is nearly flat, heavy freight trains can cross the Alps without extra locomotives.",
+    "source": "AlpTransit Gotthard; Swiss Federal Railways",
+    "visual": "a gigantic tunnel boring machine with a toothed circular cutting face breaking through rock deep inside a mountain"
+  },
+  "after": {
+    "title": "The world's longest railway tunnel runs 57 km under the Alps",
+    "body": "The Gotthard Base Tunnel in Switzerland opened in 2016 after 17 years of work. At its deepest point there are 2,300 metres of mountain above the track, and the rock there reaches about 45 degrees Celsius. Crews removed 28 million tonnes of rock.",
+    "takeaway": "Because the route is nearly flat, heavy freight trains can cross the Alps without extra locomotives.",
+    "source": "AlpTransit Gotthard; Swiss Federal Railways",
+    "visual": "a cut-away view of a towering snow-capped mountain with a tiny lit train on a thin straight tunnel near its base, warm orange glow in the rock around the tunnel, pale sky above"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "How long is the Gotthard Base Tunnel, the world's longest railway tunnel?",
+    "options": [
+      "57 km",
+      "17 km",
+      "230 km"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card alone because every fact checked out against Swiss federal and engineering sources and the title and takeaway already work. Only the visual changed, so the picture shows the depth of mountain above the train instead of a generic boring machine.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 372,
+    "cacheWrite": 16673,
+    "cacheRead": 25153,
+    "output": 2483,
+    "searches": 2,
+    "usd": 0.1646
+  }
+}

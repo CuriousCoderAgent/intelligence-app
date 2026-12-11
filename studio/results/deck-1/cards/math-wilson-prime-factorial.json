@@ -1,0 +1,41 @@
+{
+  "id": "math-wilson-prime-factorial",
+  "topic": "math",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Multiplying smaller numbers gives a test for primality",
+    "body": "To test an integer above one with Wilson's theorem, multiply all the positive integers smaller than it, then add one. The result is divisible by the original integer exactly when that integer is prime. For five, the result is 25.",
+    "takeaway": "A test can be exact in theory yet impractical when its intermediate numbers grow very quickly.",
+    "source": "Wolfram MathWorld, Wilson's Theorem",
+    "visual": "a set of small counters arranged in a square with one separate bead"
+  },
+  "after": {
+    "title": "Above one, only primes divide one plus the product of all smaller numbers",
+    "body": "To test an integer above one with Wilson's theorem, multiply all the positive integers smaller than it, then add one. The result is divisible by the original integer exactly when that integer is prime. For five, the result is 25.",
+    "takeaway": "The test never gives a wrong answer, but it is too slow for big numbers, because the product of all smaller numbers grows enormous almost at once.",
+    "source": "Wolfram MathWorld, Wilson's Theorem",
+    "visual": "a pile of 24 small grey blocks with one golden block added, all settling into five equal columns of five, lit softly from the upper left on a plain pale background"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Wilson's theorem: one plus the product of all smaller numbers is divisible by a number exactly when that number is what?",
+    "options": [
+      "Prime",
+      "Even",
+      "A perfect square"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the body and source as they were. The title was a label, so it now states the surprising fact, with 'above one' to keep it true. The takeaway was abstract, so it now says plainly why the test is never used on big numbers. The picture now shows the five example: 24 plus one making five equal columns.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2414,
+    "searches": 0,
+    "usd": 0.0526
+  }
+}

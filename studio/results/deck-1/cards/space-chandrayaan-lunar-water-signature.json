@@ -1,0 +1,72 @@
+{
+  "id": "space-chandrayaan-lunar-water-signature",
+  "topic": "space",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "Chandrayaan-1 helped find signs of water on the Moon",
+    "body": "India launched Chandrayaan-1 in 2008 carrying NASA's Moon Mineralogy Mapper. The instrument measured reflected light, revealing patterns linked to water and hydroxyl on the lunar surface.",
+    "takeaway": "A sensor in orbit can detect chemical signatures in sunlight without collecting a physical sample.",
+    "source": "NASA Science, Chandrayaan-1 and Moon Impact Probe",
+    "visual": "a small orbiter passing over a rough strip of the Moon's surface"
+  },
+  "after": {
+    "title": "Apollo rocks suggested a bone-dry Moon; an Indian orbiter found signs of water",
+    "body": "Apollo rock samples showed no water, so the Moon was assumed dry. In 2009 NASA's Moon Mineralogy Mapper, aboard India's Chandrayaan-1 (launched 2008), spotted in reflected sunlight a signature of water or hydroxyl, an oxygen-hydrogen pair, across the surface, strongest near the poles and in the lunar morning.",
+    "takeaway": "A full analysis of the instrument's data, announced in 2018, confirmed water ice in polar craters that never see sunlight.",
+    "source": "NASA Science; Pieters et al., Science, 2009; SpaceNews, 2009",
+    "visual": "a small orbiter above the curved grey Moon at lunar dawn, low sunlight from the left, faint blue glints scattered over the surface and densest near the pole"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What had Apollo rock samples led scientists to believe before Chandrayaan-1's findings?",
+    "options": [
+      "That the Moon was dry",
+      "That the Moon had liquid lakes",
+      "That the Moon was mostly ice"
+    ],
+    "answer": 0
+  },
+  "changes": "The title and takeaway were labels, so I researched the context. The card now opens with the belief it overturned (Apollo samples implied a dry Moon) and adds where and when the signal was strongest. The takeaway now covers the 2018 confirmation of polar ice from the same instrument's data. The card keeps the water-or-hydroxyl qualifier.",
+  "evidence": [
+    {
+      "claim": "Apollo rock samples showed no water, so the Moon was assumed dry",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/nasa-instrument-chandrayaan-1-finds-water-moon/",
+      "quote": "Samples of lunar rocks brought back to Earth by Apollo astronauts had never shown any signs of water"
+    },
+    {
+      "claim": "In 2009 the instrument detected a signature of water or hydroxyl",
+      "source": "Pieters et al., Science, 24 Sep 2009",
+      "url": "https://www.science.org/doi/abs/10.1126/science.1178658?versioned=true",
+      "quote": "For silicate bodies, such features are typically attributed to hydroxyl- and/or water-bearing materials."
+    },
+    {
+      "claim": "The signal was across the surface, strongest near the poles",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/nasa-instrument-chandrayaan-1-finds-water-moon/",
+      "quote": "The signal, or fingerprint of water, was strongest at the lunar poles."
+    },
+    {
+      "claim": "The signal was strongest in the lunar morning",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/nasa-instrument-chandrayaan-1-finds-water-moon/",
+      "quote": "the most robust signals coming early in the morning and the lowest at midday"
+    },
+    {
+      "claim": "A full analysis announced in 2018 confirmed water ice in polar craters that never see sunlight",
+      "source": "NASA Science, Moon Water and Ices",
+      "url": "https://science.nasa.gov/moon/moon-water-and-ices/",
+      "quote": "revealed multiple confirmed locations of water ice in permanently shadowed regions of the Moon"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 6522,
+    "cacheRead": 37667,
+    "output": 4027,
+    "searches": 3,
+    "usd": 0.1596
+  }
+}

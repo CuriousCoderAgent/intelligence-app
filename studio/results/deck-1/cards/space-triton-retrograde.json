@@ -1,0 +1,60 @@
+{
+  "id": "space-triton-retrograde",
+  "topic": "space",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Neptune's largest moon goes around it backwards",
+    "body": "Triton circles Neptune in the opposite direction to the planet's spin. It is the only large moon in the Solar System with this kind of orbit, which suggests Neptune captured it rather than forming it in place.",
+    "takeaway": "A moon's direction of travel can preserve a clue to where it came from.",
+    "source": "NASA Science, Triton",
+    "visual": "a small frosted moon beside the blue curve of Neptune"
+  },
+  "after": {
+    "title": "Neptune's largest moon goes around it backwards",
+    "body": "Triton circles Neptune in the opposite direction to the planet's spin. It is the only large moon in the Solar System with this kind of orbit, which suggests Neptune captured it from the Kuiper Belt, the band of icy bodies in the outer Solar System, rather than forming it in place.",
+    "takeaway": "Triton is slightly larger than Pluto, so Neptune may have caught a world of Pluto's kind and kept it as a moon.",
+    "source": "NASA Science, Triton; Planetary Science Journal study of Triton; Astronomy magazine",
+    "visual": "the blue curve of Neptune filling one side, its cloud bands streaming one way while a small frosted moon glides the opposite way trailing a faint pale wake, sunlight from the far left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which way does Neptune's moon Triton travel around the planet?",
+    "options": [
+      "Opposite to Neptune's spin",
+      "The same way as Neptune's spin",
+      "Over Neptune's poles"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the abstract takeaway with a concrete one: Triton is slightly larger than Pluto and probably came from the Kuiper Belt. I added the Kuiper Belt to the body, kept the 'suggests' qualifier, and updated the source line. The title stays because it was already strong.",
+  "evidence": [
+    {
+      "claim": "Triton's backward orbit suggests Neptune captured it from the Kuiper Belt",
+      "source": "Planetary Science Journal (IOPscience), Triton's Captured Youth",
+      "url": "https://iopscience.iop.org/article/10.3847/PSJ/ad6744",
+      "quote": "retrograde orbit suggests that it was captured from the Kuiper Belt"
+    },
+    {
+      "claim": "The Kuiper Belt is a band of icy bodies in the outer Solar System, and Triton is likely one of them",
+      "source": "Astronomy magazine",
+      "url": "https://www.astronomy.com/science/should-we-reconsider-our-view-on-neptunes-largest-moon/",
+      "quote": "a captured object, an icy Kuiper Belt Object from the outer solar system"
+    },
+    {
+      "claim": "Triton is slightly larger than Pluto",
+      "source": "Astronomy magazine",
+      "url": "https://www.astronomy.com/science/should-we-reconsider-our-view-on-neptunes-largest-moon/",
+      "quote": "Neptune's largest moon Triton, which is slightly larger than Pluto"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 292,
+    "cacheWrite": 4727,
+    "cacheRead": 46299,
+    "output": 4331,
+    "searches": 2,
+    "usd": 0.1499
+  }
+}

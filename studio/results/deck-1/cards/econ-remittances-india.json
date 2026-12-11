@@ -1,0 +1,41 @@
+{
+  "id": "econ-remittances-india",
+  "topic": "econ",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Indians abroad send home more money than any other diaspora",
+    "body": "India received about 129 billion dollars in remittances in 2024, the largest total of any country, and it has held first place since 2008. Worldwide, the money migrants send to poorer countries is now larger than foreign direct investment in them and several times official aid.",
+    "takeaway": "Most of it arrives as small monthly transfers that pay for food, school fees and medical bills.",
+    "source": "World Bank, Migration and Development Brief (2024)",
+    "visual": "a worker on a construction site abroad sending a message on a phone, and a family in an Indian village receiving it at their door"
+  },
+  "after": {
+    "title": "Indians abroad send home more money than any other diaspora",
+    "body": "India received about 129 billion dollars in remittances in 2024, the largest total of any country, and it has held first place since 2008. Worldwide, the money migrants send to poorer countries is now larger than foreign direct investment in them and several times official aid.",
+    "takeaway": "That works out to about 350 million dollars arriving in India every day of the year.",
+    "source": "World Bank, Migration and Development Brief (2024)",
+    "visual": "a glowing phone in the centre linking a distant city skyline at dusk on the left to a sunlit Indian village doorway on the right, a stream of small banknotes flowing between them"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which country receives more money from its migrants abroad than any other?",
+    "options": [
+      "India",
+      "China",
+      "Mexico"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the takeaway because it made a claim I couldn't verify and that may not hold for India (that most of the money comes as small monthly transfers). The new one is simple arithmetic from the body's own figure (129 billion divided by 365 is about 353 million a day). I also redrew the visual to show the flow of money. The search tool was unavailable, so the body facts are not checked again here and nothing new was added.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 1090,
+    "cacheRead": 15602,
+    "output": 3609,
+    "searches": 0,
+    "usd": 0.0852
+  }
+}

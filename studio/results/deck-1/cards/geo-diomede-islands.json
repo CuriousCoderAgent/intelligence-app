@@ -1,0 +1,41 @@
+{
+  "id": "geo-diomede-islands",
+  "topic": "geo",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Two islands 4 km apart are almost a day apart",
+    "body": "Big Diomede belongs to Russia and Little Diomede to the United States. They sit about 3.8 km apart in the Bering Strait, with the International Date Line between them, so their clocks differ by up to 21 hours.",
+    "takeaway": "From Little Diomede you can look across the water and see tomorrow.",
+    "source": "US National Oceanic and Atmospheric Administration",
+    "visual": "two small rocky islands facing each other across a narrow icy strait, one in daylight and one under a night sky"
+  },
+  "after": {
+    "title": "Two islands under 4 km apart are almost a day apart",
+    "body": "Big Diomede belongs to Russia and Little Diomede to the United States. They sit about 3.8 km apart in the Bering Strait, with the International Date Line between them, so their clocks differ by up to 21 hours.",
+    "takeaway": "From Little Diomede you can look across the water and see tomorrow.",
+    "source": "US National Oceanic and Atmospheric Administration",
+    "visual": "two rocky islands facing each other across a narrow frozen strait, one low Arctic sun shining on both from behind, a single dashed line running across the ice between them"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What runs between Big Diomede and Little Diomede, making their clocks differ by up to 21 hours?",
+    "options": [
+      "The International Date Line",
+      "The Arctic Circle",
+      "The Equator"
+    ],
+    "answer": 0
+  },
+  "changes": "Title now says 'under 4 km' to match the body's 3.8 km rather than rounding up. The visual no longer shows one island in daylight and the other at night, since neighbouring islands share the same sky and only their calendars differ. Body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 313,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1664,
+    "searches": 0,
+    "usd": 0.0377
+  }
+}

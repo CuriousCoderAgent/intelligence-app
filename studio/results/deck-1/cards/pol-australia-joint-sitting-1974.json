@@ -1,0 +1,72 @@
+{
+  "id": "pol-australia-joint-sitting-1974",
+  "topic": "pol",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "Australia's two houses met in 1974 to vote together on six bills",
+    "body": "A double dissolution ends the terms of both Australian houses and sends all seats to an election. If the same legislative deadlock continues afterwards, a joint sitting may follow. In August 1974 such a sitting considered six bills.",
+    "takeaway": "The procedure offers a way to resolve certain disagreements after voters have elected both houses again.",
+    "source": "Parliament of Australia, Senate Brief 8, The Senate and Legislation",
+    "visual": "extra seats filled in a historic Australian parliamentary chamber"
+  },
+  "after": {
+    "title": "Australia's two houses have sat as one to pass laws only once, in 1974",
+    "body": "When the Senate keeps blocking bills from the lower house, both houses can face an election, and if the deadlock persists, all members sit and vote together. This has happened once, on 6 and 7 August 1974. All six bills passed, including the one that created Medibank, now Medicare.",
+    "takeaway": "That joint sitting was also the first time Australians could watch their Parliament at work on live television.",
+    "source": "Parliament of Australia, 2024; Parliamentary Education Office; AustralianPolitics.com, 2014",
+    "visual": "Senators and representatives crowded together on the benches of one parliamentary chamber, a boxy 1970s television camera in the foreground, warm light falling from high windows"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many times has Australia's Parliament held a joint sitting to pass deadlocked bills?",
+    "options": [
+      "Once, in 1974",
+      "Four times since 1901",
+      "Every few years after each election"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only explained the procedure. The new one centres on the surprise: this was the only joint sitting held to pass deadlocked bills, and it created Medibank. The new takeaway adds that it was the first time Parliament was shown live on television. The title says 'to pass laws' because the houses do sometimes meet together for ceremonies.",
+  "evidence": [
+    {
+      "claim": "The 1974 joint sitting is the only one ever held to resolve a deadlock after a double dissolution",
+      "source": "Parliament of Australia, House of Representatives news, 2024",
+      "url": "https://www.aph.gov.au/About_Parliament/House_of_Representatives/About_the_House_News/News/50th_Anniversary_of_the_Joint_Sitting",
+      "quote": "first and only time a joint sitting has been conducted for the purposes of resolving a legislative deadlock following a double dissolution"
+    },
+    {
+      "claim": "Held on 6 and 7 August 1974, the only joint sitting in Australian history",
+      "source": "Parliamentary Education Office",
+      "url": "https://peo.gov.au/understand-our-parliament/having-your-say/elections-and-voting/double-dissolution",
+      "quote": "held on 6 and 7 August 1974. It was the first, and so far the only, joint sitting in Australian history"
+    },
+    {
+      "claim": "All six bills passed",
+      "source": "Australian Journal of Politics and History, 2024 (Harvey)",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ajph.12991",
+      "quote": "the only joint sitting in federal history, in which all six trigger bills were passed"
+    },
+    {
+      "claim": "One of the bills created Medibank, now Medicare",
+      "source": "AustralianPolitics.com, 2014",
+      "url": "https://australianpolitics.com/2014/08/06/40th-anniversary-1974-joint-sitting.html/",
+      "quote": "Health Insurance Act 1973 - the main bill that established Medibank, a system of universal health insurance, now known as Medicare."
+    },
+    {
+      "claim": "It was the first time Parliament was televised live to the nation",
+      "source": "Whitlam Institute",
+      "url": "https://www.whitlam.org/publications/that-historic-occasion",
+      "quote": "the first occasion on which parliament had been televised live to the nation"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 8208,
+    "cacheRead": 49045,
+    "output": 3388,
+    "searches": 3,
+    "usd": 0.1598
+  }
+}

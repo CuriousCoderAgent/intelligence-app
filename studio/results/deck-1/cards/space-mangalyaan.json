@@ -1,0 +1,41 @@
+{
+  "id": "space-mangalyaan",
+  "topic": "space",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "India reached Mars on its first try, for less than a film budget",
+    "body": "The Mars Orbiter Mission, Mangalyaan, entered orbit around Mars on 24 September 2014. India was the first Asian country to get there and the first country to succeed at its first attempt. The mission cost about 74 million dollars. The space film Gravity cost about 100 million.",
+    "takeaway": "Built to last six months, the orbiter kept working for eight years.",
+    "source": "Indian Space Research Organisation",
+    "visual": "a small boxy spacecraft with a single solar panel approaching a rust-red planet against the stars"
+  },
+  "after": {
+    "title": "India reached Mars on its first try, for less than a film budget",
+    "body": "The Mars Orbiter Mission, Mangalyaan, entered orbit around Mars on 24 September 2014. India was the first Asian country to get there and the first country to succeed at its first attempt. The mission cost about 74 million dollars. The space film Gravity cost about 100 million.",
+    "takeaway": "Built to last six months, the orbiter kept working for eight years.",
+    "source": "Indian Space Research Organisation",
+    "visual": "a tiny gold-foil box spacecraft with one solar panel, dwarfed by a huge rust-red Mars filling the frame, sunlight from the upper left, scattered stars behind"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Which cost more to make: India's Mars Orbiter Mission or the film Gravity?",
+    "options": [
+      "The film Gravity",
+      "The Mars Orbiter Mission",
+      "They cost exactly the same"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged: the title is concrete, the body has the date, cost and comparison, and the takeaway adds a new fact. A contemporary report confirms all of them. Only the visual brief was rewritten to show how small and cheap the craft was next to the planet, and where the light comes from.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 2478,
+    "cacheRead": 24613,
+    "output": 1644,
+    "searches": 2,
+    "usd": 0.0764
+  }
+}

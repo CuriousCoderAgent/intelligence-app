@@ -1,0 +1,41 @@
+{
+  "id": "math-hilbert-hotel-one-more",
+  "topic": "math",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "An infinite hotel can be full and still take another guest",
+    "body": "Imagine a hotel with rooms numbered 1, 2, 3 and so on without end. Even if all rooms are occupied, moving each guest to the next room frees room 1 without leaving anyone outside.",
+    "takeaway": "An infinite collection can match up with a proper subset of itself, which finite collections cannot do.",
+    "source": "Wolfram MathWorld, Hilbert Hotel",
+    "visual": "a hotel corridor with identical unnumbered doors stretching into darkness"
+  },
+  "after": {
+    "title": "An infinite hotel can be full and still take another guest",
+    "body": "Imagine a hotel with rooms numbered 1, 2, 3 and so on without end. Even if all rooms are occupied, moving each guest to the next room frees room 1 without leaving anyone outside.",
+    "takeaway": "An infinite set can be paired off exactly with a part of itself, something no finite collection can do.",
+    "source": "Wolfram MathWorld, Hilbert Hotel",
+    "visual": "an endless hotel corridor of identical unnumbered doors fading into the distance, every guest stepping one door along, a newcomer with a suitcase at the empty first doorway, warm light spilling from it"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How does the full infinite hotel make room for one more guest?",
+    "options": [
+      "Every guest moves to the next room",
+      "Two guests share room 1",
+      "The guest in the last room leaves"
+    ],
+    "answer": 0
+  },
+  "changes": "Title and body were already strong and are unchanged. I replaced the jargon 'proper subset' in the takeaway with plain words. The visual now shows the moment the guests shift and a room opens, not just an empty corridor.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 314,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1620,
+    "searches": 0,
+    "usd": 0.0368
+  }
+}

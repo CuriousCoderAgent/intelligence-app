@@ -1,0 +1,41 @@
+{
+  "id": "eng-wright-first-flight",
+  "topic": "eng",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The first powered flight was shorter than a jumbo jet's wingspan",
+    "body": "On 17 December 1903 at Kitty Hawk, North Carolina, Orville Wright flew for 12 seconds and covered 37 metres. A Boeing 747 measures 60 metres or more from wingtip to wingtip. The brothers made four flights that day, the longest lasting 59 seconds.",
+    "takeaway": "Sixty-six years later, people walked on the Moon.",
+    "source": "Smithsonian National Air and Space Museum",
+    "visual": "a fragile wood-and-fabric biplane lifting a few feet off a sandy beach, one man running alongside it"
+  },
+  "after": {
+    "title": "The first powered flight was shorter than a jumbo jet's wingspan",
+    "body": "On 17 December 1903 at Kitty Hawk, North Carolina, Orville Wright flew for 12 seconds and covered 37 metres. A Boeing 747 measures 60 metres or more from wingtip to wingtip. The brothers made four flights that day, the longest lasting 59 seconds.",
+    "takeaway": "Within 66 years of that flight, people walked on the Moon.",
+    "source": "Smithsonian National Air and Space Museum",
+    "visual": "a small wood-and-fabric biplane skimming just above pale sand dunes, dwarfed by the faint outline of a jumbo jet wing stretching past it on both sides, low winter sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How far did the first powered aeroplane flight in 1903 travel?",
+    "options": [
+      "37 metres",
+      "370 metres",
+      "3.7 kilometres"
+    ],
+    "answer": 0
+  },
+  "changes": "The card was already strong, so I left the title, body and source alone. I changed the takeaway from 'Sixty-six years later' to 'Within 66 years' because the actual gap is about 65 years and 7 months, and I rewrote the visual brief so it shows the size comparison. Worth checking: the original 747 models' wingspan was about 59.6 metres, so '60 metres or more' may be slightly rounded. The search tool was unavailable, so I couldn't verify this.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 351,
+    "cacheWrite": 1493,
+    "cacheRead": 15602,
+    "output": 2707,
+    "searches": 0,
+    "usd": 0.0692
+  }
+}

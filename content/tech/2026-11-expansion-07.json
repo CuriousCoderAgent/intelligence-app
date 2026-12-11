@@ -1,11 +1,11 @@
 [
   {
     "id": "tech-germanium-point-contact",
-    "title": "The first transistor used two contacts on a sliver of germanium",
-    "body": "In 1947 John Bardeen and Walter Brattain demonstrated a semiconductor amplifier at Bell Labs. Their point-contact transistor used two metal contacts touching a small piece of germanium.",
-    "takeaway": "The device showed that a solid semiconductor could amplify a signal, work previously done by vacuum tubes.",
-    "source": "Computer History Museum, Invention of the Point-Contact Transistor (1947)",
-    "visual": "two fine metal contacts touching a tiny piece of germanium on a laboratory bench"
+    "title": "The first transistor's two contacts were gold foil slit with a razor blade",
+    "body": "In December 1947 at Bell Labs, John Bardeen and Walter Brattain built the first transistor. Brattain wrapped gold foil over the tip of a plastic triangle and sliced it at the point with a razor blade, making two contacts. Pressed onto a small slab of germanium, they amplified a signal up to 100 times.",
+    "takeaway": "It proved a solid crystal could amplify, work previously done by vacuum tubes. Lab officials saw it demonstrated on 23 December 1947.",
+    "source": "Computer History Museum, Invention of the Point-Contact Transistor (1947); Franklin Institute",
+    "visual": "a small plastic triangle wrapped in shining gold foil, split at its tip, pressing down on a grey germanium slab on a lab bench, a razor blade lying beside it, lamp light from the left"
   },
   {
     "id": "tech-daguerreotype-no-negative",

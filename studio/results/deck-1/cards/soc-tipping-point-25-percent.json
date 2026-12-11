@@ -1,0 +1,84 @@
+{
+  "id": "soc-tipping-point-25-percent",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A committed quarter of a group can overturn its norms",
+    "body": "In online experiments, groups settled on a shared convention. Researchers then planted a minority who pushed a new one. When the minority was below 25% of the group it failed. At about 25% and above, the whole group switched within a short time.",
+    "takeaway": "A norm can look fixed until just before it changes. A persistent minority need not be large.",
+    "source": "Centola, Becker, Brackbill & Baronchelli, Science (2018)",
+    "visual": "a large flock of birds flying one way with a smaller tight group turning, and the rest beginning to follow"
+  },
+  "after": {
+    "title": "In online tests, a 25% minority flipped a group's norm; 21% could not",
+    "body": "Ten online groups of 20 to 30 people first agreed on a name for a face. Researchers then planted players pushing a new name. Minorities of 21% or less failed; at 25% to 31%, 72 to 100% of players switched. In two groups of 20, four holdouts changed nothing and five changed everything.",
+    "takeaway": "Older theory said change needed a majority. Here the minority still won when players were paid two or three times more to stick with the old name.",
+    "source": "Centola, Becker, Brackbill & Baronchelli, Science (2018); University of Pennsylvania",
+    "visual": "two identical rings of twenty seated figures under a single overhead lamp, the left ring with four figures in amber and the rest grey, the right ring with five in amber and every figure now amber"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the online naming experiment, about what share of a group did a committed minority need to flip the norm?",
+    "options": [
+      "About 25 percent",
+      "About 10 percent",
+      "Just over 50 percent"
+    ],
+    "answer": 0
+  },
+  "changes": "Corrected 'the whole group switched' to the measured 72 to 100 percent uptake, added the group sizes, the naming task and the four-versus-five result, and replaced the abstract takeaway with the payment test. The title now says this was an online experiment so it is not read as a law of society.",
+  "evidence": [
+    {
+      "claim": "Ten online groups of 20 to 30 people",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/the-25-revolution-how-big-does-a-minority-have-to-be-to-reshape-society/",
+      "quote": "194 people randomly assigned to 10 independent online groups, which varied in size from 20 to 30 people."
+    },
+    {
+      "claim": "The groups agreed on a name for a face, then met planted players pushing a different name",
+      "source": "Centola et al., Science (2018), editor's summary via ResearchGate",
+      "url": "https://www.researchgate.net/publication/325639714_Experimental_evidence_for_tipping_points_in_social_convention",
+      "quote": "Groups of people who had achieved a consensus about the name of a person shown in a picture were individually exposed to a confederate"
+    },
+    {
+      "claim": "Minorities of 21% or less failed; the smallest successful minority was 25%",
+      "source": "Centola et al., Science (2018)",
+      "url": "https://ndg.asc.upenn.edu/wp-content/uploads/2018/06/Centola-et-al.-2018-Science.-Tipping-Point.pdf",
+      "quote": "the largest unsuccessful minority (21%) and the smallest successful minority (25%)"
+    },
+    {
+      "claim": "At 25% to 31%, 72 to 100% of players switched",
+      "source": "Centola et al., Science (2018)",
+      "url": "https://www.researchgate.net/publication/325639714_Experimental_evidence_for_tipping_points_in_social_convention",
+      "quote": "25% <= C <= 27% achieved uptake levels between 72 and 100%"
+    },
+    {
+      "claim": "In two groups of 20, four holdouts changed nothing and five changed everything",
+      "source": "Scientific American, quoting Damon Centola",
+      "url": "https://www.scientificamerican.com/article/the-25-revolution-how-big-does-a-minority-have-to-be-to-reshape-society/",
+      "quote": "In the group with four, nothing happens ... and with five you get complete conversion to the alternative norm."
+    },
+    {
+      "claim": "Older theory said change needed a majority",
+      "source": "University of Pennsylvania via ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2018/06/180607141009.htm",
+      "quote": "would dictate that 51% or more is needed to initiate real social change"
+    },
+    {
+      "claim": "The minority still won when players were paid two or three times more to stick with the old name",
+      "source": "University of Pennsylvania via ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2018/06/180607141009.htm",
+      "quote": "Despite doubling and tripling the amount of money for sticking with the established behavior"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 7066,
+    "cacheRead": 38604,
+    "output": 3844,
+    "searches": 2,
+    "usd": 0.149
+  }
+}

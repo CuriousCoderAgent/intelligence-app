@@ -1,0 +1,66 @@
+{
+  "id": "geo-us-population-centre",
+  "topic": "geo",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "The US population centre moved from Maryland to Missouri",
+    "body": "In 1790 the US census put the country's population centre near Chestertown, Maryland. In 2020 it was near Hartville, Missouri. It's the point where a weightless map would balance if each person were an equal weight placed where they lived.",
+    "takeaway": "Tracking this point shows how settlement shifts, even when the outline on the map stays the same.",
+    "source": "US Census Bureau, 2020 Center of Population Press Kit",
+    "visual": "a thin relief map of the United States balanced on a single point with scattered dots of light"
+  },
+  "after": {
+    "title": "America's population centre has moved about 1,425 km west since 1790",
+    "body": "In 1790 the first US census put the country's population centre near Chestertown, Maryland. By 2020 it was near Hartville, Missouri, about 1,425 km away. It's the point where a weightless map would balance if each person were an equal weight placed where they lived.",
+    "takeaway": "It has sat in Missouri at every census since 1980. Its 2010s step was just 19 km, the shortest since 1920 and the most southward on record.",
+    "source": "US Census Bureau, 2020 Center of Population release and historical data",
+    "visual": "a thin disc crowded with tiny houses balanced on one brass pin, a dotted trail of earlier pins stretching away behind it toward a low rising sun"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly how far has the US population centre moved since 1790?",
+    "options": [
+      "About 1,425 km",
+      "About 140 km",
+      "About 4,500 km"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the verified total distance (885.9 miles, about 1,425 km) to the body and title. Replaced the takeaway, which wrongly said the map outline stayed the same, with Census facts: Missouri every census since 1980, and the shortest, most southward move in 2020.",
+  "evidence": [
+    {
+      "claim": "From near Chestertown, Maryland in 1790 to near Hartville, Missouri in 2020, the centre moved about 1,425 km (885.9 miles)",
+      "source": "KSHB, reporting US Census Bureau figures",
+      "url": "https://www.kshb.com/news/local-news/us-census-bureau-center-of-population-shifts-southwest-remains-in-missouri",
+      "quote": "has moved 885.9 miles in the last 230 years from Kent County, Maryland"
+    },
+    {
+      "claim": "It has been in Missouri at every census since 1980",
+      "source": "KSHB, reporting US Census Bureau figures",
+      "url": "https://www.kshb.com/news/local-news/us-census-bureau-center-of-population-shifts-southwest-remains-in-missouri",
+      "quote": "A Missouri town has been the center of population every decade since 1980."
+    },
+    {
+      "claim": "The 2010s move was the shortest since 1920 and the most southward on record",
+      "source": "KSHB, reporting US Census Bureau Historical Center of Population data",
+      "url": "https://www.kshb.com/news/local-news/us-census-bureau-center-of-population-shifts-southwest-remains-in-missouri",
+      "quote": "The 2020 shift is the shortest distance moved since 1920 ... largest southward shift in Census history"
+    },
+    {
+      "claim": "The 2010 to 2020 move was 19 km",
+      "source": "OPB (Associated Press)",
+      "url": "https://www.opb.org/article/2021/11/16/us-population-center-moves-11-8-miles-still-in-missouri/?outputType=amp",
+      "quote": "moved only 11.8 miles (19 kilometers) southwest from 2010 to 2020"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 6552,
+    "cacheRead": 59780,
+    "output": 4340,
+    "searches": 2,
+    "usd": 0.1648
+  }
+}

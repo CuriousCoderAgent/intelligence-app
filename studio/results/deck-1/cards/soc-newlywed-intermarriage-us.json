@@ -1,0 +1,41 @@
+{
+  "id": "soc-newlywed-intermarriage-us",
+  "topic": "soc",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "US intermarriage rose from about 3% to 17% of newlyweds",
+    "body": "Pew Research Center compared newly married Americans across racial and ethnic categories. It found that around 17% of people who married in 2015 had a spouse of a different race or ethnicity, up from about 3% in 1967.",
+    "takeaway": "New marriages show changing patterns sooner than a count of all couples, which includes people who married decades earlier.",
+    "source": "Pew Research Center, Intermarriage in the U.S. 50 Years After Loving v. Virginia (2017)",
+    "visual": "a small wedding gathering under trees seen from a distance"
+  },
+  "after": {
+    "title": "About one in six US newlyweds in 2015 married across race or ethnicity",
+    "body": "Pew Research Center compared newly married Americans across racial and ethnic categories. It found that around 17% of people who married in 2015 had a spouse of a different race or ethnicity, up from about 3% in 1967.",
+    "takeaway": "A more than fivefold rise in under 50 years, and new marriages show it sooner than all couples, many of whom wed decades earlier.",
+    "source": "Pew Research Center, Intermarriage in the U.S. 50 Years After Loving v. Virginia (2017)",
+    "visual": "Two hands of different skin tones exchanging rings at the centre of a small outdoor wedding, a bouquet beside them, warm afternoon light from the left through trees, guests softly blurred behind"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Roughly what share of Americans who married in 2015 had a spouse of a different race or ethnicity?",
+    "options": [
+      "About 17%",
+      "About 3%",
+      "About 50%"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title as a picturable 'about one in six' figure and opened the takeaway with the size of the rise, both taken from the body. I also gave the visual a concrete subject. Body and source are unchanged, and my search failed, so I added no new facts.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 347,
+    "cacheWrite": 2616,
+    "cacheRead": 34461,
+    "output": 2843,
+    "searches": 2,
+    "usd": 0.1051
+  }
+}

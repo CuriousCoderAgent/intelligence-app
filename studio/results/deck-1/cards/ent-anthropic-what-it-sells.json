@@ -1,0 +1,72 @@
+{
+  "id": "ent-anthropic-what-it-sells",
+  "topic": "ent",
+  "pack": "anthropic.json",
+  "before": {
+    "title": "Anthropic sells access to one family of AI models, called Claude",
+    "body": "Anthropic, founded in San Francisco in 2021, makes Claude, a family of large language models: software that reads and writes text and computer code. It earns money two ways. Companies pay usage fees to run Claude inside their own products, and people and teams pay subscriptions for the Claude apps.",
+    "takeaway": "Open any account conversation by asking which of the two the customer means: building with Claude, or giving Claude to staff.",
+    "source": "Anthropic, Form S-1 registration statement, October 2026, as reported by CNBC",
+    "visual": "a single glowing doorway in a dark hall with two paths of light leading away from it in different directions"
+  },
+  "after": {
+    "title": "Claude app subscriptions bring in only about a fifth of Anthropic's revenue",
+    "body": "Anthropic, founded in San Francisco in 2021, makes Claude, a family of large language models: software that reads and writes text and code. In the first half of 2026 it earned 16.3 billion US dollars: 13.1 billion, or 80 percent, from pay-per-use fees, and 3.2 billion from subscriptions to the Claude apps.",
+    "takeaway": "In its IPO filing, Anthropic said it expects pay-per-use fees to remain the substantial majority of its revenue for the foreseeable future.",
+    "source": "Anthropic, Form S-1 registration statement, October 2026, as reported by CNBC",
+    "visual": "a broad river of glowing tiles pouring from one central lamp into rows of distant factory windows, beside a thin trickle of tiles running into a few small phones, lit from the lamp"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly what share of Anthropic's early 2026 revenue came from Claude app subscriptions?",
+    "options": [
+      "About a fifth",
+      "About half",
+      "About four-fifths"
+    ],
+    "answer": 0
+  },
+  "changes": "The card already named Anthropic's two income streams but not the striking 80/20 split between them, which I verified in CNBC's report on the S-1 and put in the body and title. I replaced the sales-advice takeaway with the filing's own forecast, and the source line stays the same because it is accurate.",
+  "evidence": [
+    {
+      "claim": "Anthropic filed a Form S-1 registration statement in October 2026",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "quote": "Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission"
+    },
+    {
+      "claim": "In the first half of 2026 Anthropic earned 16.3 billion US dollars",
+      "source": "Proactive Investors",
+      "url": "https://www.proactiveinvestors.com/companies/news/1100706/anthropic-ipo-filing-lays-bare-explosive-growth-1100706.html",
+      "quote": "Anthropic generated $16.3 billion in revenue in the first half of 2026"
+    },
+    {
+      "claim": "13.1 billion, or 80 percent, from pay-per-use fees, and 3.2 billion from subscriptions",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/26/anthropic-ipo-live-updates-ai-s-1-filing.html",
+      "quote": "Consumption-based revenue made up $13.1 billion, or 80% of total revenue, for the six months ended June 30, 2026"
+    },
+    {
+      "claim": "Subscriptions are about a fifth of revenue, and the share held over nine months",
+      "source": "Digital Applied, analysis of the amended S-1",
+      "url": "https://www.digitalapplied.com/blog/anthropic-s1-amendment-api-customers",
+      "quote": "$26.3 billion of nine-month revenue was metered usage; subscriptions were 21%."
+    },
+    {
+      "claim": "Anthropic expects pay-per-use fees to remain the substantial majority of revenue for the foreseeable future",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/26/anthropic-ipo-live-updates-ai-s-1-filing.html",
+      "quote": "We expect consumption-based revenue to continue to represent the substantial majority of total revenue for the foreseeable future"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 386,
+    "cacheWrite": 14067,
+    "cacheRead": 114443,
+    "output": 5705,
+    "searches": 3,
+    "usd": 0.2618
+  }
+}

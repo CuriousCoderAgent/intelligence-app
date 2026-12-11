@@ -1,11 +1,11 @@
 [
   {
     "id": "tech-hopper-a-zero",
-    "title": "Grace Hopper's A-0 helped replace numeric instructions with words",
-    "body": "In 1952 Grace Hopper completed A-0, a system that could assemble previously prepared routines into a program. It let the operator specify routines using a more human-readable notation than the computer's raw instructions.",
-    "takeaway": "Reusing prepared pieces of code means each new program need not start from the machine's smallest operations.",
-    "source": "Computer History Museum, Timeline of Computer History (1952)",
-    "visual": "a programmer's hand beside an early mainframe tape drive"
+    "title": "In 1952 Grace Hopper made a computer stitch together its own programs",
+    "body": "In 1952 Grace Hopper completed A-0. She put the routines she had collected over the years on tape; a programmer wrote a list of call numbers, and the computer found each routine and joined them into a program. It took two years for the idea to be accepted.",
+    "takeaway": "Words came later: by the end of 1956 her FLOW-MATIC let UNIVAC computers understand twenty English-like statements, a foundation of COBOL.",
+    "source": "Computer History Museum (1952); Centre for Computing History; IEEE Spectrum",
+    "visual": "a reel of magnetic tape at the centre, short strips of code peeling off it and clicking together into one long ribbon, lit from the side by the glow of a mainframe console"
   },
   {
     "id": "tech-datar-bowling-trackball",

@@ -1,0 +1,60 @@
+{
+  "id": "self-shopping-phone-break",
+  "topic": "self",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "A phone break was less restorative in one lab experiment",
+    "body": "In a 2019 study, people paused an anagram task to select items for a shopping list. Those who did the break task on a phone took longer and solved fewer anagrams afterwards than people who used paper or a larger screen.",
+    "takeaway": "The activity during a break can matter even if the time away from work is the same.",
+    "source": "Kang and Kurtzberg, Journal of Behavioral Addictions (2019)",
+    "visual": "a mobile phone with its screen turned down beside loose puzzle pieces"
+  },
+  "after": {
+    "title": "In one study, students on a phone break later solved 22 per cent fewer puzzles",
+    "body": "In a 2019 Rutgers study, 414 students solved 20 anagrams. Halfway, some took a break choosing three items to buy on a budget. Those who did it on a phone then took 19 per cent longer and solved 22 per cent fewer anagrams than those who used paper or a computer.",
+    "takeaway": "Every break group did the same shopping task; only the device differed. It is one study of undergraduates, not yet a general rule.",
+    "source": "Kang and Kurtzberg, Journal of Behavioral Addictions (2019); Rutgers University (2019)",
+    "visual": "a glowing smartphone lying on a desk beside a paper shopping leaflet, a half-finished pile of blank puzzle tiles pushed aside, cold screen light from below against warm lamplight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the break study, which break left students solving fewer puzzles afterwards?",
+    "options": [
+      "A break on a phone",
+      "A break on paper",
+      "A break on a computer"
+    ],
+    "answer": 0
+  },
+  "changes": "I added the study's size, the break task and its two headline results (19 per cent slower, 22 per cent fewer solved), all from the Rutgers release. The title now states the result instead of a vague label. The takeaway adds that only the device differed, and keeps the warning that this is a single study.",
+  "evidence": [
+    {
+      "claim": "414 students solved 20 anagrams",
+      "source": "Rutgers University news release, 21 August 2019",
+      "url": "https://www.rutgers.edu/news/need-mental-break-avoid-your-cell-phone-rutgers-researchers-say",
+      "quote": "The 414 participants were given sets of 20 word puzzles."
+    },
+    {
+      "claim": "Halfway, some took a break choosing three items to buy on a budget, on a phone, paper or a computer",
+      "source": "Rutgers University news release, 21 August 2019",
+      "url": "https://www.rutgers.edu/news/need-mental-break-avoid-your-cell-phone-rutgers-researchers-say",
+      "quote": "told to choose three items to buy within a specific budget, using either their cell phone, a paper circular or a computer"
+    },
+    {
+      "claim": "Phone-break students took 19 per cent longer and solved 22 per cent fewer anagrams than those in the other break groups",
+      "source": "Rutgers University news release, 21 August 2019",
+      "url": "https://www.rutgers.edu/news/need-mental-break-avoid-your-cell-phone-rutgers-researchers-say",
+      "quote": "took 19 percent longer to do the rest of the task and solved 22 percent fewer problems than did those in the other break conditions combined"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 324,
+    "cacheWrite": 6474,
+    "cacheRead": 74519,
+    "output": 3741,
+    "searches": 1,
+    "usd": 0.1483
+  }
+}

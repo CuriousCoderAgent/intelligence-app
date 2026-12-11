@@ -1,0 +1,66 @@
+{
+  "id": "ent-airwallex-ai-finance",
+  "topic": "ent",
+  "pack": "airwallex.json",
+  "before": {
+    "title": "Airwallex now calls itself a financial operating system built on AI",
+    "body": "Alongside its June 2026 funding Airwallex announced T:0, software meant to run a company's bookkeeping, forecasting and tax using AI agents, then in private beta, and Airi, a digital wallet for consumers. It also said over 90% of its revenue came from customers using more than one of its products.",
+    "takeaway": "Multi-product use is the figure to remember: a customer on accounts, cards and checkout together is hard for a rival to dislodge.",
+    "source": "Airwallex newsroom, Series H announcement, 25 June 2026",
+    "visual": "a tidy accountant's desk with ledgers closing themselves and pens resting, lit by a single warm lamp"
+  },
+  "after": {
+    "title": "Over 90% of Airwallex's revenue comes from customers using more than one product",
+    "body": "Airwallex, a business payments company founded in Melbourne in 2015, says more than 90% of its revenue comes from customers using more than one of its products. With its June 2026 funding it unveiled T:0, AI software to run a firm's bookkeeping, forecasting and tax, then in private beta, and Airi, a consumer wallet.",
+    "takeaway": "Customers using several products are hard for a rival to prise away. Annualised revenue hit 1.3 billion US dollars in March 2026, up 74% in a year.",
+    "source": "Airwallex newsroom, Series H announcement, June 2026; CNBC, 26 June 2026",
+    "visual": "a small shop counter at centre where a payment card, a card reader, a ledger and a globe are all threaded onto one bright cord ending in a single knot, lit by morning sun from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What share of Airwallex's revenue comes from customers using more than one of its products?",
+    "options": [
+      "More than 90%",
+      "About half",
+      "Under 20%"
+    ],
+    "answer": 0
+  },
+  "changes": "The title described how the company sees itself, so I replaced it with the 90% multi-product figure the body already had. I also added a short note on what Airwallex is so readers need no background, and gave the takeaway a verified revenue-growth figure instead of unverified product names.",
+  "evidence": [
+    {
+      "claim": "Airwallex says more than 90% of its revenue comes from customers using more than one of its products",
+      "source": "Airwallex newsroom",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
+      "quote": "More than 90% of Airwallex's revenue now comes from customers using more than one Airwallex product"
+    },
+    {
+      "claim": "Airwallex was founded in Melbourne in 2015",
+      "source": "Pulse 2.0",
+      "url": "https://pulse2.com/airwallex-raises-320-million-series-h-at-11-billion-valuation/",
+      "quote": "Founded in Melbourne in 2015, Airwallex serves more than 676,000 businesses worldwide"
+    },
+    {
+      "claim": "Annualised revenue hit 1.3 billion US dollars in March 2026, up 74% in a year",
+      "source": "Airwallex newsroom",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
+      "quote": "In March 2026, Airwallex reached $1.3 billion in annualized revenue, up 74% year-over-year"
+    },
+    {
+      "claim": "T:0 automates bookkeeping and tax and was in private beta",
+      "source": "CNBC, 26 June 2026",
+      "url": "https://www.cnbc.com/2026/06/26/airwallex-series-h-funding-11-billion-valuation-ai-finance.html",
+      "quote": "The product is currently in private beta and could be made more widely available in the coming weeks."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 391,
+    "cacheWrite": 11013,
+    "cacheRead": 69859,
+    "output": 4755,
+    "searches": 2,
+    "usd": 0.1997
+  }
+}

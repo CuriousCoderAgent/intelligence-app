@@ -1,0 +1,41 @@
+{
+  "id": "econ-big-mac-index",
+  "topic": "econ",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A burger is used to compare currencies",
+    "body": "Since 1986 The Economist has published the price of a McDonald's Big Mac in dozens of countries. In theory the same burger should cost the same everywhere once currencies are converted. Where it is cheaper, the local currency may be undervalued against the dollar.",
+    "takeaway": "It began as a joke and is now cited in textbooks. Everyday prices can reveal what exchange rates hide.",
+    "source": "The Economist, Big Mac Index (since 1986)",
+    "visual": "a single hamburger on a plate surrounded by small stacks of coins and banknotes from many different countries"
+  },
+  "after": {
+    "title": "The price of a Big Mac can show if a currency is undervalued",
+    "body": "Since 1986 The Economist has published the price of a McDonald's Big Mac in dozens of countries. In theory the same burger should cost the same everywhere once currencies are converted. Where it is cheaper, the local currency may be undervalued against the dollar.",
+    "takeaway": "It began as a light-hearted guide and is now cited in textbooks: the cost of one burger hints at what exchange rates leave out.",
+    "source": "The Economist, Big Mac Index (since 1986)",
+    "visual": "two identical hamburgers on the pans of a brass balance scale, one pan holding a tall stack of coins and the other a short stack, warm light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which item does The Economist price around the world to judge whether currencies are under- or overvalued?",
+    "options": [
+      "A McDonald's Big Mac",
+      "A litre of petrol",
+      "A cup of coffee"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the label-style title around the card's real surprise, changed 'joke' to the more accurate 'light-hearted guide' in the takeaway, and redrew the visual to show the same burger at different prices. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 3730,
+    "cacheRead": 24670,
+    "output": 2204,
+    "searches": 2,
+    "usd": 0.0939
+  }
+}

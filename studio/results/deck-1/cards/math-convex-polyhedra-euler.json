@@ -1,0 +1,41 @@
+{
+  "id": "math-convex-polyhedra-euler",
+  "topic": "math",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Every convex polyhedron has the same counting shortcut",
+    "body": "Count a convex solid's corners and faces, then subtract its edges. The answer is always 2. A cube gives eight corners plus six faces minus 12 edges, and a tetrahedron gives four plus four minus six.",
+    "takeaway": "The count exposes a property shared by shapes that look very different.",
+    "source": "Wolfram MathWorld, Polyhedral Formula",
+    "visual": "a wireframe cube beside a small wireframe tetrahedron on a plain surface"
+  },
+  "after": {
+    "title": "For any flat-faced convex solid, corners plus faces minus edges is 2",
+    "body": "Count a convex solid's corners and faces, then subtract its edges. The answer is always 2. A cube gives eight corners plus six faces minus 12 edges, and a tetrahedron gives four plus four minus six.",
+    "takeaway": "Know two of the counts and the third is fixed: a convex solid with 12 corners and 30 edges must have exactly 20 faces.",
+    "source": "Wolfram MathWorld, Polyhedral Formula",
+    "visual": "a cube and a tetrahedron side by side on a plain dark background, every corner marked by a bright dot, every edge a crisp line, each face tinted a different pale colour, lit from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "On any convex polyhedron, corners plus faces minus edges always equals what?",
+    "options": [
+      "2",
+      "0",
+      "The number of edges"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title to state the rule itself instead of calling it a 'shortcut'. I replaced the abstract takeaway with a consequence that follows from the formula: knowing two counts fixes the third. The body and source are unchanged. The visual now marks corners, edges and faces separately so the picture shows the counting.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 310,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1678,
+    "searches": 0,
+    "usd": 0.0379
+  }
+}

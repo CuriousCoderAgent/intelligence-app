@@ -9,27 +9,27 @@
   },
   {
     "id": "hist-library-of-alexandria",
-    "title": "The Library of Alexandria was not lost in a single fire",
+    "title": "The Library of Alexandria outlived Caesar's fire by about three centuries",
     "body": "A fire during Julius Caesar's siege in 48 BCE damaged some of its scrolls, but the library carried on for centuries. It faded through lost funding, the expulsion of its scholars in 145 BCE and wars that wrecked the city. By about 270 CE it was gone.",
-    "takeaway": "Knowledge is more often lost through slow neglect than sudden disaster.",
+    "takeaway": "Its decline had begun about a century before the famous fire, when its scholars were driven out in 145 BCE.",
     "source": "Roger Bagnall, Proceedings of the American Philosophical Society (2002)",
-    "visual": "a grand columned hall of scroll shelves with dust and cobwebs gathering, a few scholars leaving through a distant doorway"
+    "visual": "a vast columned hall of scroll shelves, one corner lightly scorched and the rest intact but half empty and dusty, warm light slanting in from high windows on the left"
   },
   {
     "id": "hist-dancing-plague",
     "title": "In 1518 hundreds of people danced for days and could not stop",
     "body": "In July 1518 a woman began dancing in a street in Strasbourg. Within a month as many as 400 people had joined her, some until they collapsed. The city council first hired musicians, believing more dancing would cure it, and then banned music.",
-    "takeaway": "Historians think it was a mass psychological illness in a population worn down by famine and disease.",
+    "takeaway": "The leading explanation, from historian John Waller, is mass psychological illness in a population worn down by famine and disease.",
     "source": "John Waller, A Time to Dance, a Time to Die (2008)",
-    "visual": "a crowd of exhausted people in sixteenth-century dress dancing wildly in a town square while onlookers stare in alarm"
+    "visual": "hired musicians with drums and pipes on a wooden stage in a sixteenth-century town square, exhausted dancers whirling below, some collapsed on the cobbles, low evening sun from the left"
   },
   {
     "id": "hist-tulip-mania",
-    "title": "Tulip mania did not ruin the Dutch economy",
+    "title": "Tulip mania bankrupted almost nobody",
     "body": "In early 1637 the price of rare tulip bulbs in Holland soared and then collapsed within weeks. The popular story has fortunes destroyed and merchants drowning themselves. A historian who searched the archives found almost nobody bankrupted and no wider economic damage.",
     "takeaway": "The lurid version comes from pamphlets written to mock the traders, repeated in a best-selling book in 1841.",
     "source": "Anne Goldgar, Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (2007)",
-    "visual": "a single streaked red and white tulip in a vase on a table surrounded by Dutch merchants in dark coats leaning in to bid"
+    "visual": "a streaked red and white tulip in a vase on a wooden table, a calm Dutch merchant in a dark coat shrugging beside it, a crumpled pamphlet of a weeping man at his feet, window light from the left"
   },
   {
     "id": "hist-ashoka-edicts",
@@ -37,7 +37,7 @@
     "body": "After conquering Kalinga around 261 BCE, the Mauryan emperor Ashoka had messages cut into rocks and pillars from Afghanistan to Karnataka. One records his remorse at the deaths the war caused. Nobody could read them until James Prinsep deciphered the Brahmi script in 1837.",
     "takeaway": "The four-lion capital of his pillar at Sarnath is now the national emblem of India.",
     "source": "Romila Thapar, Asoka and the Decline of the Mauryas (1961)",
-    "visual": "a tall polished sandstone pillar topped with four lions standing in a quiet grove, ancient script carved around its shaft"
+    "visual": "a lone weathered granite boulder on a dry scrub hillside, its face covered in rows of worn chiselled grooves, a broken spear and dented shield lying at its foot, low evening sun from the left"
   },
   {
     "id": "hist-terracotta-army",
@@ -49,11 +49,11 @@
   },
   {
     "id": "hist-gobekli-tepe",
-    "title": "A stone monument is 6,000 years older than Stonehenge",
+    "title": "Hunter-gatherers raised giant stone rings 6,000 years before Stonehenge",
     "body": "At Göbekli Tepe in south-eastern Turkey, people raised rings of T-shaped stone pillars up to 5.5 metres tall around 9500 BCE. They carved foxes, snakes and vultures on them. Its builders were hunter-gatherers, who had neither pottery nor metal tools.",
     "takeaway": "It suggests that large gatherings and shared belief may have come before farming, not after it.",
     "source": "Klaus Schmidt, German Archaeological Institute; UNESCO World Heritage Centre",
-    "visual": "a circle of massive T-shaped stone pillars carved with animals on a bare hilltop under a star-filled sky"
+    "visual": "a ring of towering T-shaped stone pillars carved with a fox, a snake and a vulture on a bare hilltop, two small figures in animal skins at their base for scale, low dawn sun from the left"
   },
   {
     "id": "hist-first-indian-train",
@@ -67,16 +67,16 @@
     "id": "hist-berlin-wall-press-conference",
     "title": "The Berlin Wall opened because of a muddled press conference",
     "body": "On 9 November 1989 the East German spokesman Günter Schabowski read out new travel rules he had barely seen. Asked when they took effect, he said immediately. They were meant to begin the next day, with paperwork. Thousands went to the checkpoints, and a guard opened the gate.",
-    "takeaway": "Great changes can turn on small accidents, once the pressure behind them is large enough.",
+    "takeaway": "The regime had planned a controlled start, with paperwork, the next day. One word moved it to that night and left the timing to the crowd.",
     "source": "Federal Agency for Civic Education, Germany; Mary Elise Sarotte, The Collapse (2014)",
-    "visual": "a crowd pressing against a floodlit border checkpoint at night, a barrier pole lifting as guards stand aside"
+    "visual": "a dense crowd pressing towards a border checkpoint at night, a striped barrier pole in the centre lifting as guards step aside, white floodlights shining down from tall masts overhead"
   },
   {
     "id": "hist-magellan-survivors",
-    "title": "Of the 270 men who set out to sail round the world, 18 came home",
+    "title": "Of about 270 men with Magellan, 18 came home on the one ship that made it",
     "body": "Ferdinand Magellan left Spain in 1519 with five ships. He was killed in the Philippines in April 1521. Storms, mutiny, scurvy and starvation took most of the rest. One ship, the Victoria, reached Spain in September 1522 under Juan Sebastián Elcano.",
     "takeaway": "Magellan never completed the first circumnavigation of the globe. His crew did.",
     "source": "Antonio Pigafetta, journal of the voyage (1525); Encyclopaedia Britannica",
-    "visual": "a single battered sixteenth-century sailing ship with torn sails limping into a harbour at dawn"
+    "visual": "a single battered sixteenth-century ship with torn sails entering a harbour at dawn, a handful of gaunt sailors at its rail, four faint ghostly ship outlines fading into the mist behind it, low sun from the left"
   }
 ]

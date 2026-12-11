@@ -1,0 +1,41 @@
+{
+  "id": "soc-close-friend-contact",
+  "topic": "soc",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Frequent contact with friends often happens without a visit",
+    "body": "In a Pew survey published in 2025, 74% of US adults with close friends said they connected with one at least a few times a week by phone, message, social media or in person. Only 29% saw a close friend that often.",
+    "takeaway": "Asking only about visits would miss a substantial part of how people keep in touch.",
+    "source": "Pew Research Center, Where Men and Women Turn for Emotional Support (2025)",
+    "visual": "a person at a kitchen table speaking into a phone at dusk"
+  },
+  "after": {
+    "title": "Americans are in touch with close friends far more often than they meet them",
+    "body": "In a Pew survey published in 2025, 74% of US adults with close friends said they connected with one at least a few times a week by phone, message, social media or in person. Only 29% saw a close friend that often.",
+    "takeaway": "Counting only visits would miss more than half of the people who keep in frequent touch with a friend.",
+    "source": "Pew Research Center, Where Men and Women Turn for Emotional Support (2025)",
+    "visual": "a phone glowing on a kitchen table at dusk with a stream of blank speech bubbles rising from it, an empty chair opposite, warm lamplight from the side"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the Pew survey, what share of adults with close friends saw one in person at least a few times a week?",
+    "options": [
+      "About 29%",
+      "About 74%",
+      "About 90%"
+    ],
+    "answer": 0
+  },
+  "changes": "The new title states the gap between frequent contact and meeting in person, which the old one only hinted at. The takeaway now uses the body's own numbers instead of a vague phrase. Body and source are unchanged, and the Pew figures check out.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 311,
+    "cacheWrite": 9830,
+    "cacheRead": 16523,
+    "output": 1932,
+    "searches": 1,
+    "usd": 0.1056
+  }
+}

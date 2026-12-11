@@ -1,0 +1,41 @@
+{
+  "id": "pol-india-first-election",
+  "topic": "pol",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "India's first election gave 173 million people the vote at once",
+    "body": "In 1951 and 1952 every adult citizen could vote, at a time when more than 80% could not read. Each party was given a picture symbol, and each candidate had a separate ballot box marked with it. Polling took four months.",
+    "takeaway": "Older democracies widened the vote in stages over a century. India did it in one step, and party symbols are still on every ballot.",
+    "source": "Election Commission of India; Ramachandra Guha, India After Gandhi (2007)",
+    "visual": "a 1950s Indian village polling station with a row of steel ballot boxes each painted with a simple picture symbol"
+  },
+  "after": {
+    "title": "India's first election gave 173 million people the vote at once",
+    "body": "In 1951 and 1952 every adult citizen could vote, at a time when more than 80% could not read. Each party was given a picture symbol, and each candidate had a separate ballot box marked with it. Polling took four months.",
+    "takeaway": "Older democracies widened the vote in stages over a century. India did it in one step, and party symbols are still on every ballot.",
+    "source": "Election Commission of India; Ramachandra Guha, India After Gandhi (2007)",
+    "visual": "a village woman in a sari dropping a paper ballot into one of a row of steel boxes, each painted with a plain picture such as a lamp, a tree or a wheel, morning sun through a schoolroom doorway"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "In India's first election, how could voters who could not read find their candidate?",
+    "options": [
+      "By a picture symbol on the candidate's ballot box",
+      "By a photograph of the candidate",
+      "By a different coloured ballot paper"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the title, body, takeaway and source unchanged because the card already leads with a concrete, surprising fact and adds a real second point. I only changed the visual so it shows the surprise: a voter choosing by picture rather than by name.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 340,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1600,
+    "searches": 0,
+    "usd": 0.0365
+  }
+}

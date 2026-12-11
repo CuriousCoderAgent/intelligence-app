@@ -1,0 +1,41 @@
+{
+  "id": "sci-coldest-place",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The coldest known place in the universe was a lab in Germany",
+    "body": "In 2021 physicists in Bremen cooled a cloud of rubidium atoms to 38 trillionths of a degree above absolute zero for about two seconds. Deep space is around 2.7 degrees above absolute zero, tens of billions of times warmer.",
+    "takeaway": "Near absolute zero, atoms stop behaving like separate particles and move together as a single wave.",
+    "source": "Deppner et al., Physical Review Letters (2021)",
+    "visual": "a tiny faint cloud of blue atoms suspended in a dark vacuum chamber, surrounded by frost-covered laboratory equipment"
+  },
+  "after": {
+    "title": "The coldest known place in the universe was a lab in Germany",
+    "body": "In 2021 physicists in Bremen cooled a cloud of rubidium atoms to 38 trillionths of a degree above absolute zero for about two seconds. Deep space is around 2.7 degrees above absolute zero, tens of billions of times warmer.",
+    "takeaway": "Near absolute zero, atoms stop behaving like separate particles and move together as a single wave.",
+    "source": "Deppner et al., Physical Review Letters (2021)",
+    "visual": "a tiny pale blue cloud of atoms floating inside a dark steel vacuum chamber, a round porthole behind it opening onto a vast starry deep space, cold blue light glowing from the cloud itself"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Where was the coldest known place in the universe, according to the card?",
+    "options": [
+      "A physics lab in Bremen, Germany",
+      "The empty space between galaxies",
+      "A research station in Antarctica"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card alone apart from the visual: the title, body, takeaway and source are already concrete and accurate. The new visual shows the lab cloud against deep space, so the picture shows the comparison rather than just a lab.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 354,
+    "cacheWrite": 1815,
+    "cacheRead": 24919,
+    "output": 2616,
+    "searches": 2,
+    "usd": 0.0928
+  }
+}

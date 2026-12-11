@@ -1,0 +1,41 @@
+{
+  "id": "gk-olympic-oddities",
+  "topic": "gk",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Tug of war and poetry were once Olympic events",
+    "body": "Tug of war was contested at five Olympic Games between 1900 and 1920. From 1912 to 1948 the Olympics also gave medals for architecture, literature, music, painting and sculpture, provided the work was inspired by sport.",
+    "takeaway": "Pierre de Coubertin, founder of the modern Games, won the 1912 gold medal for literature under a false name.",
+    "source": "International Olympic Committee",
+    "visual": "two early 1900s teams in long shorts straining at a thick rope on a grass field, a sculptor working at an easel nearby"
+  },
+  "after": {
+    "title": "Tug of war and poetry were once Olympic events",
+    "body": "Tug of war was contested at five Olympic Games between 1900 and 1920. From 1912 to 1948 the Olympics also gave medals for architecture, literature, music, painting and sculpture, provided the work was inspired by sport.",
+    "takeaway": "Pierre de Coubertin, founder of the modern Games, won the 1912 gold medal for literature under a false name.",
+    "source": "International Olympic Committee",
+    "visual": "an Olympic gold medal resting on an open book of poems, a thick coiled tug-of-war rope beside it on stadium grass, warm low sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "Between 1912 and 1948, what did a work of art need to be to win an Olympic medal?",
+    "options": [
+      "Inspired by sport",
+      "Made by a former athlete",
+      "Created in the host city"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the text alone because the title is concrete and true, the body has the specifics and the Coubertin takeaway adds a real twist. I only rewrote the picture brief: the old one asked for two scenes and put a sculptor at an easel, and the new one shows both surprises in one object.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1590,
+    "searches": 0,
+    "usd": 0.0363
+  }
+}

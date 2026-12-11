@@ -1,0 +1,41 @@
+{
+  "id": "pol-rajya-sabha-staggered-terms",
+  "topic": "pol",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "India's Rajya Sabha is renewed in parts",
+    "body": "The Rajya Sabha was first constituted in 1952. Unlike the Lok Sabha, it is a continuing body and is not dissolved for a general election. About one-third of its members retire every two years.",
+    "takeaway": "Staggered terms keep some parliamentary experience in the chamber as new members arrive.",
+    "source": "Parliament of India, Rajya Sabha and the Constitution of India, Article 83",
+    "visual": "a curved row of desks in India's upper parliamentary chamber"
+  },
+  "after": {
+    "title": "India's upper house has not been dissolved once since 1952",
+    "body": "The Rajya Sabha was first constituted in 1952. Unlike the Lok Sabha, it is a continuing body and is not dissolved for a general election. About one-third of its members retire every two years.",
+    "takeaway": "When the Lok Sabha is dissolved for an election, the Rajya Sabha sits on, and about two-thirds of its members stay through every changeover.",
+    "source": "Parliament of India, Rajya Sabha and the Constitution of India, Article 83",
+    "visual": "A curved chamber of red-cushioned desks seen from above, two-thirds filled with seated figures while a few newcomers walk in to take the empty third, soft daylight falling from a high dome"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How often does about one-third of the Rajya Sabha's membership retire?",
+    "options": [
+      "Every two years",
+      "Every five years",
+      "At each general election"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title and takeaway from facts already in the body. The chamber has never been dissolved, and about two-thirds of its members stay through each changeover. Body and source are unchanged. A possible addition is that the first members drew lots in 1952 to set their terms, but I could only find it on secondary sites and it should be checked against Rajya Sabha records before it goes on the card.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 8265,
+    "cacheRead": 50054,
+    "output": 3615,
+    "searches": 2,
+    "usd": 0.155
+  }
+}

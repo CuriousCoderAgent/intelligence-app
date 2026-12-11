@@ -1,0 +1,78 @@
+{
+  "id": "eng-kinderdijk-drainage-mills",
+  "topic": "eng",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Nineteen Dutch windmills were built to drain low land",
+    "body": "At Kinderdijk, windmills helped lift excess water out of low-lying areas called polders. The World Heritage site preserves 19 drainage mills alongside the channels, embankments and sluices that helped move water on.",
+    "takeaway": "The mills were only one link in a system that had to carry the lifted water away.",
+    "source": "UNESCO World Heritage Centre, Mill Network at Kinderdijk-Elshout (1997)",
+    "visual": "a line of windmills beside a still drainage canal"
+  },
+  "after": {
+    "title": "Kinderdijk's windmills stored water until the river fell low enough",
+    "body": "The 19 windmills at Kinderdijk, most built in 1738 and 1740, could not lift water from the sinking polders (low land reclaimed from water) straight into the river. They pumped it into reservoirs set between land and river level, which emptied through sluices whenever the river ran low.",
+    "takeaway": "As the land kept sinking, steam pumps were added in the 1800s; UNESCO notes the whole hydraulic system still functions today.",
+    "source": "UNESCO World Heritage Centre, Mill Network at Kinderdijk-Elshout (1997); Wikipedia, Kinderdijk windmills",
+    "visual": "a row of windmills lifting water from a low green field into a raised holding pool, a sluice gate holding it back from a high river beyond, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where did the Kinderdijk windmills pump the water they lifted from the polders?",
+    "options": [
+      "Into a reservoir that emptied when the river was low",
+      "Directly into the river at any time",
+      "Into underground wells beneath the mills"
+    ],
+    "answer": 0
+  },
+  "changes": "The old card named the mills but not how they worked. I rewrote the body around the surprising mechanism: the mills could not reach the river, so they pumped water into a holding reservoir that emptied through sluices when the river was low. The new title and takeaway say this outright. The new facts come from Wikipedia and UNESCO; consider checking them against the Kinderdijk foundation or Britannica.",
+  "evidence": [
+    {
+      "claim": "Most of the mills were built in 1738 and 1740",
+      "source": "Wikipedia, Kinderdijk windmills",
+      "url": "https://en.wikipedia.org/wiki/Kinderdijk_windmills",
+      "quote": "Most of the current mills were built in 1738 and 1740"
+    },
+    {
+      "claim": "The mills could not lift water straight into the river but pumped it into reservoirs between land and river level",
+      "source": "Wikipedia, Kinderdijk windmills",
+      "url": "https://en.wikipedia.org/wiki/Kinderdijk_windmills",
+      "quote": "with a limited capacity to bridge water level differences, but just able to pump water into a reservoir at an intermediate level"
+    },
+    {
+      "claim": "The reservoirs emptied through sluices whenever the river ran low",
+      "source": "Wikipedia, Kinderdijk windmills",
+      "url": "https://en.wikipedia.org/wiki/Kinderdijk_windmills",
+      "quote": "the reservoir could be let out into the river through locks whenever the river level was low enough"
+    },
+    {
+      "claim": "The polders were sinking",
+      "source": "Wikipedia, Kinderdijk windmills",
+      "url": "https://en.wikipedia.org/wiki/Kinderdijk_windmills",
+      "quote": "the drained soil started setting, while the level of the river rose"
+    },
+    {
+      "claim": "As the land kept sinking, steam pumps were added in the 1800s",
+      "source": "Wikipedia, Kinderdijk windmills",
+      "url": "https://en.wikipedia.org/wiki/Kinderdijk_windmills",
+      "quote": "During the nineteenth century sinking land and rising water levels required more water pumping capacity than the mills could provide."
+    },
+    {
+      "claim": "UNESCO notes the whole hydraulic system still functions today",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/818/",
+      "quote": "an extremely ingenious hydraulic system which still functions today"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 7867,
+    "cacheRead": 62455,
+    "output": 3909,
+    "searches": 2,
+    "usd": 0.1638
+  }
+}

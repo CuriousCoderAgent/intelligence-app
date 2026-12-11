@@ -1,0 +1,72 @@
+{
+  "id": "econ-findex-account-gap",
+  "topic": "econ",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "The bank account gender gap narrowed in a 2021 survey",
+    "body": "In the World Bank's 2021 Global Findex, women in developing economies were 6 percentage points less likely than men to have a financial account. The gap had stood at around 9 points for many years.",
+    "takeaway": "Access can expand for both groups while the difference between them changes at a different pace.",
+    "source": "World Bank, Global Findex 2021",
+    "visual": "two plain bank passbooks resting next to a counter window"
+  },
+  "after": {
+    "title": "Women's bank account gap in developing countries shrank by a third by 2021",
+    "body": "In the World Bank's 2021 Global Findex survey, 74 percent of men but 68 percent of women in developing economies had a financial account, a gap of 6 percentage points, down from about 9 where it had sat for years. In India the gap was effectively zero, as ownership rose from 35 to 78 percent of adults since 2011.",
+    "takeaway": "Owning is not using: Indian women were still 13 percentage points less likely than men to make or receive digital payments.",
+    "source": "World Bank, Global Findex Database 2021 and Findex 2021 India country brief",
+    "visual": "A woman and a man standing side by side at a bank counter window, each holding an identical open passbook, morning light falling across them from the window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2021 Global Findex, how wide was the gender gap in account ownership in developing economies?",
+    "options": [
+      "6 percentage points",
+      "9 percentage points",
+      "20 percentage points"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now gives the size of the change (one third) instead of a label. The body adds the 74 versus 68 percent figures and India, where the gap fell to effectively zero. The abstract takeaway is replaced with a verified twist: India's gap in using accounts for digital payments.",
+  "evidence": [
+    {
+      "claim": "74 percent of men but 68 percent of women in developing economies had a financial account in 2021",
+      "source": "Mexico Business News, quoting World Bank economist Dorothy Singer on the Global Findex 2021",
+      "url": "https://mexicobusiness.news/finance/news/world-banks-global-findex-shows-2021-results",
+      "quote": "74 percent of men but only 68 percent of women in developing economies had an account"
+    },
+    {
+      "claim": "The gap fell to 6 points from about 9, where it had sat for years",
+      "source": "World Bank, The Global Findex Database 2021",
+      "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/d36d178f-8fc4-555a-a7a6-00c1c7e70bf4/content",
+      "quote": "has fallen to 6 percentage points from 9 percentage points, where it hovered for many years"
+    },
+    {
+      "claim": "In India the gender gap in account ownership was effectively zero in 2021",
+      "source": "World Bank, Findex 2021 India country brief",
+      "url": "https://thedocs.worldbank.org/en/doc/4c4fe6db0fd7a7521a70a39ac518d74b-0050062022/original/Findex2021-India-Country-Brief.pdf",
+      "quote": "The gender gap also declined between 2017 and 2021 by 6 percentage points to effectively zero."
+    },
+    {
+      "claim": "Account ownership in India rose from 35 to 78 percent of adults between 2011 and 2021",
+      "source": "World Bank, Findex 2021 India country brief",
+      "url": "https://thedocs.worldbank.org/en/doc/4c4fe6db0fd7a7521a70a39ac518d74b-0050062022/original/Findex2021-India-Country-Brief.pdf",
+      "quote": "from 35 percent of adults to 78 percent"
+    },
+    {
+      "claim": "Indian women were 13 percentage points less likely than men to make or receive digital payments",
+      "source": "World Bank, Findex 2021 India country brief",
+      "url": "https://thedocs.worldbank.org/en/doc/4c4fe6db0fd7a7521a70a39ac518d74b-0050062022/original/Findex2021-India-Country-Brief.pdf",
+      "quote": "women are 13 percentage points less likely than men to make or receive digital payments"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 294,
+    "cacheWrite": 11203,
+    "cacheRead": 52287,
+    "output": 4257,
+    "searches": 3,
+    "usd": 0.1932
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "space-saturn-hexagonal-jet",
+  "topic": "space",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Saturn has a six-sided jet stream",
+    "body": "A jet stream wraps around Saturn's north pole in a roughly hexagonal shape about 30,000 km across. Voyager images showed it in the early 1980s, and Cassini photographed it again decades later.",
+    "takeaway": "A pattern can be stable even while the gas making it moves at hundreds of kilometres an hour.",
+    "source": "NASA Science, Saturn's Hexagon in Motion",
+    "visual": "the north pole of Saturn with a six-sided band of clouds"
+  },
+  "after": {
+    "title": "Saturn's north pole is ringed by a hexagon wider than two Earths",
+    "body": "A jet stream circles Saturn's north pole in a six-sided path about 30,000 km across, more than twice the width of Earth. Voyager images showed it in the early 1980s, and it has since lasted more than a Saturn year, which is 29.5 Earth years.",
+    "takeaway": "Storms inside it drift at their own speeds, but its six corners turn at almost exactly the rate Saturn itself spins.",
+    "source": "NASA Science, Saturn's Hexagon in Motion; AAS Nova, An Explanation for Saturn's Hexagon, 2015",
+    "visual": "Saturn seen from directly above its north pole, a six-sided band of golden cloud ringing a dark blue central vortex, two small Earth discs side by side inside it for scale, sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "Replaced a title that only named the shape with one that shows its scale. Swapped the abstract takeaway for a checked twist: the corners turn with the planet while storms inside move separately. Added how long the hexagon has lasted to the body. I kept 'early 1980s' because sources disagree on the discovery year, and left out wind speed because NASA and AAS Nova give different figures.",
+  "evidence": [
+    {
+      "claim": "The hexagon is about 30,000 km across, more than twice the width of Earth.",
+      "source": "NASA Science, Saturn's Hexagon in Motion (seen on a copy of the NASA page; check on science.nasa.gov before publishing)",
+      "url": "https://gpsmarker.ru/blog/mhrb-saturnx27s-hexagon-in-motion-nasa-science/",
+      "quote": "The hexagon has a diameter more than twice the width of Earth."
+    },
+    {
+      "claim": "The hexagon has lasted more than a Saturn year, which is 29.5 Earth years.",
+      "source": "AAS Nova, An Explanation for Saturn's Hexagon (2015), via NASA ADS",
+      "url": "https://ui.adsabs.harvard.edu/abs/2015nova.pres..230K/abstract",
+      "quote": "This remarkable pattern has now persisted for more than a Saturn year (29.5 Earth years)."
+    },
+    {
+      "claim": "Storms inside it drift at their own speeds, but its six corners turn at almost exactly the rate Saturn itself spins.",
+      "source": "AAS Nova, An Explanation for Saturn's Hexagon (2015), via NASA ADS",
+      "url": "https://ui.adsabs.harvard.edu/abs/2015nova.pres..230K/abstract",
+      "quote": "the vertices of the Hexagon move at almost exactly the same rotational speed as that of Saturn itself"
+    }
+  ],
+  "drawing": {
+    "characters": 5605,
+    "shapes": 44,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 606,
+    "cacheWrite": 7994,
+    "cacheRead": 68539,
+    "output": 9712,
+    "searches": 1,
+    "usd": 0.274
+  }
+}

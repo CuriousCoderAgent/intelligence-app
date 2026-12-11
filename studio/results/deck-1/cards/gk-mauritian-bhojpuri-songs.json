@@ -1,0 +1,78 @@
+{
+  "id": "gk-mauritian-bhojpuri-songs",
+  "topic": "gk",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Bhojpuri wedding songs have a home in Mauritius",
+    "body": "In Mauritius, the Bhojpuri Geet-Gawai tradition brings people together for songs and music before weddings. UNESCO added the practice to its intangible heritage list in 2016.",
+    "takeaway": "A language can travel with migrants and keep a place in ceremonies generations later.",
+    "source": "UNESCO Intangible Cultural Heritage, Geet-Gawai (2016)",
+    "visual": "a group of women singing together around a small drum before a Mauritian wedding"
+  },
+  "after": {
+    "title": "Songs brought by Indian indentured labourers still open Mauritian weddings",
+    "body": "Geet-Gawai, a pre-wedding ceremony of Bhojpuri song, prayer and dance, came to Mauritius with Indian indentured labourers, workers bound by contract to the sugar plantations. Almost half a million arrived from India between 1834 and 1920. UNESCO listed the tradition in 2016.",
+    "takeaway": "It began with women singing at the bride's or groom's home; today men join in and it is also performed for public audiences.",
+    "source": "UNESCO Intangible Cultural Heritage, Geet-Gawai (2016); UNESCO World Heritage Centre, Aapravasi Ghat",
+    "visual": "Women in bright saris seated in a half circle singing around a two-headed dholak drum, an old wooden sailing ship on the sea behind them, warm evening light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Who first brought the Geet-Gawai wedding songs to Mauritius?",
+    "options": [
+      "Indian indentured labourers",
+      "French colonial settlers",
+      "Chinese merchants"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only described the ceremony. I rebuilt it around where the songs came from: Indian indentured labourers, almost half a million of whom reached Mauritius from 1834 to 1920 (UNESCO). I replaced the abstract takeaway with a UNESCO fact about how the practice has spread beyond women and the family home. The subject and the 2016 listing are unchanged.",
+  "evidence": [
+    {
+      "claim": "Geet-Gawai is a pre-wedding ceremony of song, prayer and dance, inscribed by UNESCO in 2016",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/bhojpuri-folk-songs-in-mauritius-geet-gawai-01178",
+      "quote": "Geet-Gawai is a pre-wedding ceremony that combines rituals, prayer, songs, music and dance."
+    },
+    {
+      "claim": "It came to Mauritius with Indian indentured labourers",
+      "source": "Seebaluck, Indenture Dialogue (Girmit Institute, Fiji), 2025",
+      "url": "http://girmit.ac.fj/wp-content/uploads/ID-2025/seebaluck.pdf",
+      "quote": "brought to the island of Mauritius by the Indian indentured labourers from the Bhojpuri Belts of India"
+    },
+    {
+      "claim": "Almost half a million indentured labourers arrived from India between 1834 and 1920 to work on sugar plantations",
+      "source": "UNESCO World Heritage Centre, Aapravasi Ghat",
+      "url": "https://whc.unesco.org/en/list/1227/",
+      "quote": "Between 1834 and 1920, almost half a million indentured labourers arrived from India at Aapravasi Ghat to work in the sugar plantations"
+    },
+    {
+      "claim": "Indenture was a contract system that replaced slave labour",
+      "source": "UNESCO World Heritage Centre, Aapravasi Ghat",
+      "url": "https://whc.unesco.org/en/list/1227/",
+      "quote": "the 'great experiment' in the use of indentured, rather than slave labour"
+    },
+    {
+      "claim": "It takes place at the bride's or groom's home with women of the family and neighbours",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/bhojpuri-folk-songs-in-mauritius-geet-gawai-01178",
+      "quote": "takes place at the home of the bride or groom and involves female family members and neighbours"
+    },
+    {
+      "claim": "Today men join in and it is also performed for public audiences",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/bhojpuri-folk-songs-in-mauritius-geet-gawai-01178",
+      "quote": "the practice of Geet-Gawai extends to public performances and men also participate"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 334,
+    "cacheWrite": 9685,
+    "cacheRead": 67985,
+    "output": 3909,
+    "searches": 3,
+    "usd": 0.1851
+  }
+}

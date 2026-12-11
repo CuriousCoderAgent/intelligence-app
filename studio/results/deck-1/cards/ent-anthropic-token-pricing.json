@@ -1,0 +1,41 @@
+{
+  "id": "ent-anthropic-token-pricing",
+  "topic": "ent",
+  "pack": "anthropic.json",
+  "before": {
+    "title": "Claude's API bills by the token, and writing costs five times reading",
+    "body": "An API is the interface software uses to call Claude directly. Usage is counted in tokens, small pieces of words: a million tokens is roughly 555,000 English words. As of December 2026 Sonnet 5.5 costs $2 per million tokens read (input) and $10 per million written (output). Opus 5.5 costs $4 and $20.",
+    "takeaway": "Output volume drives the bill. Repeated prompts can be cached and non-urgent work batched at 50% off, so list price is a ceiling.",
+    "source": "Anthropic, Claude Platform documentation, Pricing, December 2026",
+    "visual": "a brass balance scale with a small pile of tiles on one pan and a much larger pile on the other"
+  },
+  "after": {
+    "title": "Claude's API bills by the token, and writing costs five times reading",
+    "body": "An API is the interface software uses to call Claude directly. Usage is counted in tokens, small pieces of words: a million tokens is roughly 555,000 English words. As of December 2026 Sonnet 5.5 costs $2 per million tokens read (input) and $10 per million written (output). Opus 5.5 costs $4 and $20.",
+    "takeaway": "A long answer costs more than an equally long prompt. Batched non-urgent work costs 50% less, and cached repeats of a prompt are discounted.",
+    "source": "Anthropic, Claude Platform documentation, Pricing, December 2026",
+    "visual": "a brass balance scale at rest and perfectly level, five small pale paper tiles on the left pan balanced by a single gold tile on the right, soft light from the upper left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "On Claude's API, how does the price of output tokens compare with input tokens?",
+    "options": [
+      "Output costs five times as much",
+      "They cost the same",
+      "Input costs five times as much"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the takeaway: 'output volume drives the bill' is wrong for jobs that send in far more than they get back, and '50% off' wrongly seemed to cover caching as well as batching. The body is unchanged, but my search failed, so the model names, prices and 555,000-word figure are unchecked; they differ from the last prices I know (Sonnet 4.5 at $3/$15, Opus 4.5 at $5/$25), so please confirm them before publishing.",
+  "evidence": [],
+  "usage": {
+    "requests": 2,
+    "input": 4474,
+    "cacheWrite": 1366,
+    "cacheRead": 32349,
+    "output": 4395,
+    "searches": 3,
+    "usd": 0.1556
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "geo-amazon-discharge",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "One river carries about a fifth of all river water reaching the sea",
+    "body": "The Amazon pours roughly 209,000 cubic metres of water into the Atlantic every second, more than the next seven largest rivers combined. That is between 15 and 20% of all the fresh water that rivers deliver to the oceans.",
+    "takeaway": "Early sailors found fresh water at sea before they could see land, and named the river mouth the Sweet Sea.",
+    "source": "Encyclopaedia Britannica; Brazilian National Water Agency",
+    "visual": "a vast brown river mouth meeting a blue ocean, the muddy water fanning far out to sea, seen from high above"
+  },
+  "after": {
+    "title": "One river carries about a fifth of all river water reaching the sea",
+    "body": "The Amazon pours roughly 209,000 cubic metres of water into the Atlantic every second, more than the next seven largest rivers combined. That is between 15 and 20% of all the fresh water that rivers deliver to the oceans.",
+    "takeaway": "Early sailors found fresh water at sea before they could see land, and named the river mouth the Sweet Sea.",
+    "source": "Encyclopaedia Britannica; Brazilian National Water Agency",
+    "visual": "seen from high above, a vast brown river plume fanning deep into a blue ocean, a tiny wooden sailing ship far inside the brown water with no land in sight, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "changes": "Left the text alone: Britannica supports the title's 'about one-fifth', the body figures match published values, and the Pinzon fresh-water story is accurate and a strong second fact. I only changed the visual so it shows the card's surprise: a ship in fresh water far out of sight of land.",
+  "evidence": [],
+  "drawing": {
+    "characters": 7267,
+    "shapes": 58,
+    "removed": [
+      "comments"
+    ],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 7737,
+    "cacheWrite": 17203,
+    "cacheRead": 18238,
+    "output": 15907,
+    "searches": 3,
+    "usd": 0.4724
+  }
+}

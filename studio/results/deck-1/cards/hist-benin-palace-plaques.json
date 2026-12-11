@@ -1,0 +1,90 @@
+{
+  "id": "hist-benin-palace-plaques",
+  "topic": "hist",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Benin's palace once lined its columns with brass reliefs",
+    "body": "Around 1600, an account of the royal palace at Benin described wooden pillars covered with decorated brass plaques. Artists working for the court cast these reliefs from wax models.",
+    "takeaway": "Plaques now displayed as separate objects once formed a larger architectural record of court life.",
+    "source": "Metropolitan Museum of Art, The Art of Africa: A Resource for Educators",
+    "visual": "a relief plaque of a court figure attached to a dark wooden pillar"
+  },
+  "after": {
+    "title": "Benin's royal palace had pillars covered top to bottom in brass plaques",
+    "body": "In the 1600s a Dutch writer described the royal palace at Benin City, in what is now Nigeria, as having wooden pillars covered from top to bottom with cast brass plaques. Court artists cast them from wax models, showing the oba (king), courtiers, warriors and Portuguese traders.",
+    "takeaway": "British forces took the plaques from the palace in 1897 and they spread to museums abroad; in 2021 the Met announced it would return two to Nigeria.",
+    "source": "Metropolitan Museum of Art, collection notes on Benin plaques; NPR, 2021",
+    "visual": "a tall dark wooden pillar in a palace courtyard, clad from floor to roof in rows of brass relief plaques of warriors and courtiers, low afternoon sun from the left making the brass glow"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to a 1600s account, what covered the wooden pillars of Benin's royal palace?",
+    "options": [
+      "Cast brass plaques",
+      "Painted silk banners",
+      "Carved ivory panels"
+    ],
+    "answer": 0
+  },
+  "changes": "Kept the subject and the pillar fact but added what the plaques showed, where Benin is and the 1897 removal that explains why they are now separate museum objects, all checked against Met collection pages and NPR. The old takeaway was abstract, so I replaced it with the plaques' later history.",
+  "evidence": [
+    {
+      "claim": "In the 1600s a Dutch writer described the palace's wooden pillars as covered from top to bottom with cast brass plaques",
+      "source": "Metropolitan Museum of Art, Plaque with Warrior and Attendants",
+      "url": "https://www.metmuseum.org/art/collection/search/316393",
+      "quote": "A seventeenth-century Dutch visitor to the court of Benin, Olfert Dapper, described the sprawling palace complex ... as containing wooden pillars covered from top to bottom with rectangular cast brass plaques."
+    },
+    {
+      "claim": "Benin City is in what is now Nigeria",
+      "source": "NPR, 2021",
+      "url": "https://www.npr.org/2021/06/09/1004859329/metropolitan-museum-of-art-sends-three-benin-bronzes-home-to-nigeria",
+      "quote": "The plaques, produced in what is now Nigeria, were looted during the British military occupation"
+    },
+    {
+      "claim": "The plaques showed the oba, courtiers and foreigners",
+      "source": "Metropolitan Museum of Art, Plaque with Warrior and Attendants",
+      "url": "https://www.metmuseum.org/art/collection/search/316393",
+      "quote": "decorative plaques depicting the oba, his courtiers, and foreign interlocutors"
+    },
+    {
+      "claim": "The plaques showed warriors",
+      "source": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/316393",
+      "quote": "Plaque with Warrior and Attendants"
+    },
+    {
+      "claim": "The plaques showed Portuguese traders",
+      "source": "Metropolitan Museum of Art, Plaque with Portuguese Traders and Manillas",
+      "url": "https://www.metmuseum.org/art/collection/search/316486",
+      "quote": "the Portuguese, depicted with sharp noses, long hair, and unique dress"
+    },
+    {
+      "claim": "British forces took the plaques from the palace in 1897",
+      "source": "Metropolitan Museum of Art, Plaque with Warrior and Attendants",
+      "url": "https://www.metmuseum.org/art/collection/search/316393",
+      "quote": "taken from the Royal Palace in 1897 during the British military occupation of Benin"
+    },
+    {
+      "claim": "The plaques have been in museums since 1897",
+      "source": "NPR, 2021",
+      "url": "https://www.npr.org/2021/06/09/1004859329/metropolitan-museum-of-art-sends-three-benin-bronzes-home-to-nigeria",
+      "quote": "have been in museums and a private collection since 1897"
+    },
+    {
+      "claim": "In 2021 the Met announced it would return two plaques to Nigeria",
+      "source": "Hyperallergic; NPR, 9 June 2021",
+      "url": "https://hyperallergic.com/met-museum-officially-returns-benin-bronzes-to-nigeria/",
+      "quote": "the Met announced the return of two16th-century brass plaques in its collection that once adorned the Royal Palace in Benin City"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 320,
+    "cacheWrite": 6583,
+    "cacheRead": 71314,
+    "output": 5538,
+    "searches": 1,
+    "usd": 0.1835
+  }
+}

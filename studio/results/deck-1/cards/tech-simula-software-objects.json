@@ -1,0 +1,72 @@
+{
+  "id": "tech-simula-software-objects",
+  "topic": "tech",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "A Norwegian simulation language helped introduce software objects",
+    "body": "In the 1960s Kristen Nygaard and Ole-Johan Dahl created Simula to describe systems in which individual things interact. Simula helped pioneer object-oriented programming, where a model can group an entity's data with the operations it performs.",
+    "takeaway": "A tool designed to model real systems ended up changing how people organised software generally.",
+    "source": "Computer History Museum, First Reference to Simula in Writing",
+    "visual": "a vintage computer console beside a small physical model of a factory"
+  },
+  "after": {
+    "title": "The class at the heart of C++ came from a 1960s Norwegian simulation language",
+    "body": "In the 1960s Kristen Nygaard and Ole-Johan Dahl created Simula to model systems in which individual things interact. It introduced classes, which bundle a thing's data with its actions. C++ designer Bjarne Stroustrup says C++ took classes and families of related classes from Simula, as Smalltalk did.",
+    "takeaway": "In 2001 Dahl and Nygaard shared the ACM Turing Award for ideas fundamental to the emergence of object-oriented programming.",
+    "source": "Computer History Museum; IEEE Computer Society; Bjarne Stroustrup, C++ FAQ",
+    "visual": "a single small wooden model ship at the centre of a 1960s computer room, with thin branching lines spreading from it to many modern screens around it, lit by a warm lamp from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which widely used language took its idea of classes from Simula?",
+    "options": [
+      "C++",
+      "COBOL",
+      "Fortran"
+    ],
+    "answer": 0
+  },
+  "changes": "The title went from a label to the concrete surprise: C++ and Smalltalk got their central idea, the class, from Simula. The body now explains what a class is and names the languages that inherited it, and the takeaway adds the 2001 Turing Award. All new facts are verified against Stroustrup's own writing and the IEEE Computer Society.",
+  "evidence": [
+    {
+      "claim": "C++ took classes and class hierarchies from Simula, as Smalltalk did",
+      "source": "Bjarne Stroustrup, C++ FAQ",
+      "url": "https://www.stroustrup.com/bs_faq.html#invention",
+      "quote": "C++ got the key notions of classes, derived classes, virtual functions ... from Simula just like Smalltalk did"
+    },
+    {
+      "claim": "C++ borrowed the class concept from Simula",
+      "source": "Andrew Koenig and Bjarne Stroustrup, Foundations for Native C++ Styles",
+      "url": "https://www.stroustrup.com/style95.pdf",
+      "quote": "From Simula, C++ borrowed the concept of a class as a user-defined type"
+    },
+    {
+      "claim": "Simula introduced classes",
+      "source": "IEEE Computer Society, Computer Pioneers: Ole-Johan Dahl",
+      "url": "https://history.computer.org/pioneers/dahl.html",
+      "quote": "developer of the SIMULA programming language, which introduced classes and inheritance"
+    },
+    {
+      "claim": "In 2001 Dahl and Nygaard shared the ACM Turing Award for ideas fundamental to the emergence of object-oriented programming",
+      "source": "IEEE Computer Society, Computer Pioneers: Ole-Johan Dahl",
+      "url": "https://history.computer.org/pioneers/dahl.html",
+      "quote": "Dahl received the ACM Turing Award (joint with Kirsten Nygaard) in 2001 for ideas fundamental to the emergence of object oriented programming languages"
+    },
+    {
+      "claim": "Bjarne Stroustrup designed C++",
+      "source": "Bjarne Stroustrup, A History of C++: 1979-1991",
+      "url": "https://www.stroustrup.com/hopl2.pdf",
+      "quote": "The very first real code to be written in C with Classes was the task library providing Simula-like concurrency for simulation"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 318,
+    "cacheWrite": 4030,
+    "cacheRead": 33930,
+    "output": 3385,
+    "searches": 2,
+    "usd": 0.1227
+  }
+}

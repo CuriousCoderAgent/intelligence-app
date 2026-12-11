@@ -10,10 +10,10 @@
   {
     "id": "soc-half-world-23-languages",
     "title": "Half of humanity speaks just 23 languages",
-    "body": "There are more than 7,000 living languages. Only 23 of them are the mother tongues of over half the world's people. At the other end, thousands of languages have fewer than 1,000 speakers each.",
+    "body": "There are more than 7,000 living languages. Only 23 of them are the mother tongues of over half the world's people. At the other end, 1,431 languages have fewer than 1,000 first-language speakers, and 110 have fewer than 10.",
     "takeaway": "Several of the 23 are Indian, among them Hindi, Bengali, Marathi, Telugu and Tamil.",
     "source": "Ethnologue: Languages of the World (2024)",
-    "visual": "a huge crowd seen from above in which a few broad bands of colour dominate and many tiny patches of other colours dot the edges"
+    "visual": "a vast crowd seen from directly above in soft morning light, filled by a few broad rivers of colour, with hundreds of tiny single-coloured specks scattered around the edges"
   },
   {
     "id": "soc-literacy-rise",
@@ -41,11 +41,11 @@
   },
   {
     "id": "soc-kitty-genovese",
-    "title": "The murder story behind the bystander effect was exaggerated",
+    "title": "The 38 witnesses who ignored Kitty Genovese's murder were largely a myth",
     "body": "In 1964 a New York newspaper reported that 38 people watched Kitty Genovese being killed and did nothing. Later research found that few witnesses saw the attack clearly, at least one called the police, and a neighbour held her as she died.",
     "takeaway": "The newspaper acknowledged the flaws in 2016. The experiments the story inspired still hold up; the story itself does not.",
     "source": "Manning, Levine & Collins, American Psychologist (2007)",
-    "visual": "a 1960s apartment block at night with a few lit windows, an old newspaper lying on the wet pavement below"
+    "visual": "the foot of a dim 1960s apartment stairwell at night, a neighbour kneeling and cradling a fallen woman, warm light spilling from one open doorway above them, dark windows all around"
   },
   {
     "id": "soc-india-median-age",
@@ -53,7 +53,7 @@
     "body": "India became the world's most populous country in 2023, and its median age is about 28. China's is about 40 and Japan's about 49. Around two thirds of Indians are under 35.",
     "takeaway": "A young population can power decades of growth, but only if there are enough schools, skills and jobs for it.",
     "source": "UN World Population Prospects (2024)",
-    "visual": "a crowded Indian college courtyard full of students with backpacks and bicycles in morning light"
+    "visual": "a packed Indian railway platform where nearly every figure is a teenager or young adult, one grey-haired man standing out in the middle, warm morning sun slanting in from the left"
   },
   {
     "id": "soc-wisdom-of-crowds",
@@ -65,18 +65,18 @@
   },
   {
     "id": "soc-social-loafing",
-    "title": "People pull less hard when others pull with them",
+    "title": "Eight men on one rope each pulled about half as hard as they did alone",
     "body": "A French engineer, Max Ringelmann, measured how hard men pulled on a rope. Alone, each pulled at full strength. In a team of eight, each pulled at about half of it. Later experiments with clapping and shouting found the same drop, and named it social loafing.",
-    "takeaway": "Effort falls when individual contributions cannot be seen. Make each person's part visible.",
+    "takeaway": "Blindfolded people who only believed others were pulling with them also eased off, so the loss is not just clumsy teamwork.",
     "source": "Max Ringelmann (1913); Latané, Williams & Harkins, Journal of Personality and Social Psychology (1979)",
-    "visual": "a team of men hauling on a long thick rope, those at the front straining hard and those at the back barely gripping it"
+    "visual": "eight men in a line gripping one long rope tied to a spring gauge on a wooden post, the lone front man straining hard while the seven behind lean back loosely, warm light from the left"
   },
   {
     "id": "soc-minimal-groups",
-    "title": "People favour their own group even when the group means nothing",
+    "title": "A random label was enough to make boys favour their own group, even at a cost",
     "body": "In 1971 schoolboys in Bristol were told they had been sorted by which of two painters they preferred. In fact the split was random. Asked to share out money, they gave more to their own group, and often chose to widen the gap over getting more in total.",
-    "takeaway": "It takes almost nothing to create us and them. Be wary of how easily a label becomes a loyalty.",
+    "takeaway": "No shared history or real conflict was needed: a meaningless label alone was enough to start a rivalry.",
     "source": "Tajfel, Billig, Bundy & Flament, European Journal of Social Psychology (1971)",
-    "visual": "two groups of schoolboys wearing badges of two different colours eyeing each other across a classroom"
+    "visual": "A coin spinning in mid-air above a school desk, two small groups of boys in contrasting colours on either side each guarding a pile of coins, light falling from a high classroom window"
   }
 ]

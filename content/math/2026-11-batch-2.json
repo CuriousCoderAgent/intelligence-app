@@ -5,15 +5,15 @@
     "body": "The cube has about 43 quintillion possible positions. In 2010 a team used the equivalent of 35 years of computer time, donated by Google, to prove that none of them needs more than 20 moves. Mathematicians call 20 God's number.",
     "takeaway": "Knowing a short solution exists is very different from finding it. Human solvers typically use 50 to 60 moves.",
     "source": "Rokicki, Kociemba, Davidson & Dethridge, SIAM Journal on Discrete Mathematics (2013)",
-    "visual": "a scrambled colourful puzzle cube floating in darkness with faint glowing paths of rotation tracing around it"
+    "visual": "a scrambled colourful puzzle cube floating in darkness, one short bright path of rotation arcs leading straight to a solved cube, lit from above"
   },
   {
     "id": "math-konigsberg-bridges",
-    "title": "A puzzle about seven bridges created a new branch of maths",
-    "body": "People in Königsberg wondered whether they could walk through the city crossing each of its seven bridges exactly once. In 1736 Leonhard Euler proved it impossible by reducing the city to dots joined by lines. Only the connections mattered, not the distances.",
-    "takeaway": "That idea became graph theory, which now runs route planners, social networks and the internet.",
-    "source": "Leonhard Euler, Commentarii academiae scientiarum Petropolitanae (1736)",
-    "visual": "an eighteenth-century river city with two islands linked to the banks by seven stone bridges, seen from above"
+    "title": "Proving a walk over seven bridges impossible began graph theory",
+    "body": "People in Königsberg wondered whether they could walk through the city crossing each of its seven bridges exactly once. In 1735 Leonhard Euler proved it impossible: all four land masses were touched by an odd number of bridges, and such a walk allows at most two. Only the connections mattered, not the distances.",
+    "takeaway": "Euler wrote the land masses as letters; that idea of pure connections became graph theory, used today in route planners and social networks.",
+    "source": "Leonhard Euler, Commentarii academiae scientiarum Petropolitanae (talk 1735, printed 1741)",
+    "visual": "an eighteenth-century river city seen from above, two islands joined to the banks by seven stone bridges, a dotted walking trail that stops at the water's edge before the last bridge, light from the left"
   },
   {
     "id": "math-fermat-last-theorem",
@@ -29,7 +29,7 @@
     "body": "Georg Cantor proved in the 1870s that the whole numbers and the fractions can be paired off one to one, so those two infinities are the same size. But the decimal numbers between 0 and 1 cannot be listed at all. There are strictly more of them.",
     "takeaway": "Many of his peers attacked the idea. It is now part of the foundation of modern mathematics.",
     "source": "Georg Cantor, Journal für die reine und angewandte Mathematik (1874)",
-    "visual": "two endless staircases rising into the clouds side by side, one visibly wider and denser than the other"
+    "visual": "a row of separate glowing beads, each tied by a thread to a partner bead below, beside a solid unbroken golden bar whose countless loose threads hang unmatched, lit softly from the left"
   },
   {
     "id": "math-fibonacci-india",
@@ -41,19 +41,19 @@
   },
   {
     "id": "math-simpsons-paradox",
-    "title": "A trend can reverse when you combine the groups",
+    "title": "Berkeley admitted men more often overall, but not department by department",
     "body": "In 1973 the University of California, Berkeley admitted 44% of the men who applied to graduate school and 35% of the women. Yet department by department, women were admitted at similar or higher rates. Women had applied more often to departments that rejected most applicants.",
-    "takeaway": "Before trusting an overall average, check what happens inside each group. The combined figure can mislead.",
+    "takeaway": "The overall gap came from which departments women applied to, not from how they were judged, so the headline figure pointed the wrong way.",
     "source": "Bickel, Hammel & O'Connell, Science (1975)",
-    "visual": "several small balance scales each tipping one way, and a single large scale above them tipping the opposite way"
+    "visual": "A row of small brass balance scales on a dark wooden desk, each tipping gently to the left, beneath one large balance scale tipping firmly to the right, lit by a single lamp from above"
   },
   {
     "id": "math-gamblers-fallacy",
-    "title": "The roulette wheel does not remember",
+    "title": "A roulette ball once landed on black 26 times in a row",
     "body": "On 18 August 1913 at the Monte Carlo Casino the ball landed on black 26 times in a row. Gamblers lost millions betting ever larger sums on red, convinced that it was due. Each spin had exactly the same odds as the first.",
-    "takeaway": "Independent events have no memory. A run of bad luck does not make good luck any more likely.",
+    "takeaway": "The streak felt like a debt that red had to repay, but chance keeps no tally, so the 26th spin owed red nothing.",
     "source": "Darrell Huff, How to Take a Chance (1959)",
-    "visual": "an ornate casino roulette wheel in motion with a crowd in evening dress leaning in around the table"
+    "visual": "a roulette wheel seen from above with the ball dropping into a black pocket, a towering stack of chips on the red square beside it, crowd in evening dress leaning in, warm chandelier light from above"
   },
   {
     "id": "math-false-positives",
@@ -65,11 +65,11 @@
   },
   {
     "id": "math-a4-paper",
-    "title": "A4 paper is built on the square root of 2",
+    "title": "Cut A4 paper in half and you get two sheets of the same shape",
     "body": "The sides of every A-series sheet are in the ratio 1 to the square root of 2, about 1.414. It is the only ratio at which cutting a sheet in half gives two sheets of the same shape. A0 has an area of exactly one square metre, and A4 is A0 halved four times.",
     "takeaway": "That is why you can enlarge A4 to A3 on a photocopier with nothing cut off.",
     "source": "ISO 216; Georg Christoph Lichtenberg, letter of 1786",
-    "visual": "a large sheet of paper folded in half again and again into a neat spiral of smaller sheets of identical shape"
+    "visual": "a large pale sheet of paper on a dark blue desk, split by crease lines into ever smaller nested halves, each rectangle the same shape as the whole, spiralling into one corner, soft light from the upper left"
   },
   {
     "id": "math-kaprekar-6174",

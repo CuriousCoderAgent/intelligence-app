@@ -1,0 +1,60 @@
+{
+  "id": "sci-open-label-placebo",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A placebo can work even when you know it is a placebo",
+    "body": "In a 2010 trial, patients with irritable bowel syndrome were given pills and told plainly that they contained no medicine. After three weeks they reported markedly more improvement than patients who were given no treatment.",
+    "takeaway": "Part of feeling better comes from the ritual of being cared for. It eases symptoms; it does not cure disease.",
+    "source": "Kaptchuk et al., PLOS ONE (2010)",
+    "visual": "a plain glass bottle of white pills on a doctor's desk, a soft glow around it and a caring hand resting nearby"
+  },
+  "after": {
+    "title": "Sugar pills helped patients who were told they were sugar pills",
+    "body": "In a 2010 trial, patients with irritable bowel syndrome were given pills truthfully described as inert, like sugar pills, with no medicine in them. After three weeks, 59 percent reported adequate relief of their symptoms, against 35 percent of patients given no treatment.",
+    "takeaway": "A 2021 trial of 262 adults found the same: open placebos beat no pill and did about as well as disguised ones.",
+    "source": "Kaptchuk et al., PLOS ONE (2010); Lembo et al., Pain (2021)",
+    "visual": "a doctor's hand openly pouring plain white pills from a clear glass jar into a patient's cupped palm, nothing hidden, warm window light falling from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 2010 irritable bowel syndrome trial, what were patients told about their pills?",
+    "options": [
+      "They were inert, like sugar pills",
+      "They were a new bowel drug",
+      "Nothing at all"
+    ],
+    "answer": 0
+  },
+  "changes": "Swapped the vague 'markedly more improvement' for the trial's own figures (59 versus 35 percent reporting relief). Replaced the unsupported takeaway with a larger 2021 trial that found the same result. The title now says exactly what happened.",
+  "evidence": [
+    {
+      "claim": "The pills were truthfully described as inert, like sugar pills, with no medicine in them.",
+      "source": "Kaptchuk et al., PLOS ONE (2010)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0015591",
+      "quote": "the placebo pills were truthfully described as inert or inactive pills, like sugar pills, without any medication in it"
+    },
+    {
+      "claim": "59 percent reported adequate relief, against 35 percent of patients given no treatment.",
+      "source": "Harvard Gazette, reporting Kaptchuk et al. (2010)",
+      "url": "https://news.harvard.edu/gazette/story/2010/12/placebos-work--even-without-deception/",
+      "quote": "nearly twice as many patients treated with the placebo reported adequate symptom relief as compared with the control group (59 percent vs. 35 percent)"
+    },
+    {
+      "claim": "A 2021 trial of 262 adults found open placebos beat no pill and did about as well as disguised ones.",
+      "source": "Lembo et al., Pain (2021)",
+      "url": "https://www.ovid.com/00006396-202109000-00013",
+      "quote": "symptom improvement with open-label placebo was significantly greater than that with no-pill control; however, open-label placebo and double-blind placebo did not differ significantly"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 11173,
+    "cacheRead": 61405,
+    "output": 4205,
+    "searches": 3,
+    "usd": 0.1959
+  }
+}

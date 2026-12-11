@@ -1,0 +1,41 @@
+{
+  "id": "self-exercise-hippocampus",
+  "topic": "self",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A year of brisk walking made a memory centre of the brain grow",
+    "body": "In a trial of 120 older adults, half walked for 40 minutes three times a week and half did stretching. After a year the walkers' hippocampus, a region vital for memory, was about 2% larger. In the stretching group it had shrunk by about 1.4%.",
+    "takeaway": "The gain was roughly equal to reversing one to two years of age-related loss.",
+    "source": "Erickson et al., Proceedings of the National Academy of Sciences (2011)",
+    "visual": "an older couple walking briskly on a park path at dawn, with a faint glowing seahorse-shaped form above them"
+  },
+  "after": {
+    "title": "A year of brisk walking made a memory centre of the brain grow",
+    "body": "In a trial of 120 older adults, half walked for 40 minutes three times a week and half did stretching. After a year the walkers' hippocampus, a region vital for memory, was about 2% larger. In the stretching group it had shrunk by about 1.4%.",
+    "takeaway": "The gain was roughly equal to reversing one to two years of age-related loss.",
+    "source": "Erickson et al., Proceedings of the National Academy of Sciences (2011)",
+    "visual": "a large glowing seahorse shape above an older woman striding along a park path at dawn, a smaller faded seahorse over a stretching mat behind her, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "In the year-long trial, what happened to the hippocampus of the older adults who walked?",
+    "options": [
+      "It grew by about 2%",
+      "It shrank by about 1.4%",
+      "It stayed the same size"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the text unchanged because the title is concrete, the body gives the numbers and the comparison group, and the takeaway adds a new point. I only changed the visual so it shows one seahorse growing and one fading, which is the card's surprise.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 347,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1950,
+    "searches": 0,
+    "usd": 0.0435
+  }
+}

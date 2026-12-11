@@ -1,0 +1,72 @@
+{
+  "id": "self-worked-algebra-examples",
+  "topic": "self",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Studying solved examples helped beginners learn algebra",
+    "body": "In 1985 John Sweller and Graham Cooper compared studying worked algebra examples with solving more practice problems. In their experiments, students who studied solutions learnt faster and performed better on similar problems.",
+    "takeaway": "When a procedure is new, study how a complete solution fits together before attempting a problem alone.",
+    "source": "Sweller and Cooper, Cognition and Instruction (1985)",
+    "visual": "a tutor's hand arranging wooden algebra tiles on a plain desk"
+  },
+  "after": {
+    "title": "Studying solved algebra problems beat solving them, in 1985 experiments",
+    "body": "In 1985 John Sweller and Graham Cooper had algebra students either study worked solutions or solve the same problems themselves. The examples took far less time to study, yet those students then solved similar problems faster and with fewer errors. The advantage did not carry over to problems of a different kind.",
+    "takeaway": "The authors' explanation: hunting for a route to the answer uses up the attention a beginner needs to learn the pattern behind it.",
+    "source": "Sweller and Cooper, Cognition and Instruction (1985)",
+    "visual": "An open exercise book: a fully worked solution drawn as neat wavy lines on the left page, an empty page on the right, a resting pencil, warm lamp light from the upper left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In the 1985 algebra study, where did students who studied worked examples do better?",
+    "options": [
+      "On problems similar to the examples",
+      "On problems quite unlike the examples",
+      "Only when they studied for longer"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the label-like title as a concrete claim. Added the study's design, its time saving and fewer errors, and its main limit: no advantage on problems of a different kind. Replaced the advice-style takeaway with the authors' own explanation. I left out the 'half the time, a fifth of the errors' figures because I could only find them in secondary notes.",
+  "evidence": [
+    {
+      "claim": "Students either studied worked solutions or solved the same problems themselves",
+      "source": "Young Ran Kim, Effects of Worked Examples on Far Transfer, thesis, University of North Carolina",
+      "url": "https://cdr.lib.unc.edu/downloads/np193b25t",
+      "quote": "the worked-example group study the same pairs of problems, except that the first problem of each pair is worked out"
+    },
+    {
+      "claim": "The examples took far less time to study",
+      "source": "Sweller and Cooper (1985) abstract, via SciSpace",
+      "url": "https://scispace.com/papers/the-use-of-worked-examples-as-a-substitute-for-problem-3hr7njh7ze",
+      "quote": "worked examples, as expected, require considerably less time to process than conventional problems"
+    },
+    {
+      "claim": "Those students then solved similar problems faster and with fewer errors",
+      "source": "David Lewis, The Acquisition of Procedural Skills: An Analysis of the Worked-Example Effect (dissertation), quoting Sweller and Cooper 1985, p. 59",
+      "url": "http://davidlewisphd.com/DLewisDissertation.pdf",
+      "quote": "decreased solution time was accompanied by a decrease in the number of mathematical errors"
+    },
+    {
+      "claim": "The advantage did not carry over to problems of a different kind",
+      "source": "Young Ran Kim, Effects of Worked Examples on Far Transfer, thesis, University of North Carolina",
+      "url": "https://cdr.lib.unc.edu/downloads/np193b25t",
+      "quote": "Sweller and Cooper (1985) might have failed to find the beneficial effects of worked examples on far transfer"
+    },
+    {
+      "claim": "The authors' explanation: hunting for a route to the answer gets in the way of learning the pattern behind it",
+      "source": "Sweller and Cooper (1985) abstract, via SciSpace",
+      "url": "https://scispace.com/papers/the-use-of-worked-examples-as-a-substitute-for-problem-3hr7njh7ze",
+      "quote": "schema acquisition is retarded by conventional problem-solving search techniques"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 8665,
+    "cacheRead": 77972,
+    "output": 5203,
+    "searches": 3,
+    "usd": 0.2099
+  }
+}

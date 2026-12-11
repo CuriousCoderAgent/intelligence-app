@@ -1,0 +1,48 @@
+{
+  "id": "soc-criminal-record-audit",
+  "topic": "soc",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "A record halved callbacks in one Milwaukee hiring test",
+    "body": "In Devah Pager's 2003 field study, matched testers applied for entry-level jobs in Milwaukee. Among white testers, 34% of applications without a criminal record got a callback, compared with 17% of those assigned a record.",
+    "takeaway": "Sending matched applicants helps isolate a hiring barrier that employment totals alone cannot show.",
+    "source": "Devah Pager, American Journal of Sociology (2003)",
+    "visual": "a pair of plain application folders on a hiring desk"
+  },
+  "after": {
+    "title": "In a Milwaukee test, white applicants with records rivalled Black ones without",
+    "body": "In Devah Pager's 2003 field study, matched testers applied for entry-level jobs in Milwaukee. White testers got callbacks on 34% of applications without a criminal record and 17% with one. Black testers got 14% without a record and 5% with one.",
+    "takeaway": "A record cut Black testers' callbacks by about two-thirds, a steeper fall than for white testers: the two penalties stacked.",
+    "source": "Devah Pager, American Journal of Sociology (2003); summarised in a US National Institute of Justice report",
+    "visual": "Two identical application folders on a set of balance scales on a hiring desk, one marked with a dark stamp yet hanging level with the plain one, lit by side light from a window"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In Pager's Milwaukee study, which group got callbacks about as often as white testers with a criminal record?",
+    "options": [
+      "Black testers without a record",
+      "White testers without a record",
+      "Black testers with a record"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the Black testers' callback rates from the same study, which give the card its real surprise: a white applicant with a record did about as well as a Black applicant without one. I rewrote the title and takeaway to match. The old takeaway was about the method rather than the finding.",
+  "evidence": [
+    {
+      "claim": "Black testers got callbacks on 14% of applications without a record and 5% with one; white testers 34% and 17%",
+      "source": "US National Institute of Justice (Office of Justice Programs), report 'Investigating Prisoner Reentry: The Impact of Conviction Status on the Employment Prospects of Young Men'",
+      "url": "https://www.ojp.gov/pdffiles1/nij/grants/228584.pdf",
+      "quote": "14 percent of blacks without criminal records, and 5 percent of blacks with criminal records (Pager 2003)"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 324,
+    "cacheWrite": 3126,
+    "cacheRead": 34400,
+    "output": 3032,
+    "searches": 2,
+    "usd": 0.1113
+  }
+}

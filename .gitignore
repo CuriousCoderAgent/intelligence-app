@@ -13,3 +13,6 @@ image-inbox/*
 # Working files of `npm run qc`. Only qc/state.json and the docs in qc/ are kept.
 qc/report.md
 qc/review-batch.json
+
+# What a card studio run produces (scripts/studio/run.mjs). Read, then applied by hand.
+studio-out/

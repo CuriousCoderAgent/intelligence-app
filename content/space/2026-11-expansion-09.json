@@ -1,11 +1,11 @@
 [
   {
     "id": "space-ingenuity-mars-flights",
-    "title": "A helicopter made 72 flights on Mars",
-    "body": "On 19 April 2021, NASA's Ingenuity became the first aircraft to make a powered, controlled flight on another world. It went on to fly 72 times before its mission ended.",
-    "takeaway": "An aerial scout can examine terrain beyond the view from a rover's cameras close to the ground.",
-    "source": "NASA Science, Ingenuity Mars Helicopter",
-    "visual": "a small helicopter airborne above a rocky Martian plain"
+    "title": "A Mars helicopter built for five flights made 72",
+    "body": "On 19 April 2021, NASA's Ingenuity became the first aircraft to make a powered, controlled flight on another world. It was designed for up to five test flights over 30 days. It flew 72 times in almost three years, until rotor-blade damage on its last flight ended the mission in January 2024.",
+    "takeaway": "Once it had passed its five test flights, Ingenuity was given a new job: flying ahead as an aerial scout for the Perseverance rover.",
+    "source": "NASA, Ingenuity mission-end announcement, January 2024; NASA Science",
+    "visual": "a small four-legged helicopter with twin stacked rotors hovering over a rust-red rocky plain, a long trail of many tiny landing marks stretching behind it to the horizon, low sun from the left"
   },
   {
     "id": "space-hubble-correcting-optics",
@@ -17,10 +17,10 @@
   },
   {
     "id": "space-webb-segments-fold",
-    "title": "Webb's primary mirror was folded for launch",
-    "body": "Webb's mirror was too wide to fit inside its rocket as a single piece. Three mirror segments on each side were mounted on a folding wing. Both wings opened after launch.",
-    "takeaway": "The deployed mirror had to line up its separate pieces so they could bring light to the same focus.",
-    "source": "NASA Science, Webb's Mirrors and FAQs",
-    "visual": "gold mirror segments opening on the wing of a space telescope"
+    "title": "Webb's 6.5-metre mirror flew into space folded like a drop-leaf table",
+    "body": "Webb's primary mirror is 6.5 metres across, built from 18 hexagonal segments, and too wide to fit inside its Ariane 5 rocket fully open. Three segments on each side sat on folding wings, which opened after launch. Hubble's mirror is 2.4 metres.",
+    "takeaway": "Once unfolded, the 18 separate pieces had to be lined up so their light met at one focus, letting them act as a single mirror.",
+    "source": "NASA Science, Webb's Mirrors and FAQs; KU Leuven Institute of Astronomy",
+    "visual": "A golden honeycomb mirror of hexagons in the centre, its two side wings swinging open like the leaves of a table, against black space, lit from the left by a distant sun"
   }
 ]

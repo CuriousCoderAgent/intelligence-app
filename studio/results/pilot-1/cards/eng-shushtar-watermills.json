@@ -1,0 +1,75 @@
+{
+  "id": "eng-shushtar-watermills",
+  "topic": "eng",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "An Iranian canal drove mills through rock-cut tunnels",
+    "body": "At Shushtar, engineers diverted water from Iran's Karun River into two main canals. The Gargar canal sends water through a system of tunnels that historically drove mills before the water dropped into a basin.",
+    "takeaway": "A single diversion can deliver water and provide the energy to grind grain.",
+    "source": "UNESCO World Heritage Centre, Shushtar Historical Hydraulic System (2009)",
+    "visual": "water pouring from tunnel mouths into a stone basin at Shushtar"
+  },
+  "after": {
+    "title": "An ancient Iranian canal still supplies a city through tunnels that ran mills",
+    "body": "At Shushtar, a water system UNESCO traces to Darius the Great in the 5th century BC diverted the Karun River into two main canals. One, the Gargar, still supplies the city through rock tunnels that drove a cluster of mills, rebuilt over the centuries, before the water pours off a cliff into a basin.",
+    "takeaway": "The Gargar is an artificial river: it made a new town possible and irrigated a plain that was then semi-desert.",
+    "source": "UNESCO World Heritage Centre, Shushtar Historical Hydraulic System (2009); Archnet, Asyabha-i Shushtar",
+    "visual": "A sandstone cliff face pierced by dark tunnel mouths, water spilling from each in white falls past small mill houses into a wide pool below, late sun lighting the falls from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "changes": "The old body only described the layout. I rebuilt it around facts from UNESCO: the system goes back to the 5th century BC, the canal still supplies the city, and it is a man-made river that turned semi-desert into farmland. The card says the mills themselves were rebuilt over time, because Archnet says their age is uncertain.",
+  "evidence": [
+    {
+      "claim": "UNESCO traces the Shushtar water system to Darius the Great in the 5th century BC",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1315/documents/",
+      "quote": "can be traced back to Darius the Great in the 5th century B.C"
+    },
+    {
+      "claim": "The system in its present form is later than Darius, so the card says 'traces to' rather than giving an age",
+      "source": "UNESCO World Heritage Centre, inscribed property document",
+      "url": "https://whc.unesco.org/document/217743",
+      "quote": "in its present form, it dates from the 3rd century CE, probably on older bases"
+    },
+    {
+      "claim": "The Gargar canal still supplies the city through tunnels that fed mills",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1315/",
+      "quote": "Gargar canal, is still in use providing water to the city of Shushtar via a series of tunnels that supply water to mills"
+    },
+    {
+      "claim": "The mills have been rebuilt over the centuries",
+      "source": "Archnet, Asyabha-i Shushtar",
+      "url": "https://www.archnet.org/sites/18170?media_content_id=129800",
+      "quote": "The age of the mills is uncertain and the complex has undoubtedly been remade over time."
+    },
+    {
+      "claim": "The water pours off a cliff into a basin",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1315/",
+      "quote": "It forms a spectacular cliff from which water cascades into a downstream basin."
+    },
+    {
+      "claim": "The Gargar is an artificial river that made a new town possible and irrigated a plain that was then semi-desert",
+      "source": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1315/",
+      "quote": "a veritable artificial watercourse which made possible the construction of a new town and the irrigation of a vast plain"
+    }
+  ],
+  "drawing": {
+    "characters": 7514,
+    "shapes": 80,
+    "removed": [],
+    "reviewed": "not reviewed"
+  },
+  "usage": {
+    "requests": 2,
+    "input": 635,
+    "cacheWrite": 14161,
+    "cacheRead": 90105,
+    "output": 12544,
+    "searches": 3,
+    "usd": 0.3903
+  }
+}

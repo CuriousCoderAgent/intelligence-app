@@ -1,0 +1,41 @@
+{
+  "id": "sci-triple-point",
+  "topic": "sci",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Water can boil and freeze at the same moment",
+    "body": "At 0.01 degrees Celsius and about 0.6% of normal air pressure, ice, liquid water and vapour all exist together in balance. This is water's triple point. Pump the air out of a sealed flask and you can watch water boil while ice forms on it.",
+    "takeaway": "Boiling depends on pressure as well as heat. That is why water boils at about 70 degrees on top of Everest.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "visual": "a sealed glass flask in which water bubbles violently while a crust of ice spreads across its surface"
+  },
+  "after": {
+    "title": "Water can boil and freeze at the same moment",
+    "body": "At 0.01 degrees Celsius and about 0.6% of normal air pressure, ice, liquid water and vapour all exist together in balance. This is water's triple point. Pump the air out of a sealed flask and you can watch water boil while ice forms on it.",
+    "takeaway": "Boiling depends on pressure as well as heat. That is why water boils at about 70 degrees on top of Everest.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "visual": "a sealed glass flask on a lab bench with a vacuum hose attached, the water inside bubbling hard while a white crust of ice spreads across its surface, cool light falling from the upper left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "At water's triple point, which states of water exist together in balance?",
+    "options": [
+      "Ice, liquid water and vapour",
+      "Only liquid water and vapour",
+      "Only ice and liquid water"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the text unchanged: the title states one surprising fact accurately, the body gives the exact conditions, and the takeaway adds the Everest fact. I only added a setting and light direction to the visual brief.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1524,
+    "searches": 0,
+    "usd": 0.0349
+  }
+}

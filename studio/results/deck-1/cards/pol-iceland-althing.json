@@ -1,0 +1,41 @@
+{
+  "id": "pol-iceland-althing",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Iceland's parliament first met in the year 930",
+    "body": "Viking-age settlers gathered each summer on an open plain called Thingvellir to make laws and settle disputes. A law speaker recited the laws from memory. The assembly, the Althing, still exists, which gives it a claim to be the world's oldest surviving parliament.",
+    "takeaway": "It was suspended between 1800 and 1845, so the claim depends on how you count the gap.",
+    "source": "Althingi, Parliament of Iceland",
+    "visual": "Norse settlers gathered on a grassy plain beside a dark rocky cliff, one man standing on a rock addressing the crowd"
+  },
+  "after": {
+    "title": "Iceland's parliament first met in the year 930",
+    "body": "Viking-age settlers gathered each summer on an open plain called Thingvellir to make laws and settle disputes. A law speaker recited the laws from memory. The assembly, the Althing, still exists, which gives it a claim to be the world's oldest surviving parliament.",
+    "takeaway": "It was suspended between 1800 and 1845, so the claim depends on how you count the gap.",
+    "source": "Althingi, Parliament of Iceland",
+    "visual": "A lone cloaked man standing on a rock ledge reciting to a semicircle of Norse settlers on a grassy plain, a dark basalt cliff behind him, low summer sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "In which year did Iceland's parliament, the Althing, first meet?",
+    "options": [
+      "930",
+      "1845",
+      "1215"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card as it was: the title is concrete, the body has the vivid detail, and the takeaway adds a real twist. I only made the visual focus on the reciting law speaker and added the light direction.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 341,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1588,
+    "searches": 0,
+    "usd": 0.0362
+  }
+}

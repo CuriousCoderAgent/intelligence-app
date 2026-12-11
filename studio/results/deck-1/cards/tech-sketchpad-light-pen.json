@@ -1,0 +1,66 @@
+{
+  "id": "tech-sketchpad-light-pen",
+  "topic": "tech",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "A 1963 computer let its user draw directly on screen",
+    "body": "Ivan Sutherland's Sketchpad ran on the TX-2 computer. A light pen let a designer indicate points on the display, and the program could apply geometric constraints while the designer moved parts of a drawing.",
+    "takeaway": "A computer drawing can store relationships between shapes as well as the positions of their lines.",
+    "source": "Ivan Sutherland, Sketchpad, MIT doctoral thesis (1963)",
+    "visual": "a light pen touching a simple geometric outline on an early computer display"
+  },
+  "after": {
+    "title": "A 1963 drawing program already knew which lines had to stay parallel",
+    "body": "Ivan Sutherland's Sketchpad ran on the TX-2 computer. A designer pointed a light pen at two lines on the screen, pressed a button, and the program made them parallel and kept them so as parts were moved. Copies of a master shape all changed when the master was edited.",
+    "takeaway": "Sketchpad is counted as the start of computer-aided design and the graphical interface; Sutherland won the 1988 Turing Award for it and later work.",
+    "source": "Ivan Sutherland, Sketchpad, MIT doctoral thesis (1963); Encyclopaedia Britannica",
+    "visual": "a glowing round-cornered screen in a dark room showing two straight lines held parallel as one is dragged, a pen-shaped light pen touching one line, faint copies of a hexagon beside them, light from the screen"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Sketchpad do when a designer told it two lines were parallel?",
+    "options": [
+      "Kept them parallel as parts were moved",
+      "Printed them on paper straight away",
+      "Turned them into a single line"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the concrete surprise: the 1963 program could keep lines parallel. The body now gives Sutherland's own example and adds master shapes with copies that update together. The takeaway replaces an abstract line with what Sketchpad led to and the 1988 Turing Award, both checked against the original paper, Wikipedia and Britannica.",
+  "evidence": [
+    {
+      "claim": "A designer pointed a light pen at two lines, pressed a button, and the program made them parallel",
+      "source": "Ivan Sutherland, Sketchpad: A Man-Machine Graphical Communication System (1963)",
+      "url": "https://worrydream.com/refs/Sutherland_1963_-_Sketchpad,_A_Man-Machine_Graphical_Communication_System.pdf",
+      "quote": "to make two lines parallel, he successively points to the lines with the light pen and presses a button"
+    },
+    {
+      "claim": "Copies of a master shape all changed when the master was edited",
+      "source": "Wikipedia, Sketchpad",
+      "url": "https://en.wikipedia.org/wiki/Sketchpad",
+      "quote": "When a master drawing is changed, then all instances change also."
+    },
+    {
+      "claim": "Sketchpad is counted as the start of computer-aided design and the graphical interface",
+      "source": "Encyclopaedia Britannica, Ivan Sutherland",
+      "url": "https://www.britannica.com/biography/Ivan-Sutherland",
+      "quote": "was the start of computer graphics, the graphical user interface (GUI), and computer-aided design (CAD) programs"
+    },
+    {
+      "claim": "Sutherland won the 1988 Turing Award for Sketchpad and later work",
+      "source": "Encyclopaedia Britannica, Ivan Sutherland",
+      "url": "https://www.britannica.com/biography/Ivan-Sutherland",
+      "quote": "winner of the 1988 A.M. Turing Award for his pioneering and visionary contributions to computer graphics, starting with Sketchpad"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 331,
+    "cacheWrite": 8394,
+    "cacheRead": 63723,
+    "output": 3953,
+    "searches": 2,
+    "usd": 0.1678
+  }
+}

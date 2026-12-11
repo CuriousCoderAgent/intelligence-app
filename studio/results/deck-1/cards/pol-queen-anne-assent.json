@@ -1,0 +1,78 @@
+{
+  "id": "pol-queen-anne-assent",
+  "topic": "pol",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Queen Anne refused royal assent to a bill in 1708",
+    "body": "The Scottish Militia Bill passed both Houses of the British Parliament, but Queen Anne withheld royal assent in 1708. The UK National Archives identifies it as the last time a monarch refused assent to a bill that passed both houses.",
+    "takeaway": "A power can persist in the formal procedure long after the last time it was used to block a bill.",
+    "source": "UK National Archives, Original Acts of Parliament and Royal Assent",
+    "visual": "a wax seal and a document lying face down on an early eighteenth-century desk"
+  },
+  "after": {
+    "title": "No British monarch has vetoed a bill since 1708",
+    "body": "On 11 March 1708 Queen Anne refused royal assent to the Scottish Militia Bill, which had passed both Houses and would have armed a militia, a part-time citizen force, in Scotland. The UK Parliament records it as the last time the royal veto was used.",
+    "takeaway": "Her ministers reportedly urged the veto, fearing the militia might prove disloyal with a French-backed invasion fleet heading for Scotland.",
+    "source": "UK Parliament, Living Heritage; House of Commons Library, Royal Assent briefing CBP-9466",
+    "visual": "A gloved royal hand pushing away a sealed parchment on a candlelit desk, while through a tall window on the right a fleet of sailing warships crosses a grey sea"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In what year did a British monarch last refuse royal assent to a bill?",
+    "options": [
+      "1708",
+      "1854",
+      "1911"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the surprise, that no bill has been vetoed in over 300 years, instead of a label. The abstract takeaway is replaced by the verified reason for the veto: it reportedly came on ministers' advice, with an invasion fleet heading for Scotland. The body adds the exact date and explains 'militia'. The source line now names the Parliament sources I could check.",
+  "evidence": [
+    {
+      "claim": "No British monarch has vetoed a bill since 1708; the UK Parliament records it as the last time the royal veto was used",
+      "source": "UK Parliament, Living Heritage, Key dates 1689-1714",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/keydates/keydates1689-1714/",
+      "quote": "Queen Anne refused to assent to the Scottish Militia Bill, the last time the royal veto was used."
+    },
+    {
+      "claim": "Royal assent has not been refused since 1708",
+      "source": "House of Commons Library briefing CBP-9466",
+      "url": "https://researchbriefings.files.parliament.uk/documents/CBP-9466/CBP-9466.pdf",
+      "quote": "Royal Assent has not been refused to a Bill since 1708."
+    },
+    {
+      "claim": "The refusal was on 11 March 1708",
+      "source": "Wikipedia, Scottish Militia Bill",
+      "url": "https://en.wikipedia.org/wiki/Scottish_Militia_Bill",
+      "quote": "on 11 March 1708, Queen Anne withheld royal assent on the advice of her ministers"
+    },
+    {
+      "claim": "The bill would have armed a militia in Scotland",
+      "source": "Wikipedia, Scottish Militia Bill",
+      "url": "https://en.wikipedia.org/wiki/Scottish_Militia_Bill",
+      "quote": "Its object was to arm the Scottish militia"
+    },
+    {
+      "claim": "Her ministers reportedly urged the veto, fearing the militia might prove disloyal",
+      "source": "House of Commons Library briefing CBP-9466",
+      "url": "https://researchbriefings.files.parliament.uk/documents/CBP-9466/CBP-9466.pdf",
+      "quote": "believed to have occurred on the advice of ministers, who perhaps suspected the force ... would be disloyal"
+    },
+    {
+      "claim": "A French-backed invasion fleet was heading for Scotland",
+      "source": "Wikipedia, Scottish Militia Bill",
+      "url": "https://en.wikipedia.org/wiki/Scottish_Militia_Bill",
+      "quote": "On the day the bill was meant to be signed, news came that the French were sailing toward Scotland"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 14795,
+    "cacheRead": 76324,
+    "output": 4950,
+    "searches": 2,
+    "usd": 0.2249
+  }
+}

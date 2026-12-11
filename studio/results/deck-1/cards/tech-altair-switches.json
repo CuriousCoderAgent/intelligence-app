@@ -1,0 +1,66 @@
+{
+  "id": "tech-altair-switches",
+  "topic": "tech",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "The basic Altair computer took input through toggle switches",
+    "body": "The Altair 8800, introduced in 1975, had front-panel switches and lights in its basic configuration. A user could set bits with the switches and read values back from patterns of lights.",
+    "takeaway": "A keyboard and screen make the machine's electrical state easier to work with, but neither is essential for computing.",
+    "source": "Computer History Museum, Altair 8800 Front Panel",
+    "visual": "a vintage computer front panel with a row of small switches and lamps"
+  },
+  "after": {
+    "title": "The 1975 Altair computer was programmed by flipping switches, one byte at a time",
+    "body": "The Altair 8800 sold in 1975 as a 397 dollar kit with no keyboard or screen. To enter a program, a user set eight data switches on the front panel to the bits of one byte and pressed DEPOSIT to store it, then repeated for the next. Rows of lights showed the results.",
+    "takeaway": "Its basic memory held 256 bytes, fewer than the number of characters in the paragraph above.",
+    "source": "Popular Electronics, January 1975; MITS Altair 8800 technical documentation",
+    "visual": "a grey computer front panel with long rows of tiny toggle switches and red lamps, one finger flipping a single switch, warm desk-lamp light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did a user enter a program into the basic 1975 Altair 8800?",
+    "options": [
+      "Flipping front-panel switches, one byte at a time",
+      "Typing on a built-in keyboard",
+      "Loading it from a floppy disk"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the surprise (programs went in byte by byte through switches) instead of labelling the input method. The body adds the verified price, the lack of a keyboard or screen, and how DEPOSIT worked. The abstract takeaway is replaced with the 256-byte memory and a comparison readers can see on the card itself.",
+  "evidence": [
+    {
+      "claim": "The Altair 8800 sold in 1975 as a 397 dollar kit",
+      "source": "Popular Electronics, January 1975, reproduced by RF Cafe",
+      "url": "https://www.rfcafe.com/references/popular-electronics/altair-8800-minicomputer-popular-electronics-january-1975.htm",
+      "quote": "8800K (contains all parts, including ready-to-use case, switches, and power supply), $397"
+    },
+    {
+      "claim": "No keyboard or screen in the basic configuration (a terminal was an optional add-on)",
+      "source": "Popular Electronics, January 1975, reproduced by RF Cafe",
+      "url": "https://www.rfcafe.com/references/popular-electronics/altair-8800-minicomputer-popular-electronics-january-1975.htm",
+      "quote": "The very-low-cost terminal presented in Popular Electronics last month can also be used."
+    },
+    {
+      "claim": "Eight data switches on the front panel set the bits of a byte, and DEPOSIT stored it",
+      "source": "MITS, Altair 8800a Technical Information (Internet Archive)",
+      "url": "https://dn721503.ca.archive.org/0/items/mits-altair-8800b-documentation/Altair%208800a%20Technical%20Information_text.pdf",
+      "quote": "The first eight of these switches (DO to D7) are used to put data into the CPU."
+    },
+    {
+      "claim": "Its basic memory held 256 bytes",
+      "source": "Herb Johnson, Retrotechnology: MITS Altair docs and resources",
+      "url": "https://www.retrotechnology.com/herbs_stuff/d_altair.html",
+      "quote": "a memory card initally with 256 BYTES of memory; a front panel of lights and switches"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 307,
+    "cacheWrite": 4356,
+    "cacheRead": 55984,
+    "output": 3437,
+    "searches": 2,
+    "usd": 0.1341
+  }
+}

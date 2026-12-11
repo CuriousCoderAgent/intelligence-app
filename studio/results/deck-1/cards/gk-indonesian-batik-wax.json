@@ -1,0 +1,72 @@
+{
+  "id": "gk-indonesian-batik-wax",
+  "topic": "gk",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Indonesian batik uses wax to keep dye out",
+    "body": "When making batik, Indonesian artisans draw with hot wax on cloth and then dye it. The dye colours the uncovered fibres. Artisans can remove the wax and repeat the process for more colours.",
+    "takeaway": "In this craft, drawing decides where colour will be absent as much as where it will appear.",
+    "source": "UNESCO Intangible Cultural Heritage, Indonesian Batik (2009)",
+    "visual": "a copper wax pen poised above a partly dyed patterned cloth"
+  },
+  "after": {
+    "title": "Hand-drawn batik is waxed on both sides so the pattern shows on the back",
+    "body": "Indonesian batik makers draw dots and lines of hot wax with a canting, a small copper pen, and the wax stops dye reaching the cloth beneath. In hand-drawn batik, called tulis, meaning writing, the wax goes on both the front and the back, so the pattern is complete on both sides.",
+    "takeaway": "Each colour means more waxing, a dye bath and boiling off the wax, so one tulis cloth can take a little over a month.",
+    "source": "UNESCO Intangible Cultural Heritage, Indonesian Batik (2009); Encyclopedia.com, Batik",
+    "visual": "a length of patterned cloth draped over a wooden frame and lit from behind by a window, the same flower pattern showing equally sharp on both faces, a copper wax pen resting on the frame"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In hand-drawn Indonesian batik, where on the cloth is the wax applied?",
+    "options": [
+      "On both the front and the back",
+      "Only on the front",
+      "Only around the edges"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only explained what batik is, so I rebuilt it around a checked detail about the same wax-resist method: in hand-drawn batik the wax goes on both sides of the cloth. The title and takeaway now carry that detail and how long the work takes, and the source line names both references.",
+  "evidence": [
+    {
+      "claim": "In hand-drawn batik the wax goes on both the front and the back, so the pattern is complete on both sides.",
+      "source": "Encyclopedia.com, Batik",
+      "url": "https://www.encyclopedia.com/sports-and-everyday-life/fashion-and-clothing/textiles-and-weaving/batik",
+      "quote": "Both the surface and the underside of the cloth are waxed, so that the pattern is complete on both sides"
+    },
+    {
+      "claim": "Hand-drawn batik is called tulis, meaning writing.",
+      "source": "Encyclopedia.com, Batik",
+      "url": "https://www.encyclopedia.com/sports-and-everyday-life/fashion-and-clothing/textiles-and-weaving/batik",
+      "quote": "The use of a stylus to create a hand-drawn batik pattern is called tulis (\"writing\")"
+    },
+    {
+      "claim": "The canting is a small copper pen.",
+      "source": "Encyclopedia.com, Batik",
+      "url": "https://www.encyclopedia.com/sports-and-everyday-life/fashion-and-clothing/textiles-and-weaving/batik",
+      "quote": "gliding molten hot wax from a copper stylus called a canting"
+    },
+    {
+      "claim": "One tulis cloth can take a little over a month.",
+      "source": "Encyclopedia.com, Batik",
+      "url": "https://www.encyclopedia.com/sports-and-everyday-life/fashion-and-clothing/textiles-and-weaving/batik",
+      "quote": "a little over a month by the time the final dye bath is completed"
+    },
+    {
+      "claim": "Makers draw dots and lines of hot wax, then remove the wax by boiling.",
+      "source": "UNESCO Intergovernmental Committee, Decision 4.COM 13.44 (2009)",
+      "url": "https://ich.unesco.org/en/decisions/4.COM/13.44",
+      "quote": "removing the wax with boiling water and repeating if multiple colours are desired"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 324,
+    "cacheWrite": 18325,
+    "cacheRead": 16807,
+    "output": 3274,
+    "searches": 3,
+    "usd": 0.1951
+  }
+}

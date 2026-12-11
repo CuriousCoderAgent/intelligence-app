@@ -1,0 +1,48 @@
+{
+  "id": "math-pascal-sierpinski",
+  "topic": "math",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Odd numbers in Pascal's triangle form a fractal",
+    "body": "Build Pascal's triangle by adding the two entries directly above each position. Shade just the odd entries. As the triangle grows, the pattern repeats at smaller scales, forming the Sierpinski triangle.",
+    "takeaway": "A rule about whether a number is even or odd can uncover geometry hidden in arithmetic.",
+    "source": "Wolfram MathWorld, Pascal's Triangle and Sierpinski Sieve",
+    "visual": "a triangular arrangement of alternating light and dark pebbles with gaps repeating at several scales"
+  },
+  "after": {
+    "title": "Shading the odd numbers in Pascal's triangle draws a fractal",
+    "body": "Build Pascal's triangle by adding the two entries directly above each position. Shade just the odd entries. As the triangle grows, the pattern repeats at smaller scales, forming the Sierpinski triangle.",
+    "takeaway": "Every row holds a power of two odd numbers: row 83 has exactly 16, because 83 written in binary contains four 1s.",
+    "source": "Wolfram MathWorld, Pascal's Triangle and Sierpinski Sieve",
+    "visual": "a large triangle built from small round tiles, dark tiles for odd numbers, with empty upside-down triangles nested inside at three sizes, soft light falling from the apex"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Which entries of Pascal's triangle, when shaded, reveal the Sierpinski triangle?",
+    "options": [
+      "The odd entries",
+      "The prime entries",
+      "The entries larger than 100"
+    ],
+    "answer": 0
+  },
+  "changes": "Changed the title to say what you do and what you see, and replaced the abstract takeaway with a checked second fact: the count of odd numbers in any row is a power of two, set by the row number in binary. The body and source are unchanged. The evidence list has one entry because the takeaway adds new numbers.",
+  "evidence": [
+    {
+      "claim": "Every row holds a power of two odd numbers: row 83 has exactly 16, because 83 written in binary contains four 1s.",
+      "source": "Harvey Mudd College, Math Fun Facts: Odd Numbers in Pascal's Triangle",
+      "url": "https://math.hmc.edu/funfacts/odd-numbers-in-pascals-triangle/",
+      "quote": "Since 83 = 64 + 16 + 2 + 1 has binary expansion (1010011), then row 83 has 2^4 = 16 odd numbers."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 341,
+    "cacheWrite": 5877,
+    "cacheRead": 35260,
+    "output": 3502,
+    "searches": 2,
+    "usd": 0.1349
+  }
+}

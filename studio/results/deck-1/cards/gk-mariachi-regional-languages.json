@@ -1,0 +1,66 @@
+{
+  "id": "gk-mariachi-regional-languages",
+  "topic": "gk",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Mariachi songs carry local history in several languages",
+    "body": "Mexico's mariachi tradition combines singing with instruments such as strings and trumpets. Its songs can pass on stories about local history in Spanish and in Indigenous languages of western Mexico.",
+    "takeaway": "The repertoire can preserve how regions tell their own stories, even when the ensemble format travels widely.",
+    "source": "UNESCO Intangible Cultural Heritage, Mariachi (2011)",
+    "visual": "a small group of musicians with trumpets and string instruments in a Mexican courtyard"
+  },
+  "after": {
+    "title": "Mariachi songs pass on local history in Indigenous languages, not only Spanish",
+    "body": "UNESCO, which listed Mexico's mariachi as intangible cultural heritage in 2011, says its songs pass on local history in Spanish and in the Indigenous languages of western Mexico. The music is learned mainly by ear, usually from fathers to sons, at festive, religious and civic events.",
+    "takeaway": "Traditional mariachi is played on stringed instruments; the trumpets most people picture belong to the modern ensemble.",
+    "source": "UNESCO Intangible Cultural Heritage, Mariachi, string music, song and trumpet (2011)",
+    "visual": "an older man and a boy in charro dress playing a violin and a small guitar by ear in a sunlit Mexican courtyard, a trumpet resting unused on a bench, warm afternoon light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to UNESCO, in which languages do mariachi songs pass on local history?",
+    "options": [
+      "Spanish and Indigenous languages of western Mexico",
+      "Spanish only",
+      "Spanish and Portuguese"
+    ],
+    "answer": 0
+  },
+  "changes": "I rebuilt the body around UNESCO's own inscription text. It now includes learning by ear from father to son, and the fact that traditional mariachi is string music while trumpets came with the modern form. The title now states the language fact plainly, and the takeaway replaces an abstract line with a concrete twist.",
+  "evidence": [
+    {
+      "claim": "Mariachi passes on local history in Spanish and in the Indigenous languages of western Mexico",
+      "source": "UNESCO inscription text, quoted by World Music Central",
+      "url": "https://worldmusiccentral.org/mariachi-music-inscribed-on-the-representative-list-of-the-intangible-cultural-heritage-of-humanity/",
+      "quote": "local history in the Spanish language and the different Indian languages of Western Mexico"
+    },
+    {
+      "claim": "Mariachi is learned mainly by ear, usually from fathers to sons, at festive, religious and civic events",
+      "source": "UNESCO inscription text, quoted by World Music Central",
+      "url": "https://worldmusiccentral.org/mariachi-music-inscribed-on-the-representative-list-of-the-intangible-cultural-heritage-of-humanity/",
+      "quote": "Learning by ear is the main means of transmission of traditional Mariachi"
+    },
+    {
+      "claim": "Traditional mariachi is played on stringed instruments; trumpets belong to the modern ensemble",
+      "source": "UNESCO inscription text, quoted by World Music Central",
+      "url": "https://worldmusiccentral.org/mariachi-music-inscribed-on-the-representative-list-of-the-intangible-cultural-heritage-of-humanity/",
+      "quote": "Ensembles playing modern Mariachi include trumpets, violins, the vihuela and guitarron (bass guitar)"
+    },
+    {
+      "claim": "Mariachi was added to UNESCO's intangible cultural heritage list in 2011",
+      "source": "ABC News (Australia), 28 November 2011",
+      "url": "https://www.abc.net.au/news/2011-11-28/mariachi-put-on-un-heritage-list/3699216",
+      "quote": "mariachi music was added to UNESCO's list of intangible cultural heritage"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 2360,
+    "cacheRead": 24527,
+    "output": 3217,
+    "searches": 1,
+    "usd": 0.0973
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "tech-first-mouse",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The first computer mouse was a block of wood",
+    "body": "Douglas Engelbart's team built it at the Stanford Research Institute in 1964: a wooden shell with two metal wheels and one button. He showed it in public in 1968, in a demonstration that also introduced hypertext links, video calls and shared document editing.",
+    "takeaway": "The lab called it a mouse because the cable looked like a tail. Engelbart never earned royalties from it.",
+    "source": "SRI International; Doug Engelbart Institute",
+    "visual": "a small carved wooden box with a single red button and a trailing cord resting on a 1960s desk beside a round screen"
+  },
+  "after": {
+    "title": "The first computer mouse was a block of wood",
+    "body": "Douglas Engelbart's team built it at the Stanford Research Institute in 1964: a wooden shell with two metal wheels and one button. He showed it in public in 1968, in a demonstration that also introduced hypertext links, video calls and shared document editing.",
+    "takeaway": "The lab called it a mouse because the cable looked like a tail. Engelbart never earned royalties from it.",
+    "source": "SRI International; Doug Engelbart Institute",
+    "visual": "a small hand-carved wooden box with visible wood grain, one red button on top and two metal wheels peeking underneath, its cord curling like a tail across a 1960s desk, lit by the glow of a round green screen"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "What was the shell of the first computer mouse made of?",
+    "options": [
+      "Wood",
+      "Aluminium",
+      "Bakelite plastic"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card alone because the title, body and takeaway are already concrete, accurate and distinct. A quick search confirmed the 1964 wooden prototype and the lack of royalties. I only made the visual show the wood grain and wheels so the picture shows the surprise.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 339,
+    "cacheWrite": 3630,
+    "cacheRead": 24746,
+    "output": 1859,
+    "searches": 2,
+    "usd": 0.0866
+  }
+}

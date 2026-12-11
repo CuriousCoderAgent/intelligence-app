@@ -1,0 +1,72 @@
+{
+  "id": "space-enceladus-icy-plumes",
+  "topic": "space",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "Saturn's moon Enceladus sprays ice into space",
+    "body": "NASA's Cassini spacecraft photographed plumes of icy material rising from the south polar region of Enceladus in 2005. The jets emerge near long fractures in the moon's crust known as tiger stripes.",
+    "takeaway": "A passing spacecraft can sample what a moon ejects without landing on it.",
+    "source": "NASA Cassini, Spray Above Enceladus III (2006)",
+    "visual": "thin jets of ice rising above the curved edge of Saturn's moon Enceladus"
+  },
+  "after": {
+    "title": "Saturn's moon Enceladus sprays its hidden ocean into space",
+    "body": "In 2005 NASA's Cassini probe spotted jets of ice rising from long cracks, nicknamed tiger stripes, near the south pole of Enceladus. The water comes from an ocean under its ice shell, and about 200 kilograms of vapour escape every second. Grains that escape the moon's gravity feed Saturn's faint outer E ring.",
+    "takeaway": "Cassini flew through the spray and found salt in its ice grains, sampling an ocean it could never reach.",
+    "source": "NASA Science, Cassini mission pages; ESA Cassini-Huygens news releases",
+    "visual": "a small white icy moon at the centre with bright fountains of ice spraying from cracks at its base, backlit by a distant Sun, the spray curving away into a faint ring"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Where does the water in the jets of Saturn's moon Enceladus come from?",
+    "options": [
+      "An ocean under its ice shell",
+      "Comets crashing into its surface",
+      "Ice raining down from Saturn's rings"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only described the plumes. It now says they come from an ocean beneath the ice, gives the escape rate of about 200 kilograms per second and says the grains feed Saturn's E ring, all checked against NASA and ESA. The title now leads with the ocean, and the takeaway names the salt Cassini actually found by flying through the spray.",
+  "evidence": [
+    {
+      "claim": "The water in the jets comes from an ocean under the moon's ice shell.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/cassini/nasa-cassini-data-reveals-building-block-for-life-in-enceladus-ocean/",
+      "quote": "water from that ocean erupts through cracks in Enceladus' icy crust as geysers at its south pole"
+    },
+    {
+      "claim": "About 200 kilograms of vapour escape every second.",
+      "source": "ESA",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Cassini_samples_the_icy_spray_of_Enceladus_water_plumes",
+      "quote": "Roughly 200 kg of water vapour is lost every second in the plumes"
+    },
+    {
+      "claim": "Grains that escape the moon's gravity feed Saturn's faint outer E ring.",
+      "source": "ESA",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Cassini_finding_hints_at_ocean_within_Saturn_s_moon_Enceladus",
+      "quote": "some of which escape the moon's gravity, replenishing Saturn's outermost ring, the E-ring"
+    },
+    {
+      "claim": "Cassini flew through the spray.",
+      "source": "ESA",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Cassini_samples_the_icy_spray_of_Enceladus_water_plumes",
+      "quote": "The Cassini spacecraft discovered the plumes in 2005 and more recently has been able to fly directly through them."
+    },
+    {
+      "claim": "Cassini found salt in the ice grains.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/missions/cassini/the-moon-with-the-plume/",
+      "quote": "found salt in the ice grains whirling about in Saturn's E ring"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 331,
+    "cacheWrite": 14062,
+    "cacheRead": 61215,
+    "output": 4220,
+    "searches": 1,
+    "usd": 0.1905
+  }
+}

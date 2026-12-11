@@ -1,0 +1,72 @@
+{
+  "id": "space-ingenuity-mars-flights",
+  "topic": "space",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "A helicopter made 72 flights on Mars",
+    "body": "On 19 April 2021, NASA's Ingenuity became the first aircraft to make a powered, controlled flight on another world. It went on to fly 72 times before its mission ended.",
+    "takeaway": "An aerial scout can examine terrain beyond the view from a rover's cameras close to the ground.",
+    "source": "NASA Science, Ingenuity Mars Helicopter",
+    "visual": "a small helicopter airborne above a rocky Martian plain"
+  },
+  "after": {
+    "title": "A Mars helicopter built for five flights made 72",
+    "body": "On 19 April 2021, NASA's Ingenuity became the first aircraft to make a powered, controlled flight on another world. It was designed for up to five test flights over 30 days. It flew 72 times in almost three years, until rotor-blade damage on its last flight ended the mission in January 2024.",
+    "takeaway": "Once it had passed its five test flights, Ingenuity was given a new job: flying ahead as an aerial scout for the Perseverance rover.",
+    "source": "NASA, Ingenuity mission-end announcement, January 2024; NASA Science",
+    "visual": "a small four-legged helicopter with twin stacked rotors hovering over a rust-red rocky plain, a long trail of many tiny landing marks stretching behind it to the horizon, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many flights was NASA's Ingenuity helicopter originally designed to make on Mars?",
+    "options": [
+      "Up to five",
+      "Up to 72",
+      "Up to 500"
+    ],
+    "answer": 0
+  },
+  "changes": "The card left out its biggest surprise: Ingenuity was planned for at most five flights and made 72. I added that to the body and the title, using NASA's pages, plus how the mission ended. The takeaway now describes its second job as a scout for the rover instead of a general point about scouting.",
+  "evidence": [
+    {
+      "claim": "It was designed for up to five test flights over 30 days.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/",
+      "quote": "Designed to be a technology demonstration that would make no more than five test flights in 30 days"
+    },
+    {
+      "claim": "It flew 72 times in almost three years.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends",
+      "quote": "operated from the Martian surface for almost three years, performed 72 flights"
+    },
+    {
+      "claim": "Rotor-blade damage on its last flight ended the mission in January 2024.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/resource/mars-report-the-most-extreme-flights-of-nasas-ingenuity-mars-helicopter/?site=msl",
+      "quote": "completed 72 before sustaining rotor-blade damage that rendered it unable to fly. NASA announced the end of the helicopter's mission on Jan. 25, 2024."
+    },
+    {
+      "claim": "The damage happened on its last flight.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/solar-system/nasas-ingenuity-mars-helicopter-team-says-goodbye-for-now/",
+      "quote": "Ingenuity's mission ended after the helicopter experienced a hard landing on its last flight"
+    },
+    {
+      "claim": "After passing its five test flights, Ingenuity became an aerial scout for the Perseverance rover.",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2024/01/25/world/nasa-mars-ingenuity-helicopter-mission-ends-scn/index.html",
+      "quote": "After acing its five expected flights, Ingenuity graduated from its role as an experiment to serving as an aerial scout for the Perseverance rover."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 309,
+    "cacheWrite": 9845,
+    "cacheRead": 68740,
+    "output": 3544,
+    "searches": 3,
+    "usd": 0.1788
+  }
+}

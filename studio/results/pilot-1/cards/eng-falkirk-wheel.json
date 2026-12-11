@@ -1,0 +1,38 @@
+{
+  "id": "eng-falkirk-wheel",
+  "topic": "eng",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A boat lift in Scotland turns on the power of eight kettles",
+    "body": "The Falkirk Wheel lifts boats 24 metres between two canals. Its two tanks together carry about 500 tonnes of water and boats. Because a floating boat pushes out its own weight of water, the two sides always balance, so a half turn needs only 1.5 kilowatt-hours.",
+    "takeaway": "It replaced a staircase of 11 locks that took most of a day to climb.",
+    "source": "Scottish Canals",
+    "visual": "a huge rotating steel wheel with two curved arms carrying canal boats in water-filled tubs between an upper and lower canal"
+  },
+  "after": {
+    "title": "A boat lift in Scotland turns on the power of eight kettles",
+    "body": "The Falkirk Wheel lifts boats 24 metres between two canals. Its two tanks together carry about 500 tonnes of water and boats. Because a floating boat pushes out its own weight of water, the two sides always balance, so a half turn needs only 1.5 kilowatt-hours.",
+    "takeaway": "It replaced a staircase of 11 locks that took most of a day to climb.",
+    "source": "Scottish Canals",
+    "visual": "the Falkirk Wheel mid-turn, a narrowboat level in each water-filled gondola, one high and one low, with a row of eight small steaming kettles on the canal bank below, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "changes": "Kept as is because the facts check out (24 metres, 500 tonnes, 1.5 kWh per half turn, 11 locks taking nearly a day) and the title and takeaway already work; I only rewrote the visual brief to show the eight-kettle surprise. The wheel climbs 24 of the 35 metres and two new locks do the rest, so 'replaced 11 locks' is how most sources put it, but you could tighten it later.",
+  "evidence": [],
+  "drawing": {
+    "characters": 6692,
+    "shapes": 60,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 16525,
+    "cacheWrite": 13147,
+    "cacheRead": 45718,
+    "output": 25353,
+    "searches": 4,
+    "usd": 0.6972
+  }
+}

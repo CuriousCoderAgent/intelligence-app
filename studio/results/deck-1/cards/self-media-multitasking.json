@@ -1,0 +1,48 @@
+{
+  "id": "self-media-multitasking",
+  "topic": "self",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Heavy multitaskers are worse at multitasking",
+    "body": "Stanford researchers compared students who habitually used several media at once with students who rarely did. The heavy multitaskers were worse at ignoring irrelevant information and, surprisingly, slower at switching between tasks.",
+    "takeaway": "Juggling streams of information does not train focus. It may train distraction.",
+    "source": "Ophir, Nass & Wagner, Proceedings of the National Academy of Sciences (2009)",
+    "visual": "a person surrounded by many floating glowing screens, their attention visibly splitting into thin threads toward each one"
+  },
+  "after": {
+    "title": "A famous study found heavy multitaskers are worse at multitasking",
+    "body": "In 2009 Stanford researchers found that students who habitually used several media at once were worse at ignoring irrelevant information and slower at switching tasks. Replications since then have been mixed, and a 2017 meta-analysis questioned whether the link with distractibility exists at all.",
+    "takeaway": "Even where the link appears, comparing groups cannot show which comes first: easily distracted people may simply be drawn to multitasking.",
+    "source": "Ophir, Nass & Wagner, PNAS (2009); Wiradhany & Nieuwenstein, Attention, Perception & Psychophysics (2017)",
+    "visual": "a person surrounded by floating glowing screens, attention splitting into thin threads toward each, seen through a large magnifying glass in the foreground, light coming from the screens"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did a 2017 meta-analysis conclude about the famous 2009 Stanford multitasking finding?",
+    "options": [
+      "It questioned whether the link with distractibility exists",
+      "It confirmed the effect was larger than first thought",
+      "It showed multitasking trains better focus"
+    ],
+    "answer": 0
+  },
+  "changes": "The original card presented a contested 2009 result as settled. I added that later replications were mixed and a 2017 meta-analysis doubted the effect, framed the title as a study finding, and replaced the causal takeaway with the point that a group comparison cannot show which comes first.",
+  "evidence": [
+    {
+      "claim": "Replications since the 2009 study have been mixed, and a 2017 meta-analysis questioned whether the link with distractibility exists at all.",
+      "source": "Wiradhany and Nieuwenstein, Cognitive control in media multitaskers: Two replication studies and a meta-Analysis, Attention, Perception & Psychophysics 79(8), 2017",
+      "url": "https://www.semanticscholar.org/paper/Cognitive-control-in-media-multitaskers:-Two-and-a-Wiradhany-Nieuwenstein/2516120722a601ced4c744e4764101403c5eca25",
+      "quote": "these findings lead us to question the existence of an association between media multitasking and distractibility"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 338,
+    "cacheWrite": 6637,
+    "cacheRead": 56210,
+    "output": 3391,
+    "searches": 1,
+    "usd": 0.1348
+  }
+}

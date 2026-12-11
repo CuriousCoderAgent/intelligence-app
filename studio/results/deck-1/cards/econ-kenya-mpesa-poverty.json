@@ -1,0 +1,41 @@
+{
+  "id": "econ-kenya-mpesa-poverty",
+  "topic": "econ",
+  "pack": "2026-11-discoveries.json",
+  "before": {
+    "title": "A study linked mobile money to lower poverty in Kenya",
+    "body": "In 2016 economists Tavneet Suri and William Jack estimated that access to Kenya's M-PESA mobile money service lifted about 194,000 households out of poverty. That was roughly 2% of Kenyan households.",
+    "takeaway": "A phone can make it easier to receive help from relatives when a local setback cuts income.",
+    "source": "Suri and Jack, Science (2016)",
+    "visual": "a hand holding a basic mobile phone with a blank screen at a small Kenyan shop counter"
+  },
+  "after": {
+    "title": "M-PESA lifted about 194,000 Kenyan households out of poverty, a study estimated",
+    "body": "In 2016 economists Tavneet Suri and William Jack estimated that access to Kenya's M-PESA mobile money service lifted about 194,000 households out of poverty. That was roughly 2% of Kenyan households.",
+    "takeaway": "A phone can make it easier to receive help from relatives when a local setback cuts income.",
+    "source": "Suri and Jack, Science (2016)",
+    "visual": "a basic mobile phone lying on the wooden counter of a small Kenyan roadside shop, a trickle of coins spilling from its blank screen into a waiting open hand, warm afternoon sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how many Kenyan households did one study estimate M-PESA lifted out of poverty?",
+    "options": [
+      "About 194,000",
+      "About 19,000",
+      "About 1.9 million"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title so it states the study's headline number, and kept 'a study estimated' so it doesn't overclaim. I also changed the visual to show money arriving by phone; the body, source and takeaway are unchanged. You could deepen the card later with the verified finding that gains were largest for households headed by women. Before publishing, check whether there is a published critique of this study; I believe there is one but couldn't confirm it.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 3020,
+    "cacheRead": 34836,
+    "output": 3709,
+    "searches": 2,
+    "usd": 0.1245
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "gk-georgian-buried-qvevri",
+  "topic": "gk",
+  "pack": "2026-11-expansion-03.json",
+  "before": {
+    "title": "Georgian winemakers ferment grapes in buried clay vessels",
+    "body": "The qvevri is a large egg-shaped clay vessel used in Georgian winemaking. Makers place the grape juice and solids inside, seal the opening and leave the buried vessel to hold the wine as it ferments and matures.",
+    "takeaway": "In this method, one vessel takes the place of separate containers for several stages.",
+    "source": "UNESCO Intangible Cultural Heritage, Qvevri Wine-making Method (2013)",
+    "visual": "the open mouth of a large clay vessel sunk flush into a cellar floor"
+  },
+  "after": {
+    "title": "Georgian wine ferments in buried clay jars that the earth keeps at 13 to 15 C",
+    "body": "A qvevri is a large egg-shaped clay jar, often lined with beeswax, buried almost to its neck in a cellar floor. The earth around it holds the fermenting wine at a steady 13 to 15 degrees Celsius. White grapes left on their skins inside for months give a deep amber wine.",
+    "takeaway": "Pottery from a Georgian village holds chemical traces of grape wine from about 6000 BC, the earliest yet found.",
+    "source": "UNESCO (2013); Georgian National Wine Agency; McGovern et al., PNAS (2017)",
+    "visual": "Cutaway of a cellar floor: an egg-shaped clay jar buried to its neck in cool brown earth, amber wine and grape skins inside, warm lamplight falling on its open mouth from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What keeps wine in a buried Georgian qvevri at a steady temperature?",
+    "options": [
+      "The surrounding earth",
+      "Ice packed around the jar",
+      "A water-cooled copper coil"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body only defined the qvevri. I rebuilt it around why the jar is buried: the earth keeps fermentation at 13 to 15 degrees. I added the amber colour from skin contact and a takeaway on the oldest chemical evidence of wine, which comes from Georgia. I did not say that qvevri themselves are 8,000 years old, because the evidence does not show that.",
+  "evidence": [
+    {
+      "claim": "The earth around a buried qvevri holds the fermenting wine at a steady 13 to 15 degrees Celsius",
+      "source": "National Wine Agency of Georgia",
+      "url": "https://wine.gov.ge/En/KvevriWine",
+      "quote": "The temperature in Qvevri buried in the ground does not change and it constantly maintains the 13 ° -15 ° required for wine fer"
+    },
+    {
+      "claim": "Large egg-shaped clay jar, often lined with beeswax, buried almost to its neck",
+      "source": "WSET",
+      "url": "https://www.wsetglobal.com/knowledge-centre/blog/2026/qvevri-the-ancient-vessel-at-the-heart-of-georgian-winemaking",
+      "quote": "often coated internally with beeswax and buried almost entirely underground"
+    },
+    {
+      "claim": "White grapes left on their skins for months give a deep amber wine",
+      "source": "Wikipedia, Orange wine; WSET",
+      "url": "https://en.wikipedia.org/wiki/Orange_wine",
+      "quote": "Wine made with Kakhetian method is usually deep amber color."
+    },
+    {
+      "claim": "Wine stays on its skins for months",
+      "source": "WSET",
+      "url": "https://www.wsetglobal.com/knowledge-centre/blog/2026/qvevri-the-ancient-vessel-at-the-heart-of-georgian-winemaking",
+      "quote": "usually remains in contact with these solids for several additional months"
+    },
+    {
+      "claim": "Pottery from a Georgian village holds chemical traces of grape wine from about 6000 BC",
+      "source": "McGovern et al., PNAS (2017)",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1714728114",
+      "quote": "earliest biomolecular archaeological evidence for grape wine and viniculture from the Near East, at ca. 6,000–5,800 BC"
+    },
+    {
+      "claim": "The earliest yet found",
+      "source": "University of Toronto via EurekAlert (2017)",
+      "url": "https://www.eurekalert.org/news-releases/725426",
+      "quote": "evidence of the earliest winemaking, made from the Eurasian grape (Vitis vinifera), anywhere in the world"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 344,
+    "cacheWrite": 8428,
+    "cacheRead": 40287,
+    "output": 3969,
+    "searches": 3,
+    "usd": 0.169
+  }
+}

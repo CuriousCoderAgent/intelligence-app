@@ -1,0 +1,38 @@
+{
+  "id": "gk-saffron",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "A kilogram of saffron takes about 150,000 flowers",
+    "body": "Saffron is the dried stigma of a purple crocus. Each flower has only three, and they must be picked by hand in the few autumn weeks when the plant blooms. That labour makes it the most expensive spice in the world by weight.",
+    "takeaway": "Iran grows most of the world's crop. In India it is grown around Pampore in Kashmir.",
+    "source": "Food and Agriculture Organization of the United Nations",
+    "visual": "hands gently pulling three red threads from a purple crocus flower, a field of the flowers stretching behind"
+  },
+  "after": {
+    "title": "A kilogram of saffron takes about 150,000 flowers",
+    "body": "Saffron is the dried stigma of a purple crocus. Each flower has only three, and they must be picked by hand in the few autumn weeks when the plant blooms. That labour makes it the most expensive spice in the world by weight.",
+    "takeaway": "That is about 450,000 threads picked by hand per kilogram. Iran grows most of it; India’s crop comes from around Pampore in Kashmir.",
+    "source": "Food and Agriculture Organization of the United Nations",
+    "visual": "a small pinch of red saffron threads resting on an open palm at the centre, a large heap of picked purple crocus flowers piled all around it, soft low autumn morning light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "changes": "Title, body and source kept; I checked that about 150,000 flowers per kilogram matches the commonly cited range. I replaced the takeaway's two unconnected place facts with the thread count worked out from the card's own figures, kept the Iran fact, and made the visual show the contrast between a heap of flowers and a pinch of spice.",
+  "evidence": [],
+  "drawing": {
+    "characters": 7731,
+    "shapes": 81,
+    "removed": [],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 9049,
+    "cacheWrite": 10257,
+    "cacheRead": 59339,
+    "output": 17350,
+    "searches": 4,
+    "usd": 0.4982
+  }
+}

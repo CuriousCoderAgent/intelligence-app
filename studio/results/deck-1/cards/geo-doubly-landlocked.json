@@ -1,0 +1,66 @@
+{
+  "id": "geo-doubly-landlocked",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Two countries are landlocked by landlocked countries",
+    "body": "From Liechtenstein or Uzbekistan you must cross at least two national borders to reach a sea coast. Every neighbour of each is itself landlocked. They are the only two doubly landlocked countries in the world.",
+    "takeaway": "Distance from the sea raises the cost of trade, which is one reason landlocked countries tend to be poorer.",
+    "source": "CIA World Factbook",
+    "visual": "a small walled mountain town ringed by layer upon layer of further mountain ranges, with a thin line of sea on the far horizon"
+  },
+  "after": {
+    "title": "Only two countries are two borders away from the ocean",
+    "body": "From Liechtenstein or Uzbekistan you must cross at least two national borders to reach an ocean coast, because every neighbour of each is itself landlocked. Uzbekistan counts only because the Caspian, which two of its neighbours border, is treated as a lake: it has no link to the oceans.",
+    "takeaway": "Landlocked countries tend to be poorer, yet Liechtenstein has topped world rankings of economic output per person for decades.",
+    "source": "CIA World Factbook; Wikipedia on Uzbekistan's geography; Visual Capitalist, 2026",
+    "visual": "a tiny castle on a hill in the centre, ringed by two concentric bands of mountain ranges, a faint strip of ocean beyond the outer ring, light from a low sun behind"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which two countries must you cross at least two borders from to reach an ocean coast?",
+    "options": [
+      "Liechtenstein and Uzbekistan",
+      "Switzerland and Mongolia",
+      "Austria and Nepal"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the qualifier the fact needs: Kazakhstan and Turkmenistan border the Caspian, so Uzbekistan only counts as doubly landlocked if the Caspian is treated as a lake. I also replaced the generic takeaway with a verified twist (Liechtenstein's wealth) and made the title concrete.",
+  "evidence": [
+    {
+      "claim": "Two of Uzbekistan's neighbours border the Caspian",
+      "source": "Daily Passport",
+      "url": "https://dailypassport.com/only-two-doubly-landlocked-countries/",
+      "quote": "Two of the nations that landlock Uzbekistan — Kazakhstan and Turkmenistan — border the Caspian Sea."
+    },
+    {
+      "claim": "Uzbekistan counts as doubly landlocked only if the Caspian is treated as a lake",
+      "source": "Wikipedia, Landlocked country",
+      "url": "https://en.wikipedia.org/wiki/Landlocked",
+      "quote": "Uzbekistan's doubly landlocked status depends on whether the Caspian Sea is considered a lake or a sea."
+    },
+    {
+      "claim": "The Caspian has no link to the oceans",
+      "source": "Wikipedia, Geography of Uzbekistan",
+      "url": "https://en.m.wikipedia.org/wiki/Geography_of_Uzbekistan",
+      "quote": "As the Caspian Sea is an inland sea with no direct link to the oceans"
+    },
+    {
+      "claim": "Liechtenstein has topped world rankings of economic output per person for decades",
+      "source": "Visual Capitalist, 2026",
+      "url": "https://www.visualcapitalist.com/ranked-the-worlds-richest-countries-2006-2026/",
+      "quote": "Liechtenstein has had the world's highest economic output per capita for decades"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 6693,
+    "cacheRead": 37898,
+    "output": 3802,
+    "searches": 3,
+    "usd": 0.156
+  }
+}

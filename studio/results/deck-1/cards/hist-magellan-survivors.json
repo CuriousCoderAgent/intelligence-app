@@ -1,0 +1,41 @@
+{
+  "id": "hist-magellan-survivors",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Of the 270 men who set out to sail round the world, 18 came home",
+    "body": "Ferdinand Magellan left Spain in 1519 with five ships. He was killed in the Philippines in April 1521. Storms, mutiny, scurvy and starvation took most of the rest. One ship, the Victoria, reached Spain in September 1522 under Juan Sebastián Elcano.",
+    "takeaway": "Magellan never completed the first circumnavigation of the globe. His crew did.",
+    "source": "Antonio Pigafetta, journal of the voyage (1525); Encyclopaedia Britannica",
+    "visual": "a single battered sixteenth-century sailing ship with torn sails limping into a harbour at dawn"
+  },
+  "after": {
+    "title": "Of about 270 men with Magellan, 18 came home on the one ship that made it",
+    "body": "Ferdinand Magellan left Spain in 1519 with five ships. He was killed in the Philippines in April 1521. Storms, mutiny, scurvy and starvation took most of the rest. One ship, the Victoria, reached Spain in September 1522 under Juan Sebastián Elcano.",
+    "takeaway": "Magellan never completed the first circumnavigation of the globe. His crew did.",
+    "source": "Antonio Pigafetta, journal of the voyage (1525); Encyclopaedia Britannica",
+    "visual": "a single battered sixteenth-century ship with torn sails entering a harbour at dawn, a handful of gaunt sailors at its rail, four faint ghostly ship outlines fading into the mist behind it, low sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "How many of Magellan's men came home aboard the Victoria, the one ship that sailed all the way round?",
+    "options": [
+      "18",
+      "about 150",
+      "all 270"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title said only 18 of 270 'came home', but the San Antonio deserted and got about 55 men back to Spain in 1521. The new title says the 18 came home on the Victoria, the one ship that sailed all the way round. Body, takeaway and source are unchanged, and the visual now shows how few men survived.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 368,
+    "cacheWrite": 2240,
+    "cacheRead": 24871,
+    "output": 2281,
+    "searches": 2,
+    "usd": 0.0882
+  }
+}

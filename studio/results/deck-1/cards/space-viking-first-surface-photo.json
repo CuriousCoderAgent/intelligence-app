@@ -1,0 +1,48 @@
+{
+  "id": "space-viking-first-surface-photo",
+  "topic": "space",
+  "pack": "2026-11-expansion-05.json",
+  "before": {
+    "title": "Viking 1 photographed its own footpad on Mars",
+    "body": "On 20 July 1976, NASA's Viking 1 took the first photograph from the surface of Mars minutes after landing. The monochrome image included stones, soil and part of a lander footpad.",
+    "takeaway": "The first view gave engineers a close look at the ground where their machine had come to rest.",
+    "source": "NASA Science, First Photograph Taken on Mars Surface",
+    "visual": "a lander's low metal foot against a field of small Martian rocks"
+  },
+  "after": {
+    "title": "The first photo taken on Mars shows the lander's own foot",
+    "body": "On 20 July 1976, NASA's Viking 1 took the first photograph from the surface of Mars minutes after landing. The monochrome image included stones, soil and part of a lander footpad.",
+    "takeaway": "Looking at the foot showed the ground was solid and safe, with dust kicked up by the landing settled on the pad.",
+    "source": "NASA Science, First Photograph Taken on Mars Surface",
+    "visual": "a broad round metal lander footpad dusted with fine sand, resting on pale rocky ground strewn with small stones, low sun from the left casting a long soft shadow beside it"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did the first photograph taken on the surface of Mars partly show?",
+    "options": [
+      "Part of the lander's own footpad",
+      "One of Mars's moons above the horizon",
+      "A dust storm crossing a crater"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now says the surprising part already in the body: the first picture from Mars was of the lander's own foot. The takeaway no longer restates the body. It now gives NASA's reason the shot mattered, that it showed the ground was solid and safe. Body and source are unchanged. I added evidence for the one new fact even though the label is 'sharpened'.",
+  "evidence": [
+    {
+      "claim": "The footpad photograph showed the landing site was solid and safe, with dust kicked up by the landing settled on the footpad.",
+      "source": "NASA Science, Viking: 50 Years on Mars",
+      "url": "https://science.nasa.gov/mission/viking/viking-50-years-on-mars/",
+      "quote": "The surface was solid, safe, slightly rocky, with some dust and pebbles kicked up by the landing even settling on the spacecraft's footpad."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 305,
+    "cacheWrite": 3988,
+    "cacheRead": 24826,
+    "output": 2498,
+    "searches": 2,
+    "usd": 0.1011
+  }
+}

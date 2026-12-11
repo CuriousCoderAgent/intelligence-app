@@ -1,0 +1,41 @@
+{
+  "id": "tech-wifi-name",
+  "topic": "tech",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Wi-Fi does not stand for anything",
+    "body": "The technology's formal name was IEEE 802.11b Direct Sequence. In 1999 the industry group hired the brand agency Interbrand, which proposed Wi-Fi as a catchy echo of hi-fi. The phrase wireless fidelity was added to adverts afterwards and has no technical meaning.",
+    "takeaway": "A good name can matter as much as the engineering in getting a technology adopted.",
+    "source": "Wi-Fi Alliance; founding member Phil Belanger (2005)",
+    "visual": "concentric arcs of soft light radiating from a small box on a shelf through the rooms of a house at night"
+  },
+  "after": {
+    "title": "Wi-Fi does not stand for anything",
+    "body": "The technology's formal name was IEEE 802.11b Direct Sequence. In 1999 the industry group hired the brand agency Interbrand, which proposed Wi-Fi as a catchy echo of hi-fi. The phrase wireless fidelity was added to adverts afterwards and has no technical meaning.",
+    "takeaway": "Wireless fidelity is a backronym: a meaning made up to fit a name that already existed, then spread by advertising.",
+    "source": "Wi-Fi Alliance; founding member Phil Belanger (2005)",
+    "visual": "a vintage hi-fi record player in the centre of a dark living room, with curved Wi-Fi arcs rising from its speaker in place of sound, lit warmly by a lamp on the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Who came up with the name Wi-Fi?",
+    "options": [
+      "A brand agency",
+      "An engineering standards committee",
+      "A university radio laboratory"
+    ],
+    "answer": 0
+  },
+  "changes": "Title, body and source are unchanged because they were already strong. I rewrote the takeaway, which was too general, so it names the twist the body describes (wireless fidelity is a backronym). The new visual shows the hi-fi link rather than only Wi-Fi in a house.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 353,
+    "cacheWrite": 2917,
+    "cacheRead": 24927,
+    "output": 2335,
+    "searches": 2,
+    "usd": 0.0927
+  }
+}

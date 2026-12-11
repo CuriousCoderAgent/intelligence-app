@@ -1,19 +1,19 @@
 [
   {
     "id": "self-spaced-deadlines",
-    "title": "Deadlines you set yourself help, but evenly spaced ones help more",
-    "body": "MIT students had to hand in three papers. Those given evenly spaced deadlines scored best. Those allowed to choose their own did better than those with a single final deadline, but most spaced them too late to get the full benefit.",
-    "takeaway": "Break big work into dated chunks, and ask someone else to hold you to the dates.",
-    "source": "Ariely & Wertenbroch, Psychological Science (2002)",
-    "visual": "a long road at dusk with three evenly spaced glowing milestones leading toward a distant finish gate"
+    "title": "Weekly deadlines beat self-set ones in a 2002 study, but a retest found no gain",
+    "body": "In a 2002 study, 60 students were paid to proofread three passages in three weeks, earning a dime per error found and losing a dollar per day late. Those given one deadline a week found the most errors, those who set their own came next, and those with one final deadline found the fewest.",
+    "takeaway": "A later replication of the proofreading study found no evidence that evenly spaced deadlines improved performance.",
+    "source": "Ariely and Wertenbroch, Psychological Science (2002); later replication paper on SSRN",
+    "visual": "three identical stacks of paper spaced along a long wooden desk, a magnifying glass on each, with a faded shadow copy of the same desk behind them, warm lamplight from the left"
   },
   {
     "id": "self-walking-creativity",
-    "title": "Walking raises creative output by about 60%",
+    "title": "Stanford volunteers had about 60 per cent more ideas while walking",
     "body": "In Stanford experiments, people thought of more original uses for everyday objects while walking than while sitting, about 60% more on average. It worked on a treadmill facing a blank wall too, and the boost lingered for a while after they sat down.",
-    "takeaway": "Take a problem that needs ideas for a walk. For problems with one right answer, sitting was just as good.",
+    "takeaway": "The lift was for generating ideas. On puzzles with one right answer, walking did no better than sitting.",
     "source": "Oppezzo & Schwartz, Journal of Experimental Psychology: LMC (2014)",
-    "visual": "a person walking along a tree-lined path with a trail of small glowing shapes rising from their footsteps"
+    "visual": "a person walking on a treadmill facing a plain blank wall, a burst of small bright everyday objects such as a brick, a paperclip and a cup floating up around their head, soft light falling from above"
   },
   {
     "id": "self-ten-thousand-hours",
@@ -25,11 +25,11 @@
   },
   {
     "id": "self-interleaved-practice",
-    "title": "Mixing up practice feels worse and works better",
-    "body": "Students learned to calculate the volumes of four shapes. One group practised one shape at a time. The other had the problems shuffled. On a test a week later the shuffled group scored 63% and the one-at-a-time group scored 20%.",
-    "takeaway": "Shuffle problem types when you practise. Choosing the right method is part of the skill.",
+    "title": "Shuffled practice scored lower on the day and three times higher a week later",
+    "body": "College students learned to find the volumes of four unfamiliar shapes. One group practised one shape at a time; the other had the problems shuffled. In practice the one-at-a-time group got 89% right, the shufflers 60%. On a test a week later it flipped: 63% for the shufflers, 20% for the others.",
+    "takeaway": "Shuffling forces you to work out which formula each problem needs, the step that one-shape-at-a-time practice lets you skip.",
     "source": "Rohrer & Taylor, Instructional Science (2007)",
-    "visual": "four different geometric solids tumbling together in mid-air above a desk, lit from one side"
+    "visual": "four different geometric solids, a wedge, a cone, a half cone and a squashed sphere, tumbling together in mid-air above a student's desk, lit by a desk lamp from the left"
   },
   {
     "id": "self-ego-depletion",
@@ -43,17 +43,17 @@
     "id": "self-marshmallow-test",
     "title": "The marshmallow test predicts less than you were told",
     "body": "In the original studies, children who waited for a second marshmallow did better as teenagers. A 2018 repeat with over 900 children from more varied homes found the link was about half as strong, and most of it vanished once family background was taken into account.",
-    "takeaway": "A child's patience reflects their circumstances as much as their character. Be slow to read destiny into one test.",
+    "takeaway": "Much of the link once credited to a four-year-old's willpower turned out to track the home the child grew up in.",
     "source": "Watts, Duncan & Quan, Psychological Science (2018)",
-    "visual": "a single marshmallow on a plate in front of a small child's folded hands at a plain table, warm light from a window"
+    "visual": "a small child at a plain table eyeing one marshmallow on a plate, a large window behind them framing their family's modest house, soft morning light falling across child and home alike"
   },
   {
     "id": "self-fresh-start-effect",
-    "title": "New weeks, months and birthdays make people start things",
+    "title": "People start new goals on Mondays and birthdays, not just in January",
     "body": "Researchers tracked gym visits, internet searches for the word diet and pledges on a goal-setting website. All of them jumped at the start of a week, a month, a year or a term, and just after birthdays. They named it the fresh start effect.",
-    "takeaway": "Use the next landmark date to begin, and build the habit before the clean-slate feeling fades.",
+    "takeaway": "A fresh start comes round dozens of times a year, not once: every new week and month worked like a small New Year.",
     "source": "Dai, Milkman & Riis, Management Science (2014)",
-    "visual": "a blank page of a diary lit by sunrise through a window, a pair of running shoes waiting on the floor beside it"
+    "visual": "a single blank calendar page tearing away from its pad and curling in the air, a pair of running shoes waiting by a door below, early morning sun streaming in from the left"
   },
   {
     "id": "self-peak-end-rule",
@@ -65,18 +65,18 @@
   },
   {
     "id": "self-curse-of-knowledge",
-    "title": "Once you know something, you cannot imagine not knowing it",
+    "title": "Tappers expected listeners to name half their songs. They named 3 in 120",
     "body": "In a 1990 experiment, people tapped out well-known songs on a table while listeners tried to name them. The tappers predicted that listeners would get half right. Listeners named 3 songs out of 120. The tappers could hear the tune in their heads.",
     "takeaway": "When you explain something, assume your listener hears only the tapping. Give the context you think is obvious.",
     "source": "Elizabeth Newton, Stanford University doctoral dissertation (1990)",
-    "visual": "a hand tapping a rhythm on a wooden table, music visibly swirling in the tapper's head while the listener opposite sees only ripples"
+    "visual": "a hand knocking on a wooden table under a warm lamp from the left, a bright swirl of musical notes in a thought bubble above the tapper, the listener opposite seeing only plain grey ripples"
   },
   {
     "id": "self-spotlight-effect",
-    "title": "People notice you far less than you think",
+    "title": "Students in an embarrassing T-shirt thought twice as many people noticed",
     "body": "Students were asked to walk into a room of classmates wearing an embarrassing T-shirt. They guessed that about half the room had noticed it. In fact about a quarter had. Psychologists call the gap the spotlight effect.",
-    "takeaway": "Most people are busy thinking about themselves. Your mistakes are less visible than they feel.",
+    "takeaway": "The feeling of being watched was a poor guide to who was watching: it doubled the real audience.",
     "source": "Gilovich, Medvec & Savitsky, Journal of Personality and Social Psychology (2000)",
-    "visual": "a figure standing under an imagined spotlight in a busy room where everyone else is absorbed in their own small pools of light"
+    "visual": "a student in a bright yellow T-shirt standing in a doorway under a huge white spotlight beam from above, while most of the people seated at desks keep their heads down over their work"
   }
 ]

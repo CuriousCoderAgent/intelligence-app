@@ -1,0 +1,65 @@
+{
+  "id": "pol-un-veto",
+  "topic": "pol",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Five countries can each block the UN Security Council alone",
+    "body": "China, France, Russia, the United Kingdom and the United States are permanent members of the Security Council. A no vote from any one of them stops a resolution, however many others agree. The veto has been used more than 300 times since 1946, about half of them by the Soviet Union and Russia.",
+    "takeaway": "The five were the main victors of the Second World War. The list has not changed since 1945.",
+    "source": "United Nations Dag Hammarskjöld Library",
+    "visual": "a large circular council table with fifteen chairs, five of them taller and casting long shadows across it"
+  },
+  "after": {
+    "title": "Five countries can each block the UN Security Council alone",
+    "body": "China, France, Russia, the United Kingdom and the United States are permanent members of the Security Council. A no vote from any one of them stops a resolution, however many others agree. The veto has been used more than 300 times since 1946, about half of them by the Soviet Union and Russia.",
+    "takeaway": "The UN Charter still names the Republic of China and the Soviet Union, whose seats passed to Beijing in 1971 and to Russia in 1991.",
+    "source": "United Nations Dag Hammarskjöld Library",
+    "visual": "a round council table seen from above with fifteen chairs, five of them taller; fourteen hands raised and one tall chair's hand held flat, its long shadow cast across the table by a single overhead lamp"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "changes": "The title and body are already strong and their figures check out, so they are unchanged. The old takeaway's claim that the list has not changed since 1945 was misleading, because China's seat changed hands in 1971 and the Soviet seat in 1991, so I replaced it with the verified point that the Charter still names the original holders. The new takeaway adds facts, so evidence is listed even though the verdict is sharpened. Please check the current Charter text on un.org before publishing.",
+  "evidence": [
+    {
+      "claim": "The UN Charter names the Republic of China and the Soviet Union as permanent members",
+      "source": "United Nations Office of Legal Affairs, Repertory of Practice of United Nations Organs, Article 23",
+      "url": "https://legal.un.org/repertory/art23/english/rep_supp5_vol2_art23.pdf",
+      "quote": "The Republic of China, France, the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America shall be permanent members"
+    },
+    {
+      "claim": "The Charter still names the Soviet Union",
+      "source": "Taipei Times, 2026",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/10/11/2003865749",
+      "quote": "Article 23 of the Charter still lists the \"Union of Soviet Socialist Republics\" as a permanent member"
+    },
+    {
+      "claim": "China's seat passed to Beijing in 1971",
+      "source": "Security Council Report, In Hindsight: The Veto, November 2013",
+      "url": "https://www.securitycouncilreport.org/monthly-forecast/2013-11/in_hindsight_the_veto.php",
+      "quote": "the People's Republic of China (PRC) after it replaced the Republic of China (ROC) on 25 October 1971"
+    },
+    {
+      "claim": "The Soviet seat passed to Russia in 1991",
+      "source": "Taipei Times, 2026",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/10/11/2003865749",
+      "quote": "In 1991 the Soviet Union's permanent seat on the UN Security Council was passed on to"
+    }
+  ],
+  "drawing": {
+    "characters": 7259,
+    "shapes": 84,
+    "removed": [
+      "comments"
+    ],
+    "reviewed": "redrawn after review"
+  },
+  "usage": {
+    "requests": 3,
+    "input": 15994,
+    "cacheWrite": 13167,
+    "cacheRead": 64095,
+    "output": 24994,
+    "searches": 4,
+    "usd": 0.6953
+  }
+}

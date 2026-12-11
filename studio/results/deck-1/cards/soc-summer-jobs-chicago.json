@@ -1,0 +1,54 @@
+{
+  "id": "soc-summer-jobs-chicago",
+  "topic": "soc",
+  "pack": "2026-11-expansion-09.json",
+  "before": {
+    "title": "A Chicago summer jobs offer cut violent-crime arrests in a trial",
+    "body": "Sara Heller and colleagues studied summer job offers made by lottery to young people in Chicago. Their 2017 analysis of two trials found fewer violent-crime arrests after the offer, without a sustained rise in employment.",
+    "takeaway": "An employment programme can affect what happens away from the workplace even when its job effects are limited.",
+    "source": "Davis and Heller, NBER Working Paper 23443 (2017)",
+    "visual": "young people arriving for a summer work programme at a Chicago community centre"
+  },
+  "after": {
+    "title": "A summer job offer cut violent-crime arrests in Chicago by a third or more",
+    "body": "In two Chicago lottery trials, Sara Heller and colleagues found that young people offered a summer job had 42 percent and 33 percent fewer violent-crime arrests over the following year than those not offered one. The second trial took in more young people already involved in crime.",
+    "takeaway": "The offer did not improve later employment, schooling or other crime; if anything, property-crime arrests rose over the next two to three years.",
+    "source": "Davis and Heller, NBER Working Paper 23443 (2017)",
+    "visual": "A teenager in a work vest planting flowers in a raised bed on a Chicago street corner, brick flats behind, warm late-summer sun from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "In two Chicago trials, what fell among young people offered a summer job?",
+    "options": [
+      "Violent-crime arrests",
+      "Property-crime arrests",
+      "School dropout rates"
+    ],
+    "answer": 0
+  },
+  "changes": "Added the effect sizes from the cited paper (42 and 33 percent fewer violent-crime arrests in one year) to the title and body. Replaced the abstract takeaway with the paper's own twist: employment, schooling and other crime did not improve, and property crime may have risen. The source line is unchanged.",
+  "evidence": [
+    {
+      "claim": "Young people offered a summer job had 42 percent and 33 percent fewer violent-crime arrests over the following year, and the second trial included more young people already involved in crime.",
+      "source": "Davis and Heller, NBER Working Paper 23443 (2017)",
+      "url": "https://www.nber.org/system/files/working_papers/w23443/w23443.pdf",
+      "quote": "large one-year declines in violent-crime arrests, both in an initial study (42 percent decline) and in a program expansion that included more criminally-active youth (33 percent)"
+    },
+    {
+      "claim": "The offer did not improve later employment, schooling or other crime; if anything, property-crime arrests rose over the next two to three years.",
+      "source": "Davis and Heller, NBER Working Paper 23443, abstract (RePEc listing)",
+      "url": "https://ideas.repec.org/p/nbr/nberwo/23443.html",
+      "quote": "without improving employment, schooling, or other types of crime; if anything, property crime increases over 2-3 post-program years"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 335,
+    "cacheWrite": 4599,
+    "cacheRead": 35835,
+    "output": 3036,
+    "searches": 2,
+    "usd": 0.1194
+  }
+}

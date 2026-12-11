@@ -1,0 +1,72 @@
+{
+  "id": "gk-kalbelia-serpent-dance",
+  "topic": "gk",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Rajasthan's Kalbelia dance evokes the movements of snakes",
+    "body": "Kalbelia women dance in flowing black skirts and mimic a serpent's movements. Musicians may play the poongi, a wind instrument associated with the community's former work as snake handlers.",
+    "takeaway": "A performance can carry traces of an occupation even when people have found new ways to make a living.",
+    "source": "UNESCO Intangible Cultural Heritage, Kalbelia Folk Songs and Dances (2010)",
+    "visual": "a dancer in a flowing dark skirt turning beside seated musicians"
+  },
+  "after": {
+    "title": "Rajasthan's Kalbelia women dance like the snakes their people once handled",
+    "body": "Kalbelia women in flowing black skirts swirl like serpents, while men play the poongi, a wind instrument traditionally played to capture snakes. The community were professional snake handlers until India's Wildlife Protection Act of 1972 banned snake charming.",
+    "takeaway": "The tradition has no written manual: it passes down orally, and singers are known for making up lyrics on the spot during performances.",
+    "source": "UNESCO Intangible Cultural Heritage, Kalbelia Folk Songs and Dances (2010); ThePrint",
+    "visual": "a woman in a swirling black skirt bending sideways like a rising cobra, a seated man playing a gourd wind instrument before her, an empty snake basket at his feet, warm desert light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did the Kalbelia community do for a living before India banned snake charming in 1972?",
+    "options": [
+      "Snake handling",
+      "Camel herding",
+      "Salt mining"
+    ],
+    "answer": 0
+  },
+  "changes": "Rewrote the title so it states the snake-handler link, and added the 1972 ban on snake charming to the body. Replaced the abstract takeaway with UNESCO's point that the songs and dances pass down orally and are partly improvised. The popular claim that the dance replaced snake charming because of the ban was left out because it is not settled.",
+  "evidence": [
+    {
+      "claim": "The poongi is a wind instrument traditionally played to capture snakes, and men play it while the women dance",
+      "source": "UNESCO Intergovernmental Committee, 5.COM nomination description (quoted in full by Indian Tribal Heritage)",
+      "url": "https://indiantribalheritage.org/?p=21638",
+      "quote": "men accompany them on the khanjari percussion instrument and the poongi, a woodwind instrument traditionally played to capture snakes"
+    },
+    {
+      "claim": "The Kalbelia were professional snake handlers",
+      "source": "UNESCO Intangible Cultural Heritage, Decision 5.COM 6.16",
+      "url": "https://ich.unesco.org/en/decisions/5.COM/6.16",
+      "quote": "Once professional snake handlers, Kalbelia today evoke their former occupation in music and dance"
+    },
+    {
+      "claim": "India's Wildlife Protection Act of 1972 banned snake charming, ending the community's snake-handling livelihood",
+      "source": "ThePrint",
+      "url": "https://theprint.in/feature/kalbelia-women-won-awards-for-folk-dance-but-their-quilt-making-put-food-on-table/1124234/",
+      "quote": "In 1972, after the Wildlife Protection Act was enacted, the Kalbelias had to give up their primary source of livelihood as snake charmers"
+    },
+    {
+      "claim": "The tradition is passed down orally with no written manual",
+      "source": "UNESCO Intergovernmental Committee, 5th session decisions document",
+      "url": "https://ich.unesco.org/doc/src/ITH-10-5.COM-CONF.202-6-EN.pdf",
+      "quote": "the songs and dances form part of an oral tradition for which no texts or training manuals exist"
+    },
+    {
+      "claim": "Singers are known for making up lyrics on the spot during performances",
+      "source": "UNESCO Intergovernmental Committee, 5th session decisions document",
+      "url": "https://ich.unesco.org/doc/src/ITH-10-5.COM-CONF.202-6-EN.pdf",
+      "quote": "reputed to compose lyrics spontaneously and improvise songs during performances"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 10591,
+    "cacheRead": 55004,
+    "output": 3620,
+    "searches": 3,
+    "usd": 0.1787
+  }
+}

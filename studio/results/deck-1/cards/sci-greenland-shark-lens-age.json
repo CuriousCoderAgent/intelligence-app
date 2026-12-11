@@ -1,0 +1,66 @@
+{
+  "id": "sci-greenland-shark-lens-age",
+  "topic": "sci",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Eye lenses helped date Greenland sharks that lived for centuries",
+    "body": "In 2016 researchers radiocarbon-dated the centres of eye lenses from 28 female Greenland sharks. The biggest shark, about 5 metres long, was estimated to be at least 272 years old at the lower end of the study's range.",
+    "takeaway": "A tissue formed early in life can retain a chemical clue to when an animal was born.",
+    "source": "Nielsen et al., Science (2016)",
+    "visual": "a Greenland shark swimming through dark cold water under a faint light"
+  },
+  "after": {
+    "title": "A Greenland shark's eye lens put its age at 272 years or more",
+    "body": "In 2016 researchers radiocarbon-dated the centres of eye lenses from 28 female Greenland sharks. That core forms before birth and is never replaced, so it keeps carbon from the shark's birth. The biggest, about 5 metres long, was estimated at 272 years or more, the low end of the study's range.",
+    "takeaway": "The study ranked the Greenland shark the longest-lived vertebrate known, with females not maturing until about 150.",
+    "source": "Nielsen et al., Science (2016)",
+    "visual": "a huge, slow grey Greenland shark in dark Arctic water, its pale eye glowing like a lantern, faint blue light filtering down from sea ice above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Which part of the Greenland shark did researchers radiocarbon-date to estimate its age?",
+    "options": [
+      "The centre of its eye lens",
+      "Its teeth",
+      "Its backbone"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the label-style title with the 272-year finding, still marked as an estimate, and swapped the abstract takeaway for two verified facts: longest-lived vertebrate known, and females maturing at about 150. Added one body sentence explaining why the lens centre records the birth year; all new facts come from the same Science paper.",
+  "evidence": [
+    {
+      "claim": "The lens centre forms before birth and is never replaced, so it keeps carbon from the shark's birth.",
+      "source": "Nielsen et al., Science (2016), via ResearchGate",
+      "url": "https://www.researchgate.net/publication/306059132_Eye_lens_radiocarbon_reveals_centuries_of_longevity_in_the_Greenland_shark_Somniosus_microcephalus",
+      "quote": "Lens proteins are metabolically inert after embryonic formation, receiving no turnover or replacement throughout life."
+    },
+    {
+      "claim": "272 years is the low end of the study's range for the biggest shark.",
+      "source": "Nielsen et al., Science (2016), IU ScholarWorks record",
+      "url": "https://scholarworks.iu.edu/dspace/items/f993702c-60a9-4d68-b9ed-f0469ccc061b/full",
+      "quote": "the largest animal (502 cm) to be 392 ± 120 years old"
+    },
+    {
+      "claim": "The study ranked the Greenland shark the longest-lived vertebrate known.",
+      "source": "Nielsen et al., Science (2016), IU ScholarWorks record",
+      "url": "https://scholarworks.iu.edu/dspace/items/f993702c-60a9-4d68-b9ed-f0469ccc061b/full",
+      "quote": "Our results show that Greenland shark is the longest-lived vertebrates known"
+    },
+    {
+      "claim": "Females do not mature until about 150.",
+      "source": "American Association for the Advancement of Science, via ScienceDaily, 11 August 2016",
+      "url": "https://www.sciencedaily.com/releases/2016/08/160811143218.htm",
+      "quote": "they reach sexual maturity at the age of about 150"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 327,
+    "cacheWrite": 7366,
+    "cacheRead": 49726,
+    "output": 4127,
+    "searches": 2,
+    "usd": 0.1606
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "soc-pluralistic-ignorance",
+  "topic": "soc",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A whole group can follow a norm that most of them dislike",
+    "body": "Princeton students in the early 1990s were privately uneasy about heavy drinking on campus but believed that most others were comfortable with it. Because nobody voiced the doubt, each assumed they were alone. Psychologists call this pluralistic ignorance.",
+    "takeaway": "If a custom seems wrong to you, others may feel the same and be waiting for someone to say so.",
+    "source": "Prentice & Miller, Journal of Personality and Social Psychology (1993)",
+    "visual": "a crowd of people all wearing the same smiling mask, each privately holding a small worried face behind it"
+  },
+  "after": {
+    "title": "Princeton students thought they were alone in their unease about heavy drinking",
+    "body": "In a 1993 study, Princeton students on average felt less comfortable with campus drinking than they believed the typical student was. Nobody voiced the doubt, so each assumed they were alone: pluralistic ignorance. Over a semester, men's own views drifted towards the imagined norm; women's did not.",
+    "takeaway": "In a 1998 follow-up, Princeton freshmen shown this gap reported drinking less about five months later than a comparison group.",
+    "source": "Prentice & Miller, J Pers Soc Psychol (1993); Schroeder & Prentice, J Appl Soc Psychol (1998)",
+    "visual": "a row of students at a party each raising a cup with a confident smile, while their long shadows on the wall behind them hunch and hold the cups away, lit by a single lamp"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Princeton students wrongly believe about campus drinking?",
+    "options": [
+      "Other students were more comfortable with it than they were",
+      "Other students disliked it more than they did",
+      "Most students did not drink at all"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now states the specific misperception instead of a general rule. The body keeps the original finding and adds its consequence: men's private views shifted towards the imagined norm. The advice-style takeaway is replaced by the 1998 follow-up, presented as a single study because later attempts had mixed success.",
+  "evidence": [
+    {
+      "claim": "On average, students felt less comfortable with campus drinking than they believed the typical student was",
+      "source": "Wikipedia, Pluralistic ignorance",
+      "url": "https://en.m.wikipedia.org/wiki/Pluralistic_ignorance",
+      "quote": "on average, individuals' comfort with campus drinking practices was lower than what they believed to be the average"
+    },
+    {
+      "claim": "Over a semester, men's own views drifted towards the imagined norm; women's did not",
+      "source": "Wikipedia, Pluralistic ignorance",
+      "url": "https://en.m.wikipedia.org/wiki/Pluralistic_ignorance",
+      "quote": "Among men, private attitudes shifted toward the perceived norm, consistent with cognitive dissonance; women showed no comparable shift."
+    },
+    {
+      "claim": "In a 1998 follow-up, Princeton freshmen shown this gap reported drinking less about five months later than a comparison group",
+      "source": "Nautilus, summarising Schroeder and Prentice (1998)",
+      "url": "https://nautil.us/this-psychological-concept-could-be-shaping-the-presidential-election-237700/",
+      "quote": "Approximately five months later, students in the pluralistic ignorance program reported drinking less than students in the control program."
+    },
+    {
+      "claim": "The follow-up is Schroeder and Prentice, Journal of Applied Social Psychology, 1998",
+      "source": "Wiley Online Library",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1559-1816.1998.tb01365.x",
+      "quote": "Exposing Pluralistic Ignorance to Reduce Alcohol Use Among College Students. Journal of Applied Social Psychology, 28: 2150-2180."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 355,
+    "cacheWrite": 9135,
+    "cacheRead": 65915,
+    "output": 4168,
+    "searches": 2,
+    "usd": 0.1768
+  }
+}

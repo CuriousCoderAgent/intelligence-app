@@ -1,0 +1,78 @@
+{
+  "id": "tech-unix-c-rewrite",
+  "topic": "tech",
+  "pack": "2026-11-expansion-06.json",
+  "before": {
+    "title": "Rewriting Unix in C helped it travel between machines",
+    "body": "At Bell Labs, Dennis Ritchie and colleagues developed C in the early 1970s and rewrote much of Unix in the language. The operating system relied less on instructions written for a particular processor.",
+    "takeaway": "A language can make software easier to carry to new hardware without rebuilding it from the ground up.",
+    "source": "Computer History Museum, Timeline of Computer History (1972)",
+    "visual": "two differently shaped early computers linked by an unmarked reel of tape"
+  },
+  "after": {
+    "title": "C let Bell Labs move Unix to a very different computer in six months",
+    "body": "At Bell Labs in the early 1970s, Dennis Ritchie and colleagues created C and rewrote much of Unix in it. In 1977 they moved it from a DEC PDP-11 to a very different Interdata 8/32 in about six months. Most code was unchanged C; about 800 lines in the processor's own instructions were rewritten.",
+    "takeaway": "Meanwhile a team at the University of Wollongong in Australia was separately moving Unix to a similar Interdata machine.",
+    "source": "Johnson and Ritchie, Bell System Technical Journal (1978); Computer History Museum",
+    "visual": "two very differently shaped early computers side by side, one glowing stack of program pages passing unchanged between them while one small torn slip is rewritten, lit from a window above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Once Unix was written in C, about how long did Bell Labs take to move it to the very different Interdata 8/32?",
+    "options": [
+      "About six months",
+      "About six years",
+      "About six days"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only said Unix relied less on processor-specific code, so I added the 1977 test from Johnson and Ritchie's 1978 paper. Unix moved to a very different machine in about six months, and only about 800 lines of assembly code had to be rewritten. The title now states that result, and the takeaway adds the separate Wollongong port.",
+  "evidence": [
+    {
+      "claim": "Unix was moved from a DEC PDP-11 to a very different Interdata 8/32",
+      "source": "S. C. Johnson and D. M. Ritchie, Portability of C Programs and the UNIX System, Bell System Technical Journal, 1978 (Nokia Bell Labs copy)",
+      "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/portpap.pdf",
+      "quote": "from its original host machine (DEC PDP-11) to a very different machine (Interdata 8/32)"
+    },
+    {
+      "claim": "The move took about six months",
+      "source": "S. C. Johnson and D. M. Ritchie, Bell System Technical Journal, 1978",
+      "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/portpap.pdf",
+      "quote": "In about six months, we have been able to move the UNIX operating system and much of its software"
+    },
+    {
+      "claim": "About 800 lines in the processor's own instructions were rewritten",
+      "source": "S. C. Johnson and D. M. Ritchie, Bell System Technical Journal, 1978",
+      "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/portpap.pdf",
+      "quote": "These are written in assembly language, and consist of about 800 lines of code on the Interdata 8/32."
+    },
+    {
+      "claim": "Most code was unchanged C",
+      "source": "Johnson and Ritchie, Bell System Technical Journal abstract, Wiley Online Library",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/j.1538-7305.1978.tb02141.x",
+      "quote": "The source-language representation of most of the code involved is identical in all environments."
+    },
+    {
+      "claim": "The move took place in 1977",
+      "source": "Dennis Ritchie, Portability Proposal Memo, Bell Labs",
+      "url": "https://www.bell-labs.com/usr/dmr/www/firstport.html",
+      "quote": "the proposed machine (an Interdata 8/32) arrived in April 1977"
+    },
+    {
+      "claim": "A University of Wollongong team was separately moving Unix to a similar Interdata machine",
+      "source": "S. C. Johnson and D. M. Ritchie, Bell System Technical Journal, 1978",
+      "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/portpap.pdf",
+      "quote": "a UNIX portability project, for the similar Interdata 7/32, was under way at the University of Wollongong in Australia"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 7758,
+    "cacheRead": 98555,
+    "output": 5701,
+    "searches": 1,
+    "usd": 0.2035
+  }
+}

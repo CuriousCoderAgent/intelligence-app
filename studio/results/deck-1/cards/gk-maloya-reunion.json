@@ -1,0 +1,72 @@
+{
+  "id": "gk-maloya-reunion",
+  "topic": "gk",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Maloya carries oral history on Reunion Island",
+    "body": "Maloya combines song, music and dance on Reunion, an island in the Indian Ocean. It developed among enslaved people of African and Malagasy origin and was passed down through generations of performers.",
+    "takeaway": "A performance can keep part of a community's history audible even when written accounts are scarce.",
+    "source": "UNESCO Intangible Cultural Heritage, Maloya (2009)",
+    "visual": "a group of percussionists and dancers gathered on a Reunion Island terrace"
+  },
+  "after": {
+    "title": "Reunion's maloya went from confiscated instruments to UNESCO heritage",
+    "body": "Maloya, the song, music and dance created by enslaved African and Malagasy people on the sugar plantations of Reunion, an island in the Indian Ocean, was suppressed in the 1970s: players were fined and their instruments confiscated. It was officially recognised in 1981.",
+    "takeaway": "In 2009 UNESCO listed maloya as heritage of humanity, less than 30 years after its instruments were being seized.",
+    "source": "UNESCO Intangible Cultural Heritage (2009); INA; Reunion slavery memory portal",
+    "visual": "a handheld kayamb rattle raised in the centre of a night-time yard on a sugar plantation, a dancer circling it, lit from below by a single lantern on the ground"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What happened to maloya on Reunion in the 1970s?",
+    "options": [
+      "It was suppressed and its instruments confiscated",
+      "It was made the island's official anthem",
+      "It was first brought to the island"
+    ],
+    "answer": 0
+  },
+  "changes": "I replaced the label title and the abstract takeaway with the art form's real story: it was suppressed in the 1970s, officially recognised in 1981 and listed by UNESCO in 2009. The body says 'suppressed' rather than 'banned' because sources disagree on whether the ban was official.",
+  "evidence": [
+    {
+      "claim": "Maloya was created by enslaved African and Malagasy people on the sugar plantations",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/maloya-00249",
+      "quote": "maloya was created by Malagasy and African slaves on the sugar plantations"
+    },
+    {
+      "claim": "Suppressed in the 1970s: players were fined and their instruments confiscated",
+      "source": "INA (Institut national de l'audiovisuel), Danses sans visa",
+      "url": "https://fresques.ina.fr/danses-sans-visa-en/fiche-media/Dasavi00600/the-history-of-maloya.html",
+      "quote": "In the 1970s, it was actually common to see maloya instruments confiscated and their practitioners fined."
+    },
+    {
+      "claim": "Officially recognised in 1981",
+      "source": "INA (Institut national de l'audiovisuel), Danses sans visa",
+      "url": "https://fresques.ina.fr/danses-sans-visa-en/fiche-media/Dasavi00600/the-history-of-maloya.html",
+      "quote": "after being censored for many years, it was only officially recognized in 1981"
+    },
+    {
+      "claim": "Officially allowed again in 1981 under French national cultural policy",
+      "source": "Portail de l'esclavage, Reunion",
+      "url": "https://www.portail-esclavage-reunion.fr/en/documentaires/memory-of-slavery/artistic-works/maloya-and-sega-slaverys-musical-legacy/",
+      "quote": "Since 1981, thanks to Jack Lang's national cultural policy ... maloya was officially authorised once again."
+    },
+    {
+      "claim": "In 2009 UNESCO listed maloya as heritage of humanity",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/maloya-00249",
+      "quote": "Inscribed in 2009 (4.COM) on the Representative List of the Intangible Cultural Heritage of Humanity"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 318,
+    "cacheWrite": 9957,
+    "cacheRead": 50678,
+    "output": 3454,
+    "searches": 2,
+    "usd": 0.1604
+  }
+}

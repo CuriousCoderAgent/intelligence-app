@@ -1,0 +1,66 @@
+{
+  "id": "tech-game-boy-small-screen",
+  "topic": "tech",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "The original Game Boy played cartridges on a 6.6 cm screen",
+    "body": "Nintendo introduced the Game Boy in 1989. It played interchangeable game cartridges on a monochrome display about 6.6 cm across the diagonal, small enough to fit into a portable handheld machine.",
+    "takeaway": "Separating the cartridge from the handheld let one small machine become many games.",
+    "source": "Centre for Computing History, Nintendo Game Boy",
+    "visual": "an unbranded vintage handheld game device with a blank display and a cartridge beside it"
+  },
+  "after": {
+    "title": "The Game Boy's plain green screen outlasted its colour rivals",
+    "body": "Nintendo's 1989 Game Boy played cartridges on a screen about 6.6 cm across that showed just four shades of grey-green. It ran 10 to 14 hours on four AA batteries, while the colour Sega Game Gear and Atari Lynx used six and lasted only a few hours.",
+    "takeaway": "Battery life and a strong game library, not colour, made the Game Boy more successful than both rivals.",
+    "source": "Smithsonian Magazine, 2019; Centre for Computing History, Nintendo Game Boy",
+    "visual": "a chunky grey handheld game device glowing with a pale green screen in the centre, flanked by two sleeker colour handhelds with dark, dead screens, soft light from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did the original Game Boy's battery life compare with the colour Game Gear and Lynx?",
+    "options": [
+      "It ran far longer on fewer batteries",
+      "It ran for about the same time",
+      "It ran out much faster"
+    ],
+    "answer": 0
+  },
+  "changes": "The old body was only a spec sheet. I kept the 6.6 cm screen and the cartridges, and added the verified surprise: the four-shade screen gave the Game Boy several times the battery life of its colour rivals, which, along with its games, helped it win.",
+  "evidence": [
+    {
+      "claim": "The Game Boy screen showed four shades of grey-green",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/thirty-years-ago-game-boy-changed-way-america-played-video-games-180972743/",
+      "quote": "in black and white, actually four shades of gray-green"
+    },
+    {
+      "claim": "It ran 10 to 14 hours on four AA batteries; the Game Gear and Lynx used six and lasted only a few hours",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/thirty-years-ago-game-boy-changed-way-america-played-video-games-180972743/",
+      "quote": "Game Boy used four AA batteries at 10 to 14 hours of playtime while the Game Gear and Lynx used six batteries"
+    },
+    {
+      "claim": "The Game Gear had a colour screen and short battery life",
+      "source": "Wikipedia, Game Gear",
+      "url": "https://en.wikipedia.org/wiki/Game_Gear",
+      "quote": "Power: 6 x AA batteries (3 to 5 hours)"
+    },
+    {
+      "claim": "Battery life and its game library made the Game Boy more successful than the Game Gear and Lynx",
+      "source": "Wikipedia, WonderSwan",
+      "url": "https://en.wikipedia.org/wiki/WonderSwan",
+      "quote": "more successful than its color-screen competitors, the Game Gear and Atari Lynx, on the basis of its battery life"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 326,
+    "cacheWrite": 5399,
+    "cacheRead": 59265,
+    "output": 3820,
+    "searches": 1,
+    "usd": 0.1384
+  }
+}

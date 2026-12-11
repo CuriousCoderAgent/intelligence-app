@@ -1,0 +1,48 @@
+{
+  "id": "soc-social-loafing",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "People pull less hard when others pull with them",
+    "body": "A French engineer, Max Ringelmann, measured how hard men pulled on a rope. Alone, each pulled at full strength. In a team of eight, each pulled at about half of it. Later experiments with clapping and shouting found the same drop, and named it social loafing.",
+    "takeaway": "Effort falls when individual contributions cannot be seen. Make each person's part visible.",
+    "source": "Max Ringelmann (1913); Latané, Williams & Harkins, Journal of Personality and Social Psychology (1979)",
+    "visual": "a team of men hauling on a long thick rope, those at the front straining hard and those at the back barely gripping it"
+  },
+  "after": {
+    "title": "Eight men on one rope each pulled about half as hard as they did alone",
+    "body": "A French engineer, Max Ringelmann, measured how hard men pulled on a rope. Alone, each pulled at full strength. In a team of eight, each pulled at about half of it. Later experiments with clapping and shouting found the same drop, and named it social loafing.",
+    "takeaway": "Blindfolded people who only believed others were pulling with them also eased off, so the loss is not just clumsy teamwork.",
+    "source": "Max Ringelmann (1913); Latané, Williams & Harkins, Journal of Personality and Social Psychology (1979)",
+    "visual": "eight men in a line gripping one long rope tied to a spring gauge on a wooden post, the lone front man straining hard while the seven behind lean back loosely, warm light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In Ringelmann's rope test, how hard did each man in a team of eight pull compared with pulling alone?",
+    "options": [
+      "About half as hard",
+      "About twice as hard",
+      "Exactly as hard"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now leads with the body's most surprising number instead of a general statement. The takeaway swaps restatement and advice for a verified second fact: blindfolded pullers who only believed they had teammates also pulled less. Body and source are unchanged.",
+  "evidence": [
+    {
+      "claim": "Blindfolded people who only believed others were pulling with them also eased off, so the loss is not just clumsy teamwork.",
+      "source": "University of Arizona course reading, chapter on social loafing, citing Ingham, Levinger, Graves and Peckham (1974)",
+      "url": "https://courses.eller.arizona.edu/mgmt/delaney/p_chapter17.pdf",
+      "quote": "found the same drop in performance even when people pulled alone but were blindfolded and led to believe that others were pulling with them"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 359,
+    "cacheWrite": 7698,
+    "cacheRead": 25291,
+    "output": 4235,
+    "searches": 3,
+    "usd": 0.1647
+  }
+}

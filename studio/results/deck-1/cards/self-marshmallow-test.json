@@ -1,0 +1,41 @@
+{
+  "id": "self-marshmallow-test",
+  "topic": "self",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The marshmallow test predicts less than you were told",
+    "body": "In the original studies, children who waited for a second marshmallow did better as teenagers. A 2018 repeat with over 900 children from more varied homes found the link was about half as strong, and most of it vanished once family background was taken into account.",
+    "takeaway": "A child's patience reflects their circumstances as much as their character. Be slow to read destiny into one test.",
+    "source": "Watts, Duncan & Quan, Psychological Science (2018)",
+    "visual": "a single marshmallow on a plate in front of a small child's folded hands at a plain table, warm light from a window"
+  },
+  "after": {
+    "title": "The marshmallow test predicts less than you were told",
+    "body": "In the original studies, children who waited for a second marshmallow did better as teenagers. A 2018 repeat with over 900 children from more varied homes found the link was about half as strong, and most of it vanished once family background was taken into account.",
+    "takeaway": "Much of the link once credited to a four-year-old's willpower turned out to track the home the child grew up in.",
+    "source": "Watts, Duncan & Quan, Psychological Science (2018)",
+    "visual": "a small child at a plain table eyeing one marshmallow on a plate, a large window behind them framing their family's modest house, soft morning light falling across child and home alike"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In a 2018 study, what happened to the marshmallow test's link once family background was counted?",
+    "options": [
+      "Most of it disappeared",
+      "It became twice as strong",
+      "It stayed exactly the same"
+    ],
+    "answer": 0
+  },
+  "changes": "I kept the title, body and source. The old takeaway claimed circumstances matter 'as much as' character, which the study never measured, and it mostly repeated the body as advice. The new takeaway states the consequence the body supports, and the new visual brings in the home to show the twist.",
+  "evidence": [],
+  "usage": {
+    "requests": 2,
+    "input": 4533,
+    "cacheWrite": 2619,
+    "cacheRead": 32571,
+    "output": 2848,
+    "searches": 1,
+    "usd": 0.1112
+  }
+}

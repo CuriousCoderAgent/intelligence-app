@@ -1,0 +1,41 @@
+{
+  "id": "hist-dancing-plague",
+  "topic": "hist",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "In 1518 hundreds of people danced for days and could not stop",
+    "body": "In July 1518 a woman began dancing in a street in Strasbourg. Within a month as many as 400 people had joined her, some until they collapsed. The city council first hired musicians, believing more dancing would cure it, and then banned music.",
+    "takeaway": "Historians think it was a mass psychological illness in a population worn down by famine and disease.",
+    "source": "John Waller, A Time to Dance, a Time to Die (2008)",
+    "visual": "a crowd of exhausted people in sixteenth-century dress dancing wildly in a town square while onlookers stare in alarm"
+  },
+  "after": {
+    "title": "In 1518 hundreds of people danced for days and could not stop",
+    "body": "In July 1518 a woman began dancing in a street in Strasbourg. Within a month as many as 400 people had joined her, some until they collapsed. The city council first hired musicians, believing more dancing would cure it, and then banned music.",
+    "takeaway": "The leading explanation, from historian John Waller, is mass psychological illness in a population worn down by famine and disease.",
+    "source": "John Waller, A Time to Dance, a Time to Die (2008)",
+    "visual": "hired musicians with drums and pipes on a wooden stage in a sixteenth-century town square, exhausted dancers whirling below, some collapsed on the cobbles, low evening sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did Strasbourg's council first do to try to end the 1518 dancing outbreak?",
+    "options": [
+      "Hired musicians to keep people dancing",
+      "Locked the dancers inside the cathedral",
+      "Banned all music straight away"
+    ],
+    "answer": 0
+  },
+  "changes": "I left the title and body alone because they already carry the surprise. The takeaway now names the source of the main theory rather than speaking for all historians, and the visual now shows the hired musicians, the most surprising detail.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 337,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1570,
+    "searches": 0,
+    "usd": 0.0359
+  }
+}

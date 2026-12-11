@@ -1,0 +1,66 @@
+{
+  "id": "pol-oau-1963-founders",
+  "topic": "pol",
+  "pack": "2026-11-expansion-10.json",
+  "before": {
+    "title": "Thirty-two countries founded the Organisation of African Unity",
+    "body": "On 25 May 1963, representatives of 32 independent African states met in Addis Ababa, Ethiopia, and established the Organisation of African Unity. Its successor, the African Union, held its first summit in Durban in 2002.",
+    "takeaway": "An institution can expand its membership and change its structure as the states that formed it change.",
+    "source": "African Union, Member States and Assembly Decisions",
+    "visual": "delegates around a conference table in a mid-century hall in Addis Ababa"
+  },
+  "after": {
+    "title": "Every 25 May, Africa Day marks a 1963 meeting of 32 states in Addis Ababa",
+    "body": "On 25 May 1963, leaders of the 32 African states then independent met in Addis Ababa, Ethiopia, with African liberation movements, and agreed to found the Organisation of African Unity. That date was declared Africa Day. Its successor, the African Union, held its first summit in Durban in 2002.",
+    "takeaway": "From 32 founding states, the organisation has grown into an African Union of 55 member states.",
+    "source": "African Union, OAU-AU 60th anniversary materials (2023); International IDEA",
+    "visual": "a long conference table in a mid-century hall in Addis Ababa, 32 empty chairs around it, warm morning light falling through tall windows onto the table"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What does Africa Day, held every 25 May, commemorate?",
+    "options": [
+      "The founding of the Organisation of African Unity",
+      "The first African Union summit in Durban",
+      "The independence of Ghana"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title only named the event and the takeaway was abstract. I added that 25 May was declared Africa Day, that liberation movements also attended, and that membership has grown from 32 states to 55, all checked against African Union and International IDEA pages.",
+  "evidence": [
+    {
+      "claim": "The founding date, 25 May 1963, was declared Africa Day.",
+      "source": "African Union, AU Echo 2023 special edition",
+      "url": "https://au.int/sites/default/files/documents/44438-doc-AUECHO_2023_SPECIAL_EDITION_SPEECHES.pdf",
+      "quote": "The OAU was established on 25 May 1963 and the day was also declared AFRICA DAY."
+    },
+    {
+      "claim": "Leaders of 32 independent African states met in Addis Ababa together with African liberation movements.",
+      "source": "African Union press release, 24 May 2023",
+      "url": "https://au.int/en/pressreleases/20230524/africa-celebrate-60th-anniversary-oau-au-africa-day",
+      "quote": "32 Heads of independent African States met in Addis Ababa Ethiopia along with leaders from African liberation movements"
+    },
+    {
+      "claim": "The 32 states that were independent at the time agreed to found the OAU.",
+      "source": "African Union, OAU 60th anniversary site",
+      "url": "https://oau60.au.int/en/member-states",
+      "quote": "the 32 African states that had achieved independence at that time agreed to establish the Organization of African Unity (OAU)"
+    },
+    {
+      "claim": "The African Union today has 55 member states.",
+      "source": "International IDEA",
+      "url": "https://www.idea.int/node/142721",
+      "quote": "The African Union is a union consisting of 55 African states."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 318,
+    "cacheWrite": 5551,
+    "cacheRead": 33594,
+    "output": 2865,
+    "searches": 2,
+    "usd": 0.1198
+  }
+}

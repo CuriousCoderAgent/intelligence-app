@@ -1,0 +1,41 @@
+{
+  "id": "math-false-positives",
+  "topic": "math",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A 99% accurate test can be wrong most of the time",
+    "body": "Suppose 1 person in 1,000 has a disease and a test is right 99% of the time. Test 100,000 people. The 100 who are ill give 99 true positives, but the 99,900 who are healthy give 999 false ones. A positive result means only about a 9% chance of illness.",
+    "takeaway": "For rare conditions, ask how common the condition is before you read anything into a test result.",
+    "source": "Gerd Gigerenzer, Reckoning with Risk (2002)",
+    "visual": "a vast crowd of grey figures with a scattering of highlighted ones, only a few of the highlighted figures glowing red"
+  },
+  "after": {
+    "title": "Most positives from a 99 per cent accurate test can be false alarms",
+    "body": "Suppose 1 person in 1,000 has a disease and a test is right 99% of the time. Test 100,000 people. The 100 who are ill give 99 true positives, but the 99,900 who are healthy give 999 false ones. A positive result means only about a 9% chance of illness.",
+    "takeaway": "Give the same test to a group where 1 in 10 is ill, and a positive result is right about 92 per cent of the time.",
+    "source": "Gerd Gigerenzer, Reckoning with Risk (2002)",
+    "visual": "a large crowd of small grey figures seen from above, a cluster of them lit by spotlights from overhead as positive results, and among the lit figures only one glowing red"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "In the card's example, how likely is someone with a positive result to actually be ill?",
+    "options": [
+      "About 9 per cent",
+      "About 99 per cent",
+      "About 50 per cent"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title made it sound as if the test itself is usually wrong, when the real point is that most of its positive results are false, so I rewrote it. The takeaway told readers what to do about a health test and repeated the body; it now shows that the same test is mostly right when the disease is common, using the card's own arithmetic. Body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 348,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2223,
+    "searches": 0,
+    "usd": 0.049
+  }
+}

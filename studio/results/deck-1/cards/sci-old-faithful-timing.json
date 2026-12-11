@@ -1,0 +1,41 @@
+{
+  "id": "sci-old-faithful-timing",
+  "topic": "sci",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "Old Faithful's timing depends on its previous eruption",
+    "body": "Yellowstone's Old Faithful can go about 40 to 100 minutes between eruptions. Shorter eruptions are generally followed by shorter waits, while longer eruptions tend to precede longer ones.",
+    "takeaway": "The next forecast is based on what the geyser just did, rather than a fixed timetable.",
+    "source": "US Geological Survey, Old Faithful Geyser",
+    "visual": "a plume of steam and water above Old Faithful's low rocky mound"
+  },
+  "after": {
+    "title": "A short Old Faithful eruption usually means a short wait for the next",
+    "body": "Yellowstone's Old Faithful can go about 40 to 100 minutes between eruptions. Shorter eruptions are generally followed by shorter waits, while longer eruptions tend to precede longer ones.",
+    "takeaway": "A geyser named for reliability can see its gap more than double, so each forecast starts from the eruption just seen.",
+    "source": "US Geological Survey, Old Faithful Geyser",
+    "visual": "Old Faithful's white plume rising from a low pale rocky mound, an open pocket watch with a blank face lying on the rock in front, low morning sun from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "At Old Faithful, what usually follows a short eruption?",
+    "options": [
+      "A short wait for the next eruption",
+      "A long wait for the next eruption",
+      "An eruption exactly one hour later"
+    ],
+    "answer": 0
+  },
+  "changes": "The title and takeaway now say what the body already shows: a short eruption predicts a short wait, and the gap can more than double. The body and source are unchanged and no new facts were added.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 308,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1564,
+    "searches": 0,
+    "usd": 0.0356
+  }
+}

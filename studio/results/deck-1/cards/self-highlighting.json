@@ -1,0 +1,41 @@
+{
+  "id": "self-highlighting",
+  "topic": "self",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Highlighting is one of the least effective ways to study",
+    "body": "A 2013 review rated ten popular study techniques against decades of evidence. Highlighting, rereading and summarising were rated low. Only two were rated high: testing yourself, and spreading study sessions out over time.",
+    "takeaway": "The methods that feel smooth are often the weakest. Pick the ones that make you retrieve the material.",
+    "source": "Dunlosky et al., Psychological Science in the Public Interest (2013)",
+    "visual": "a textbook page almost entirely covered in bright highlighter strokes, a neglected stack of blank flashcards beside it"
+  },
+  "after": {
+    "title": "Highlighting is one of the least effective ways to study",
+    "body": "A 2013 review rated ten popular study techniques against decades of evidence. Highlighting, rereading and summarising were rated low. Only two were rated high: testing yourself, and spreading study sessions out over time.",
+    "takeaway": "The methods that feel smooth are often the weakest. Pick the ones that make you retrieve the material.",
+    "source": "Dunlosky et al., Psychological Science in the Public Interest (2013)",
+    "visual": "an open textbook page in the centre almost entirely covered in bright yellow highlighter strokes, a small stack of blank flashcards untouched at its edge, lit by a desk lamp from the upper left"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "A 2013 review rated ten study techniques. Which one was rated high?",
+    "options": [
+      "Testing yourself",
+      "Highlighting",
+      "Rereading"
+    ],
+    "answer": 0
+  },
+  "changes": "Left the card as it was: the title is concrete and accurate, and the body holds the specifics. I only made the visual brief sharper, with one central subject and a light source.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1669,
+    "searches": 0,
+    "usd": 0.0378
+  }
+}

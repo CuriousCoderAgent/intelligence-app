@@ -1,0 +1,66 @@
+{
+  "id": "econ-gdp-value-added",
+  "topic": "econ",
+  "pack": "2026-11-expansion-07.json",
+  "before": {
+    "title": "Value added keeps the same flour from being counted twice",
+    "body": "Suppose a bakery buys flour for 60 rupees and sells bread for 100. The bakery adds 40 rupees before other inputs. Counting the value added at each stage prevents the flour's full price from being counted again in the bread.",
+    "takeaway": "GDP can count production across a chain without treating every intermediate sale as a new finished product.",
+    "source": "World Bank Data Help Desk, Total Value Added and Gross Domestic Product",
+    "visual": "a loaf of bread beside a sack of flour on a bakery worktop"
+  },
+  "after": {
+    "title": "Adding up every industry's output would overstate US GDP by about three-quarters",
+    "body": "A bakery buys flour for 60 rupees and sells bread for 100, adding 40 rupees before other inputs. GDP counts only that 40. Sum every industry's output instead and the flour is counted twice: in one year, US output totalled 34.5 trillion dollars while GDP was 19.6 trillion.",
+    "takeaway": "Statisticians still use the bigger total, nicknamed duplicated output, to trace how industries supply one another.",
+    "source": "US Bureau of Economic Analysis, NIPA Handbook ch. 2; World Bank Data Help Desk",
+    "visual": "a sack of flour shown twice, once alone and once ghosted inside a loaf of bread, on a bakery worktop lit from a window on the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Roughly how much bigger than GDP is the sum of all US industries' output, according to the card?",
+    "options": [
+      "About three-quarters bigger",
+      "About the same size",
+      "About ten times bigger"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only defined value added, so I kept the rupee example and added BEA figures showing how large US output is when inputs are double counted (34.5 trillion dollars against 19.6 trillion of GDP). The new takeaway explains why statisticians still track the larger total. The handbook excerpt did not give the year for these figures, so please confirm it.",
+  "evidence": [
+    {
+      "claim": "In one year, US gross output totalled 34.5 trillion dollars while GDP was 19.6 trillion.",
+      "source": "US Bureau of Economic Analysis, NIPA Handbook, Chapter 2: Fundamental Concepts",
+      "url": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-02.pdf",
+      "quote": "gross output was $34.5 trillion, while GDP was $19.6 trillion."
+    },
+    {
+      "claim": "Summing every industry's output counts inputs twice and gives a total much larger than GDP.",
+      "source": "US Bureau of Economic Analysis, NIPA Handbook, Chapter 2: Fundamental Concepts",
+      "url": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-02.pdf",
+      "quote": "total gross output is much larger than GDP"
+    },
+    {
+      "claim": "The bigger total is nicknamed duplicated output.",
+      "source": "US Bureau of Economic Analysis, NIPA Handbook, Chapter 2: Fundamental Concepts",
+      "url": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-02.pdf",
+      "quote": "gross output is sometimes referred to as \"gross duplicated domestic output,\""
+    },
+    {
+      "claim": "Statisticians use it to trace how industries supply one another.",
+      "source": "US Bureau of Economic Analysis, NIPA Handbook, Chapter 2: Fundamental Concepts",
+      "url": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-02.pdf",
+      "quote": "designed to measure the productive activities and interrelationships of all industries"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 333,
+    "cacheWrite": 6146,
+    "cacheRead": 60139,
+    "output": 4309,
+    "searches": 3,
+    "usd": 0.1723
+  }
+}

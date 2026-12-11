@@ -1,0 +1,66 @@
+{
+  "id": "pol-india-voting-age-amendment",
+  "topic": "pol",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "India lowered its voting age from 21 to 18",
+    "body": "The Constitution's 61st Amendment changed the voting age in Article 326. The amendment, titled for 1988, replaced 21 with 18 for elections to the Lok Sabha and to state legislative assemblies.",
+    "takeaway": "A change to one number alters which age groups have a voice in choosing representatives.",
+    "source": "India Legislative Department, Constitution (Sixty-first Amendment) Act, 1988",
+    "visual": "a young adult lowering a folded ballot into a plain ballot box"
+  },
+  "after": {
+    "title": "India lowered its national voting age to 18 after some states used it locally",
+    "body": "The Constitution (Sixty-first Amendment) Act, 1988 swapped \"twenty-one years\" for \"eighteen years\" in Article 326, for elections to the Lok Sabha (the lower house of Parliament) and state assemblies. The government noted that many countries used 18 and some Indian states already did for local elections.",
+    "takeaway": "The bill was introduced as the Sixty-second Amendment but enacted as the Sixty-first, and took effect on 28 March 1989.",
+    "source": "India Legislative Department, Sixty-first Amendment Act, 1988, Statement of Objects and Reasons",
+    "visual": "a young voter's hand dropping a folded ballot into a large national ballot box, a smaller village ballot box already standing beside it, warm morning light from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Before India's national voting age fell to 18, where did some states already let 18-year-olds vote?",
+    "options": [
+      "Local elections",
+      "Rajya Sabha elections",
+      "Presidential elections"
+    ],
+    "answer": 0
+  },
+  "changes": "I rebuilt the body around the government's own stated reasons: some states already used 18 for local elections, and many countries used 18. The takeaway now gives the bill-numbering quirk and the 1989 start date instead of a general statement. I left out the often-quoted figure of 5 crore new voters because only unreliable sources gave it, and they disagreed.",
+  "evidence": [
+    {
+      "claim": "Some Indian states already used 18 as the voting age for local elections, and many countries used 18.",
+      "source": "India Legislative Department, Statement of Objects and Reasons, Constitution (Sixty-first Amendment) Act, 1988",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/8446eabf82b28598535e8c5f1ef65508.pdf",
+      "quote": "In our country some of the State Governments have adopted 18 years of age for elections to the local authorities."
+    },
+    {
+      "claim": "The Act swapped \"twenty-one years\" for \"eighteen years\" in Article 326.",
+      "source": "Constitution (Sixty-first Amendment) Act, 1988, text via Indian Kanoon",
+      "url": "https://indiankanoon.org/doc/172759355/",
+      "quote": "In article 326 of the Constitution, for the words \"twenty-one years\", the words \"eighteen years\" shall be substituted."
+    },
+    {
+      "claim": "The bill was introduced as the Sixty-second Amendment but enacted as the Sixty-first.",
+      "source": "India Legislative Department",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/8446eabf82b28598535e8c5f1ef65508.pdf",
+      "quote": "Constitution (Sixty-second Amendment) Bill, 1988 (Bill No. 129 of 1988) which was enacted as THE CONSTITUTION (Sixty-first Amendment) Act, 1988"
+    },
+    {
+      "claim": "The Act took effect on 28 March 1989.",
+      "source": "Wikipedia, Sixty-first Amendment of the Constitution of India",
+      "url": "https://en.wikipedia.org/wiki/Sixty-first_Amendment_of_the_Constitution_of_India",
+      "quote": "Commenced: 28 March 1989"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 330,
+    "cacheWrite": 9249,
+    "cacheRead": 92382,
+    "output": 4890,
+    "searches": 3,
+    "usd": 0.2123
+  }
+}

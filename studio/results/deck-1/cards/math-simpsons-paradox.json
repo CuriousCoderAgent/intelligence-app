@@ -1,0 +1,41 @@
+{
+  "id": "math-simpsons-paradox",
+  "topic": "math",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "A trend can reverse when you combine the groups",
+    "body": "In 1973 the University of California, Berkeley admitted 44% of the men who applied to graduate school and 35% of the women. Yet department by department, women were admitted at similar or higher rates. Women had applied more often to departments that rejected most applicants.",
+    "takeaway": "Before trusting an overall average, check what happens inside each group. The combined figure can mislead.",
+    "source": "Bickel, Hammel & O'Connell, Science (1975)",
+    "visual": "several small balance scales each tipping one way, and a single large scale above them tipping the opposite way"
+  },
+  "after": {
+    "title": "Berkeley admitted men more often overall, but not department by department",
+    "body": "In 1973 the University of California, Berkeley admitted 44% of the men who applied to graduate school and 35% of the women. Yet department by department, women were admitted at similar or higher rates. Women had applied more often to departments that rejected most applicants.",
+    "takeaway": "The overall gap came from which departments women applied to, not from how they were judged, so the headline figure pointed the wrong way.",
+    "source": "Bickel, Hammel & O'Connell, Science (1975)",
+    "visual": "A row of small brass balance scales on a dark wooden desk, each tipping gently to the left, beneath one large balance scale tipping firmly to the right, lit by a single lamp from above"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Why did Berkeley's overall 1973 graduate admission figures favour men?",
+    "options": [
+      "Women applied more to the most selective departments",
+      "Departments admitted women at much lower rates",
+      "Men applied with higher test scores"
+    ],
+    "answer": 0
+  },
+  "changes": "The title went from describing a type of maths to stating Berkeley's actual reversal. The takeaway now explains that where women applied, not how they were judged, caused the overall gap, instead of giving general advice. The body and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2655,
+    "searches": 0,
+    "usd": 0.0575
+  }
+}

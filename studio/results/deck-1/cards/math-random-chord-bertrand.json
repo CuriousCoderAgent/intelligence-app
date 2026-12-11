@@ -1,0 +1,72 @@
+{
+  "id": "math-random-chord-bertrand",
+  "topic": "math",
+  "pack": "2026-11-expansion-08.json",
+  "before": {
+    "title": "A random line across a circle can have more than one right probability",
+    "body": "Choose a chord, a straight line joining two points on a circle. The chance it is longer than the side of an inscribed equilateral triangle is one-third if you choose two points uniformly. Other ways of choosing a chord give different results.",
+    "takeaway": "A probability question needs a precise rule for how the sample is drawn.",
+    "source": "Wolfram MathWorld, Bertrand's Problem",
+    "visual": "a circular ring crossed by several fine straight threads"
+  },
+  "after": {
+    "title": "One circle puzzle has three right answers: one-third, one-half and one-quarter",
+    "body": "In 1889 Joseph Bertrand asked how likely a random chord, a line joining two points on a circle, is to be longer than the side of an equilateral triangle drawn inside it. Two random points on the edge give one-third. A random point on a radius gives one-half. A random midpoint gives one-quarter.",
+    "takeaway": "Bertrand meant it as a warning that 'at random' is not a rule. Over a century later, which method is most natural is still debated.",
+    "source": "Joseph Bertrand, 1889; Wolfram MathWorld, Bertrand's Problem; Shackel, Cardiff University",
+    "visual": "a circle with an equilateral triangle inside, crossed by three bright chords in different colours, each drawn a different way, lit softly from above"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "Picking two random points on a circle's edge, how often is the chord longer than the triangle's side?",
+    "options": [
+      "One-third",
+      "One-half",
+      "One-quarter"
+    ],
+    "answer": 0
+  },
+  "changes": "The body only said 'other ways give different results', so I added the three standard answers (one-third, one-half, one-quarter), Bertrand's name and the 1889 date, and put the three-answer surprise in the title. The takeaway now says why Bertrand posed it and that it is still debated, instead of a general lesson.",
+  "evidence": [
+    {
+      "claim": "A random point on a radius gives one-half; a random midpoint gives one-quarter.",
+      "source": "H. Paul Keeler, The Bertrand paradox",
+      "url": "https://hpaulkeeler.com/the-bertrand-paradox/",
+      "quote": "The probability of this random chord being longer than a side of the triangle is one half."
+    },
+    {
+      "claim": "Three answers: one-third, one-half and one-quarter.",
+      "source": "arXiv 2504.21522",
+      "url": "https://arxiv.org/pdf/2504.21522",
+      "quote": "three different solutions ... that gave three different answers: 1/3, 1/2, and 1/4"
+    },
+    {
+      "claim": "Joseph Bertrand posed it in 1889 as a warning about choosing 'at random'.",
+      "source": "Wikipedia, Bertrand paradox (probability)",
+      "url": "https://en.wikipedia.org/wiki/Bertrand_paradox_(probability)",
+      "quote": "introduced it in his work Calcul des probabilités (1889)"
+    },
+    {
+      "claim": "Over a century later, it is still debated.",
+      "source": "arXiv 1403.4139",
+      "url": "https://arxiv.org/pdf/1403.4139",
+      "quote": "it remains a controversial issue in the foundations of probability theory"
+    },
+    {
+      "claim": "Different ways of picking give one-third, one-half and one-quarter.",
+      "source": "Shackel, Cardiff University (ORCA)",
+      "url": "https://orca.cardiff.ac.uk/id/eprint/3803/1/Shackel%20Bertrand's%20paradox%205.pdf",
+      "quote": "Applying the principle of indifference in three different ways seems to give three different answers"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 312,
+    "cacheWrite": 6791,
+    "cacheRead": 74770,
+    "output": 4096,
+    "searches": 3,
+    "usd": 0.177
+  }
+}

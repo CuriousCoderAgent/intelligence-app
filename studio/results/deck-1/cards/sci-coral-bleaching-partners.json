@@ -1,0 +1,41 @@
+{
+  "id": "sci-coral-bleaching-partners",
+  "topic": "sci",
+  "pack": "2026-11-expansion-04.json",
+  "before": {
+    "title": "A bleached coral has lost much of its living colour source",
+    "body": "Many reef-building corals house tiny algae in their tissues. When heat or other stresses disrupt that partnership, corals can expel the algae, revealing the pale skeleton beneath.",
+    "takeaway": "A coral can still be alive when it turns white, though losing its partners makes survival harder.",
+    "source": "NOAA Ocean Service, Are Corals Animals or Plants?",
+    "visual": "a pale patch on a branching coral beside still-coloured branches"
+  },
+  "after": {
+    "title": "Corals turn white by expelling the algae living in their own tissues",
+    "body": "Many reef-building corals house tiny algae in their tissues. When heat or other stresses disrupt that partnership, corals can expel the algae, revealing the pale skeleton beneath.",
+    "takeaway": "A coral can still be alive when it turns white, though losing its partners makes survival harder.",
+    "source": "NOAA Ocean Service, Are Corals Animals or Plants?",
+    "visual": "a branching coral whose tips have turned stark white, tiny golden-brown specks drifting away from them into blue water, coloured branches below, sunlight slanting down from the surface"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What makes a stressed coral turn pale?",
+    "options": [
+      "It expels the algae living in its tissues",
+      "Its skeleton grows a new white crust",
+      "Sand settles over its branches"
+    ],
+    "answer": 0
+  },
+  "changes": "I rewrote the title to state the fact the body already contains: stressed corals turn white by expelling the algae that live in their tissues. The old title was a vague label. Body, takeaway and source are unchanged. The search tool failed, so I verified no new facts and did not deepen the body. The visual now shows the algae being expelled.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 307,
+    "cacheWrite": 1407,
+    "cacheRead": 24614,
+    "output": 2115,
+    "searches": 2,
+    "usd": 0.0804
+  }
+}

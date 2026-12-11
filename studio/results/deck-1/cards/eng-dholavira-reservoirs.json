@@ -1,0 +1,78 @@
+{
+  "id": "eng-dholavira-reservoirs",
+  "topic": "eng",
+  "pack": "2026-11-expansion-02.json",
+  "before": {
+    "title": "Dholavira built reservoirs into its city plan",
+    "body": "The Harappan city of Dholavira in Gujarat stood on an island in the dry Rann of Kutch. Excavations found reservoirs, drains and dams that worked together to collect and store water.",
+    "takeaway": "A city can make a short rainy season useful for much longer by deciding where the runoff should go.",
+    "source": "UNESCO World Heritage Centre, Dholavira (2021)",
+    "visual": "the stone steps and deep walls of a reservoir at Dholavira"
+  },
+  "after": {
+    "title": "A 4,500-year-old city in Gujarat ran on at least 16 reservoirs",
+    "body": "Dholavira, a Harappan city in Gujarat, stood on an island in the dry Rann of Kutch. Its builders dammed two seasonal streams and led the water into at least 16 reservoirs, some cut into bedrock, the largest more than 70 metres long.",
+    "takeaway": "The reservoirs were planned along with the walls and districts, so a large share of the land inside the fortifications was given to water.",
+    "source": "UNESCO World Heritage Centre (2021); India Water Portal, citing R. S. Bisht's excavations",
+    "visual": "A deep rectangular stone reservoir with steps going down to a strip of water, beside the stone walls of a city, with flat pale salt desert all around and low sunlight coming from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How many reservoirs, at least, did the Harappan city of Dholavira build?",
+    "options": [
+      "16",
+      "3",
+      "60"
+    ],
+    "answer": 0
+  },
+  "changes": "The title was a label and the body did not say what the system actually was. I rebuilt the body around the count of reservoirs, their size and the stream dams, keeping the island and Rann of Kutch setting. I left out sources' conflicting dimensions, share-of-area and population figures.",
+  "evidence": [
+    {
+      "claim": "Dholavira had at least 16 reservoirs",
+      "source": "India Water Portal",
+      "url": "https://www.indiawaterportal.org/technology/dholaviras-water-wisdom-what-a-4500-year-old-city-teaches-modern-india-about-managing-scarcity",
+      "quote": "Archaeologists have identified at least sixteen reservoirs of varying sizes"
+    },
+    {
+      "claim": "Some reservoirs were cut into bedrock",
+      "source": "Wikipedia, Dholavira",
+      "url": "https://en.wikipedia.org/wiki/Dholavira",
+      "quote": "Other reservoirs were excavated, some into living rock."
+    },
+    {
+      "claim": "The largest reservoir was more than 70 metres long",
+      "source": "India Water Portal",
+      "url": "https://www.indiawaterportal.org/technology/dholaviras-water-wisdom-what-a-4500-year-old-city-teaches-modern-india-about-managing-scarcity",
+      "quote": "Some reservoirs measure more than 70 metres in length and several metres in depth."
+    },
+    {
+      "claim": "Builders dammed two seasonal streams and led the water into the reservoirs",
+      "source": "Inditales",
+      "url": "https://inditales.com/dholavira-world-heritage-site-water-management/",
+      "quote": "Positioned between the seasonal Mansar and Manhar rivers, archaeologists uncovered several check dams used to channel water to large reservoirs"
+    },
+    {
+      "claim": "The city is about 4,500 years old",
+      "source": "India Water Portal",
+      "url": "https://www.indiawaterportal.org/technology/dholaviras-water-wisdom-what-a-4500-year-old-city-teaches-modern-india-about-managing-scarcity",
+      "quote": "Dholavira's water wisdom: What a 4,500-year-old city teaches modern India about managing scarcity"
+    },
+    {
+      "claim": "Reservoirs were built into the city plan and took up a large share of the fortified area",
+      "source": "India Water Portal",
+      "url": "https://www.indiawaterportal.org/technology/dholaviras-water-wisdom-what-a-4500-year-old-city-teaches-modern-india-about-managing-scarcity",
+      "quote": "Collectively, they occupy nearly one-third of the fortified area."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 318,
+    "cacheWrite": 15003,
+    "cacheRead": 56609,
+    "output": 4557,
+    "searches": 3,
+    "usd": 0.2201
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "geo-zealandia",
+  "topic": "geo",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "There is a sunken continent under New Zealand",
+    "body": "Zealandia covers about 4.9 million square km, roughly two thirds the size of Australia, and 94% of it lies under the Pacific. In 2017 geologists argued that its thick, distinct continental crust qualifies it as a continent in its own right.",
+    "takeaway": "New Zealand and New Caledonia are its highest mountains, poking above the water.",
+    "source": "Mortimer et al., GSA Today (2017)",
+    "visual": "a cutaway of the ocean showing a vast drowned landmass beneath the waves with only two green islands breaking the surface"
+  },
+  "after": {
+    "title": "New Zealand sits atop a continent that is 94% underwater",
+    "body": "Zealandia covers about 4.9 million square km, roughly two thirds the size of Australia, and 94% of it lies under the Pacific. In 2017 geologists argued that its thick, distinct continental crust qualifies it as a continent in its own right.",
+    "takeaway": "New Zealand and New Caledonia are its highest mountains, poking above the water.",
+    "source": "Mortimer et al., GSA Today (2017)",
+    "visual": "a cutaway of the Pacific showing a thick, pale slab of drowned continent rising from the thin dark ocean floor, two small green islands breaking the sunlit surface above it"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "About how much of the continent Zealandia lies under the sea?",
+    "options": [
+      "94%",
+      "50%",
+      "10%"
+    ],
+    "answer": 0
+  },
+  "changes": "The title said the continent lies under New Zealand, but New Zealand is part of it. The new title fixes that and uses the body's 94% figure. The visual now shows the thick crust that makes it a continent. The body, takeaway and source are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 329,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1959,
+    "searches": 0,
+    "usd": 0.0436
+  }
+}

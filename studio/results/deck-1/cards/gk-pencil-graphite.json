@@ -1,0 +1,41 @@
+{
+  "id": "gk-pencil-graphite",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "There has never been lead in a pencil",
+    "body": "Around 1564 a deposit of pure graphite was found at Borrowdale in England. It marked sheep and paper so well that people took it for a kind of lead. In 1795 the Frenchman Nicolas-Jacques Conté mixed powdered graphite with clay, which is how pencils are still made.",
+    "takeaway": "More clay makes a harder, paler pencil. That is what the H and B grades describe.",
+    "source": "Henry Petroski, The Pencil: A History of Design and Circumstance (1990)",
+    "visual": "a rough lump of shiny grey graphite beside a row of hand-cut wooden pencils on an old workbench"
+  },
+  "after": {
+    "title": "Pencil lead has never been made of lead",
+    "body": "Around 1564 a deposit of pure graphite was found at Borrowdale in England. It marked sheep and paper so well that people took it for a kind of lead. In 1795 the Frenchman Nicolas-Jacques Conté mixed powdered graphite with clay, which is how pencils are still made.",
+    "takeaway": "More clay makes a harder, paler pencil. That is what the H and B grades describe.",
+    "source": "Henry Petroski, The Pencil: A History of Design and Circumstance (1990)",
+    "visual": "a shepherd's hand drawing a dark grey streak on a white sheep's fleece with a shiny lump of graphite, green fells behind, soft morning light from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What is the writing core of a modern pencil made from?",
+    "options": [
+      "Graphite mixed with clay",
+      "Soft metallic lead",
+      "Charcoal mixed with wax"
+    ],
+    "answer": 0
+  },
+  "changes": "I made the title specific to the writing core. Old pencils had lead in their paint, so 'there has never been lead in a pencil' could be called false. The new visual shows graphite being used to mark sheep, which is what got it mistaken for lead. The body, source and takeaway are unchanged.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 358,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 2024,
+    "searches": 0,
+    "usd": 0.045
+  }
+}

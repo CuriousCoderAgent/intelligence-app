@@ -1,0 +1,54 @@
+{
+  "id": "econ-new-jersey-fast-food-wage",
+  "topic": "econ",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "A 1992 wage rise did not cut jobs in one fast-food study",
+    "body": "In April 1992 New Jersey raised its minimum wage from 4.25 to 5.05 US dollars an hour. David Card and Alan Krueger surveyed 410 fast-food restaurants in New Jersey and Pennsylvania and found no relative fall in New Jersey employment.",
+    "takeaway": "A neighbouring region with an unchanged wage can help reveal what might have happened without the rise.",
+    "source": "Card and Krueger, American Economic Review (1994)",
+    "visual": "the counter of a modest early nineties fast-food restaurant"
+  },
+  "after": {
+    "title": "A 1992 minimum wage rise did not cut fast-food jobs, one famous study found",
+    "body": "In April 1992 New Jersey raised its minimum wage from 4.25 to 5.05 US dollars an hour. Surveying 410 fast-food restaurants there and in neighbouring Pennsylvania, David Card and Alan Krueger found no relative fall in New Jersey jobs. A 1995 re-analysis using payroll records found a 4.6 per cent fall.",
+    "takeaway": "Using a neighbouring state as the comparison helped earn Card half of the 2021 Nobel prize in economics.",
+    "source": "Card and Krueger, AER (1994); Neumark and Wascher (1995); Royal Swedish Academy of Sciences (2021)",
+    "visual": "Two near-identical early-nineties burger counters side by side across a narrow river, each staffed by the same three workers in caps, warm overhead light falling evenly on both"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "What did Card and Krueger find after New Jersey raised its minimum wage in 1992?",
+    "options": [
+      "No relative fall in fast-food jobs",
+      "A sharp fall in fast-food jobs",
+      "Many restaurants moved to Pennsylvania"
+    ],
+    "answer": 0
+  },
+  "changes": "The title now names the subject. I added the 1995 payroll-records reanalysis that found the opposite result, because a disputed finding has to be shown as disputed. The vague takeaway is replaced with Card's 2021 Nobel prize, which was partly for this work.",
+  "evidence": [
+    {
+      "claim": "A 1995 re-analysis using payroll records found a 4.6 per cent fall.",
+      "source": "Neumark and Wascher, SSRN working paper (August 1995)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=225288",
+      "quote": "the New Jersey minimum wage increase led to a 4.6 percent decrease in employment in New Jersey relative to the Pennsylvania control group"
+    },
+    {
+      "claim": "Using a neighbouring state as the comparison helped earn Card half of the 2021 Nobel prize in economics.",
+      "source": "CNN, reporting the Royal Swedish Academy of Sciences announcement (11 October 2021)",
+      "url": "https://www.cnn.com/2021/10/11/business/nobel-prize-economics-winner-2021-intl/index.html",
+      "quote": "Card will receive one half of the 10 million Swedish kronor ($1.1 million) prize."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 351,
+    "cacheWrite": 12829,
+    "cacheRead": 28547,
+    "output": 3469,
+    "searches": 2,
+    "usd": 0.1663
+  }
+}

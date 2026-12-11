@@ -1,0 +1,41 @@
+{
+  "id": "gk-hindi-loanwords",
+  "topic": "gk",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "Shampoo, jungle, bungalow and loot are all Indian words",
+    "body": "English took shampoo from the Hindi champo, to press or massage. Jungle comes from jangal, bungalow from bangla, a house in the Bengal style, and loot from lut. Pyjamas, veranda, thug, bangle and chutney arrived the same way during the centuries of trade and colonial rule.",
+    "takeaway": "Words travel with people. The Oxford English Dictionary lists hundreds of entries of Indian origin.",
+    "source": "Oxford English Dictionary; Yule & Burnell, Hobson-Jobson (1886)",
+    "visual": "a colonial-era bungalow with a wide veranda at the edge of a dense jungle, a ship's trunk open on the steps"
+  },
+  "after": {
+    "title": "Shampoo, jungle, bungalow and loot are all Indian words",
+    "body": "English took shampoo from the Hindi champo, to press or massage. Jungle comes from jangal, bungalow from bangla, a house in the Bengal style, and loot from lut. Pyjamas, veranda, thug, bangle and chutney arrived the same way during the centuries of trade and colonial rule.",
+    "takeaway": "Every bungalow still carries the name of Bengal, and the Oxford English Dictionary lists hundreds more words of Indian origin.",
+    "source": "Oxford English Dictionary; Yule & Burnell, Hobson-Jobson (1886)",
+    "visual": "a single-storey Bengal-style house with a low curved thatched roof and a wide shaded veranda, banana palms on either side, warm low sunlight from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "What did the Hindi word champo, the source of the English word shampoo, mean?",
+    "options": [
+      "To press or massage",
+      "To wash with soap",
+      "A fragrant oil"
+    ],
+    "answer": 0
+  },
+  "changes": "Replaced the vague first half of the takeaway with a twist the body already supports: the word bungalow still names Bengal. The visual now shows that original Bengal house rather than a general colonial scene. The title, body and source are unchanged; web search was unavailable, so no new facts were added.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 391,
+    "cacheWrite": 1443,
+    "cacheRead": 15602,
+    "output": 2771,
+    "searches": 0,
+    "usd": 0.0704
+  }
+}

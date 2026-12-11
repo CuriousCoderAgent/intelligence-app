@@ -1,0 +1,54 @@
+{
+  "id": "math-largest-known-prime",
+  "topic": "math",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "The largest known prime number has 41 million digits",
+    "body": "In October 2024 Luke Durant, a former chip engineer, found that 2 multiplied by itself 136,279,841 times, minus 1, is prime. Written out, it has 41,024,320 digits. He used thousands of graphics processors in data centres across 17 countries.",
+    "takeaway": "Euclid proved over 2,000 years ago that the primes never run out. There is always a larger one to find.",
+    "source": "Great Internet Mersenne Prime Search (2024)",
+    "visual": "an endless paper scroll unrolling from a desk out through a window and away to the horizon"
+  },
+  "after": {
+    "title": "The largest known prime number has 41 million digits",
+    "body": "In October 2024 Luke Durant, a former Nvidia engineer, found that 136,279,841 twos multiplied together, minus 1, is prime. Written out, it has 41,024,320 digits. He used thousands of graphics processors in data centres across 17 countries.",
+    "takeaway": "Euclid proved over 2,000 years ago that the primes never run out. There is always a larger one to find.",
+    "source": "Great Internet Mersenne Prime Search (2024)",
+    "visual": "an endless paper scroll covered in tiny marks unrolling from a desk, out through an open window and away to the horizon, lit by low morning sun"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "About how many digits does the largest known prime number have?",
+    "options": [
+      "About 41 million",
+      "About 41 thousand",
+      "About 41 billion"
+    ],
+    "answer": 0
+  },
+  "changes": "Card was already strong; I fixed an off-by-one in the body ('2 multiplied by itself 136,279,841 times' strictly means one extra factor of 2) and replaced the vague 'former chip engineer' with the verified 'former Nvidia engineer'. Title, takeaway and source unchanged; visual given a light source.",
+  "evidence": [
+    {
+      "claim": "Luke Durant is a former Nvidia engineer",
+      "source": "Tom's Hardware (2024)",
+      "url": "https://www.tomshardware.com/tech-industry/former-nvidia-engineer-discovers-41-million-digit-prime-largest-prime-number-known-to-man-was-uncovered-and-verified-with-the-help-of-gpus",
+      "quote": "with the help of former Nvidia software engineer Luke Durant"
+    },
+    {
+      "claim": "The prime is 2 to the power 136,279,841 minus 1 (136,279,841 twos multiplied together, minus 1) and has 41,024,320 digits",
+      "source": "Great Internet Mersenne Prime Search press release, 21 October 2024",
+      "url": "https://www.mersenne.org/primes/press/M136279841.html",
+      "quote": "the largest known prime number, 2^136,279,841-1, having 41,024,320 decimal digits"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 345,
+    "cacheWrite": 9969,
+    "cacheRead": 67403,
+    "output": 3768,
+    "searches": 3,
+    "usd": 0.1835
+  }
+}

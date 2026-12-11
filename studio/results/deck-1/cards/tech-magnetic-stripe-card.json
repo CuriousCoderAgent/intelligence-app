@@ -1,0 +1,78 @@
+{
+  "id": "tech-magnetic-stripe-card",
+  "topic": "tech",
+  "pack": "2026-11-expansion-01.json",
+  "before": {
+    "title": "A swipe card stores data in a strip of magnetic tape",
+    "body": "In the early 1960s IBM engineer Forrest Parry developed a way to attach magnetic tape to a plastic card. Tiny magnetic particles in the strip can hold a pattern that a reader picks up as the card moves past it.",
+    "takeaway": "A pocket-sized card can carry data without a battery or moving parts of its own.",
+    "source": "IBM, The Magnetic Stripe",
+    "visual": "a plain plastic card with a dark magnetic strip passing through a reader slot"
+  },
+  "after": {
+    "title": "The first magnetic stripe card was sealed with a household iron",
+    "body": "In the early 1960s IBM engineer Forrest Parry was making plastic ID cards for the CIA, but every glue he tried warped the magnetic tape. As IBM tells it, his wife Dorothea, ironing at home, suggested melting the strip on with her iron. The heat was just enough to bond tape to card.",
+    "takeaway": "That fix ended up on billions of payment cards, yet Mastercard says none of its credit or debit cards will carry a stripe by 2033.",
+    "source": "IBM company history, via Mastercard (2021); IT History Society",
+    "visual": "a warm clothes iron pressing a dark strip of magnetic tape onto a white plastic card on an ironing board, lit by a lamp from the left"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "According to IBM's account, what first bonded magnetic tape to a plastic card?",
+    "options": [
+      "A household clothes iron",
+      "A special industrial glue",
+      "A soldering gun"
+    ],
+    "answer": 0
+  },
+  "changes": "The old title just explained what a swipe card is, and the body was thin. The new body is built around how the stripe was first bonded to a card with a household iron, a story IBM tells and Mastercard and others repeat, with the 'As IBM tells it' qualifier kept. The takeaway adds the 2033 Mastercard phase-out.",
+  "evidence": [
+    {
+      "claim": "Parry was making plastic ID cards for the CIA, and the story comes from IBM",
+      "source": "Mastercard",
+      "url": "https://www.mastercard.com/global/en/news-and-trends/stories/2021/magnetic-stripe.html",
+      "quote": "According to IBM lore, engineer Forrest Parry couldn't figure out how to combine a strip of the tape to a plastic identity card for the CIA"
+    },
+    {
+      "claim": "The glue he tried warped the tape",
+      "source": "IT History Society",
+      "url": "https://do.ithistory.org/honor-roll/forrest-corry-parry",
+      "quote": "He had the idea of gluing short pieces of magnetic tape to each plastic card, but the glue warped the tape, making it unusable."
+    },
+    {
+      "claim": "His wife Dorothea, ironing at home, suggested using the iron, and its heat was just enough to bond tape to card",
+      "source": "IT History Society",
+      "url": "https://do.ithistory.org/honor-roll/forrest-corry-parry",
+      "quote": "the temperature of the iron was just high enough to bond the tape to the card"
+    },
+    {
+      "claim": "Dorothea suggested melting the stripe on with the iron",
+      "source": "Mastercard",
+      "url": "https://www.mastercard.com/global/en/news-and-trends/stories/2021/magnetic-stripe.html",
+      "quote": "mentioned it to his wife, who suggested using her flat iron to melt the strip to the badge"
+    },
+    {
+      "claim": "The stripe ended up on billions of payment cards",
+      "source": "Mastercard",
+      "url": "https://www.mastercard.com/global/en/news-and-trends/stories/2021/magnetic-stripe.html",
+      "quote": "That thin stripe has remained a fixture on billions of payment cards for decades"
+    },
+    {
+      "claim": "Mastercard says none of its credit or debit cards will carry a stripe by 2033",
+      "source": "MSN news report on Mastercard",
+      "url": "https://www.msn.com/en-xl/news/other/mastercard-to-end-magnetic-strip-on-cards/ar-AANq7Op",
+      "quote": "By 2033, none of its debit or credit cards will have a strip"
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 328,
+    "cacheWrite": 18425,
+    "cacheRead": 75005,
+    "output": 3911,
+    "searches": 3,
+    "usd": 0.2317
+  }
+}

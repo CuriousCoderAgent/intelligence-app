@@ -1,0 +1,66 @@
+{
+  "id": "space-black-hole-image",
+  "topic": "space",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "The first picture of a black hole needed a telescope as wide as Earth",
+    "body": "In 2019 the Event Horizon Telescope linked eight radio observatories, from Hawaii to the South Pole, so that they worked as one dish the size of the planet. It imaged the shadow of a black hole 55 million light-years away that has the mass of 6.5 billion Suns.",
+    "takeaway": "The data filled so many hard drives that they were sent by plane. It was faster than the internet.",
+    "source": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (2019)",
+    "visual": "a glowing orange ring of light around a perfectly black centre, with radio telescope dishes silhouetted in the foreground"
+  },
+  "after": {
+    "title": "The first picture of a black hole needed a telescope as wide as Earth",
+    "body": "In April 2017 the Event Horizon Telescope combined eight radio observatories, from Hawaii to the South Pole, so that they worked as one dish the size of the planet. The image, released in 2019, shows the shadow of a black hole 55 million light-years away with the mass of 6.5 billion Suns.",
+    "takeaway": "The raw data, 5 petabytes, filled more than half a tonne of hard drives. Flying them to be processed beat any internet link.",
+    "source": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (2019); AAS Nova (2019)",
+    "visual": "a small curved Earth with tiny radio dishes dotted around its rim, all tilted towards one glowing orange ring around a black centre in the dark sky above, lit from the ring"
+  },
+  "errors": [],
+  "verdict": "deepened",
+  "quiz": {
+    "question": "How did the Event Horizon Telescope take the first picture of a black hole?",
+    "options": [
+      "Eight radio observatories worked as one Earth-sized dish",
+      "A single giant telescope on a mountain in Chile",
+      "A space telescope that flew close to the black hole"
+    ],
+    "answer": 0
+  },
+  "changes": "Fixed a factual error in the body: the observations were made in April 2017 and the image came out in 2019, not both in 2019. Also changed 'linked' to 'combined', since the dishes recorded separately and their data was put together later. Made the takeaway concrete with the data size and drive weight, and changed the visual to show dishes spread around Earth pointing at the same black hole.",
+  "evidence": [
+    {
+      "claim": "The observations were made in April 2017 by eight observatories, and the image was released in 2019",
+      "source": "AAS Nova (American Astronomical Society), 10 April 2019",
+      "url": "https://aasnova.org/2019/04/10/first-images-of-a-black-hole-from-the-event-horizon-telescope/",
+      "quote": "M87's black hole was observed on four days in April 2017."
+    },
+    {
+      "claim": "The observations were made in April 2017 by eight observatories, and the image was released in 2019",
+      "source": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters 875:L1, published 2019 April 10",
+      "url": "https://par.nsf.gov/servlets/purl/10094603",
+      "quote": "We observed M87 on 2017 April 5, 6, 10, and 11"
+    },
+    {
+      "claim": "The raw data was 5 petabytes and filled more than half a tonne of hard drives",
+      "source": "ABC News (Australia), quoting EHT scientist Daniel Marrone, 11 April 2019",
+      "url": "https://www.abc.net.au/news/science/2019-04-11/black-hole-event-horizon-telescope-five-things-you-might-miss/10993112",
+      "quote": "We had five petabytes of data recorded ... It amounts to more than half a tonne of hard drives."
+    },
+    {
+      "claim": "Flying the drives to be processed beat any internet link",
+      "source": "Inverse, quoting EHT scientist Daniel Marrone, April 2019",
+      "url": "https://www.inverse.com/science/54833-m87-black-hole-photo-data-storage-feat",
+      "quote": "There's no internet that can compete with 5 petabytes of data on a plane."
+    }
+  ],
+  "usage": {
+    "requests": 1,
+    "input": 369,
+    "cacheWrite": 6340,
+    "cacheRead": 24811,
+    "output": 2864,
+    "searches": 2,
+    "usd": 0.1204
+  }
+}

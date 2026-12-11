@@ -1,0 +1,41 @@
+{
+  "id": "soc-literacy-rise",
+  "topic": "soc",
+  "pack": "2026-11-batch-3.json",
+  "before": {
+    "title": "In 1820 one person in eight could read. Now seven in eight can.",
+    "body": "About 12% of the world's people were literate in 1820. Today about 87% of adults are. In India the rate rose from 18% at the 1951 census to about 77% by 2018. Most of the people who cannot read today are older adults and women in the poorest regions.",
+    "takeaway": "Mass schooling is one of the fastest social changes in history, and it is barely two centuries old.",
+    "source": "Our World in Data; UNESCO Institute for Statistics",
+    "visual": "an elderly woman and a small girl sitting together on a doorstep, both reading from the same open book"
+  },
+  "after": {
+    "title": "In 1820 one person in eight could read. Now seven in eight can.",
+    "body": "About 12% of the world's people were literate in 1820. Today about 87% of adults are. In India the rate rose from 18% at the 1951 census to about 77% by 2018. Most of the people who cannot read today are older adults and women in the poorest regions.",
+    "takeaway": "Someone born in India in 1951 has lived to see the country go from fewer than one reader in five to more than three in four.",
+    "source": "Our World in Data; UNESCO Institute for Statistics",
+    "visual": "a small girl on a sunlit doorstep guiding her grandmother's finger along a line of an open book, a slate and chalk beside them, warm morning light falling from the left"
+  },
+  "errors": [],
+  "verdict": "sharpened",
+  "quiz": {
+    "question": "Roughly how many people in the world could read in 1820?",
+    "options": [
+      "About one in eight",
+      "About half",
+      "About three in four"
+    ],
+    "answer": 0
+  },
+  "changes": "Title and body are accurate and strong, so I left them alone. I replaced the takeaway because its 'one of the fastest social changes' claim was unverified and moved the topic to schooling; the new takeaway uses the India figures already on the card to show the whole change happening within one lifetime. I also reworked the picture so it shows the change between generations.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 343,
+    "cacheWrite": 8863,
+    "cacheRead": 35299,
+    "output": 3316,
+    "searches": 3,
+    "usd": 0.1561
+  }
+}

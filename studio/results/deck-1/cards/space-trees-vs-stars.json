@@ -1,0 +1,41 @@
+{
+  "id": "space-trees-vs-stars",
+  "topic": "space",
+  "pack": "2026-11-batch-2.json",
+  "before": {
+    "title": "Earth has more trees than the Milky Way has stars",
+    "body": "A 2015 count that combined satellite images with ground surveys estimated about 3 trillion trees on Earth, close to 400 for every person. The Milky Way is thought to hold between 100 and 400 billion stars.",
+    "takeaway": "The same study estimated that the number of trees has fallen by almost half since farming began.",
+    "source": "Crowther et al., Nature (2015)",
+    "visual": "a dense forest canopy at night stretching to the horizon beneath the bright band of the Milky Way"
+  },
+  "after": {
+    "title": "Earth has more trees than the Milky Way has stars",
+    "body": "A 2015 count that combined satellite images with ground surveys estimated about 3 trillion trees on Earth, close to 400 for every person. The Milky Way is thought to hold between 100 and 400 billion stars.",
+    "takeaway": "The same study estimated that the number of trees has fallen by almost half since farming began.",
+    "source": "Crowther et al., Nature (2015)",
+    "visual": "a dense forest canopy at night stretching to the horizon beneath the bright band of the Milky Way"
+  },
+  "errors": [],
+  "verdict": "keep",
+  "quiz": {
+    "question": "About how many trees did a 2015 study estimate there are on Earth?",
+    "options": [
+      "About 3 trillion",
+      "About 400 billion",
+      "About 30 billion"
+    ],
+    "answer": 0
+  },
+  "changes": "Left unchanged. The title is surprising and holds without rounding, the body gives the numbers behind it with the right hedges, and the takeaway adds a new fact rather than repeating the body.",
+  "evidence": [],
+  "usage": {
+    "requests": 1,
+    "input": 311,
+    "cacheWrite": 0,
+    "cacheRead": 7801,
+    "output": 1101,
+    "searches": 0,
+    "usd": 0.0264
+  }
+}
