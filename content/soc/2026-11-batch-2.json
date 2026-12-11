@@ -29,7 +29,16 @@
     "body": "The 1971 study is famous for showing that ordinary students given the role of guards turned cruel by themselves. Recordings examined later show that the researchers coached the guards to be tough, and one prisoner has said his breakdown was put on.",
     "takeaway": "Long held up as proof that a role alone can turn people cruel, it may instead show how readily people do what they are asked.",
     "source": "Thibault Le Texier, American Psychologist (2019)",
-    "visual": "a researcher in a lab coat leaning in to give instructions to a young guard in mirrored sunglasses holding a baton, in a basement corridor of barred doors lit by one bare overhead bulb"
+    "visual": "a researcher in a lab coat leaning in to give instructions to a young guard in mirrored sunglasses holding a baton, in a basement corridor of barred doors lit by one bare overhead bulb",
+    "quiz": {
+      "question": "What did later recordings reveal about the guards in the Stanford prison experiment?",
+      "options": [
+        "Researchers coached them to be tough",
+        "They were professional actors",
+        "They refused to follow any orders"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-milgram-obedience",
@@ -37,7 +46,16 @@
     "body": "In Stanley Milgram's 1961 experiment, volunteers were told to shock a stranger for each wrong answer. The shocks were fake but they did not know it. In the main version 26 of 40 went to the maximum 450 volts. When two fellow participants refused, only 4 of 40 did.",
     "takeaway": "The orders and the experimenter stayed the same; what broke their hold was watching someone else say no.",
     "source": "Stanley Milgram, Obedience to Authority (1974)",
-    "visual": "a 1960s laboratory shock panel at the centre, two figures in shirtsleeves walking away from it, a third person lifting a hand off the switches, a man in a grey coat behind, window light from the left"
+    "visual": "a 1960s laboratory shock panel at the centre, two figures in shirtsleeves walking away from it, a third person lifting a hand off the switches, a man in a grey coat behind, window light from the left",
+    "quiz": {
+      "question": "In Milgram's study, how many of 40 volunteers went to the maximum shock after two peers refused?",
+      "options": [
+        "4",
+        "26",
+        "20"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-fertility-decline",
@@ -77,6 +95,15 @@
     "body": "A baby born in 1900 could expect to live about 32 years on average worldwide. Today the figure is about 73. Much of the gain came from fewer children dying: in 1900 roughly a third died before their fifth birthday, and now about 4% do.",
     "takeaway": "Clean water, vaccines, antibiotics and better nutrition did most of the work.",
     "source": "Our World in Data; UN World Population Prospects (2024)",
-    "visual": "a grandmother, mother and child walking hand in hand along a rising path toward a bright horizon"
+    "visual": "a grandmother, mother and child walking hand in hand along a rising path toward a bright horizon",
+    "quiz": {
+      "question": "Roughly how long could a baby born in 1900 expect to live, on the world average?",
+      "options": [
+        "About 32 years",
+        "About 55 years",
+        "About 73 years"
+      ],
+      "answer": 0
+    }
   }
 ]

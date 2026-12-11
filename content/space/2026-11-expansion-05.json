@@ -5,7 +5,16 @@
     "body": "On 28 April 2021 NASA's Parker Solar Probe flew into the corona, the Sun's outer atmosphere, about 13 million kilometres above the surface. Its first stay lasted about five hours, and it found the corona's outer edge is wrinkled rather than a smooth shell.",
     "takeaway": "That wrinkled edge is where the Sun's gravity and magnetism lose their grip and the solar wind begins.",
     "source": "NASA and Johns Hopkins APL (2021); Physical Review Letters (2021)",
-    "visual": "a small spacecraft behind a white heat shield dipping beneath the rippled, wavy edge of the Sun's glowing outer atmosphere, light blazing from the Sun at the left"
+    "visual": "a small spacecraft behind a white heat shield dipping beneath the rippled, wavy edge of the Sun's glowing outer atmosphere, light blazing from the Sun at the left",
+    "quiz": {
+      "question": "What did Parker Solar Probe find about the outer edge of the Sun's corona in 2021?",
+      "options": [
+        "It is wrinkled, not a smooth shell",
+        "It is a perfectly smooth sphere",
+        "It sits just above the Sun's surface"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-apollo-visit-surveyor",
@@ -21,6 +30,15 @@
     "body": "On 20 July 1976, NASA's Viking 1 took the first photograph from the surface of Mars minutes after landing. The monochrome image included stones, soil and part of a lander footpad.",
     "takeaway": "Looking at the foot showed the ground was solid and safe, with dust kicked up by the landing settled on the pad.",
     "source": "NASA Science, First Photograph Taken on Mars Surface",
-    "visual": "a broad round metal lander footpad dusted with fine sand, resting on pale rocky ground strewn with small stones, low sun from the left casting a long soft shadow beside it"
+    "visual": "a broad round metal lander footpad dusted with fine sand, resting on pale rocky ground strewn with small stones, low sun from the left casting a long soft shadow beside it",
+    "quiz": {
+      "question": "What did the first photograph taken on the surface of Mars partly show?",
+      "options": [
+        "Part of the lander's own footpad",
+        "One of Mars's moons above the horizon",
+        "A dust storm crossing a crater"
+      ],
+      "answer": 0
+    }
   }
 ]

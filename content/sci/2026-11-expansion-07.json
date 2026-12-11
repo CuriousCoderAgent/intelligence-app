@@ -5,7 +5,16 @@
     "body": "At Mistaken Point, Newfoundland, soft-bodied organisms on the deep-sea floor 580 to 560 million years ago were buried by falls of volcanic ash, each layer an \"Ediacaran Pompeii\". Erosion has exposed over 100 fossil sea floors, some with up to 4,500 fossils. Shiva Balak Misra of India first found them in 1967.",
     "takeaway": "They mark when life got big, after almost three billion years dominated by microbes. Some reached 2 metres long.",
     "source": "UNESCO World Heritage Centre (2016); IUGS Geoheritage; The Canadian Encyclopedia",
-    "visual": "A deep, dim sea floor frozen in place under a falling veil of pale volcanic ash, tall feathery frond organisms standing upright in the centre, faint light filtering down from far above"
+    "visual": "A deep, dim sea floor frozen in place under a falling veil of pale volcanic ash, tall feathery frond organisms standing upright in the centre, faint light filtering down from far above",
+    "quiz": {
+      "question": "What preserved the ancient sea-floor creatures at Mistaken Point in Newfoundland?",
+      "options": [
+        "Falls of volcanic ash",
+        "Freezing in glacial ice",
+        "Being trapped in tree resin"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-joggins-three-ecosystems",
@@ -13,7 +22,16 @@
     "body": "At Joggins, Nova Scotia, upright fossil trees are preserved at a series of levels in cliffs dating from about 318 to 303 million years ago. Around them lie traces of three neighbouring ecosystems: an estuarine bay, a floodplain rainforest and a fire-prone plain with freshwater pools.",
     "takeaway": "Inside hollow fossil stumps there lay Hylonomus lyelli, a small animal long cited as the earliest known reptile.",
     "source": "UNESCO World Heritage Centre, Joggins Fossil Cliffs (2008); IUGS Geoheritage",
-    "visual": "a petrified tree stump standing upright inside striped sandstone cliff layers, a tiny lizard-like skeleton curled in its hollow base, low sunlight from the sea side"
+    "visual": "a petrified tree stump standing upright inside striped sandstone cliff layers, a tiny lizard-like skeleton curled in its hollow base, low sunlight from the sea side",
+    "quiz": {
+      "question": "What is unusual about the fossil trees in the Joggins cliffs?",
+      "options": [
+        "They are still standing upright",
+        "They are made of pure coal",
+        "They are under the seabed"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-shrimp-discharges-light",
@@ -21,7 +39,16 @@
     "body": "Heterocarpus ensifer, a shrimp of the deep Atlantic and Caribbean, can spew glowing material from glands near its mouth. The chemical reaction that makes the light happens outside its body, in the water. Scientists think the bright cloud distracts predators while the shrimp gets away.",
     "takeaway": "It has plenty of company: NOAA says 80 percent of animals living 200 to 1,000 metres down make their own light.",
     "source": "NOAA Ocean Exploration, What Is Bioluminescence? and Bioluminescence Fact Sheet",
-    "visual": "a small red shrimp darting away through black water as a blue-green glowing cloud blooms from beside its mouth, a shadowy fish jaw behind it, the only light coming from the cloud"
+    "visual": "a small red shrimp darting away through black water as a blue-green glowing cloud blooms from beside its mouth, a shadowy fish jaw behind it, the only light coming from the cloud",
+    "quiz": {
+      "question": "What do scientists think the deep-sea shrimp's glowing cloud is for?",
+      "options": [
+        "Distracting predators so it can escape",
+        "Attracting a mate",
+        "Lighting the way to food"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-candela-eye-sensitivity",

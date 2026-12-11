@@ -5,7 +5,16 @@
     "body": "In 1696 Johann Bernoulli challenged mathematicians to find the curve down which a frictionless bead slides between two points in the least time. The answer is a cycloid, which dips steeply so the bead gains speed early and beats a straight ramp. Newton solved it the day after he was challenged.",
     "takeaway": "The same curve has a second trick: beads let go from any height on it reach the bottom at the same moment.",
     "source": "Wolfram MathWorld, Brachistochrone Problem; Mathwords, Tautochrone",
-    "visual": "Two beads racing from the same high point: one on a straight ramp, one on a deep, steeply dipping curved track and clearly ahead, lit from the upper left"
+    "visual": "Two beads racing from the same high point: one on a straight ramp, one on a deep, steeply dipping curved track and clearly ahead, lit from the upper left",
+    "quiz": {
+      "question": "What shape of track gets a frictionless bead between two points in the least time?",
+      "options": [
+        "A cycloid curve",
+        "A straight ramp",
+        "A shallow curve that bulges upwards"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-monsky-square-dissection",
@@ -13,7 +22,16 @@
     "body": "In 1970 Paul Monsky proved that a square cannot be partitioned into an odd number of triangles all having the same area. An even number works, such as the two pieces made by cutting along a diagonal.",
     "takeaway": "Every even number is easy: cut the square into equal strips, then cut each strip along its diagonal.",
     "source": "Wolfram MathWorld, Monsky's Theorem",
-    "visual": "A square of dark card on a pale table, neatly cut into four equal triangles that fit together, with one extra triangle lying apart beside it with no place to fit, lit from the upper left"
+    "visual": "A square of dark card on a pale table, neatly cut into four equal triangles that fit together, with one extra triangle lying apart beside it with no place to fit, lit from the upper left",
+    "quiz": {
+      "question": "Monsky proved a square cannot be cut into equal-area triangles when their number is what?",
+      "options": [
+        "Any odd number",
+        "Any even number",
+        "Any number above ten"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-dominoes-chessboard-corners",
@@ -21,7 +39,16 @@
     "body": "Opposite corners of an ordinary chessboard have the same colour. Remove both and the board has 32 squares of one colour and 30 of the other. Each domino would have to cover exactly one of each.",
     "takeaway": "Remove one white and one black square from anywhere instead, and 31 dominoes always fit: this is Gomory's theorem.",
     "source": "Wolfram MathWorld, Gomory's Theorem and Chessboard",
-    "visual": "a chessboard with two opposite corner squares missing, dominoes laid across nearly all of it, two leftover squares of the same colour lit up, soft light from the top left"
+    "visual": "a chessboard with two opposite corner squares missing, dominoes laid across nearly all of it, two leftover squares of the same colour lit up, soft light from the top left",
+    "quiz": {
+      "question": "Why can dominoes not cover a chessboard with two opposite corners removed?",
+      "options": [
+        "Both removed corners are the same colour",
+        "The board has an odd number of squares",
+        "Dominoes cannot fit along the edges"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-twelve-coins-balance",

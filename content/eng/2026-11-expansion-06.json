@@ -5,7 +5,16 @@
     "body": "In Shirakawa-go and Gokayama, farmers raised silkworms in the attics of houses built from the 17th to early 20th centuries. Needing room to work up there, they used a simple gabled roof, unusual for thatch, up to 15 metres tall with the attic split into four or five floors.",
     "takeaway": "The ground-floor ceiling was mostly spaced wooden slats, so heat from the family hearth rose to warm the silkworms above.",
     "source": "Gassho-Style Villages of Central Japan, Nanto city tourism guide; UNESCO World Heritage Centre",
-    "visual": "Cutaway of a tall, steep thatched farmhouse in snow, its attic stacked with four floors of silkworm trays, warm orange light rising from a hearth below through slatted floors"
+    "visual": "Cutaway of a tall, steep thatched farmhouse in snow, its attic stacked with four floors of silkworm trays, warm orange light rising from a hearth below through slatted floors",
+    "quiz": {
+      "question": "In the thatched farmhouses of Shirakawa-go and Gokayama, what helped shape the tall gabled roofs?",
+      "options": [
+        "The need for attic space to raise silkworms",
+        "The need to store rice harvests away from floods",
+        "A law requiring every house to look the same"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "eng-semmering-mountain-railway",

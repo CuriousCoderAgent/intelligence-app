@@ -5,7 +5,16 @@
     "body": "From 1834 to 1920, almost half a million indentured labourers, mostly from India, arrived at Aapravasi Ghat in Port Louis. Britain chose Mauritius as the first site of its 'great experiment': contract workers in place of enslaved people. Some stayed on the sugar estates; others went on to Reunion and the Caribbean.",
     "takeaway": "Descendants of these labourers now make up more than 70 percent of the people of Mauritius.",
     "source": "UNESCO World Heritage Centre, Aapravasi Ghat (2006); Encyclopaedia Britannica",
-    "visual": "worn stone steps rising from a harbour to an old stone depot gateway, a crowd of small travellers with bundles climbing them, morning sun from the sea behind"
+    "visual": "worn stone steps rising from a harbour to an old stone depot gateway, a crowd of small travellers with bundles climbing them, morning sun from the sea behind",
+    "quiz": {
+      "question": "About how many indentured labourers arrived at Aapravasi Ghat in Mauritius between 1834 and 1920?",
+      "options": [
+        "Almost half a million",
+        "About 5,000",
+        "About 50 million"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-informal-work-world-share",

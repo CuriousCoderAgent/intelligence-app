@@ -5,7 +5,16 @@
     "body": "A Mersenne number is 2 raised to a power, minus one. Prime exponents (the power) 2, 3, 5 and 7 give the primes 3, 7, 31 and 127. The next prime, 11, breaks the run: 2 to the power 11, minus one, is 2,047, which is 23 times 89. It is the smallest such failure.",
     "takeaway": "Yet the largest prime known is a Mersenne prime: 2 to the power 136,279,841, minus one, found in October 2024, with 41,024,320 digits.",
     "source": "Wolfram MathWorld; Prime Curios; Great Internet Mersenne Prime Search, October 2024",
-    "visual": "a staircase of four glowing stone blocks rising left to right, the fifth and highest block split cleanly in two, soft light falling from the upper left"
+    "visual": "a staircase of four glowing stone blocks rising left to right, the fifth and highest block split cleanly in two, soft light falling from the upper left",
+    "quiz": {
+      "question": "Which prime exponent is the first to give a Mersenne number that is not prime?",
+      "options": [
+        "11",
+        "7",
+        "13"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-gabriel-horn-area",
@@ -13,7 +22,16 @@
     "body": "Gabriel's horn comes from spinning the curve given by one divided by x around its horizontal axis, starting at x equal to one. Its volume is pi cubic units even though its outer surface has infinite area.",
     "takeaway": "A finite amount of paint could fill it, yet no finite amount could coat its outside in a layer of even thickness.",
     "source": "Wolfram MathWorld, Gabriel's Horn",
-    "visual": "a trumpet-shaped horn lying on its side, its wide mouth brimming with bright blue paint, its narrowing tail stretching on forever into darkness, lit softly from the left"
+    "visual": "a trumpet-shaped horn lying on its side, its wide mouth brimming with bright blue paint, its narrowing tail stretching on forever into darkness, lit softly from the left",
+    "quiz": {
+      "question": "What is strange about Gabriel's horn?",
+      "options": [
+        "Finite volume but infinite surface area",
+        "Infinite volume but finite surface area",
+        "Zero volume but finite surface area"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-handshake-odd-count",
@@ -21,6 +39,15 @@
     "body": "Count everyone's handshakes and add the totals. Every handshake is in two totals, so the sum is even. That means an odd total for one guest must be matched by an odd total for another.",
     "takeaway": "It holds for any network, including road maps: dead ends and other junctions with an odd number of roads always number even.",
     "source": "Wolfram MathWorld, Handshaking Lemma",
-    "visual": "a ring of six party guests seen from above, curved lines joining pairs who shook hands, two guests glowing amber among the rest, warm light from a lamp hanging overhead"
+    "visual": "a ring of six party guests seen from above, curved lines joining pairs who shook hands, two guests glowing amber among the rest, warm light from a lamp hanging overhead",
+    "quiz": {
+      "question": "At any party, how many guests can have shaken an odd number of hands?",
+      "options": [
+        "Always an even number",
+        "Always an odd number",
+        "Any number at all"
+      ],
+      "answer": 0
+    }
   }
 ]

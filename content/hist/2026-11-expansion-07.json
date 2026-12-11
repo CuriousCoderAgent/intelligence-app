@@ -5,7 +5,16 @@
     "body": "The Virupaksha Temple at Pattadakal in Karnataka dates to about 740 CE. Inscriptions record that Queen Lokamahadevi built it to celebrate her husband Vikramaditya II's victories over the Pallavas, rivals from the south. Its design was inspired by the Pallavas' own Kailasanatha Temple at Kanchipuram.",
     "takeaway": "The borrowing carried on: the Virupaksha in turn became the model for the famous Kailasanatha temple at Ellora.",
     "source": "UNESCO World Heritage Centre; Ministry of Culture, India (NVLI): Group of Monuments at Pattadakal",
-    "visual": "A tiered sandstone temple tower at Pattadakal lit by low evening sun from the left, with the pale silhouette of a near-identical southern temple tower rising behind it like an echo"
+    "visual": "A tiered sandstone temple tower at Pattadakal lit by low evening sun from the left, with the pale silhouette of a near-identical southern temple tower rising behind it like an echo",
+    "quiz": {
+      "question": "Queen Lokamahadevi's temple at Pattadakal was inspired by a temple built by whom?",
+      "options": [
+        "The Pallavas, the rivals her husband defeated",
+        "Her husband's own ancestors",
+        "Traders from distant Rome"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "hist-caral-monumental-centre",
@@ -13,6 +22,15 @@
     "body": "Caral sits on a dry desert terrace above Peru's Supe valley. Across 626 hectares it holds six large pyramids of stone and earth, along with sunken circular courts. Radiocarbon dating places the city's development between 3000 and 1800 BC.",
     "takeaway": "Caral was not alone: it was the most complex of the settlements this early civilisation built in the Supe valley.",
     "source": "UNESCO World Heritage Centre, Sacred City of Caral-Supe (2009); PEACS radiocarbon dating",
-    "visual": "six stepped stone-and-earth pyramids rising from a pale desert terrace above a thin green river valley, a round sunken court in the foreground, low morning sun from the left"
+    "visual": "six stepped stone-and-earth pyramids rising from a pale desert terrace above a thin green river valley, a round sunken court in the foreground, low morning sun from the left",
+    "quiz": {
+      "question": "Caral in Peru belongs to the first known civilisation in the Americas. About how old are its pyramids?",
+      "options": [
+        "About 5,000 years old",
+        "About 1,000 years old",
+        "About 500 years old"
+      ],
+      "answer": 0
+    }
   }
 ]

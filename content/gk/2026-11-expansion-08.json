@@ -5,7 +5,16 @@
     "body": "An ebru artist sprinkles earth pigments onto water thickened with gum tragacanth, a plant gum. Each colour is mixed with ox gall, which lets it float and spread instead of sinking, so the colours can be shaped on the surface. A sheet of paper laid on top lifts the design off.",
     "takeaway": "No design can be repeated exactly, so every sheet is unique, though one vat of thickened water can yield about 600 of them.",
     "source": "UNESCO Intangible Cultural Heritage, Ebru (2014); Istanbul Tarihi, Ebru in Istanbul",
-    "visual": "a sheet of paper being peeled up from a shallow tray of water, its underside carrying swirled colour while the water below lies almost bare, soft light from above"
+    "visual": "a sheet of paper being peeled up from a shallow tray of water, its underside carrying swirled colour while the water below lies almost bare, soft light from above",
+    "quiz": {
+      "question": "In Turkish ebru, where is the pattern made before it reaches the paper?",
+      "options": [
+        "On the surface of thickened water",
+        "On a carved wooden block",
+        "On a heated metal plate"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-chinese-tea-six-categories",
@@ -13,7 +22,16 @@
     "body": "UNESCO's 2022 listing for China's traditional tea processing names six categories: green, yellow, dark, white, oolong and black. Add reprocessed teas such as flower-scented ones, and China has more than 2,000 tea products, each with its own colour, aroma, flavour and shape.",
     "takeaway": "UNESCO counts the pastry makers who bake the snacks served with tea among the keepers of this heritage.",
     "source": "UNESCO Intangible Cultural Heritage, Traditional Tea Processing in China (2022)",
-    "visual": "A long curving row of dozens of small white porcelain cups on a dark wooden table, each holding tea of a slightly different shade from pale green to deep black-brown, lit by soft window light from the left"
+    "visual": "A long curving row of dozens of small white porcelain cups on a dark wooden table, each holding tea of a slightly different shade from pale green to deep black-brown, lit by soft window light from the left",
+    "quiz": {
+      "question": "According to UNESCO, roughly how many tea products does China make?",
+      "options": [
+        "More than 2,000",
+        "About 60",
+        "Exactly six"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-ladakh-buddhist-chanting",
@@ -21,6 +39,15 @@
     "body": "In Ladakh's monasteries and villages, lamas chant Buddhist texts in groups, making hand gestures called mudras while bells, drums, cymbals and trumpets keep the rhythm. Novices recite each text again and again under senior monks until they know it by heart. UNESCO listed the practice in 2012.",
     "takeaway": "The chants mark life-cycle rituals and farming-calendar days, and some are sung to appease the wrath of evil spirits.",
     "source": "UNESCO Intangible Cultural Heritage, Buddhist chanting of Ladakh (inscribed 2012)",
-    "visual": "a young novice monk in maroon robes chanting from memory with eyes closed, a senior monk beside him holding a hand drum, butter lamps glowing in a dim monastery hall, light from a high window"
+    "visual": "a young novice monk in maroon robes chanting from memory with eyes closed, a senior monk beside him holding a hand drum, butter lamps glowing in a dim monastery hall, light from a high window",
+    "quiz": {
+      "question": "How do novice monks in Ladakh learn their sacred texts?",
+      "options": [
+        "By chanting them repeatedly until memorised",
+        "By copying them out in gold ink",
+        "By reading them silently alone"
+      ],
+      "answer": 0
+    }
   }
 ]

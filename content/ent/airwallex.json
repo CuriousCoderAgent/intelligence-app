@@ -21,7 +21,16 @@
     "body": "Divide Airwallex's $1.3 billion annualised revenue by its $287 billion annualised volume, both for March 2026, and the result is about 0.45%. Payments people call this the take rate: the share of money moved that the provider keeps. Wise reported a cross-border take rate of 0.52% for its year to March 2026.",
     "takeaway": "Thin take rates make this a volume business. The prized customer moves large sums across borders, not many small ones.",
     "source": "Airwallex newsroom, June 2026; Wise Group FY2026 results, June 2026; arithmetic from those figures",
-    "visual": "a wide river flowing past a small water wheel that diverts only a thin trickle into a side channel"
+    "visual": "a wide river flowing past a small water wheel that diverts only a thin trickle into a side channel",
+    "quiz": {
+      "question": "Roughly how much of each dollar it moves does Airwallex keep as revenue?",
+      "options": [
+        "A little under half a cent",
+        "About five cents",
+        "About twenty cents"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "ent-airwallex-fx-spread",

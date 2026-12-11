@@ -5,7 +5,16 @@
     "body": "Take 5, 8 and 13 from the Fibonacci sequence. The outer product is 65 and the middle square is 64. For any three consecutive terms, those two results differ by one, with the sign alternating.",
     "takeaway": "That one-unit gap powers a classic trick: an 8 by 8 square cut into four pieces seems to refit as a 5 by 13 rectangle.",
     "source": "Wolfram MathWorld, Cassini's Identity",
-    "visual": "a chequered square cut into two triangles and two trapezoids, the pieces sliding apart into a longer rectangle with a hairline sliver of gap along its diagonal, lit from the upper left"
+    "visual": "a chequered square cut into two triangles and two trapezoids, the pieces sliding apart into a longer rectangle with a hairline sliver of gap along its diagonal, lit from the upper left",
+    "quiz": {
+      "question": "Take the Fibonacci numbers 5, 8 and 13. How does 8 times 8 compare with 5 times 13?",
+      "options": [
+        "They differ by exactly one",
+        "They are exactly equal",
+        "They differ by eight"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-banach-tarski-ideal-ball",
@@ -13,6 +22,15 @@
     "body": "In 1924 Stefan Banach and Alfred Tarski proved that a solid mathematical ball can be split into finitely many sets and, using only rotations and slides, reassembled into two balls the size of the original. In 1947 Raphael Robinson showed that five pieces are enough, and no fewer will do.",
     "takeaway": "The pieces are scattered clouds of points that cannot be given a volume, and building them relies on the axiom of choice, a basic rule of set theory.",
     "source": "Banach and Tarski 1924; Robinson 1947; Wolfram MathWorld; Open Logic Project",
-    "visual": "one sphere of scattered dots in the centre breaking into five swirling dot clouds that settle into two identical dot spheres, lit softly from above"
+    "visual": "one sphere of scattered dots in the centre breaking into five swirling dot clouds that settle into two identical dot spheres, lit softly from above",
+    "quiz": {
+      "question": "What is the fewest pieces a mathematical ball can be cut into and rebuilt as two copies of itself?",
+      "options": [
+        "Five",
+        "Two",
+        "Several million"
+      ],
+      "answer": 0
+    }
   }
 ]

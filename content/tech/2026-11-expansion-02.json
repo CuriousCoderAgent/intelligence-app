@@ -5,7 +5,16 @@
     "body": "Ivan Sutherland's Sketchpad ran on the TX-2 computer. A designer pointed a light pen at two lines on the screen, pressed a button, and the program made them parallel and kept them so as parts were moved. Copies of a master shape all changed when the master was edited.",
     "takeaway": "Sketchpad is counted as the start of computer-aided design and the graphical interface; Sutherland won the 1988 Turing Award for it and later work.",
     "source": "Ivan Sutherland, Sketchpad, MIT doctoral thesis (1963); Encyclopaedia Britannica",
-    "visual": "a glowing round-cornered screen in a dark room showing two straight lines held parallel as one is dragged, a pen-shaped light pen touching one line, faint copies of a hexagon beside them, light from the screen"
+    "visual": "a glowing round-cornered screen in a dark room showing two straight lines held parallel as one is dragged, a pen-shaped light pen touching one line, faint copies of a hexagon beside them, light from the screen",
+    "quiz": {
+      "question": "What did Sketchpad do when a designer told it two lines were parallel?",
+      "options": [
+        "Kept them parallel as parts were moved",
+        "Printed them on paper straight away",
+        "Turned them into a single line"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-game-boy-small-screen",

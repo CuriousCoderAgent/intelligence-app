@@ -5,7 +5,16 @@
     "body": "On a 3 by 5 table with ideal elastic cushions, shoot from a corner at 45 degrees. The ball hits six walls before reaching another corner. For whole-number sides with no common factor, the count is their sum minus two.",
     "takeaway": "Reflect the table at each bounce and the zigzag becomes one straight line through copies of the rectangle, which is where the count comes from.",
     "source": "Wolfram MathWorld, Billiards",
-    "visual": "a single straight dotted ball path running diagonally across a grid of mirrored pale green rectangular tables, the one real table drawn bolder in the lower left corner, soft light from the upper left"
+    "visual": "a single straight dotted ball path running diagonally across a grid of mirrored pale green rectangular tables, the one real table drawn bolder in the lower left corner, soft light from the upper left",
+    "quiz": {
+      "question": "On a 3 by 5 table, how many walls does a 45-degree corner shot hit before reaching a corner?",
+      "options": [
+        "Six",
+        "Eight",
+        "Fifteen"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-wilson-prime-factorial",
@@ -13,7 +22,16 @@
     "body": "To test an integer above one with Wilson's theorem, multiply all the positive integers smaller than it, then add one. The result is divisible by the original integer exactly when that integer is prime. For five, the result is 25.",
     "takeaway": "The test never gives a wrong answer, but it is too slow for big numbers, because the product of all smaller numbers grows enormous almost at once.",
     "source": "Wolfram MathWorld, Wilson's Theorem",
-    "visual": "a pile of 24 small grey blocks with one golden block added, all settling into five equal columns of five, lit softly from the upper left on a plain pale background"
+    "visual": "a pile of 24 small grey blocks with one golden block added, all settling into five equal columns of five, lit softly from the upper left on a plain pale background",
+    "quiz": {
+      "question": "Wilson's theorem: one plus the product of all smaller numbers is divisible by a number exactly when that number is what?",
+      "options": [
+        "Prime",
+        "Even",
+        "A perfect square"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "math-perfect-number-divisors",
@@ -21,6 +39,15 @@
     "body": "The numbers smaller than 28 that divide it evenly are 1, 2, 4, 7 and 14, and they add to 28, making it a perfect number. The smallest is 6. Euclid gave a recipe for building them in about 300 BC, and every perfect number found since has been even.",
     "takeaway": "Whether an odd perfect number can exist is still unsolved, probably the oldest open question in mathematics.",
     "source": "Britannica, Perfect number; D. E. Joyce, Clark University, notes on Euclid's Elements; Wolfram MathWorld",
-    "visual": "a level balance scale in the centre, one pan holding a single large stone block, the other five smaller blocks of shrinking sizes, warm light from the upper left"
+    "visual": "a level balance scale in the centre, one pan holding a single large stone block, the other five smaller blocks of shrinking sizes, warm light from the upper left",
+    "quiz": {
+      "question": "Which kind of perfect number has never been found?",
+      "options": [
+        "An odd perfect number",
+        "An even perfect number",
+        "A perfect number bigger than 6"
+      ],
+      "answer": 0
+    }
   }
 ]

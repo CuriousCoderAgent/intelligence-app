@@ -5,6 +5,15 @@
     "body": "ENIAC, an early electronic computer, was unveiled in 1946. Six women, among them Jean Jennings Bartik, worked out how to turn calculations into setups of switches and cables, with only schematics to go on. On demonstration day it ran their ballistics trajectory program in seconds.",
     "takeaway": "Press and public watched their program run, yet the women were never introduced, and their story was largely lost after the war.",
     "source": "ENIAC Programmers Project; Computer History Museum, Jean Jennings Bartik Oral History",
-    "visual": "tall glowing computer panels in a room lit by press flashbulbs, cameras aimed at the machine, while two women holding patch cables stand in the shadow behind it"
+    "visual": "tall glowing computer panels in a room lit by press flashbulbs, cameras aimed at the machine, while two women holding patch cables stand in the shadow behind it",
+    "quiz": {
+      "question": "What happened to ENIAC's six women programmers when the machine was unveiled in 1946?",
+      "options": [
+        "They were not introduced",
+        "They gave the press demonstration",
+        "They received army medals"
+      ],
+      "answer": 0
+    }
   }
 ]

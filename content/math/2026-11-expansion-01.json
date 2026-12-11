@@ -29,6 +29,15 @@
     "body": "Multiply all the primes on a finite list and add one. Dividing the result by any prime on that list leaves a remainder of one, so the new number must have a prime factor that the list missed.",
     "takeaway": "The new number need not be prime itself; it only has to have a prime factor that the list left out.",
     "source": "Euclid, Elements, Book IX, Proposition 20",
-    "visual": "a long row of grey stone blocks receding into darkness, with one extra block glowing at the far end, lit from within"
+    "visual": "a long row of grey stone blocks receding into darkness, with one extra block glowing at the far end, lit from within",
+    "quiz": {
+      "question": "In Euclid's proof, what do you do after multiplying together all the primes on a list?",
+      "options": [
+        "Add one",
+        "Subtract the largest prime",
+        "Divide by two"
+      ],
+      "answer": 0
+    }
   }
 ]

@@ -5,7 +5,16 @@
     "body": "Alexander Fleming noticed in 1928 that a mould killed bacteria, but his strain made too little to be useful. In 1943 a mouldy cantaloupe from a Peoria, Illinois, fruit market, by the usual account found by lab worker Mary Hunt, yielded a strain that made far more. All industrial strains descend from it.",
     "takeaway": "Its descendants were bred further, starting with X-ray mutants, and beside them the original melon mould is now a weak producer.",
     "source": "American Chemical Society landmark; Scientific American; ASM and PLOS ONE genome studies",
-    "visual": "a cut-open cantaloupe with a fuzzy blue-green mould patch at the centre of a 1940s lab bench, a row of glass flasks behind it growing the same mould, lit by a window at left"
+    "visual": "a cut-open cantaloupe with a fuzzy blue-green mould patch at the centre of a 1940s lab bench, a row of glass flasks behind it growing the same mould, lit by a window at left",
+    "quiz": {
+      "question": "Where did the mould that all industrial penicillin strains descend from come from?",
+      "options": [
+        "A cantaloupe from a Peoria market",
+        "A dish in Fleming's London lab",
+        "Soil from a wartime army camp"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-crispr-origin",
@@ -13,7 +22,16 @@
     "body": "Bacteria store fragments of the viruses that have attacked them and use them to recognise and cut the same virus if it returns. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed that this system, CRISPR, could be aimed at almost any chosen stretch of DNA.",
     "takeaway": "They won the 2020 Nobel Prize in Chemistry. The first CRISPR treatment, for sickle cell disease, was approved in the UK in November 2023.",
     "source": "Jinek et al., Science (2012); Nobel Prize Organisation; UK MHRA (2023)",
-    "visual": "a rod-shaped bacterium in the centre holding a string of captured virus fragments like beads, one fragment steering small molecular scissors onto a DNA helix, soft light from the upper left"
+    "visual": "a rod-shaped bacterium in the centre holding a string of captured virus fragments like beads, one fragment steering small molecular scissors onto a DNA helix, soft light from the upper left",
+    "quiz": {
+      "question": "Where did the CRISPR gene-editing system originally come from?",
+      "options": [
+        "Bacteria defending themselves against viruses",
+        "Human white blood cells fighting infection",
+        "Plant roots resisting fungi"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-smallpox-eradicated",
@@ -21,7 +39,16 @@
     "body": "Smallpox killed an estimated 300 million people in the twentieth century alone. After a worldwide vaccination campaign, the last natural case was recorded in Somalia in 1977, and the World Health Organization declared the disease eradicated in 1980.",
     "takeaway": "India, once home to most of the world's cases, recorded its last one in 1975.",
     "source": "World Health Organization",
-    "visual": "a health worker with a vaccination kit walking a dusty village path, children gathered ahead under a tree"
+    "visual": "a health worker with a vaccination kit walking a dusty village path, children gathered ahead under a tree",
+    "quiz": {
+      "question": "Where was the last natural case of smallpox recorded, in 1977?",
+      "options": [
+        "Somalia",
+        "India",
+        "England"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-immortal-jellyfish",
@@ -29,7 +56,16 @@
     "body": "Turritopsis dohrnii is about 4.5 mm across. When it is injured, starved or old, the adult can turn back into its juvenile form, a polyp fixed to the seabed, and grow up again. In principle it can repeat this indefinitely.",
     "takeaway": "It can still be eaten or killed by disease. Scientists study it to learn how mature cells can change their type.",
     "source": "Piraino et al., Biological Bulletin (1996)",
-    "visual": "a tiny translucent bell-shaped jellyfish with a red centre drifting in dark water, below it a small branching polyp rooted to a rock, soft light falling from the surface above"
+    "visual": "a tiny translucent bell-shaped jellyfish with a red centre drifting in dark water, below it a small branching polyp rooted to a rock, soft light falling from the surface above",
+    "quiz": {
+      "question": "When stressed or old, what can the adult Turritopsis dohrnii jellyfish turn back into?",
+      "options": [
+        "A polyp fixed to the seabed",
+        "A free-floating egg",
+        "A larger adult jellyfish"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-blue-whale-heart",
@@ -37,7 +73,16 @@
     "body": "Scientists attached a heart monitor to a wild blue whale by suction cups in 2018. During deep dives its heart slowed to as few as 2 beats a minute. Back at the surface it raced at up to 37. The heart weighs about 180 kg.",
     "takeaway": "At the surface the heart works close to its limit, which may be why no animal has grown larger.",
     "source": "Goldbogen et al., Proceedings of the National Academy of Sciences (2019)",
-    "visual": "a blue whale gliding head-down into dark deep water, a single dim heart-shaped glow in its chest, faint sunlight from the surface far above fading behind it"
+    "visual": "a blue whale gliding head-down into dark deep water, a single dim heart-shaped glow in its chest, faint sunlight from the surface far above fading behind it",
+    "quiz": {
+      "question": "How slowly did the tagged blue whale's heart beat during its deep dives?",
+      "options": [
+        "As few as 2 beats a minute",
+        "About 37 beats a minute",
+        "About 20 beats a minute"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-wood-wide-web",
@@ -45,7 +90,16 @@
     "body": "In 1997 a Nature paper reported carbon moving between birch and fir trees, credited to fungal threads joining their roots: the wood-wide web. In 2023 one of its authors, Melanie Jones, co-wrote a review finding that even the claim that such networks are widespread in forests is insufficiently supported.",
     "takeaway": "Jones says the 1997 team did not check whether fungi carried the carbon. Tales of mother trees feeding their young ran ahead of the data.",
     "source": "Simard et al., Nature (1997); Karst, Jones and Hoeksema, Nature Ecology and Evolution (2023)",
-    "visual": "a cut-away of forest floor, a birch and a young fir side by side, the fungal threads between their roots drawn faint and broken, cool light from above"
+    "visual": "a cut-away of forest floor, a birch and a young fir side by side, the fungal threads between their roots drawn faint and broken, cool light from above",
+    "quiz": {
+      "question": "According to the card, who co-wrote the 2023 review doubting the wood-wide web?",
+      "options": [
+        "One of the 1997 study's own authors",
+        "The forestry company that funded the study",
+        "A team of physicists with no forest research"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-mendeleev-prediction",
@@ -61,7 +115,16 @@
     "body": "Neutrinos are particles with almost no mass and no electric charge, made in huge numbers by the Sun. They hardly ever interact with matter. Nearly all of them pass straight through your body, and through the whole Earth, as if nothing were there.",
     "takeaway": "To catch a few, physicists build detectors deep underground, such as a tank of 50,000 tonnes of water in Japan.",
     "source": "Fermi National Accelerator Laboratory; Super-Kamiokande Collaboration",
-    "visual": "a lone person standing on a grassy hill at sunrise, countless fine golden streaks from the low Sun passing straight through their body and on into the ground unbroken, light from behind"
+    "visual": "a lone person standing on a grassy hill at sunrise, countless fine golden streaks from the low Sun passing straight through their body and on into the ground unbroken, light from behind",
+    "quiz": {
+      "question": "What happens to nearly all the neutrinos from the Sun that reach your body?",
+      "options": [
+        "They pass straight through you",
+        "They are absorbed by your skin",
+        "They bounce off the atmosphere"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-trex-timeline",
@@ -69,7 +132,16 @@
     "body": "Stegosaurus lived about 150 million years ago. Tyrannosaurus rex lived about 67 million years ago, roughly 83 million years later. Only 66 million years separate T. rex from the present day.",
     "takeaway": "Dinosaurs ruled for so long that most of them never coexisted. Birds are the one branch that survives.",
     "source": "Natural History Museum, London",
-    "visual": "a towering Tyrannosaurus in a fern-filled Cretaceous forest peering down at the fossilised plated skeleton of a Stegosaurus half buried in a rock face, low evening sun from the left"
+    "visual": "a towering Tyrannosaurus in a fern-filled Cretaceous forest peering down at the fossilised plated skeleton of a Stegosaurus half buried in a rock face, low evening sun from the left",
+    "quiz": {
+      "question": "Which is closer in time to Tyrannosaurus rex?",
+      "options": [
+        "People alive today",
+        "Stegosaurus",
+        "They are about equally distant"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-raman-effect",

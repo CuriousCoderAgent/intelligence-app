@@ -5,7 +5,16 @@
     "body": "Water circulates down into the ocean floor and is heated by hot rock. At some hydrothermal vents it reaches more than 400 degrees Celsius, yet the pressure at depth prevents it from boiling as it would at the surface.",
     "takeaway": "The dark smoke is minerals turning solid as vent water meets near-freezing seawater; black iron sulfide builds the chimneys.",
     "source": "NOAA Ocean Exploration, Hydrothermal Vents Fact Sheet",
-    "visual": "a tall black mineral chimney on a dark seabed pouring out a dark plume with no bubbles, pale shrimp clustered on its sides, lit by a single submersible lamp from the upper left"
+    "visual": "a tall black mineral chimney on a dark seabed pouring out a dark plume with no bubbles, pale shrimp clustered on its sides, lit by a single submersible lamp from the upper left",
+    "quiz": {
+      "question": "Why does water at some deep-sea vents stay liquid above 400 degrees Celsius?",
+      "options": [
+        "The pressure at depth stops it boiling",
+        "Salt in the seawater stops it boiling",
+        "It cools down before it leaves the vent"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-spring-tides-moon-aligns",
@@ -13,7 +22,16 @@
     "body": "Near a new moon or full moon, the Sun, Earth and Moon roughly line up. The Sun and Moon then reinforce each other's tidal effects, producing a larger range between high and low water, called a spring tide.",
     "takeaway": "The name describes water springing higher, rather than the time of year.",
     "source": "NOAA Ocean Service, What Are Spring and Neap Tides?",
-    "visual": "a high tide surging over snow-covered rocks on a frozen winter shore, bare trees behind, a bright full moon overhead lighting the water from above"
+    "visual": "a high tide surging over snow-covered rocks on a frozen winter shore, bare trees behind, a bright full moon overhead lighting the water from above",
+    "quiz": {
+      "question": "When do spring tides happen?",
+      "options": [
+        "Near a new or full moon",
+        "Only from March to May",
+        "Only at the spring equinox"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-lunar-day-tides",
@@ -21,6 +39,15 @@
     "body": "Earth spins as the Moon moves around it in the same direction. The Moon therefore takes an average of 24 hours and 50 minutes to cross the same north-south line in the sky again.",
     "takeaway": "This extra time helps explain why a coast's high tide generally comes later by the clock on successive days.",
     "source": "NOAA Ocean Service, How Frequent Are Tides?",
-    "visual": "a sandy shore at night with a bright Moon over the sea and, a little beside it, a faint pale outline of the Moon where it stood at the same hour the night before, moonlight falling from above onto low waves"
+    "visual": "a sandy shore at night with a bright Moon over the sea and, a little beside it, a faint pale outline of the Moon where it stood at the same hour the night before, moonlight falling from above onto low waves",
+    "quiz": {
+      "question": "On average, how long does the Moon take to cross the same north-south line in the sky again?",
+      "options": [
+        "24 hours and 50 minutes",
+        "Exactly 24 hours",
+        "23 hours and 56 minutes"
+      ],
+      "answer": 0
+    }
   }
 ]

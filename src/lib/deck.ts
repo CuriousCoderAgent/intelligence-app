@@ -14,7 +14,10 @@ import { isPrivateTopic, PRIVATE_UNLOCKED } from './topics.ts'
 const shown = PRIVATE_UNLOCKED ? packs : packs.filter((pack) => !isPrivateTopic(pack.topic))
 
 /** Every card this device shows. Private topics are left out unless unlocked. */
-export const CARDS: CardRef[] = shown.flatMap((pack) => pack.ids.map((id) => ({ id, category: pack.topic })))
+export const CARDS: CardRef[] = shown.flatMap((pack) => {
+  const quiz = new Set(pack.quiz ?? [])
+  return pack.ids.map((id) => (quiz.has(id) ? { id, category: pack.topic, hasQuiz: true } : { id, category: pack.topic }))
+})
 
 export const CARD_BY_ID = new Map(CARDS.map((card) => [card.id, card]))
 

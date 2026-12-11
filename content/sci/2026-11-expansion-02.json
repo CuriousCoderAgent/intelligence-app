@@ -5,6 +5,15 @@
     "body": "The Columbia River Basalt Group is about 300 lava flows that poured from fissures in the northwestern United States, most between about 17 and 14.5 million years ago. Some of the largest crossed the Cascade volcanic arc to the Pacific; one, the Pomona flow, travelled about 600 km from Idaho.",
     "takeaway": "Together the flows hold an estimated 210,000 cubic kilometres of basalt, spread over more than 210,000 square kilometres.",
     "source": "US Geological Survey, Columbia River Basalt Group studies; Oregon State University, Volcano World",
-    "visual": "a glowing ribbon of lava running down a wide valley and meeting ocean waves on a forested coast, steam rising where they touch, lit from the lava itself under a dusk sky"
+    "visual": "a glowing ribbon of lava running down a wide valley and meeting ocean waves on a forested coast, steam rising where they touch, lit from the lava itself under a dusk sky",
+    "quiz": {
+      "question": "How far did the largest Columbia River basalt lava flows travel?",
+      "options": [
+        "All the way to the Pacific Ocean",
+        "About 5 km from their vents",
+        "Across the Rocky Mountains to the Great Plains"
+      ],
+      "answer": 0
+    }
   }
 ]

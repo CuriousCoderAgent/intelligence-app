@@ -5,6 +5,15 @@
     "body": "In a Borromean link, none of the three pairs of rings is linked. Yet all three together cannot be separated without breaking one. Remove any ring and the remaining two come apart.",
     "takeaway": "The usual drawing cheats: in 1987 Freedman and Skora proved three perfect circles cannot form this link, though three ellipses can.",
     "source": "Wolfram MathWorld, Borromean Rings",
-    "visual": "three oval rings in red, blue and gold woven into one tight cluster floating at the centre, a small pair of open scissors beside the gold ring, soft light from the upper left"
+    "visual": "three oval rings in red, blue and gold woven into one tight cluster floating at the centre, a small pair of open scissors beside the gold ring, soft light from the upper left",
+    "quiz": {
+      "question": "In a Borromean link of three rings, what happens if you remove any one ring?",
+      "options": [
+        "The other two come apart",
+        "The other two stay linked",
+        "All three stay locked together"
+      ],
+      "answer": 0
+    }
   }
 ]

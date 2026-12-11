@@ -13,7 +13,16 @@
     "body": "Rachel Heath and Ahmed Mushfiq Mobarak surveyed 1,395 households in 60 Bangladeshi villages in 2009. Girls near garment factories, whose better jobs need reading and arithmetic, stayed in school longer and married later, a bigger schooling gain than a government programme paying girls to attend.",
     "takeaway": "The pull cut both ways: girls aged 17 to 18 near factories were slightly more likely to leave school for a job.",
     "source": "Heath and Mobarak, Journal of Development Economics (2015); University of Washington (2015)",
-    "visual": "a girl in a school uniform holding an open exercise book on a village path, a large garment factory with lit windows behind her, morning sun from the left"
+    "visual": "a girl in a school uniform holding an open exercise book on a village path, a large garment factory with lit windows behind her, morning sun from the left",
+    "quiz": {
+      "question": "In the Bangladesh study, garment jobs raised girls' schooling more than what?",
+      "options": [
+        "A government programme paying girls to attend school",
+        "New schools built by foreign charities",
+        "Laws raising the legal age of marriage"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-sukur-work-and-belief",

@@ -5,7 +5,16 @@
     "body": "The Burgess Shale, high in Yoho National Park in the Canadian Rockies, holds fossils of soft-bodied sea animals more than 500 million years old, far older than the dinosaurs. Some still show eyes, guts and even brains, parts that usually rot away before they can fossilise.",
     "takeaway": "Many of these animals are among the oldest known members of animal groups that are still alive today.",
     "source": "Parks Canada; Royal Ontario Museum; UNESCO World Heritage Centre",
-    "visual": "a dark shale slab lit from the upper left, with a flattened prehistoric sea creature at its centre whose gut and tiny eyes glow faintly through the stone"
+    "visual": "a dark shale slab lit from the upper left, with a flattened prehistoric sea creature at its centre whose gut and tiny eyes glow faintly through the stone",
+    "quiz": {
+      "question": "Which soft body parts can still be seen in some Burgess Shale fossils?",
+      "options": [
+        "Eyes, guts and even brains",
+        "Only shells and teeth",
+        "Feathers and fur"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-coral-tiny-skeletons",
@@ -21,6 +30,15 @@
     "body": "In 2016 researchers radiocarbon-dated the centres of eye lenses from 28 female Greenland sharks. That core forms before birth and is never replaced, so it keeps carbon from the shark's birth. The biggest, about 5 metres long, was estimated at 272 years or more, the low end of the study's range.",
     "takeaway": "The study ranked the Greenland shark the longest-lived vertebrate known, with females not maturing until about 150.",
     "source": "Nielsen et al., Science (2016)",
-    "visual": "a huge, slow grey Greenland shark in dark Arctic water, its pale eye glowing like a lantern, faint blue light filtering down from sea ice above"
+    "visual": "a huge, slow grey Greenland shark in dark Arctic water, its pale eye glowing like a lantern, faint blue light filtering down from sea ice above",
+    "quiz": {
+      "question": "Which part of the Greenland shark did researchers radiocarbon-date to estimate its age?",
+      "options": [
+        "The centre of its eye lens",
+        "Its teeth",
+        "Its backbone"
+      ],
+      "answer": 0
+    }
   }
 ]

@@ -5,11 +5,17 @@ export type FeedItem =
   | { kind: 'fact'; key: string; card: CardRef }
   /** A pause after every ten new cards. */
   | { kind: 'checkpoint'; key: string; count: number }
+  /** A question on a card read a few cards earlier. */
+  | { kind: 'quiz'; key: string; card: CardRef }
   /** Divider between unread cards and the ones being revisited. */
   | { kind: 'caughtup'; key: string; hadNew: boolean; revisit: number }
   | { kind: 'end'; key: string }
 
 export const CHECKPOINT_EVERY = 10
+/** A quiz comes this many new cards into each run between checkpoints. */
+export const QUIZ_AT = 5
+/** The quiz never asks about the last few cards, so it tests memory, not reading. */
+const QUIZ_GAP = 2
 
 interface Options {
   cards: CardRef[]
@@ -78,6 +84,12 @@ export function buildFeed({ cards, seen, topics, first, seed, ignoreSeen, weight
   fresh.forEach((card, i) => {
     items.push({ kind: 'fact', key: card.id, card })
     const n = i + 1
+    if (n % CHECKPOINT_EVERY === QUIZ_AT && n < fresh.length) {
+      // The earliest card with a question since the last checkpoint, leaving
+      // out the ones just read.
+      const asked = fresh.slice(n - QUIZ_AT, n - QUIZ_GAP).find((f) => f.hasQuiz)
+      if (asked) items.push({ kind: 'quiz', key: `quiz-${asked.id}`, card: asked })
+    }
     if (n % CHECKPOINT_EVERY === 0 && n < fresh.length) {
       items.push({ kind: 'checkpoint', key: `checkpoint-${n}`, count: n })
     }

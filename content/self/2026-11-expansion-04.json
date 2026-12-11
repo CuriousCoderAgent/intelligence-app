@@ -13,7 +13,16 @@
     "body": "A 2015 study tested short classroom activity breaks with children aged 9 to 11. On a measure of selective attention, pupils performed better after four minutes of interval activity than after a sedentary break.",
     "takeaway": "The comparison was a sitting break, so the study points to the movement itself, not just stopping work, as what helped.",
     "source": "Ma, Le Mare and Gurd, Applied Physiology, Nutrition, and Metabolism (2015)",
-    "visual": "A bright flat-vector classroom with chairs pushed back, children mid-jump with arms raised beside their desks, open books left behind, sunlight streaming in from a tall window on the left"
+    "visual": "A bright flat-vector classroom with chairs pushed back, children mid-jump with arms raised beside their desks, open books left behind, sunlight streaming in from a tall window on the left",
+    "quiz": {
+      "question": "In the 2015 school study, how long was the activity break that improved pupils' attention?",
+      "options": [
+        "Four minutes",
+        "Twenty minutes",
+        "One hour"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-write-exam-worries",

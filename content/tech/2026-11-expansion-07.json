@@ -5,7 +5,16 @@
     "body": "In December 1947 at Bell Labs, John Bardeen and Walter Brattain built the first transistor. Brattain wrapped gold foil over the tip of a plastic triangle and sliced it at the point with a razor blade, making two contacts. Pressed onto a small slab of germanium, they amplified a signal up to 100 times.",
     "takeaway": "It proved a solid crystal could amplify, work previously done by vacuum tubes. Lab officials saw it demonstrated on 23 December 1947.",
     "source": "Computer History Museum, Invention of the Point-Contact Transistor (1947); Franklin Institute",
-    "visual": "a small plastic triangle wrapped in shining gold foil, split at its tip, pressing down on a grey germanium slab on a lab bench, a razor blade lying beside it, lamp light from the left"
+    "visual": "a small plastic triangle wrapped in shining gold foil, split at its tip, pressing down on a grey germanium slab on a lab bench, a razor blade lying beside it, lamp light from the left",
+    "quiz": {
+      "question": "How did Walter Brattain make the two contacts of the first transistor?",
+      "options": [
+        "He slit gold foil with a razor blade",
+        "He twisted copper wire with pliers",
+        "He painted silver lines with a brush"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-daguerreotype-no-negative",

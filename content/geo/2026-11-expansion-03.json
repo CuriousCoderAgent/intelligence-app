@@ -13,7 +13,16 @@
     "body": "The Wadden Sea, along the coasts of Denmark, Germany and the Netherlands, is the largest unbroken system of intertidal sand and mud flats in the world. Its World Heritage property covers about 11,400 square kilometres, much of it shallow water at high tide and open sand or mud at low tide.",
     "takeaway": "An average of 10 to 12 million migrating birds pass through each year to feed on the exposed flats, with up to 6.1 million present at once.",
     "source": "UNESCO World Heritage Centre, Wadden Sea",
-    "visual": "A vast, glistening mudflat at low tide with silver channels winding to a distant sea, a dense flock of thousands of shorebirds feeding across it, low sun from the left casting long shadows"
+    "visual": "A vast, glistening mudflat at low tide with silver channels winding to a distant sea, a dense flock of thousands of shorebirds feeding across it, low sun from the left casting long shadows",
+    "quiz": {
+      "question": "What world record does the Wadden Sea hold?",
+      "options": [
+        "Largest unbroken system of tidal sand and mud flats",
+        "Highest tidal range on Earth",
+        "Largest coral reef in Europe"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-freshwater-stored-in-ice",
@@ -21,6 +30,15 @@
     "body": "The US Geological Survey estimates that ice caps, glaciers and permanent snow hold about 69% of all Earth's fresh water. Groundwater accounts for most of the rest, while lakes and rivers hold much smaller shares.",
     "takeaway": "Rivers and lakes, the fresh water we see every day, add up to about one 150th of one percent of all the water on Earth.",
     "source": "US Geological Survey, Water Science School, Where Is Earth's Water?",
-    "visual": "a vast white ice sheet filling most of the scene, a thin blue river and a small lake at its foot, low sunlight from the left glinting on the ice edge"
+    "visual": "a vast white ice sheet filling most of the scene, a thin blue river and a small lake at its foot, low sunlight from the left glinting on the ice edge",
+    "quiz": {
+      "question": "About how much of Earth's fresh water is held in ice caps, glaciers and permanent snow?",
+      "options": [
+        "About 69 percent",
+        "About 10 percent",
+        "About 30 percent"
+      ],
+      "answer": 0
+    }
   }
 ]

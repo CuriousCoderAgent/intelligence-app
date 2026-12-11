@@ -5,7 +5,16 @@
     "body": "English took shampoo from the Hindi champo, to press or massage. Jungle comes from jangal, bungalow from bangla, a house in the Bengal style, and loot from lut. Pyjamas, veranda, thug, bangle and chutney arrived the same way during the centuries of trade and colonial rule.",
     "takeaway": "Every bungalow still carries the name of Bengal, and the Oxford English Dictionary lists hundreds more words of Indian origin.",
     "source": "Oxford English Dictionary; Yule & Burnell, Hobson-Jobson (1886)",
-    "visual": "a single-storey Bengal-style house with a low curved thatched roof and a wide shaded veranda, banana palms on either side, warm low sunlight from the left"
+    "visual": "a single-storey Bengal-style house with a low curved thatched roof and a wide shaded veranda, banana palms on either side, warm low sunlight from the left",
+    "quiz": {
+      "question": "What did the Hindi word champo, the source of the English word shampoo, mean?",
+      "options": [
+        "To press or massage",
+        "To wash with soap",
+        "A fragrant oil"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-botanical-berries",
@@ -13,7 +22,16 @@
     "body": "To a botanist a berry is a fleshy fruit that grows from a single flower's ovary and carries its seeds inside. Bananas, grapes, tomatoes, aubergines and chillies all qualify. A strawberry grows from the swollen base of the flower, and its true fruits are the tiny pips on the outside.",
     "takeaway": "So one strawberry is really a cluster of many tiny fruits, carried on a swollen piece of the flower.",
     "source": "Royal Botanic Gardens, Kew",
-    "visual": "a single large strawberry in the centre, its tiny pips glowing like separate little fruits, with a banana, a tomato and a bunch of grapes grouped behind it, warm light from the upper left"
+    "visual": "a single large strawberry in the centre, its tiny pips glowing like separate little fruits, with a banana, a tomato and a bunch of grapes grouped behind it, warm light from the upper left",
+    "quiz": {
+      "question": "Which of these counts as a berry to a botanist?",
+      "options": [
+        "Banana",
+        "Strawberry",
+        "Neither banana nor strawberry"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-orange-carrots",
@@ -21,7 +39,16 @@
     "body": "Carrots were first farmed in Central Asia about a thousand years ago, and they were purple or yellow. Orange carrots became common only in the 1500s and 1600s, bred by Dutch growers. The story that they were created to honour William of Orange has no solid evidence behind it.",
     "takeaway": "Much of what looks natural in a vegetable market is the result of centuries of deliberate breeding.",
     "source": "Stolarczyk & Janick, Chronica Horticulturae (2011)",
-    "visual": "a row of deep purple and pale yellow carrots freshly pulled from dark soil, with a single bright orange carrot at the far end, lit by low morning sun from the left"
+    "visual": "a row of deep purple and pale yellow carrots freshly pulled from dark soil, with a single bright orange carrot at the far end, lit by low morning sun from the left",
+    "quiz": {
+      "question": "What colour were carrots when they were first farmed in Central Asia?",
+      "options": [
+        "Purple or yellow",
+        "Bright orange",
+        "Green or blue"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-snakes-and-ladders",
@@ -29,7 +56,16 @@
     "body": "The game was played in India for centuries under names such as Moksha Patam and Gyan Chaupar. Ladders stood for virtues like generosity and faith, snakes for vices like anger and greed, and the final square for liberation. In Britain from 1892, Victorians kept the morals but used their own, such as Thrift and Industry.",
     "takeaway": "Old boards had more snakes than ladders, to teach that a good life is harder than a bad one.",
     "source": "Victoria and Albert Museum; Andrew Topsfield, The Indian Game of Snakes and Ladders (1985); Hull Museums",
-    "visual": "an antique painted Indian cloth game board seen from above, crowded with many long coiling snakes and only a few slender golden ladders, a glowing lotus at the top square, warm lamplight from the left"
+    "visual": "an antique painted Indian cloth game board seen from above, crowded with many long coiling snakes and only a few slender golden ladders, a glowing lotus at the top square, warm lamplight from the left",
+    "quiz": {
+      "question": "On the original Indian boards of snakes and ladders, what did the ladders stand for?",
+      "options": [
+        "Virtues such as generosity and faith",
+        "Vices such as anger and greed",
+        "Trade routes between Indian cities"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-badminton-poona",
@@ -53,7 +89,16 @@
     "body": "Around 1564 a deposit of pure graphite was found at Borrowdale in England. It marked sheep and paper so well that people took it for a kind of lead. In 1795 the Frenchman Nicolas-Jacques Conté mixed powdered graphite with clay, which is how pencils are still made.",
     "takeaway": "More clay makes a harder, paler pencil. That is what the H and B grades describe.",
     "source": "Henry Petroski, The Pencil: A History of Design and Circumstance (1990)",
-    "visual": "a shepherd's hand drawing a dark grey streak on a white sheep's fleece with a shiny lump of graphite, green fells behind, soft morning light from the left"
+    "visual": "a shepherd's hand drawing a dark grey streak on a white sheep's fleece with a shiny lump of graphite, green fells behind, soft morning light from the left",
+    "quiz": {
+      "question": "What is the writing core of a modern pencil made from?",
+      "options": [
+        "Graphite mixed with clay",
+        "Soft metallic lead",
+        "Charcoal mixed with wax"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-tyrian-purple",
@@ -61,7 +106,16 @@
     "body": "Tyrian purple, the dye of Roman emperors, came from a gland of murex sea snails. Around 10,000 of them were needed for a single gram, so it was worth more than gold. In 1856 an 18-year-old student, William Perkin, made the first synthetic purple dye by accident.",
     "takeaway": "A colour once worth more than gold could now be made in a laboratory without a single snail.",
     "source": "Royal Society of Chemistry; Science Museum, London",
-    "visual": "a towering mountain of small spiny sea snail shells dwarfing one tiny glass dish holding a single pinch of glowing purple dye, warm light from the left"
+    "visual": "a towering mountain of small spiny sea snail shells dwarfing one tiny glass dish holding a single pinch of glowing purple dye, warm light from the left",
+    "quiz": {
+      "question": "About how many murex sea snails were needed to make one gram of Tyrian purple?",
+      "options": [
+        "About 10,000",
+        "About 100",
+        "About 1 million"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-denim-and-jeans",

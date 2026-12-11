@@ -5,7 +5,16 @@
     "body": "The Osborne 1 went on sale in 1981. At about 11 kg, it packed a 13 cm display, two floppy drives and a keyboard into a case people could take from one desk to another. With no battery, it worked only when plugged into a wall socket.",
     "takeaway": "It was still sold as mobile: adverts claimed it was the only computer that would fit under an aeroplane seat.",
     "source": "Computer History Museum, Timeline (1981); Centre for Computing History; Science Museum Group",
-    "visual": "a bulky suitcase-shaped computer open on a desk, keyboard folded down, its power cord stretched taut to a wall socket, warm light from a window on the left"
+    "visual": "a bulky suitcase-shaped computer open on a desk, keyboard folded down, its power cord stretched taut to a wall socket, warm light from a window on the left",
+    "quiz": {
+      "question": "What did the Osborne 1, an early portable computer, not have?",
+      "options": [
+        "A battery",
+        "A keyboard",
+        "A display"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-odyssey-no-software",
@@ -13,7 +22,16 @@
     "body": "The Magnavox Odyssey of 1972 used plain electronic circuits, with no microprocessor or software, and could draw only a few small white blocks and a vertical line. For backgrounds such as a haunted house, players stuck translucent coloured plastic overlays to the screen, held on by static electricity.",
     "takeaway": "The box also held dice, playing cards, play money and poker chips, possibly to make it feel like the board games people already knew.",
     "source": "Computer History Museum, Revolution exhibition; Smithsonian National Museum of American History",
-    "visual": "a 1970s television whose dark screen shows three small white squares and a line, half covered by a peeling sheet of coloured plastic showing a spooky house, lamp glow from the left"
+    "visual": "a 1970s television whose dark screen shows three small white squares and a line, half covered by a peeling sheet of coloured plastic showing a spooky house, lamp glow from the left",
+    "quiz": {
+      "question": "How did the 1972 Magnavox Odyssey show game backgrounds?",
+      "options": [
+        "Plastic overlays stuck to the TV screen",
+        "Pictures stored on a memory chip",
+        "A built-in colour graphics processor"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "tech-altair-switches",
@@ -21,6 +39,15 @@
     "body": "The Altair 8800 sold in 1975 as a 397 dollar kit with no keyboard or screen. To enter a program, a user set eight data switches on the front panel to the bits of one byte and pressed DEPOSIT to store it, then repeated for the next. Rows of lights showed the results.",
     "takeaway": "Its basic memory held 256 bytes, fewer than the number of characters in the paragraph above.",
     "source": "Popular Electronics, January 1975; MITS Altair 8800 technical documentation",
-    "visual": "a grey computer front panel with long rows of tiny toggle switches and red lamps, one finger flipping a single switch, warm desk-lamp light from the left"
+    "visual": "a grey computer front panel with long rows of tiny toggle switches and red lamps, one finger flipping a single switch, warm desk-lamp light from the left",
+    "quiz": {
+      "question": "How did a user enter a program into the basic 1975 Altair 8800?",
+      "options": [
+        "Flipping front-panel switches, one byte at a time",
+        "Typing on a built-in keyboard",
+        "Loading it from a floppy disk"
+      ],
+      "answer": 0
+    }
   }
 ]

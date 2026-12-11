@@ -5,7 +5,16 @@
     "body": "Djenne in Mali grew into a market on the trans-Saharan trade route. It sits on small natural hills called toguere in the floodplain between the Bani and Niger rivers, and the seasonal floods turn it into an island. Nearly 2,000 traditional houses built on these mounds survived at the time of UNESCO's account.",
     "takeaway": "Earlier towns used the same refuge: the World Heritage site also protects the remains of four pre-Islamic towns on nearby mounds.",
     "source": "UNESCO World Heritage Centre, Old Towns of Djenne (1988); Encyclopaedia Britannica, Djenne",
-    "visual": "a tight cluster of earthen mud-brick houses on a low rounded hill, surrounded on every side by wide still floodwater, low evening sun from the left reflecting off the water"
+    "visual": "a tight cluster of earthen mud-brick houses on a low rounded hill, surrounded on every side by wide still floodwater, low evening sun from the left reflecting off the water",
+    "quiz": {
+      "question": "What happens to the town of Djenne in Mali during the seasonal floods?",
+      "options": [
+        "It becomes an island",
+        "Its people move upriver for the season",
+        "Its houses are rebuilt on stilts"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "hist-angkor-capitals",
@@ -21,6 +30,15 @@
     "body": "Borobudur was built in central Java in the eighth and ninth centuries. Its upper terraces are circular and carry 72 perforated stone stupas, each containing a statue of the Buddha.",
     "takeaway": "Each Buddha is enclosed in stone, so people on the terraces see it only through the openings in its stupa.",
     "source": "UNESCO World Heritage Centre, Borobudur Temple Compounds (1991)",
-    "visual": "one bell-shaped stone stupa with lattice openings in the centre, a seated Buddha visible through the gaps, more stupas curving away around a circular terrace, low dawn light from the left"
+    "visual": "one bell-shaped stone stupa with lattice openings in the centre, a seated Buddha visible through the gaps, more stupas curving away around a circular terrace, low dawn light from the left",
+    "quiz": {
+      "question": "What is inside each of the perforated stone stupas on Borobudur's upper terraces?",
+      "options": [
+        "A statue of the Buddha",
+        "A bronze temple bell",
+        "Nothing, they are hollow"
+      ],
+      "answer": 0
+    }
   }
 ]

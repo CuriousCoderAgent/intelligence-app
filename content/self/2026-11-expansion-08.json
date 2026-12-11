@@ -13,6 +13,15 @@
     "body": "In a 2011 University of Illinois experiment, people did a repetitive computer task for about an hour. Most got worse over time, but those who twice briefly switched to another task did not. A 2012 study of 498 people found no such benefit in a different vigilance task.",
     "takeaway": "In 2011 news reports said brief diversions vastly improve focus; the later study suggests any benefit may depend on the task.",
     "source": "Ariga and Lleras, Cognition (2011); Helton and Russell, Experimental Brain Research (2012)",
-    "visual": "A lone worker at a desk lit by the cool blue glow of a monitor in a dark room, with two small bright windows open in the wall beside the screen spilling warm light across the desk"
+    "visual": "A lone worker at a desk lit by the cool blue glow of a monitor in a dark room, with two small bright windows open in the wall beside the screen spilling warm light across the desk",
+    "quiz": {
+      "question": "What did the 2012 study of 498 people find about brief task-switch breaks?",
+      "options": [
+        "No clear benefit to focus",
+        "They doubled performance",
+        "They helped only for a full hour"
+      ],
+      "answer": 0
+    }
   }
 ]

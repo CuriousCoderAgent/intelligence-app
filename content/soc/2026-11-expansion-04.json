@@ -5,7 +5,16 @@
     "body": "Pew's 2019 study of 130 countries found the world's average household has 3.9 members, yet the average person lives in a household of 4.9. The gap comes from counting people: a six-person home counts six times in the person-level average, while someone living alone counts once.",
     "takeaway": "From a person's view, household size ranges from 2.7 people in Germany to 13.8 in Gambia.",
     "source": "Pew Research Center, Religion and Living Arrangements Around the World (2019)",
-    "visual": "One large house with nine small figures in its lit windows beside a tiny cottage holding a single figure, warm lamplight glowing from the crowded house at dusk"
+    "visual": "One large house with nine small figures in its lit windows beside a tiny cottage holding a single figure, warm lamplight glowing from the crowded house at dusk",
+    "quiz": {
+      "question": "In Pew's 2019 study, how big is the household the average person lives in?",
+      "options": [
+        "4.9 people",
+        "3.9 people",
+        "2.7 people"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-pew-india-same-religion-spouses",
@@ -13,6 +22,15 @@
     "body": "A Pew Research Center survey of 29,999 Indian adults, interviewed face to face in 17 languages in late 2019 and early 2020, found 99% of married people said their spouse shared their religion. It held across faiths: Hindus 99%, Muslims 98%, Christians 95%, Sikhs and Buddhists 97%.",
     "takeaway": "Most want it kept so: two-thirds of Hindus and 80% of Muslims called stopping women of their faith marrying outside it very important.",
     "source": "Pew Research Center, Religion in India: Tolerance and Segregation (June 2021)",
-    "visual": "Rows of seated couples in a wide courtyard seen from above, each pair dressed in one shared colour that differs from its neighbours, warm morning light from the left"
+    "visual": "Rows of seated couples in a wide courtyard seen from above, each pair dressed in one shared colour that differs from its neighbours, warm morning light from the left",
+    "quiz": {
+      "question": "In Pew's India survey, what share of married people said their spouse shared their religion?",
+      "options": [
+        "99%",
+        "75%",
+        "52%"
+      ],
+      "answer": 0
+    }
   }
 ]

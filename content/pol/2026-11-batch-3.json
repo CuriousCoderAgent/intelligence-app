@@ -5,7 +5,16 @@
     "body": "In 1906 Finland gave every citizen over 24, women included, both the right to vote and the right to stand for election. In March 1907, 19 women won seats in its new 200-member parliament. No woman had been elected to a national parliament anywhere before.",
     "takeaway": "Finland was not yet an independent country. It was still a grand duchy of the Russian Empire when these 19 women took their seats.",
     "source": "Parliament of Finland; National Library of Finland; EBSCO Research Starters",
-    "visual": "a cluster of women in long early 1900s dresses standing together among rows of seated men in dark suits inside a tall parliament chamber, pale northern daylight from high windows"
+    "visual": "a cluster of women in long early 1900s dresses standing together among rows of seated men in dark suits inside a tall parliament chamber, pale northern daylight from high windows",
+    "quiz": {
+      "question": "How many women won seats in Finland's parliament in 1907, the world's first women MPs?",
+      "options": [
+        "19",
+        "2",
+        "100"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-separation-of-powers",
@@ -37,7 +46,16 @@
     "body": "Viking-age settlers gathered each summer on an open plain called Thingvellir to make laws and settle disputes. A law speaker recited the laws from memory. The assembly, the Althing, still exists, which gives it a claim to be the world's oldest surviving parliament.",
     "takeaway": "It was suspended between 1800 and 1845, so the claim depends on how you count the gap.",
     "source": "Althingi, Parliament of Iceland",
-    "visual": "A lone cloaked man standing on a rock ledge reciting to a semicircle of Norse settlers on a grassy plain, a dark basalt cliff behind him, low summer sun from the left"
+    "visual": "A lone cloaked man standing on a rock ledge reciting to a semicircle of Norse settlers on a grassy plain, a dark basalt cliff behind him, low summer sun from the left",
+    "quiz": {
+      "question": "In which year did Iceland's parliament, the Althing, first meet?",
+      "options": [
+        "930",
+        "1845",
+        "1215"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-san-marino-captains",
@@ -45,7 +63,16 @@
     "body": "San Marino, a republic of about 34,000 people surrounded by Italy, is led by two Captains Regent who hold office together for six months. The custom dates from 1243. Each can veto the other, and neither may serve again for three years.",
     "takeaway": "A pair who can block each other, then must step aside for three years, leaves no single person time or room to build up power.",
     "source": "Republic of San Marino, Great and General Council",
-    "visual": "two figures in black ceremonial robes placing a gold chain collar on an incoming pair, on the battlements of a hilltop fortress, morning sun low from the left"
+    "visual": "two figures in black ceremonial robes placing a gold chain collar on an incoming pair, on the battlements of a hilltop fortress, morning sun low from the left",
+    "quiz": {
+      "question": "How long do San Marino's two Captains Regent hold office?",
+      "options": [
+        "Six months",
+        "Three years",
+        "For life"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-indelible-ink",
@@ -53,7 +80,16 @@
     "body": "Mysore Paints and Varnish, a company owned by the government of Karnataka, has been the sole maker of India's election ink since 1962. The ink contains silver nitrate, which stains skin on exposure to light and cannot be washed off for weeks.",
     "takeaway": "A cheap purple mark is a simple defence against voting twice. The company exports it to more than 25 countries.",
     "source": "Election Commission of India; Mysore Paints and Varnish Limited",
-    "visual": "a single small factory with one chimney in the centre, a long winding queue of raised index fingers with purple-marked nails stretching from its door to the horizon, warm morning light from the left"
+    "visual": "a single small factory with one chimney in the centre, a long winding queue of raised index fingers with purple-marked nails stretching from its door to the horizon, warm morning light from the left",
+    "quiz": {
+      "question": "Who has made all of India's election ink since 1962?",
+      "options": [
+        "A company owned by the Karnataka government",
+        "The Election Commission's own laboratory",
+        "A private chemicals firm in Mumbai"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-human-rights-declaration",
@@ -69,7 +105,16 @@
     "body": "Sweden's Freedom of the Press Act gave citizens the right to read official documents, more than two centuries before most countries followed. India's Right to Information Act came in 2005 and requires a reply within 30 days. Citizens file millions of requests under it each year.",
     "takeaway": "The principle is that government records belong to the public unless there is a stated reason to withhold them.",
     "source": "Swedish Riksdag; Central Information Commission of India",
-    "visual": "an eighteenth-century clerk in a powdered wig handing an open ledger across a wooden counter to a townsman in a tricorn hat, shelves of bound records behind, warm candlelight from the left"
+    "visual": "an eighteenth-century clerk in a powdered wig handing an open ledger across a wooden counter to a townsman in a tricorn hat, shelves of bound records behind, warm candlelight from the left",
+    "quiz": {
+      "question": "In which country was the first freedom of information law passed, in 1766?",
+      "options": [
+        "Sweden",
+        "Britain",
+        "France"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-federal-countries",
@@ -77,6 +122,15 @@
     "body": "In a federation, power is divided by the constitution between a national government and states or provinces, and neither can abolish the other. Roughly 25 of the world's 193 countries work this way, and together they hold about 40 per cent of humanity. They include India, the United States, Brazil, Nigeria and Germany.",
     "takeaway": "The count is only approximate because of borderline cases: experts class Spain and South Africa as federal, yet neither calls itself federal.",
     "source": "Forum of Federations, Countries page and library",
-    "visual": "a globe lit from the upper left, with a few large regions built from interlocking patterned tiles and crowded with tiny figures, while the rest of the globe stays plain and sparse"
+    "visual": "a globe lit from the upper left, with a few large regions built from interlocking patterned tiles and crowded with tiny figures, while the rest of the globe stays plain and sparse",
+    "quiz": {
+      "question": "Roughly what share of the world's population lives in federal countries?",
+      "options": [
+        "About 40 per cent",
+        "About 10 per cent",
+        "About 75 per cent"
+      ],
+      "answer": 0
+    }
   }
 ]

@@ -5,7 +5,16 @@
     "body": "At the UK's State Opening of Parliament, the official called Black Rod is sent from the Lords to summon MPs to hear the monarch's speech. The Commons Serjeant at Arms slams the chamber door in Black Rod's face, and it opens only after three knocks with the rod.",
     "takeaway": "It recalls 1642, when Charles I entered the Commons with soldiers to arrest five MPs. No monarch has entered the chamber since.",
     "source": "UK Parliament, State Opening: The Public Sequence of Events; UK Parliament, Black Rod",
-    "visual": "a black ceremonial rod raised to knock on a tall carved oak door slammed shut, light spilling only through the gap beneath it, red-robed figures waiting in a dim stone corridor"
+    "visual": "a black ceremonial rod raised to knock on a tall carved oak door slammed shut, light spilling only through the gap beneath it, red-robed figures waiting in a dim stone corridor",
+    "quiz": {
+      "question": "Which event does the slammed Commons door at State Opening commemorate?",
+      "options": [
+        "Charles I trying to arrest five MPs in 1642",
+        "A fire that destroyed Parliament",
+        "The first woman elected as an MP"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "pol-canada-chief-electoral-officer",

@@ -5,6 +5,15 @@
     "body": "In 2005 NASA's Cassini probe spotted jets of ice rising from long cracks, nicknamed tiger stripes, near the south pole of Enceladus. The water comes from an ocean under its ice shell, and about 200 kilograms of vapour escape every second. Grains that escape the moon's gravity feed Saturn's faint outer E ring.",
     "takeaway": "Cassini flew through the spray and found salt in its ice grains, sampling an ocean it could never reach.",
     "source": "NASA Science, Cassini mission pages; ESA Cassini-Huygens news releases",
-    "visual": "a small white icy moon at the centre with bright fountains of ice spraying from cracks at its base, backlit by a distant Sun, the spray curving away into a faint ring"
+    "visual": "a small white icy moon at the centre with bright fountains of ice spraying from cracks at its base, backlit by a distant Sun, the spray curving away into a faint ring",
+    "quiz": {
+      "question": "Where does the water in the jets of Saturn's moon Enceladus come from?",
+      "options": [
+        "An ocean under its ice shell",
+        "Comets crashing into its surface",
+        "Ice raining down from Saturn's rings"
+      ],
+      "answer": 0
+    }
   }
 ]

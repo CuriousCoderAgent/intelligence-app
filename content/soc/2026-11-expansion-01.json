@@ -13,7 +13,16 @@
     "body": "In Devah Pager's 2003 field study, matched testers applied for entry-level jobs in Milwaukee. White testers got callbacks on 34% of applications without a criminal record and 17% with one. Black testers got 14% without a record and 5% with one.",
     "takeaway": "A record cut Black testers' callbacks by about two-thirds, a steeper fall than for white testers: the two penalties stacked.",
     "source": "Devah Pager, American Journal of Sociology (2003); summarised in a US National Institute of Justice report",
-    "visual": "Two identical application folders on a set of balance scales on a hiring desk, one marked with a dark stamp yet hanging level with the plain one, lit by side light from a window"
+    "visual": "Two identical application folders on a set of balance scales on a hiring desk, one marked with a dark stamp yet hanging level with the plain one, lit by side light from a window",
+    "quiz": {
+      "question": "In Pager's Milwaukee study, which group got callbacks about as often as white testers with a criminal record?",
+      "options": [
+        "Black testers without a record",
+        "White testers without a record",
+        "Black testers with a record"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-exposure-and-friendship",
@@ -21,6 +30,15 @@
     "body": "In 2022 researchers studied 21 billion Facebook friendships in the United States. About half the friendship gap between lower- and higher-income people came from going to different schools and neighbourhoods. The rest was friending bias: within one group, poorer people befriended richer ones at lower rates.",
     "takeaway": "Friending bias was higher in larger, more diverse groups and lower in religious groups than in schools or workplaces.",
     "source": "Chetty et al., Social Capital II, Nature (2022); Opportunity Insights summary (2022)",
-    "visual": "a single long school dining table under tall windows lit from the left, every seat filled, students clustered in two separate knots with an empty gap of tabletop between them"
+    "visual": "a single long school dining table under tall windows lit from the left, every seat filled, students clustered in two separate knots with an empty gap of tabletop between them",
+    "quiz": {
+      "question": "In the 2022 Facebook study, how much of the rich-poor friendship gap came from who people meet?",
+      "options": [
+        "About half",
+        "Almost all of it",
+        "Less than a tenth"
+      ],
+      "answer": 0
+    }
   }
 ]

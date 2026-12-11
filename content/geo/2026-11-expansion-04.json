@@ -13,7 +13,16 @@
     "body": "K'gari, off the coast of Queensland, is about 122 km long and the largest sand island in the world. Tall rainforest grows on its sand dunes at elevations of over 200 metres. Australia's government says this happens nowhere else on Earth.",
     "takeaway": "The island also holds half the world's perched freshwater dune lakes: lakes that sit above the surrounding water table.",
     "source": "UNESCO World Heritage Centre; Australian Government DCCEEW, K'gari (Fraser Island)",
-    "visual": "a tall, dark green rainforest canopy rising straight out of a high crest of pale sand dune, a strip of blue sea far below, morning sun from the left"
+    "visual": "a tall, dark green rainforest canopy rising straight out of a high crest of pale sand dune, a strip of blue sea far below, morning sun from the left",
+    "quiz": {
+      "question": "What grows on K'gari's sand dunes at elevations of over 200 metres?",
+      "options": [
+        "Tall rainforest",
+        "Only low grass and scrub",
+        "Pine plantations"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-iguazu-border-waterfall",
@@ -21,7 +30,16 @@
     "body": "The Iguazu River drops about 80 metres over a basalt edge between Argentina and Brazil. Its semicircular brink divides into many cascades as the water passes around islands and ledges.",
     "takeaway": "The curved brink is about 2.7 km across, and each country protects its own side of it in a separate national park.",
     "source": "UNESCO World Heritage Centre, Iguazu and Iguacu National Parks",
-    "visual": "A horseshoe of white cascades curving around a misty gorge, with rainforest and a small viewing walkway on each rim facing the other across the water, and low sun from the left lighting the spray."
+    "visual": "A horseshoe of white cascades curving around a misty gorge, with rainforest and a small viewing walkway on each rim facing the other across the water, and low sun from the left lighting the spray.",
+    "quiz": {
+      "question": "Which two countries does the border through Iguazu Falls separate?",
+      "options": [
+        "Argentina and Brazil",
+        "Brazil and Peru",
+        "Argentina and Chile"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "geo-ha-long-tower-karst",
@@ -29,6 +47,15 @@
     "body": "Ha Long Bay and the neighbouring Cat Ba Archipelago in northeast Viet Nam include 1,133 islands and islets. Their steep limestone towers were shaped on land by the erosion of soluble rock, and only later did the sea flood in around them.",
     "takeaway": "UNESCO calls it the most extensive example in the world of tower karst invaded by the sea.",
     "source": "UNESCO World Heritage Centre, Ha Long Bay - Cat Ba Archipelago",
-    "visual": "Cross-section of steep limestone towers in calm green sea, their bases continuing below the waterline to a flat drowned plain, a small wooden boat between them, low sun from the left"
+    "visual": "Cross-section of steep limestone towers in calm green sea, their bases continuing below the waterline to a flat drowned plain, a small wooden boat between them, low sun from the left",
+    "quiz": {
+      "question": "According to the card, how did Ha Long Bay's limestone towers become islands?",
+      "options": [
+        "The sea flooded in around towers formed on land",
+        "Volcanic eruptions pushed them up from the seabed",
+        "Coral reefs grew upward into towers"
+      ],
+      "answer": 0
+    }
   }
 ]

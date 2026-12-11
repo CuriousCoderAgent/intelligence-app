@@ -5,7 +5,16 @@
     "body": "Mercury's daytime surface reaches about 430 degrees Celsius. But the planet barely tilts, so craters at its poles never see sunlight and stay below minus 170. NASA's MESSENGER probe confirmed water ice inside them in 2012.",
     "takeaway": "With no air to carry heat, only sunlight warms the ground, so a crater's own rim can keep ice frozen on a world that bakes.",
     "source": "NASA MESSENGER mission (2012)",
-    "visual": "a deep polar crater on a grey planet, low sunlight from one side blazing white on the far rim while the crater floor below lies in black shadow holding a pale glint of ice"
+    "visual": "a deep polar crater on a grey planet, low sunlight from one side blazing white on the far rim while the crater floor below lies in black shadow holding a pale glint of ice",
+    "quiz": {
+      "question": "Why can water ice survive on Mercury, the planet closest to the Sun?",
+      "options": [
+        "Craters at its poles never see sunlight",
+        "A thick atmosphere shields its surface",
+        "Its days are colder than Earth's"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-great-red-spot",
@@ -13,7 +22,16 @@
     "body": "The Great Red Spot is a high-pressure storm wider than Earth, with winds of more than 400 km/h. Astronomers have recorded it since 1831. It is shrinking: in the 1800s it could have held three Earths side by side, and now barely one.",
     "takeaway": "Jupiter has no solid surface to slow a storm down, which is why one can last for centuries.",
     "source": "NASA Juno mission; NASA Goddard Space Flight Center",
-    "visual": "an enormous swirling red-orange oval storm among cream and brown cloud bands, a tiny Earth floating beside it for scale"
+    "visual": "an enormous swirling red-orange oval storm among cream and brown cloud bands, a tiny Earth floating beside it for scale",
+    "quiz": {
+      "question": "Since what year have astronomers recorded Jupiter's Great Red Spot?",
+      "options": [
+        "1831",
+        "1665",
+        "1969"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-neptune-by-maths",
@@ -29,7 +47,16 @@
     "body": "Andromeda is 2.5 million light-years away and closing. For years astronomers expected it to collide with the Milky Way in 4 to 5 billion years. A 2025 study using newer measurements put the chance of a merger within 10 billion years at only about 50%.",
     "takeaway": "Even if the galaxies do merge, stars are so far apart that almost none would actually hit each other.",
     "source": "Sawala et al., Nature Astronomy (2025)",
-    "visual": "two large spiral galaxies passing close by each other in deep space, one curving gently away from the other, faint dotted orbit paths showing a near miss, lit from behind by a soft glow of distant stars"
+    "visual": "two large spiral galaxies passing close by each other in deep space, one curving gently away from the other, faint dotted orbit paths showing a near miss, lit from behind by a soft glow of distant stars",
+    "quiz": {
+      "question": "According to a 2025 study, what is the chance Andromeda merges with the Milky Way within 10 billion years?",
+      "options": [
+        "About 50 per cent",
+        "Almost certain",
+        "About 5 per cent"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-black-hole-image",
@@ -37,7 +64,16 @@
     "body": "In April 2017 the Event Horizon Telescope combined eight radio observatories, from Hawaii to the South Pole, so that they worked as one dish the size of the planet. The image, released in 2019, shows the shadow of a black hole 55 million light-years away with the mass of 6.5 billion Suns.",
     "takeaway": "The raw data, 5 petabytes, filled more than half a tonne of hard drives. Flying them to be processed beat any internet link.",
     "source": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (2019); AAS Nova (2019)",
-    "visual": "a small curved Earth with tiny radio dishes dotted around its rim, all tilted towards one glowing orange ring around a black centre in the dark sky above, lit from the ring"
+    "visual": "a small curved Earth with tiny radio dishes dotted around its rim, all tilted towards one glowing orange ring around a black centre in the dark sky above, lit from the ring",
+    "quiz": {
+      "question": "How did the Event Horizon Telescope take the first picture of a black hole?",
+      "options": [
+        "Eight radio observatories worked as one Earth-sized dish",
+        "A single giant telescope on a mountain in Chile",
+        "A space telescope that flew close to the black hole"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-trees-vs-stars",
@@ -45,7 +81,16 @@
     "body": "A 2015 count that combined satellite images with ground surveys estimated about 3 trillion trees on Earth, close to 400 for every person. The Milky Way is thought to hold between 100 and 400 billion stars.",
     "takeaway": "The same study estimated that the number of trees has fallen by almost half since farming began.",
     "source": "Crowther et al., Nature (2015)",
-    "visual": "a dense forest canopy at night stretching to the horizon beneath the bright band of the Milky Way"
+    "visual": "a dense forest canopy at night stretching to the horizon beneath the bright band of the Milky Way",
+    "quiz": {
+      "question": "About how many trees did a 2015 study estimate there are on Earth?",
+      "options": [
+        "About 3 trillion",
+        "About 400 billion",
+        "About 30 billion"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-taller-in-orbit",
@@ -53,7 +98,16 @@
     "body": "Without gravity pressing down, the discs between the bones of the spine expand. An astronaut 180 cm tall can gain about 5 cm in orbit. They return to their usual height within a few months of landing.",
     "takeaway": "Spacesuits and spacecraft seats are designed with room for the extra height astronauts gain in orbit.",
     "source": "NASA Human Research Program",
-    "visual": "an astronaut floating upright in the middle of a space station module, a faint dashed outline of their Earth height behind them with their helmet rising above it, soft light from a porthole on the left"
+    "visual": "an astronaut floating upright in the middle of a space station module, a faint dashed outline of their Earth height behind them with their helmet rising above it, soft light from a porthole on the left",
+    "quiz": {
+      "question": "About how much height can a 180 cm astronaut gain in orbit?",
+      "options": [
+        "About 5 cm",
+        "About 5 mm",
+        "About 20 cm"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-proxima-travel-time",
@@ -69,7 +123,16 @@
     "body": "Europa is slightly smaller than our Moon, but beneath its shell of ice lies a salty ocean thought to be 60 to 150 km deep. That is about twice the volume of all Earth's oceans. Jupiter's gravity flexes the moon and keeps the water liquid.",
     "takeaway": "Liquid water, energy and chemistry make it one of the best places to look for life. NASA's Europa Clipper is due there in 2030.",
     "source": "NASA Europa Clipper mission",
-    "visual": "a small icy moon cut open to reveal a thin cracked white shell over a thick glowing blue ocean, a huge striped Jupiter filling the background, sunlight from the left"
+    "visual": "a small icy moon cut open to reveal a thin cracked white shell over a thick glowing blue ocean, a huge striped Jupiter filling the background, sunlight from the left",
+    "quiz": {
+      "question": "Europa's hidden ocean may hold about how much water compared with all of Earth's oceans?",
+      "options": [
+        "About twice as much",
+        "About a tenth as much",
+        "About the same amount"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-gravitational-waves",
@@ -77,6 +140,15 @@
     "body": "The LIGO detectors in the United States measured a ripple in space itself, made when two black holes merged 1.3 billion light-years away. As it passed, the ripple changed the length of LIGO's 4 km arms by far less than the width of a proton.",
     "takeaway": "Einstein predicted these waves in 1916 and doubted they could ever be detected. It took a century.",
     "source": "LIGO Scientific Collaboration, Physical Review Letters (2016)",
-    "visual": "two black spheres spiralling together in the upper corner, rings of ripples spreading across a dark grid of space towards a tiny L-shaped detector on a small Earth below, lit by a pale glow from the merger"
+    "visual": "two black spheres spiralling together in the upper corner, rings of ripples spreading across a dark grid of space towards a tiny L-shaped detector on a small Earth below, lit by a pale glow from the merger",
+    "quiz": {
+      "question": "When LIGO caught two black holes merging, how much did its 4 km arms change length?",
+      "options": [
+        "Less than the width of a proton",
+        "About a millimetre",
+        "About the width of a human hair"
+      ],
+      "answer": 0
+    }
   }
 ]

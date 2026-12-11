@@ -21,6 +21,15 @@
     "body": "The Great Himalayan National Park Conservation Area covers about 905 square kilometres, with peaks above 6,000 metres. Its glaciers and snow feed the Jiwa Nal, Sainj, Tirthan and Parvati rivers, all headwaters of the Beas and, further downstream, the Indus.",
     "takeaway": "UNESCO describes the water catchments inside the park as vital to millions of people living downstream.",
     "source": "UNESCO World Heritage Centre, Great Himalayan National Park Conservation Area (2014)",
-    "visual": "four thin meltwater streams running from a glacier beneath snowy Himalayan peaks, merging into one broad river that winds off towards distant plains, morning sun from the left"
+    "visual": "four thin meltwater streams running from a glacier beneath snowy Himalayan peaks, merging into one broad river that winds off towards distant plains, morning sun from the left",
+    "quiz": {
+      "question": "Meltwater from Himachal's Great Himalayan National Park feeds the Beas and then which larger river?",
+      "options": [
+        "The Indus",
+        "The Ganges",
+        "The Brahmaputra"
+      ],
+      "answer": 0
+    }
   }
 ]

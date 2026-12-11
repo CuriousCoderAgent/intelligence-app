@@ -5,6 +5,15 @@
     "body": "The Pont du Gard in southern France stands about 48 metres high and carried a Roman water channel across the Gardon on three tiers of arches. The 50 km aqueduct to Nimes fell on average only 25 cm per kilometre, about 12 metres in all, one of the gentlest slopes built at the time.",
     "takeaway": "That slight slope still carried 30,000 to 40,000 cubic metres of water a day to Nimes, by gravity alone.",
     "source": "Pont du Gard official site; France.fr; UNESCO World Heritage Centre, Pont du Gard",
-    "visual": "A three-tier stone arch bridge over a green river, a thin ribbon of water running almost perfectly level along its top towards far hills, low sun from the left"
+    "visual": "A three-tier stone arch bridge over a green river, a thin ribbon of water running almost perfectly level along its top towards far hills, low sun from the left",
+    "quiz": {
+      "question": "About how far did the Pont du Gard's aqueduct fall over its whole 50 km route?",
+      "options": [
+        "About 12 metres",
+        "About 120 metres",
+        "About 480 metres"
+      ],
+      "answer": 0
+    }
   }
 ]

@@ -13,6 +13,15 @@
     "body": "In the Ethiopian highlands, workers hewed 11 churches from living volcanic rock at Lalibela, each a monolith set below ground level. UNESCO calls it a 13th-century New Jerusalem and credits King Lalibela, who reigned 1181 to 1221; a maze of tunnels links the churches to hermit caves.",
     "takeaway": "About 800 years on they are still working churches, visited by some 100,000 pilgrims a year.",
     "source": "UNESCO World Heritage Centre; World Monuments Fund",
-    "visual": "a cross-shaped stone church roof seen from above, sunk in a deep square trench cut into red rock, tiny white-robed pilgrims at the rim, low morning light from the left"
+    "visual": "a cross-shaped stone church roof seen from above, sunk in a deep square trench cut into red rock, tiny white-robed pilgrims at the rim, low morning light from the left",
+    "quiz": {
+      "question": "How were the medieval churches at Lalibela in Ethiopia made?",
+      "options": [
+        "Carved whole from rock below ground",
+        "Built from stone blocks on a hilltop",
+        "Assembled from timber and clay"
+      ],
+      "answer": 0
+    }
   }
 ]

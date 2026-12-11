@@ -13,7 +13,16 @@
     "body": "A fire during Julius Caesar's siege in 48 BCE damaged some of its scrolls, but the library carried on for centuries. It faded through lost funding, the expulsion of its scholars in 145 BCE and wars that wrecked the city. By about 270 CE it was gone.",
     "takeaway": "Its decline had begun about a century before the famous fire, when its scholars were driven out in 145 BCE.",
     "source": "Roger Bagnall, Proceedings of the American Philosophical Society (2002)",
-    "visual": "a vast columned hall of scroll shelves, one corner lightly scorched and the rest intact but half empty and dusty, warm light slanting in from high windows on the left"
+    "visual": "a vast columned hall of scroll shelves, one corner lightly scorched and the rest intact but half empty and dusty, warm light slanting in from high windows on the left",
+    "quiz": {
+      "question": "What happened to the Library of Alexandria after the fire during Caesar's siege in 48 BCE?",
+      "options": [
+        "It carried on for about three more centuries",
+        "It burned to the ground that night",
+        "It was moved to Rome by Caesar"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "hist-dancing-plague",
@@ -21,7 +30,16 @@
     "body": "In July 1518 a woman began dancing in a street in Strasbourg. Within a month as many as 400 people had joined her, some until they collapsed. The city council first hired musicians, believing more dancing would cure it, and then banned music.",
     "takeaway": "The leading explanation, from historian John Waller, is mass psychological illness in a population worn down by famine and disease.",
     "source": "John Waller, A Time to Dance, a Time to Die (2008)",
-    "visual": "hired musicians with drums and pipes on a wooden stage in a sixteenth-century town square, exhausted dancers whirling below, some collapsed on the cobbles, low evening sun from the left"
+    "visual": "hired musicians with drums and pipes on a wooden stage in a sixteenth-century town square, exhausted dancers whirling below, some collapsed on the cobbles, low evening sun from the left",
+    "quiz": {
+      "question": "What did Strasbourg's council first do to try to end the 1518 dancing outbreak?",
+      "options": [
+        "Hired musicians to keep people dancing",
+        "Locked the dancers inside the cathedral",
+        "Banned all music straight away"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "hist-tulip-mania",
@@ -29,7 +47,16 @@
     "body": "In early 1637 the price of rare tulip bulbs in Holland soared and then collapsed within weeks. The popular story has fortunes destroyed and merchants drowning themselves. A historian who searched the archives found almost nobody bankrupted and no wider economic damage.",
     "takeaway": "The lurid version comes from pamphlets written to mock the traders, repeated in a best-selling book in 1841.",
     "source": "Anne Goldgar, Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (2007)",
-    "visual": "a streaked red and white tulip in a vase on a wooden table, a calm Dutch merchant in a dark coat shrugging beside it, a crumpled pamphlet of a weeping man at his feet, window light from the left"
+    "visual": "a streaked red and white tulip in a vase on a wooden table, a calm Dutch merchant in a dark coat shrugging beside it, a crumpled pamphlet of a weeping man at his feet, window light from the left",
+    "quiz": {
+      "question": "What did a historian find in the archives about the 1637 tulip price collapse?",
+      "options": [
+        "Almost nobody was bankrupted",
+        "Hundreds of merchants were ruined",
+        "It caused a long Dutch depression"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "hist-ashoka-edicts",
@@ -37,7 +64,16 @@
     "body": "After conquering Kalinga around 261 BCE, the Mauryan emperor Ashoka had messages cut into rocks and pillars from Afghanistan to Karnataka. One records his remorse at the deaths the war caused. Nobody could read them until James Prinsep deciphered the Brahmi script in 1837.",
     "takeaway": "The four-lion capital of his pillar at Sarnath is now the national emblem of India.",
     "source": "Romila Thapar, Asoka and the Decline of the Mauryas (1961)",
-    "visual": "a lone weathered granite boulder on a dry scrub hillside, its face covered in rows of worn chiselled grooves, a broken spear and dented shield lying at its foot, low evening sun from the left"
+    "visual": "a lone weathered granite boulder on a dry scrub hillside, its face covered in rows of worn chiselled grooves, a broken spear and dented shield lying at its foot, low evening sun from the left",
+    "quiz": {
+      "question": "What does one of Ashoka's rock inscriptions record about his war on Kalinga?",
+      "options": [
+        "His remorse at the deaths it caused",
+        "A boast about the size of his army",
+        "A list of new taxes on Kalinga"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "hist-terracotta-army",
@@ -53,7 +89,16 @@
     "body": "At Göbekli Tepe in south-eastern Turkey, people raised rings of T-shaped stone pillars up to 5.5 metres tall around 9500 BCE. They carved foxes, snakes and vultures on them. Its builders were hunter-gatherers, who had neither pottery nor metal tools.",
     "takeaway": "It suggests that large gatherings and shared belief may have come before farming, not after it.",
     "source": "Klaus Schmidt, German Archaeological Institute; UNESCO World Heritage Centre",
-    "visual": "a ring of towering T-shaped stone pillars carved with a fox, a snake and a vulture on a bare hilltop, two small figures in animal skins at their base for scale, low dawn sun from the left"
+    "visual": "a ring of towering T-shaped stone pillars carved with a fox, a snake and a vulture on a bare hilltop, two small figures in animal skins at their base for scale, low dawn sun from the left",
+    "quiz": {
+      "question": "Who built the rings of carved stone pillars at Göbekli Tepe?",
+      "options": [
+        "Hunter-gatherers",
+        "Bronze Age farmers",
+        "Iron Age traders"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "hist-first-indian-train",
@@ -69,7 +114,16 @@
     "body": "On 9 November 1989 the East German spokesman Günter Schabowski read out new travel rules he had barely seen. Asked when they took effect, he said immediately. They were meant to begin the next day, with paperwork. Thousands went to the checkpoints, and a guard opened the gate.",
     "takeaway": "The regime had planned a controlled start, with paperwork, the next day. One word moved it to that night and left the timing to the crowd.",
     "source": "Federal Agency for Civic Education, Germany; Mary Elise Sarotte, The Collapse (2014)",
-    "visual": "a dense crowd pressing towards a border checkpoint at night, a striped barrier pole in the centre lifting as guards step aside, white floodlights shining down from tall masts overhead"
+    "visual": "a dense crowd pressing towards a border checkpoint at night, a striped barrier pole in the centre lifting as guards step aside, white floodlights shining down from tall masts overhead",
+    "quiz": {
+      "question": "When Schabowski was asked when the new travel rules took effect, what did he say?",
+      "options": [
+        "Immediately",
+        "The next day",
+        "In a month"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "hist-magellan-survivors",
@@ -77,6 +131,15 @@
     "body": "Ferdinand Magellan left Spain in 1519 with five ships. He was killed in the Philippines in April 1521. Storms, mutiny, scurvy and starvation took most of the rest. One ship, the Victoria, reached Spain in September 1522 under Juan Sebastián Elcano.",
     "takeaway": "Magellan never completed the first circumnavigation of the globe. His crew did.",
     "source": "Antonio Pigafetta, journal of the voyage (1525); Encyclopaedia Britannica",
-    "visual": "a single battered sixteenth-century ship with torn sails entering a harbour at dawn, a handful of gaunt sailors at its rail, four faint ghostly ship outlines fading into the mist behind it, low sun from the left"
+    "visual": "a single battered sixteenth-century ship with torn sails entering a harbour at dawn, a handful of gaunt sailors at its rail, four faint ghostly ship outlines fading into the mist behind it, low sun from the left",
+    "quiz": {
+      "question": "How many of Magellan's men came home aboard the Victoria, the one ship that sailed all the way round?",
+      "options": [
+        "18",
+        "about 150",
+        "all 270"
+      ],
+      "answer": 0
+    }
   }
 ]

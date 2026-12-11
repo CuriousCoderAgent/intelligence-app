@@ -5,7 +5,16 @@
     "body": "At some depths, sound moves more slowly than in the water above and below. Sound waves bend towards that slower layer, trapping some of the sound in a band called the SOFAR channel.",
     "takeaway": "Sound caught in the channel is steered back each time it strays, so a signal can carry to listeners far away.",
     "source": "NOAA Ocean Service, What Is SOFAR?",
-    "visual": "a cross-section of deep blue ocean with a darker band across the middle, wavy sound paths curving back into the band whenever they drift up or down, faint light from the surface above"
+    "visual": "a cross-section of deep blue ocean with a darker band across the middle, wavy sound paths curving back into the band whenever they drift up or down, faint light from the surface above",
+    "quiz": {
+      "question": "In the ocean, towards which layer of water do sound waves bend?",
+      "options": [
+        "The layer where sound moves slowest",
+        "The warm layer at the surface",
+        "The water just above the sea floor"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-seafloor-magnetic-stripes",
@@ -13,7 +22,16 @@
     "body": "The last full reversal of Earth's magnetic field was about 780,000 years ago. As lava cools at mid-ocean ridges, magnetic minerals preserve the field's direction, leaving stripes of opposite polarity in older and newer rock.",
     "takeaway": "The matching stripes on either side of a ridge helped establish that the seafloor spreads.",
     "source": "US Geological Survey, This Dynamic Earth and Magnetic Reversals FAQ",
-    "visual": "a cross-section of ocean floor split by a glowing red ridge at the centre, rock on both sides in mirrored dark and pale bands, a small compass needle in each band pointing the opposite way, lit from the magma below"
+    "visual": "a cross-section of ocean floor split by a glowing red ridge at the centre, rock on both sides in mirrored dark and pale bands, a small compass needle in each band pointing the opposite way, lit from the magma below",
+    "quiz": {
+      "question": "About how long ago did Earth's magnetic field last fully reverse?",
+      "options": [
+        "About 780,000 years ago",
+        "About 7,800 years ago",
+        "About 78 million years ago"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-rain-and-ocean-salt",
@@ -21,6 +39,15 @@
     "body": "Rain absorbs carbon dioxide from the air, which makes it slightly acidic, so over time it dissolves rock. Rivers carry the freed charged particles, called ions, to the sea, billions of tonnes a year by USGS estimates. NOAA names rocks on land as the major source of sea salt; vents in the seafloor add more.",
     "takeaway": "Evaporation lifts water off the sea but leaves the salt behind, so the sea stays salty while the rivers feeding it are fresh.",
     "source": "NOAA Ocean Service, Why Is the Ocean Salty?; US Geological Survey, Why Is the Ocean Salty?",
-    "visual": "a raindrop striking a grey boulder beside a stream, tiny white salt crystals trickling from the rock into the water, which winds towards a distant blue sea under soft morning light from the left"
+    "visual": "a raindrop striking a grey boulder beside a stream, tiny white salt crystals trickling from the rock into the water, which winds towards a distant blue sea under soft morning light from the left",
+    "quiz": {
+      "question": "According to the card, what lets rain slowly dissolve rock?",
+      "options": [
+        "Carbon dioxide makes it slightly acidic",
+        "Sea salt it picks up from the air",
+        "Heat it carries from the Sun"
+      ],
+      "answer": 0
+    }
   }
 ]

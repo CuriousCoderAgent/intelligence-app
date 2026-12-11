@@ -5,7 +5,16 @@
     "body": "Indonesian batik makers draw dots and lines of hot wax with a canting, a small copper pen, and the wax stops dye reaching the cloth beneath. In hand-drawn batik, called tulis, meaning writing, the wax goes on both the front and the back, so the pattern is complete on both sides.",
     "takeaway": "Each colour means more waxing, a dye bath and boiling off the wax, so one tulis cloth can take a little over a month.",
     "source": "UNESCO Intangible Cultural Heritage, Indonesian Batik (2009); Encyclopedia.com, Batik",
-    "visual": "a length of patterned cloth draped over a wooden frame and lit from behind by a window, the same flower pattern showing equally sharp on both faces, a copper wax pen resting on the frame"
+    "visual": "a length of patterned cloth draped over a wooden frame and lit from behind by a window, the same flower pattern showing equally sharp on both faces, a copper wax pen resting on the frame",
+    "quiz": {
+      "question": "In hand-drawn Indonesian batik, where on the cloth is the wax applied?",
+      "options": [
+        "On both the front and the back",
+        "Only on the front",
+        "Only around the edges"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-kumbh-mela-cities",

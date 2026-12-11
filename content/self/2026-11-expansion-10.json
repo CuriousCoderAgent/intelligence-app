@@ -5,7 +5,16 @@
     "body": "In experiments, strong chess players recall more of a briefly shown position than weaker players. Their advantage is greater for positions from games than for randomly placed pieces, where familiar relationships are less common.",
     "takeaway": "Much of what looks like a better memory is knowledge of how pieces usually stand together in real games.",
     "source": "Gobet and Simon, Memory & Cognition (1996)",
-    "visual": "a single chessboard split down the middle, one half with pieces in tidy, mutually guarding clusters lit warmly, the other half with pieces scattered at odd angles in shadow, lamp light from the upper left"
+    "visual": "a single chessboard split down the middle, one half with pieces in tidy, mutually guarding clusters lit warmly, the other half with pieces scattered at odd angles in shadow, lamp light from the upper left",
+    "quiz": {
+      "question": "When did strong chess players' memory advantage over weaker players get smaller?",
+      "options": [
+        "When the pieces were placed randomly",
+        "When the positions came from real games",
+        "When the players were tested in pairs"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "self-candle-box-fixedness",

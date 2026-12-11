@@ -5,7 +5,16 @@
     "body": "Geet-Gawai, a pre-wedding ceremony of Bhojpuri song, prayer and dance, came to Mauritius with Indian indentured labourers, workers bound by contract to the sugar plantations. Almost half a million arrived from India between 1834 and 1920. UNESCO listed the tradition in 2016.",
     "takeaway": "It began with women singing at the bride's or groom's home; today men join in and it is also performed for public audiences.",
     "source": "UNESCO Intangible Cultural Heritage, Geet-Gawai (2016); UNESCO World Heritage Centre, Aapravasi Ghat",
-    "visual": "Women in bright saris seated in a half circle singing around a two-headed dholak drum, an old wooden sailing ship on the sea behind them, warm evening light from the left"
+    "visual": "Women in bright saris seated in a half circle singing around a two-headed dholak drum, an old wooden sailing ship on the sea behind them, warm evening light from the left",
+    "quiz": {
+      "question": "Who first brought the Geet-Gawai wedding songs to Mauritius?",
+      "options": [
+        "Indian indentured labourers",
+        "French colonial settlers",
+        "Chinese merchants"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "gk-georgian-buried-qvevri",

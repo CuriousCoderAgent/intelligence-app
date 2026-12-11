@@ -13,7 +13,16 @@
     "body": "From 1880, thousands of workers from Chile, Peru and Bolivia lived in company towns such as Humberstone and Santa Laura, in one of the driest deserts on Earth. They forged a shared pampino culture with its own language, and their unions pushed a pioneering social agenda that reached labour laws across Chile and beyond.",
     "takeaway": "The saltpetre they processed became sodium nitrate fertiliser, transforming farmland in the Americas and Europe.",
     "source": "UNESCO World Heritage Centre, Humberstone and Santa Laura Saltpeter Works (2005)",
-    "visual": "a crowd of miners from different lands standing shoulder to shoulder in a bare desert company-town square, rusting saltpetre works behind them, low hard sunlight from the side"
+    "visual": "a crowd of miners from different lands standing shoulder to shoulder in a bare desert company-town square, rusting saltpetre works behind them, low hard sunlight from the side",
+    "quiz": {
+      "question": "According to the card, what did the saltpetre workers' unions influence?",
+      "options": [
+        "Labour laws in Chile and beyond",
+        "The border between Chile and Peru",
+        "Chile's national anthem"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-newlywed-intermarriage-us",
@@ -21,7 +30,16 @@
     "body": "Pew Research Center compared newly married Americans across racial and ethnic categories. It found that around 17% of people who married in 2015 had a spouse of a different race or ethnicity, up from about 3% in 1967.",
     "takeaway": "A more than fivefold rise in under 50 years, and new marriages show it sooner than all couples, many of whom wed decades earlier.",
     "source": "Pew Research Center, Intermarriage in the U.S. 50 Years After Loving v. Virginia (2017)",
-    "visual": "Two hands of different skin tones exchanging rings at the centre of a small outdoor wedding, a bouquet beside them, warm afternoon light from the left through trees, guests softly blurred behind"
+    "visual": "Two hands of different skin tones exchanging rings at the centre of a small outdoor wedding, a bouquet beside them, warm afternoon light from the left through trees, guests softly blurred behind",
+    "quiz": {
+      "question": "Roughly what share of Americans who married in 2015 had a spouse of a different race or ethnicity?",
+      "options": [
+        "About 17%",
+        "About 3%",
+        "About 50%"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "soc-young-adults-parents-2020",
@@ -29,6 +47,15 @@
     "body": "A Pew analysis of US survey data found 52% of adults aged 18 to 29 lived with one or both parents in July 2020, up from 47% that February, as COVID-19 spread. The highest share measured before was 48%, in the 1940 census at the end of the Great Depression.",
     "takeaway": "The five-month jump added 2.6 million young adults to parental homes, for 26.6 million in all, though the survey somewhat overcounts students.",
     "source": "Pew Research Center analysis of US Census Bureau survey data, September 2020",
-    "visual": "A warm family dinner table under a hanging lamp, grown children in modern hoodies crowding the seats, a vintage 1940s radio glowing on the sideboard behind them, dusk light from a side window"
+    "visual": "A warm family dinner table under a hanging lamp, grown children in modern hoodies crowding the seats, a vintage 1940s radio glowing on the sideboard behind them, dusk light from a side window",
+    "quiz": {
+      "question": "In July 2020, what share of US adults aged 18 to 29 lived with one or both parents?",
+      "options": [
+        "52%",
+        "38%",
+        "75%"
+      ],
+      "answer": 0
+    }
   }
 ]

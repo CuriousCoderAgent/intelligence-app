@@ -21,7 +21,16 @@
     "body": "Triton circles Neptune in the opposite direction to the planet's spin. It is the only large moon in the Solar System with this kind of orbit, which suggests Neptune captured it from the Kuiper Belt, the band of icy bodies in the outer Solar System, rather than forming it in place.",
     "takeaway": "Triton is slightly larger than Pluto, so Neptune may have caught a world of Pluto's kind and kept it as a moon.",
     "source": "NASA Science, Triton; Planetary Science Journal study of Triton; Astronomy magazine",
-    "visual": "the blue curve of Neptune filling one side, its cloud bands streaming one way while a small frosted moon glides the opposite way trailing a faint pale wake, sunlight from the far left"
+    "visual": "the blue curve of Neptune filling one side, its cloud bands streaming one way while a small frosted moon glides the opposite way trailing a faint pale wake, sunlight from the far left",
+    "quiz": {
+      "question": "Which way does Neptune's moon Triton travel around the planet?",
+      "options": [
+        "Opposite to Neptune's spin",
+        "The same way as Neptune's spin",
+        "Over Neptune's poles"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "space-ceres-bright-salts",
@@ -29,6 +38,15 @@
     "body": "In 2015 NASA's Dawn spacecraft saw bright patches inside Occator, a crater on the dwarf planet Ceres. Dawn's observations showed that sodium carbonate dominates the light-coloured deposits.",
     "takeaway": "Salt deposits like these usually form when salty water evaporates, a hint that water once reached the surface of this small world.",
     "source": "NASA Science, Dawn Reveals Recent Changes in Ceres' Surface",
-    "visual": "A wide dark crater on a grey, pitted dwarf planet, its floor marked by glowing white salt patches, low sunlight from the left casting long shadows, black sky above"
+    "visual": "A wide dark crater on a grey, pitted dwarf planet, its floor marked by glowing white salt patches, low sunlight from the left casting long shadows, black sky above",
+    "quiz": {
+      "question": "What did NASA's Dawn spacecraft find mostly makes up the bright patches in Ceres' Occator crater?",
+      "options": [
+        "Sodium carbonate, a salt",
+        "Frozen water ice",
+        "Iron-rich metal"
+      ],
+      "answer": 0
+    }
   }
 ]

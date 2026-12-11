@@ -5,7 +5,16 @@
     "body": "Dissecting bare-nosed wombats, a 2021 study found the cubes take shape within the last 17 percent of the intestine. The gut wall has stiff and soft sections; the researchers propose that the stiff parts contract faster than the soft ones, moulding flat faces and corners.",
     "takeaway": "The wombat makes corners with no hard mould or square opening, only soft tissue squeezing unevenly.",
     "source": "Yang et al., Soft Matter (2021)",
-    "visual": "a cutaway of a bare-nosed wombat's lower gut drawn as a soft pink tube, a neat row of small brown cubes forming inside it, warm light from the upper left"
+    "visual": "a cutaway of a bare-nosed wombat's lower gut drawn as a soft pink tube, a neat row of small brown cubes forming inside it, warm light from the upper left",
+    "quiz": {
+      "question": "Where do wombat droppings get their cube shape?",
+      "options": [
+        "Inside the intestine, before leaving the body",
+        "At a square-shaped exit opening",
+        "By drying into cubes after they land"
+      ],
+      "answer": 0
+    }
   },
   {
     "id": "sci-platypus-uv-fur",
