@@ -122,8 +122,8 @@ A scheduled session checks the deck every night, following `qc/NIGHTLY.md`. It r
 `scripts/studio/` sends cards to the Claude API: an editor pass that sharpens a card, and researches it on the web when its fact is thin, and an illustrator pass that draws its picture as SVG. `studio/job.json` names the cards, the steps and the most the run may spend. Pushing a change to that file starts the "Card studio" workflow, which uses the repository secret `ANTHROPIC_API_KEY`.
 
 - A run never touches `content/`. It hands over `studio-out/`: each card before and after, the editor's reasons, a web page and quote for every new fact, and the pictures.
-- Read the results before applying any of them with `node scripts/studio/apply.mjs`. `--quiz` adds only the quiz questions, and only to cards that still read exactly as the editor left them.
-- If you reword a card that has a `quiz`, check the question still matches what the card now says. Check every new fact against its evidence, and every title for literal truth: a sharper title is the easiest place for a false claim to slip in.
+- Read the results before applying any of them with `node scripts/studio/apply.mjs`. Check every new fact against its evidence, and every title for literal truth: a sharper title is the easiest place for a false claim to slip in. `--quiz` adds only the quiz questions, and only to cards that still read exactly as the editor left them.
+- If you reword a card that has a `quiz`, check the question still matches what the card now says.
 - The two briefs are in `scripts/studio/prompts.mjs`. The rules for cards above apply to what the studio writes, and the briefs repeat them.
 - Drawings are model output: `scripts/studio/svg.mjs` strips everything that is not a shape, gradient or filter before rendering. Keep that step.
 
