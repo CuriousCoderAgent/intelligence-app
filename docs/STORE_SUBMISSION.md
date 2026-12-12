@@ -25,9 +25,9 @@ Rules that apply to every word below:
 
 ## Listing text
 
-**App name** (App Store, 30 characters max): `Lumen: Facts Worth Knowing`
+**App name** (App Store, 30 characters max): `Jugnu - Lumen` (the owner chose it on 12 December 2026; App Store Connect accepted it, Apple ID `6846466012`). The name under the icon on the phone stays `Lumen` (`expo.name` in `mobile/app.json`).
 
-If the name is taken, in order: `Lumen - One Fact a Swipe`, `Lumen Facts`. Google Play's title (30 max) should be the same as Apple's.
+Google Play's title (30 max) is the same: `Jugnu - Lumen`.
 
 **Subtitle** (App Store, 30 max): `One true idea per swipe`
 
