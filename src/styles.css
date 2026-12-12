@@ -1113,6 +1113,7 @@ button {
 
 .row-btn {
   display: flex;
+  text-decoration: none;
   align-items: center;
   gap: 10px;
   width: 100%;
@@ -1329,6 +1330,11 @@ button {
   font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+}
+
+.prose a {
+  color: var(--accent, var(--ink));
+  font-weight: 700;
 }
 
 .prose p {

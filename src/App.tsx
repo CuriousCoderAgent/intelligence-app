@@ -15,6 +15,7 @@ import {
 } from './lib/api.ts'
 import { CARDS, CARD_BY_ID, useFact } from './lib/deck.ts'
 import { buildFeed } from './lib/feed.ts'
+import { SITE_URL } from './lib/links.ts'
 import { isNative, isVisible, onNative, onVisibility, postNative } from './lib/native.ts'
 import { combinedStats, feedWeights, likings, recordDwell, recordMark, recordRead, recordSeconds } from './lib/insights.ts'
 import { clearStore, currentStreak, emptyStats, isMarked, loadStore, markedIds, markSeen, saveStore, today, type Marks } from './lib/storage.ts'
@@ -31,7 +32,6 @@ import { Avatar, YouPanel, type Account } from './components/YouPanel.tsx'
 export const APP_NAME = 'Lumen'
 
 /** Where a shared card points. The native app has no address of its own, so its build names the website. */
-const PUBLIC_URL = String(import.meta.env.VITE_PUBLIC_URL ?? '') || `${location.origin}${location.pathname}`
 
 type Panel =
   | { kind: 'topics' }
@@ -298,7 +298,7 @@ export function App() {
   )
 
   const share = useCallback(async (fact: Fact) => {
-    const url = `${PUBLIC_URL}#${fact.id}`
+    const url = `${SITE_URL}#${fact.id}`
     const text = `${fact.title}\n\n${fact.body}`
     if (isNative) {
       postNative({ type: 'share', title: fact.title, text, url })

@@ -13,6 +13,9 @@ const BY_ID = new Map(ALL.map((category) => [category.id, category]))
 const UNLOCK_KEY = 'lumen.private'
 
 function readUnlock(): boolean {
+  // The phone app is built without private topics (scripts/lib/vite-deck.mjs),
+  // and has no way to unlock anything.
+  if (import.meta.env.MODE === 'native') return false
   try {
     const command = /^#private=(on|off)$/.exec(location.hash)?.[1]
     if (command) {
