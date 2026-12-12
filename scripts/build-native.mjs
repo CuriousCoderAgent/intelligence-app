@@ -50,7 +50,7 @@ await replaceOnce(/<script type="module"[^>]*src="([^"]+)"[^>]*><\/script>/, (co
 await replaceOnce(/<link rel="stylesheet"[^>]*href="([^"]+)"[^>]*>/, (css) => `<style>${css}</style>`, 'stylesheet')
 
 // Icons and link-preview tags mean nothing inside the app, and would be requests that fail.
-html = html.replace(/^\s*<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*>\n/gm, '').replace(/^\s*<meta (?:property="og:|name="twitter:)[^>]*>\n/gm, '').replace(/^\s*<!--.*?-->\n/gm, '')
+html = html.replace(/^\s*<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*>\r?\n/gm, '').replace(/^\s*<meta (?:property="og:|name="twitter:)[^>]*>\r?\n/gm, '').replace(/^\s*<!--.*?-->\r?\n/gm, '')
 
 const leftover = html.match(/(?:src|href)="\.\/[^"]*"/)
 if (leftover) throw new Error(`build-native: the page still loads a separate file: ${leftover[0]}`)
