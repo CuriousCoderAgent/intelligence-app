@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { ApiError, sendFeatureRequest } from '../lib/api.ts'
+import { ApiError, hasServer, sendFeatureRequest } from '../lib/api.ts'
+import { outside, PRIVACY_URL } from '../lib/links.ts'
 import { Sheet } from './Sheet.tsx'
 import { GoogleMark, type Account } from './YouPanel.tsx'
 
@@ -101,17 +102,28 @@ export function PrivacySheet({ account, onClose, onSignOut, onDeleteAccount, onC
           Which cards you have read, liked and saved, your topics, and how long you spend in the app. It is used to order
           your feed and to draw the charts on your page. Without an account, none of it leaves this device.
         </p>
-        <h3>If you sign in</h3>
-        <p>
-          Your Google name, email address and photo, plus the reading record above, are stored on Lumen's server so that
-          your progress follows you between devices. Your email is never shown to anyone.
-        </p>
-        <h3>If you let others find you</h3>
-        <p>
-          Other readers who have also opted in can see your chosen name, photo and top three topics. The contact details
-          you enter are shown only to someone after you have both agreed to connect.
-        </p>
+        {hasServer ? (
+          <>
+            <h3>If you sign in</h3>
+            <p>
+              Your Google name, email address and photo, plus the reading record above, are stored on Lumen's server so
+              that your progress follows you between devices. Your email is never shown to anyone.
+            </p>
+            <h3>If you let others find you</h3>
+            <p>
+              Other readers who have also opted in can see your chosen name, photo and top three topics. The contact
+              details you enter are shown only to someone after you have both agreed to connect.
+            </p>
+          </>
+        ) : (
+          <p>This app has no accounts. Nothing you do in it is sent anywhere.</p>
+        )}
         <p>There is no advertising and no tracking by other companies.</p>
+        <p>
+          <a href={PRIVACY_URL} {...outside}>
+            Read the full privacy policy
+          </a>
+        </p>
       </div>
 
       <div className="danger">

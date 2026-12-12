@@ -36,7 +36,8 @@ Once it is online, open the URL on your phone and choose **Add to Home Screen** 
 
 - **It works offline.** `npm run build:native` folds the whole web app, with every card and font, into a single file that is stored inside the app.
 - **It gets new cards without a store release.** The website publishes that same file at `/native/app.html`. On launch the app asks whether it is newer than the one it holds, and if so saves it for the next launch.
-- **It adds what a web page cannot do**: the system share sheet, haptics on like and save, sign-in through the system browser (Google refuses to sign people in inside a web view), Android's back button, and a second copy of the reader's progress in case the system clears the web view's storage.
+- **It adds what a web page cannot do**: the system share sheet, haptics on like and save, Android's back button, and a second copy of the reader's progress in case the system clears the web view's storage. The shell can also sign people in through the system browser (Google refuses to inside a web view), but the store build has no accounts.
+- **The store build is the website minus three things.** It has no accounts, sync, people matching or feature requests (`.env.native` sets no server), no private topics (`scripts/lib/vite-deck.mjs` leaves them out), and pictures sized for a phone. Over-the-air updates may bring new cards and fixes, never new features: see "The iOS and Android app" in [AGENTS.md](AGENTS.md).
 
 The two halves talk in small JSON messages: `src/lib/native.ts` on the web side, `mobile/App.tsx` and `mobile/bridge.ts` in the shell.
 
@@ -66,6 +67,8 @@ Each build runs `npm run build:native` on the build machine first (the `eas-buil
 What the stores need from you: an Apple Developer account (99 USD a year) for iPhones and TestFlight, and a Google Play Console account (25 USD once) for Android. The app's permanent identifiers are `ios.bundleIdentifier` and `android.package` in `mobile/app.json`, currently `com.curiouscoder.lumen`. Change them before the first upload if you want something else; they cannot be changed afterwards.
 
 To change the icon, edit the shapes in `scripts/native-icons.mjs` and run it.
+
+The store listings, privacy answers and review notes are in [docs/STORE_SUBMISSION.md](docs/STORE_SUBMISSION.md). The privacy policy and help pages that both stores link to are `public/privacy.html` and `public/support.html`, served at `/privacy` and `/support`.
 
 ## Add content
 

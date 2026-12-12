@@ -1,6 +1,7 @@
 node_modules/
 dist/
 dist-native/
+dist-native-cards/
 dev-dist/
 *.log
 .DS_Store

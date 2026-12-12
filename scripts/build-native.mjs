@@ -8,14 +8,31 @@
 // new release: on launch it asks for native/version.json and, if that names a
 // newer build than the one it holds, downloads native/app.html for next time.
 import { createHash } from 'node:crypto'
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
+import sharp from 'sharp'
 import { build } from 'vite'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const forSite = process.argv.includes('--site')
 
+// Card pictures are folded into the page, and the page is downloaded again
+// whenever it changes, so the app carries copies sized for a phone screen.
+const cards = `${root}src/assets/cards/`
+const phoneCards = `${root}dist-native-cards/`
+await rm(phoneCards, { recursive: true, force: true })
+await mkdir(phoneCards, { recursive: true })
+for (const file of await readdir(cards)) {
+  if (!/\.(webp|avif|jpe?g|png)$/i.test(file)) continue
+  const id = file.replace(/\.\w+$/, '')
+  await sharp(cards + file).resize({ width: 720, withoutEnlargement: true }).webp({ quality: 62 }).toFile(`${phoneCards}${id}.webp`)
+}
+
+// The phone app has no accounts. A server address set on the build host would
+// otherwise win over .env.native, so blank it here as well.
+process.env.VITE_API_URL = ''
 await build({ root, mode: 'native', logLevel: 'warn' })
+await rm(phoneCards, { recursive: true, force: true })
 
 const out = `${root}dist-native/`
 let html = await readFile(`${out}index.html`, 'utf8')

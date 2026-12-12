@@ -1,7 +1,8 @@
 import type { CSSProperties, ReactNode } from 'react'
-import type { Profile } from '../lib/api.ts'
+import { hasServer, type Profile } from '../lib/api.ts'
 import { duration, likings, recentDays } from '../lib/insights.ts'
 import { today, type Stats } from '../lib/storage.ts'
+import { outside, PRIVACY_URL, SUPPORT_URL } from '../lib/links.ts'
 import { categoryOf } from '../lib/topics.ts'
 import { BackIcon, ChevronRightIcon, UserIcon } from './Icons.tsx'
 
@@ -49,7 +50,7 @@ export function YouPanel(props: Props) {
         <section className="who">
           <Avatar picture={profile?.picture} />
           <div className="who-text">
-            <p className="who-name">{profile ? profile.displayName : 'Reading as a guest'}</p>
+            <p className="who-name">{profile ? profile.displayName : hasServer ? 'Reading as a guest' : 'Your reading'}</p>
             <p className="who-note">
               {profile
                 ? profile.email
@@ -122,9 +123,12 @@ export function YouPanel(props: Props) {
 
         <nav className="rows" aria-label="More">
           <Row label="Saved cards" detail={savedCount ? String(savedCount) : undefined} onClick={onOpenSaved} />
-          <Row label="People like you" detail="Readers with similar tastes" onClick={onOpenPeople} />
-          <Row label="Request a feature" onClick={onOpenFeature} />
+          {/* Both need an account, and builds without a server (the phone app) have none. */}
+          {hasServer && <Row label="People like you" detail="Readers with similar tastes" onClick={onOpenPeople} />}
+          {hasServer && <Row label="Request a feature" onClick={onOpenFeature} />}
           <Row label="Your data and privacy" onClick={onOpenPrivacy} />
+          <LinkRow label="Privacy policy" href={PRIVACY_URL} />
+          <LinkRow label="Help and support" href={SUPPORT_URL} />
         </nav>
       </div>
     </div>
@@ -144,6 +148,13 @@ const Row = ({ label, detail, onClick }: { label: string; detail?: string; onCli
     {detail && <span className="row-detail">{detail}</span>}
     <ChevronRightIcon />
   </button>
+)
+
+const LinkRow = ({ label, href }: { label: string; href: string }) => (
+  <a className="row-btn" href={href} {...outside}>
+    <span className="row-label">{label}</span>
+    <ChevronRightIcon />
+  </a>
 )
 
 export function Avatar({ picture, small }: { picture?: string; small?: boolean }): ReactNode {
